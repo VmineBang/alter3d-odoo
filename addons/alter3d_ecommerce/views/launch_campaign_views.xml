@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Launch ticket campaign -->
+    <record id="view_alter3d_launch_campaign_list" model="ir.ui.view">
+        <field name="name">alter3d.launch.campaign.list</field>
+        <field name="model">alter3d.launch.campaign</field>
+        <field name="arch" type="xml">
+            <list string="Launch Campaigns">
+                <field name="name"/>
+                <field name="storefront_id"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="start_at"/>
+                <field name="end_at"/>
+                <field name="verification_mode"/>
+                <field name="entry_count"/>
+                <field name="hold_count"/>
+                <field name="state" widget="badge" decoration-success="state == 'active'" decoration-warning="state == 'paused'" decoration-muted="state == 'closed'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_launch_campaign_form" model="ir.ui.view">
+        <field name="name">alter3d.launch.campaign.form</field>
+        <field name="model">alter3d.launch.campaign</field>
+        <field name="arch" type="xml">
+            <form string="Launch Campaign">
+                <header>
+                    <button name="action_activate" string="Activate" type="object" class="btn-primary" invisible="state not in ('draft', 'paused')"/>
+                    <button name="action_pause" string="Pause" type="object" class="btn-secondary" invisible="state != 'active'"/>
+                    <button name="action_generate_next_batch" string="Add Approved Stock Batch" type="object" class="btn-secondary" invisible="state not in ('active', 'paused')" groups="alter3d_security.group_alter3d_owner" confirm="Generate a new shuffled batch of 100 tickets?"/>
+                    <button name="action_close" string="Close Campaign" type="object" class="btn-danger" invisible="state == 'closed'" confirm="Close this campaign? New entries will be refused."/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,active,closed"/>
+                </header>
+                <sheet>
+                    <div class="alert alert-warning" role="alert" invisible="verification_mode != 'sandbox_preview'">
+                        Offline preview skips the WhatsApp code. Use it only on the local synthetic database.
+                    </div>
+                    <div class="alert alert-info" role="alert" invisible="verification_mode != 'whatsapp_live' or otp_channel_approved">
+                        Entries are refused until the owner approves the WhatsApp code channel.
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group string="Scope">
+                            <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}" readonly="state != 'draft'"/>
+                            <field name="storefront_id" options="{'no_create': True}" readonly="state != 'draft'"/>
+                            <field name="start_at"/>
+                            <field name="end_at"/>
+                            <field name="terms_version"/>
+                        </group>
+                        <group string="Verification">
+                            <field name="verification_mode"/>
+                            <field name="otp_channel_approved"/>
+                            <field name="otp_ttl_minutes"/>
+                            <field name="otp_max_attempts"/>
+                            <field name="otp_max_sends"/>
+                            <field name="otp_resend_cooldown_seconds"/>
+                            <field name="otp_rate_limit_per_hour"/>
+                            <field name="ip_rate_limit_per_hour"/>
+                            <field name="pending_retention_days"/>
+                            <field name="hold_retention_days"/>
+                            <field name="expired_anonymize_days"/>
+                        </group>
+                        <group string="Ticket Stock">
+                            <field name="max_batches"/>
+                            <field name="batch_count"/>
+                            <field name="slot_total"/>
+                            <field name="slot_claimed"/>
+                            <field name="entry_count"/>
+                            <field name="hold_count"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Terms &amp; Privacy" name="terms">
+                            <group>
+                                <field name="terms_fr"/>
+                                <field name="terms_en"/>
+                                <field name="privacy_notice_fr"/>
+                                <field name="privacy_notice_en"/>
+                            </group>
+                        </page>
+                        <page string="Entries" name="entries">
+                            <field name="entry_ids" readonly="1">
+                                <list>
+                                    <field name="display_label"/>
+                                    <field name="partner_id"/>
+                                    <field name="discount_pct"/>
+                                    <field name="coupon_code"/>
+                                    <field name="expires_label"/>
+                                    <field name="identity_conflict_hold"/>
+                                    <field name="status" widget="badge"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_launch_campaign" model="ir.actions.act_window">
+        <field name="name">Launch Campaigns</field>
+        <field name="res_model">alter3d.launch.campaign</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Launch ticket entries -->
+    <record id="view_alter3d_launch_entry_list" model="ir.ui.view">
+        <field name="name">alter3d.launch.entry.list</field>
+        <field name="model">alter3d.launch.entry</field>
+        <field name="arch" type="xml">
+            <list string="Launch Ticket Entries" create="0" delete="0">
+                <field name="display_label"/>
+                <field name="campaign_id"/>
+                <field name="partner_id"/>
+                <field name="discount_pct"/>
+                <field name="coupon_code"/>
+                <field name="issued_at"/>
+                <field name="expires_label"/>
+                <field name="verification_channel"/>
+                <field name="identity_conflict_hold"/>
+                <field name="status" widget="badge" decoration-warning="status == 'hold'" decoration-success="status == 'available'" decoration-info="status == 'reserved'" decoration-muted="status in ('expired', 'rejected')"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_launch_entry_form" model="ir.ui.view">
+        <field name="name">alter3d.launch.entry.form</field>
+        <field name="model">alter3d.launch.entry</field>
+        <field name="arch" type="xml">
+            <form string="Launch Ticket Entry" create="0" delete="0">
+                <header>
+                    <button name="action_resolve_link_client" string="Link Client &amp; Issue Ticket" type="object" class="btn-primary" invisible="not identity_conflict_hold"/>
+                    <button name="action_resolve_create_client" string="Create New Client &amp; Issue Ticket" type="object" class="btn-secondary" invisible="not identity_conflict_hold"/>
+                    <button name="action_reject_entry" string="Reject Entry" type="object" class="btn-danger" invisible="not identity_conflict_hold" confirm="Reject this entry? Its ticket returns to stock."/>
+                    <button name="action_anonymize_personal_data" string="Anonymize Personal Data" type="object" class="btn-secondary" groups="alter3d_security.group_alter3d_owner" invisible="anonymized" confirm="Anonymize personal details on this entry? Ticket history and duplicate checks remain active."/>
+                    <field name="status" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="alert alert-warning" role="alert" invisible="not identity_conflict_hold">
+                        The phone and email do not match a single client. Check with the customer on WhatsApp, then link the right client or create a new one.
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="display_label"/></h1>
+                    </div>
+                    <group>
+                        <group string="Client">
+                            <field name="campaign_id"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="partner_id"/>
+                            <field name="partner_created"/>
+                            <field name="organization_partner_id"/>
+                            <field name="company_name_raw"/>
+                            <field name="phone_normalized"/>
+                            <field name="email_normalized"/>
+                            <field name="lang"/>
+                            <field name="marketing_opt_in"/>
+                        </group>
+                        <group string="Ticket">
+                            <field name="discount_pct"/>
+                            <field name="coupon_id"/>
+                            <field name="issued_at"/>
+                            <field name="expires_at"/>
+                            <field name="expires_label"/>
+                            <field name="verified_at"/>
+                            <field name="verification_channel"/>
+                            <field name="terms_version"/>
+                            <field name="terms_accepted_at"/>
+                        </group>
+                    </group>
+                    <group string="Identity Check" invisible="not identity_conflict_hold and not resolved_at">
+                        <field name="identity_conflict_hold"/>
+                        <field name="conflict_reason"/>
+                        <field name="conflict_partner_ids" widget="many2many_tags"/>
+                        <field name="resolution_partner_id" invisible="not identity_conflict_hold" options="{'no_create': True}"/>
+                        <field name="resolved_by_id"/>
+                        <field name="resolved_at"/>
+                        <field name="rejected"/>
+                    </group>
+                    <group string="Personal Data Anonymization" invisible="not anonymized">
+                        <field name="anonymized"/>
+                        <field name="anonymized_at"/>
+                        <field name="anonymized_by_id"/>
+                        <field name="anonymization_reason"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alter3d_launch_entry_search" model="ir.ui.view">
+        <field name="name">alter3d.launch.entry.search</field>
+        <field name="model">alter3d.launch.entry</field>
+        <field name="arch" type="xml">
+            <search string="Launch Ticket Entries">
+                <field name="partner_id"/>
+                <field name="campaign_id"/>
+                <filter name="filter_hold" string="Identity Check" domain="[('identity_conflict_hold', '=', True)]"/>
+                <filter name="filter_preview" string="Offline Preview" domain="[('verification_channel', '=', 'sandbox_preview')]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_alter3d_launch_entry" model="ir.actions.act_window">
+        <field name="name">Launch Ticket Entries</field>
+        <field name="res_model">alter3d.launch.entry</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_alter3d_launch_entry_search"/>
+    </record>
+
+    <!-- Coupon: customer binding and redemption status -->
+    <record id="view_alter3d_promo_coupon_form_launch" model="ir.ui.view">
+        <field name="name">alter3d.promo.coupon.form.launch</field>
+        <field name="model">alter3d.promo.coupon</field>
+        <field name="inherit_id" ref="alter3d_ecommerce.view_alter3d_promo_coupon_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='max_uses']" position="before">
+                <field name="eligible_partner_id" options="{'no_create': True}"/>
+            </xpath>
+            <xpath expr="//field[@name='remaining_uses']" position="after">
+                <field name="redemption_state" widget="badge"/>
+                <field name="redeemed_at" readonly="1"/>
+                <field name="launch_entry_id" readonly="1" invisible="not launch_entry_id" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Client form: Ticket de lancement (anchor page defined in alter3d_contacts) -->
+    <record id="view_partner_form_alter3d_launch_ticket" model="ir.ui.view">
+        <field name="name">res.partner.form.alter3d.launch.ticket</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="alter3d_contacts.view_partner_form_alter3d_contacts"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='alter3d_launch_ticket']" position="attributes">
+                <attribute name="invisible">not alter3d_has_launch_ticket</attribute>
+            </xpath>
+            <xpath expr="//group[@name='alter3d_launch_ticket_group']" position="inside">
+                <field name="alter3d_has_launch_ticket" invisible="1"/>
+                <field name="alter3d_launch_ticket_code" readonly="1"/>
+                <field name="alter3d_launch_ticket_percent" readonly="1"/>
+                <field name="alter3d_launch_ticket_issued_at" readonly="1"/>
+                <field name="alter3d_launch_ticket_expiry_label" readonly="1"/>
+                <field name="alter3d_launch_ticket_status" readonly="1" widget="badge"/>
+            </xpath>
+        </field>
+    </record>
+
+    <menuitem id="menu_alter3d_launch_root"
+              name="Launch Tickets"
+              parent="menu_alter3d_ecommerce_root"
+              sequence="70"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+
+    <menuitem id="menu_alter3d_launch_campaigns"
+              name="Campaigns"
+              parent="menu_alter3d_launch_root"
+              action="action_alter3d_launch_campaign"
+              sequence="10"/>
+
+    <menuitem id="menu_alter3d_launch_entries"
+              name="Entries"
+              parent="menu_alter3d_launch_root"
+              action="action_alter3d_launch_entry"
+              sequence="20"/>
+</odoo>

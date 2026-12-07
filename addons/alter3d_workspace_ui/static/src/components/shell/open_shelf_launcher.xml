@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.AlterShelfFolder">
+        <div
+            t-ref="root"
+            class="folder-root category-folder"
+            data-mode="flap"
+            data-variant="glass"
+            t-att-data-theme="props.theme === 'light' ? 'light' : 'dark'"
+            t-att-data-open="props.isOpen ? '' : undefined"
+            t-att-data-hovered="isFolderHovered ? '' : undefined"
+            data-draggable=""
+            t-att-style="rootStyle"
+        >
+            <div
+                class="folder-stage"
+                role="button"
+                tabindex="0"
+                t-att-aria-expanded="props.isOpen ? 'true' : 'false'"
+                t-att-aria-label="accessibleName"
+                t-att-aria-controls="props.pinned ? props.category.key + '-apps' : undefined"
+                t-on-click="onStageClick"
+                t-on-keydown="onStageKeyDown"
+            >
+                <span t-ref="ground" class="folder-layer folder-ground" aria-hidden="true"/>
+
+                <div t-ref="back" class="folder-layer folder-back" aria-hidden="true">
+                    <div class="folder-back-fill" t-att-style="backClipStyle"/>
+                    <svg
+                        class="folder-back-rim"
+                        t-att-width="geometry.w"
+                        t-att-height="totalHeight"
+                        t-att-viewBox="'0 0 ' + geometry.w + ' ' + totalHeight"
+                    >
+                        <path class="folder-focus" t-att-d="shapePath"/>
+                    </svg>
+                    <span class="folder-tab-text" t-att-style="tabStyle" t-esc="props.category.label"/>
+                </div>
+
+                <t t-foreach="previewItems" t-as="paper" t-key="paper.key">
+                    <div
+                        class="folder-layer folder-item"
+                        t-att-data-folder-item="paper_index"
+                        t-att-role="isItemInteractive(paper_index) ? 'button' : undefined"
+                        t-att-aria-label="isItemInteractive(paper_index) ? paper.label : undefined"
+                        t-att-tabindex="isItemInteractive(paper_index) ? 0 : -1"
+                        t-on-click="(ev) => this.onItemClick(paper_index, ev)"
+                        t-on-keydown="(ev) => this.onItemKeyDown(paper_index, ev)"
+                    >
+                        <t t-if="showStamps">
+                            <span class="folder-stamp">
+                                <span class="stamp" aria-hidden="true">
+                                    <img t-att-src="paper.stampSrc" alt="" draggable="false"/>
+                                </span>
+                                <span class="app-tooltip" aria-hidden="true" t-esc="paper.label"/>
+                            </span>
+                        </t>
+                        <t t-else="">
+                            <div class="folder-doc" aria-hidden="true">
+                                <span class="folder-doc-title" t-esc="paper.label"/>
+                                <span class="folder-doc-line" style="width:90%;"/>
+                                <span class="folder-doc-line" style="width:77%;"/>
+                                <span class="folder-doc-block"/>
+                                <span class="folder-doc-line" style="width:65%;"/>
+                            </div>
+                        </t>
+                    </div>
+                </t>
+
+                <div t-ref="front" class="folder-layer folder-front" data-face="outer" aria-hidden="true">
+                    <div class="folder-face folder-face-outer"/>
+                </div>
+            </div>
+
+            <span t-ref="measure" class="folder-tab-text folder-measure" aria-hidden="true" t-esc="props.category.label"/>
+        </div>
+    </t>
+
+    <t t-name="alter3d_workspace_ui.AlterShelfDock">
+        <div
+            t-ref="root"
+            class="dock alter-dock"
+            t-att-class="isVertical ? 'dock--vertical' : 'dock--bottom'"
+            role="toolbar"
+            aria-label="Dock"
+            t-att-aria-orientation="isVertical ? 'vertical' : 'horizontal'"
+            t-att-style="rootStyle"
+        >
+            <t t-foreach="props.items" t-as="dockItem" t-key="dockItem.key">
+                <button
+                    type="button"
+                    class="dock-item"
+                    t-att-data-dock-index="dockItem_index"
+                    t-att-data-active="dockItem.active ? '' : undefined"
+                    t-att-aria-label="dockItem.label"
+                    t-on-click="() => this.onItemClick(dockItem, dockItem_index)"
+                    t-on-focus="(ev) => this.onItemFocus(dockItem_index, ev)"
+                    t-on-blur="onItemBlur"
+                    t-on-keydown="(ev) => this.onItemKeyDown(dockItem_index, ev)"
+                >
+                    <span class="dock-tile">
+                        <span class="dock-face">
+                            <span class="stamp" aria-hidden="true">
+                                <img t-att-src="dockItem.markSrc" alt="" draggable="false"/>
+                            </span>
+                        </span>
+                    </span>
+                    <span t-if="dockItem.active" class="dock-dot" aria-hidden="true"/>
+                    <span class="dock-label" aria-hidden="true" t-esc="dockItem.label"/>
+                </button>
+            </t>
+        </div>
+    </t>
+
+    <t t-name="alter3d_workspace_ui.OpenShelfLauncher">
+        <div
+            t-if="isOpen"
+            class="alter-open-shelf"
+            t-att-data-launcher="surfaceTone"
+            role="dialog"
+            aria-modal="true"
+            t-att-aria-label="uiLabels.launcherAria"
+            data-testid="alter-open-shelf-launcher"
+        >
+            <!-- Left Lateral Open Shelf Category Dock -->
+            <aside
+                class="dock-lateral-rail"
+                data-testid="launcher-lateral-dock"
+                aria-label="Category shortcuts"
+            >
+                <AlterShelfDock
+                    items="dockItems"
+                    theme="surfaceTone"
+                    orientation="'vertical'"
+                    disableAnimations="isReducedMotion"
+                    onSelectCategory="boundOnDockSelect"
+                />
+            </aside>
+
+            <div class="alter-shelf-main">
+                <header class="launcher-head">
+                    <div class="alter-shelf-title-wrap">
+                        <h1 t-esc="uiLabels.title"/>
+                        <button
+                            type="button"
+                            class="alter-shelf-close-btn"
+                            t-on-click="onCloseLauncher"
+                            t-att-aria-label="uiLabels.backToErp"
+                        >
+                            <t t-esc="uiLabels.backToErp"/>
+                        </button>
+                    </div>
+                    <label class="alter-shelf-search">
+                        <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                            <circle cx="8.75" cy="8.75" r="4.75"/>
+                            <path d="m12.25 12.25 4 4"/>
+                        </svg>
+                        <input
+                            t-ref="searchInput"
+                            type="search"
+                            t-att-value="state.query"
+                            t-att-placeholder="uiLabels.searchPlaceholder"
+                            t-att-aria-label="uiLabels.searchPlaceholder"
+                            t-on-input="onSearchInput"
+                            data-testid="launcher-search-input"
+                        />
+                        <kbd t-if="!state.query" aria-hidden="true">/</kbd>
+                    </label>
+                </header>
+
+                <!-- Search Results Grid -->
+                <section t-if="trimmedQuery" class="results" aria-label="Search results" aria-live="polite">
+                    <AnimatedList
+                        t-if="searchResults.length"
+                        className="'alter-shelf-animated-list'"
+                        showGradients="false"
+                        enableArrowNavigation="false"
+                        disableAnimations="isReducedMotion"
+                        replayKey="trimmedQuery"
+                    >
+                        <ul class="app-grid">
+                            <li t-foreach="searchResults" t-as="app" t-key="app.key">
+                                <button
+                                    type="button"
+                                    class="app"
+                                    t-att-aria-label="app.label"
+                                    t-att-data-launcher-app="app.key"
+                                    t-on-click="() => this.onSelectApp(app)"
+                                >
+                                    <span class="stamp" aria-hidden="true">
+                                        <img t-att-src="app.stampSrc" alt="" draggable="false"/>
+                                    </span>
+                                    <span class="app-copy">
+                                        <span class="app-name" t-esc="app.label"/>
+                                        <span class="app-category" t-esc="app.categoryLabel"/>
+                                    </span>
+                                    <span class="app-tooltip" aria-hidden="true" t-esc="app.label"/>
+                                </button>
+                            </li>
+                        </ul>
+                    </AnimatedList>
+                    <p t-else="" class="empty" role="status" t-esc="uiLabels.noResults"/>
+                </section>
+
+                <!-- Borderless Category Folder Grid (Flap + Glass #7AA7FF + Spread White Papers) -->
+                <section t-else="" class="folders" aria-label="App categories">
+                    <t t-foreach="categoryRows" t-as="row" t-key="row.rowIndex">
+                        <div class="folder-row">
+                            <div
+                                t-foreach="row.categories"
+                                t-as="cat"
+                                t-key="cat.key"
+                                class="folder-cell"
+                                t-att-data-category="cat.key"
+                                t-att-data-open="isCategoryOpen(cat.key) ? '' : undefined"
+                                t-att-data-hovered="isCategoryHovered(cat.key) ? '' : undefined"
+                            >
+                                <AlterShelfFolder
+                                    category="cat"
+                                    size="folderScale"
+                                    isOpen="isCategoryOpen(cat.key)"
+                                    isHovered="isCategoryHovered(cat.key)"
+                                    pinned="state.selectedCategoryKey === cat.key"
+                                    theme="surfaceTone"
+                                    disableAnimations="isReducedMotion"
+                                    onHoverChange="(hovered) => this.onFolderHoverChange(cat.key, hovered)"
+                                    onActivate="() => this.onFolderActivate(cat)"
+                                    onSelectApp="boundOnSelectApp"
+                                />
+                                <span class="folder-name" aria-hidden="true" t-esc="cat.label"/>
+                            </div>
+                        </div>
+
+                        <!-- Centered Sub-App Stamp Grid Below Selected Category Row -->
+                        <section
+                            t-if="row.selectedCategory"
+                            t-att-id="row.selectedCategory.key + '-apps'"
+                            class="category-view"
+                            t-att-aria-label="row.selectedCategory.label + ' apps'"
+                            data-testid="launcher-category-panel"
+                        >
+                            <div class="category-bar">
+                                <h2 t-esc="row.selectedCategory.label"/>
+                                <button
+                                    type="button"
+                                    class="close-category"
+                                    t-att-aria-label="uiLabels.close"
+                                    t-on-click="onCloseCategory"
+                                >
+                                    ×
+                                </button>
+                            </div>
+                            <AnimatedList
+                                className="'alter-shelf-animated-list'"
+                                showGradients="false"
+                                enableArrowNavigation="false"
+                                disableAnimations="isReducedMotion"
+                                replayKey="row.selectedCategory.key"
+                            >
+                                <ul class="app-grid">
+                                    <li t-foreach="row.selectedCategory.items" t-as="subApp" t-key="subApp.key">
+                                        <button
+                                            type="button"
+                                            class="app"
+                                            t-att-aria-label="subApp.label"
+                                            t-att-data-launcher-app="subApp.key"
+                                            t-on-click="() => this.onSelectApp(subApp)"
+                                        >
+                                            <span class="stamp" aria-hidden="true">
+                                                <img t-att-src="subApp.stampSrc" alt="" draggable="false"/>
+                                            </span>
+                                            <span class="app-copy">
+                                                <span class="app-name" t-esc="subApp.label"/>
+                                            </span>
+                                            <span class="app-tooltip" aria-hidden="true" t-esc="subApp.label"/>
+                                        </button>
+                                    </li>
+                                </ul>
+                            </AnimatedList>
+                        </section>
+                    </t>
+                </section>
+            </div>
+        </div>
+    </t>
+</templates>

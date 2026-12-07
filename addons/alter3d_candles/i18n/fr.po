@@ -1,0 +1,827 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_candles
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:293
+msgid "A candle batch cannot change company."
+msgstr "Un lot de bougies ne peut pas changer de société."
+
+#. module: alter3d_candles
+#: model:ir.model,name:alter3d_candles.model_alter3d_candle_batch_trace
+msgid "ALTER3D Candle Batch Lot Traceability"
+msgstr "Traçabilité des lots de bougies ALTER3D"
+
+#. module: alter3d_candles
+#: model:ir.model,name:alter3d_candles.model_alter3d_candle_batch
+#: model:ir.model,name:alter3d_candles.model_alter3d_maint_stock_mixin
+msgid "ALTER3D Candle Make-to-Stock Batch"
+msgstr "Lot de bougies ALTER3D produit sur stock"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_company_candles_form
+msgid "Activate Candle MTS Batches"
+msgstr "Activer les lots de bougies sur stock"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_res_company__alter3d_candles_enabled_at
+msgid "Activated At"
+msgstr "Activé le"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_res_company__alter3d_candles_enabled_by
+msgid "Activated By"
+msgstr "Activé par"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:208
+msgid "At least one pour must be counted on the mold."
+msgstr "Au moins une coulée doit être comptée sur le moule."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__name
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch_trace__batch_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__name
+msgid "Batch"
+msgstr "Lot"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:311
+msgid "Batch %(name)s is in state \"%(state)s\"; this action is not available."
+msgstr "Le lot %(name)s est à l'état « %(state)s » : cette action n'est pas disponible."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__note
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__note
+msgid "Batch Note"
+msgstr "Note du lot"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch_trace__role__waste
+msgid "Batch Waste"
+msgstr "Rebut du lot"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:285
+msgid "Batch recipe and loads are locked after confirmation."
+msgstr "La recette et les charges du lot sont verrouillées après confirmation."
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__wick_size__cd_10
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__wick_size__cd_10
+msgid "CD-10"
+msgstr "CD-10"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__wick_size__cd_6
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__wick_size__cd_6
+msgid "CD-6"
+msgstr "CD-6"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__wick_size__cd_8
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__wick_size__cd_8
+msgid "CD-8"
+msgstr "CD-8"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__product_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__product_id
+msgid "Candle (finished variant)"
+msgstr "Bougie (variante finie)"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Candle Batch"
+msgstr "Lot de bougies"
+
+#. module: alter3d_candles
+#: model:ir.actions.act_window,name:alter3d_candles.action_alter3d_candle_batch
+#: model:ir.ui.menu,name:alter3d_candles.menu_alter3d_candle_batches
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_list
+msgid "Candle Batches"
+msgstr "Lots de bougies"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_res_company__alter3d_candles_enabled
+msgid "Candle MTS Batches Enabled"
+msgstr "Lots de bougies sur stock activés"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_company_candles_form
+msgid "Candle Make-to-Stock"
+msgstr "Bougies sur stock"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/res_company.py:31
+msgid "Candle activation changes only through the Owner activation action."
+msgstr "L'activation des bougies ne peut être modifiée que par l'action d'activation du propriétaire."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:220
+msgid "Candle batch product must use Lot or No tracking, not unique Serial numbers."
+msgstr "Le produit d'un lot de bougies doit être suivi par lot ou non suivi, pas par numéro de série unique."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:257
+#: code:addons/alter3d_candles/models/candle_batch.py:278
+msgid "Candle batch state, costs and traceability are set by the workflow only."
+msgstr "L'état, les coûts et la traçabilité d'un lot de bougies sont définis uniquement par le workflow."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/res_company.py:55
+msgid "Candle batches are already enabled for %s."
+msgstr "Les lots de bougies sont déjà activés pour %s."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/res_company.py:53
+msgid "Candle batches are limited to the Alter Candle company books."
+msgstr "Les lots de bougies sont limités à la comptabilité de la société Alter Candle."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/res_company.py:75
+msgid "Candle batches are not enabled for %s."
+msgstr "Les lots de bougies ne sont pas activés pour %s."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:222
+msgid "Candle product and recipe must belong to the Candle company."
+msgstr "Le produit et la recette de la bougie doivent appartenir à la société Bougies."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__qty
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__qty
+msgid "Candles Planned"
+msgstr "Bougies prévues"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:289
+msgid "Closed candle batches are immutable."
+msgstr "Un lot de bougies clôturé n'est pas modifiable."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__company_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch_trace__company_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:410
+msgid "Company inventory scrap loss location not found."
+msgstr "Emplacement des rebuts de stock de la société introuvable."
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch_trace__role__component
+msgid "Component Consumed"
+msgstr "Composant consommé"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__component_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__component_cost_dzd
+msgid "Component Cost Snapshot"
+msgstr "Coût figé des composants"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Confirm Batch"
+msgstr "Confirmer le lot"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__state__confirmed
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__state__confirmed
+msgid "Confirmed (MO reserved)"
+msgstr "Confirmé (OF réservé)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__confirmed_by
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__confirmed_by
+msgid "Confirmed By"
+msgstr "Confirmé par"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Cost Snapshot & Margin (Owner / Manager / Finance)"
+msgstr "Coût figé et marge (propriétaire / responsable / finance)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__unit_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__unit_cost_dzd
+msgid "Cost per Good Candle"
+msgstr "Coût par bougie conforme"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/report/layl_candle_reports.py:65
+msgid "Cross-company Layl candle batch report access refused."
+msgstr "Accès refusé : le rapport des lots de bougies Layl n'est pas accessible entre sociétés."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__cure_ready_at
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__cure_ready_at
+msgid "Cure Complete At"
+msgstr "Fin de cure le"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__cure_remaining_hours
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__cure_remaining_hours
+msgid "Cure Remaining (h)"
+msgstr "Cure restante (h)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__cure_scrap_qty
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__cure_scrap_qty
+msgid "Cure Scrap (candles)"
+msgstr "Rebut de cure (bougies)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__cure_hours
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__cure_hours
+msgid "Cure Time (hours)"
+msgstr "Durée de cure (heures)"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:206
+msgid "Cure scrap cannot exceed the planned candles."
+msgstr "Le rebut de cure ne peut pas dépasser le nombre de bougies prévues."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:291
+msgid "Cure scrap is recorded while the batch is curing."
+msgstr "Le rebut de cure s'enregistre pendant que le lot est en cure."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:202
+msgid "Cure time must be strictly positive."
+msgstr "La durée de cure doit être strictement positive."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:511
+msgid "Cure timer running: %.2f hours remaining before the batch can be Ready."
+msgstr "Cure en cours : il reste %.2f heures avant que le lot puisse passer à « Prêt »."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__currency_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_company_candles_form
+msgid "Deactivate"
+msgstr "Désactiver"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__state__draft
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__wick_size__eco_10
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__wick_size__eco_10
+msgid "ECO-10"
+msgstr "ECO-10"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__wick_size__eco_6
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__wick_size__eco_6
+msgid "ECO-6"
+msgstr "ECO-6"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__wick_size__eco_8
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__wick_size__eco_8
+msgid "ECO-8"
+msgstr "ECO-8"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__revenue_dzd
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__revenue_dzd
+msgid "Expected Revenue"
+msgstr "Chiffre d'affaires attendu"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/res_company.py:81
+msgid "Finish or cancel the %s open candle batches first."
+msgstr "Terminez ou annulez d'abord les %s lots de bougies ouverts."
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch_trace__role__finished
+msgid "Finished Candle"
+msgstr "Bougie finie"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__lot_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__lot_id
+msgid "Finished Lot"
+msgstr "Lot fini"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__fragrance_pct
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__fragrance_pct
+msgid "Fragrance Load (%)"
+msgstr "Charge en parfum (%)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__fragrance_qty
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__fragrance_qty
+msgid "Fragrance Load (same unit as wax)"
+msgstr "Charge en parfum (même unité que la cire)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__fragrance_product_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__fragrance_product_id
+msgid "Fragrance Oil"
+msgstr "Huile parfumée"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__waste_fragrance_qty
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__waste_fragrance_qty
+msgid "Fragrance Waste"
+msgstr "Perte de parfum"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:190
+#: code:addons/alter3d_candles/models/candle_batch.py:266
+msgid "Fragrance load cannot be negative."
+msgstr "La charge en parfum ne peut pas être négative."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:268
+msgid "Fragrance load exceeds the maximum %s%% limit."
+msgstr "La charge en parfum dépasse la limite maximale de %s%%."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:192
+msgid "Fragrance load is %(pct).2f%%; the maximum for a candle batch is %(max).0f%%."
+msgstr "La charge en parfum est de %(pct).2f%% ; le maximum pour un lot de bougies est de %(max).0f%%."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__good_qty
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__good_qty
+msgid "Good Candles"
+msgstr "Bougies conformes"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__margin_dzd
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__margin_dzd
+msgid "Gross Margin"
+msgstr "Marge brute"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__margin_pct
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__margin_pct
+msgid "Gross Margin (%)"
+msgstr "Marge brute (%)"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:401
+msgid "Insufficient lot-tracked stock for waste scrap of %s."
+msgstr "Stock suivi par lot insuffisant pour le rebut de %s."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:375
+msgid "Insufficient stock to reserve the components: %s."
+msgstr "Stock insuffisant pour réserver les composants : %s."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__jar_product_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__jar_product_id
+msgid "Jar / Vessel"
+msgstr "Pot / contenant"
+
+#. module: alter3d_candles
+#: model:res.groups,name:alter3d_candles.group_alter3d_candle_ui_enabled
+msgid "Layl / Candle Standalone ERP UI Active (On Hold)"
+msgstr "Interface ERP dédiée Layl / bougies active (en pause)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_res_company__layl_brand_arabic_name
+msgid "Layl Arabic Brand Name"
+msgstr "Nom de marque Layl en arabe"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_res_company__layl_brand_ready
+msgid "Layl Brand Pack Applied"
+msgstr "Charte Layl appliquée"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_res_company__layl_brand_slogan
+msgid "Layl Brand Slogan"
+msgstr "Slogan de la marque Layl"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_res_company__layl_primary_night_hex
+msgid "Layl Primary Night Hex"
+msgstr "Bleu nuit principal Layl (hex)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_res_company__layl_silver_accent_hex
+msgid "Layl Silver Accent Hex"
+msgstr "Argent d'accent Layl (hex)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_res_company__layl_wax_surface_hex
+msgid "Layl Wax Surface Hex"
+msgstr "Couleur cire de surface Layl (hex)"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/report/layl_candle_reports.py:62
+msgid "Layl candle batch report is restricted while Layl is on hold."
+msgstr "Le rapport des lots de bougies Layl est restreint tant que Layl est en pause."
+
+#. module: alter3d_candles
+#: model:ir.ui.menu,name:alter3d_candles.menu_alter3d_candles_root
+msgid "Layl — Candle Atelier"
+msgstr "Layl — Atelier de bougies"
+
+#. module: alter3d_candles
+#: model:ir.actions.report,name:alter3d_candles.action_report_layl_candle_batch_a4
+msgid "Layl — Fiche de Lot & Étiquette Bougie (A4)"
+msgstr "Layl — Fiche de lot & étiquette bougie (A4)"
+
+#. module: alter3d_candles
+#: model:ir.model,name:alter3d_candles.model_report_alter3d_candles_report_layl_candle_batch_a4
+msgid "Layl — Fiche de Lot & Étiquette Bougie (Night & Wax)"
+msgstr "Layl — Fiche de lot & étiquette bougie (Nuit & cire)"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Loads (max 12% fragrance)"
+msgstr "Charges (max 12 % de parfum)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch_trace__lot_id
+msgid "Lot"
+msgstr "Lot"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__trace_ids
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__trace_ids
+msgid "Lot Traceability"
+msgstr "Traçabilité du lot"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:249
+msgid "Make-to-Stock candle batches are not activated for %s. An Operational Owner must activate them."
+msgstr "Les lots de bougies sur stock ne sont pas activés pour %s. Un propriétaire opérationnel doit les activer."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__mo_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__mo_id
+msgid "Manufacturing Order"
+msgstr "Ordre de fabrication"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Mark Ready (after cure)"
+msgstr "Marquer prêt (après cure)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__mold_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__mold_id
+msgid "Mold Tooling"
+msgstr "Outillage de moule"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Note"
+msgstr "Note"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:234
+msgid "Only candle silicone or rigid PC clamshell molds can be linked."
+msgstr "Seuls les moules de bougie en silicone ou en coque rigide PC peuvent être liés."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:298
+msgid "Only draft candle batches can be deleted."
+msgstr "Seuls les lots de bougies en brouillon peuvent être supprimés."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:200
+msgid "Planned candle quantity must be strictly positive."
+msgstr "La quantité de bougies prévue doit être strictement positive."
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Pour / Produce"
+msgstr "Couler / produire"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__state__curing
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__state__curing
+msgid "Poured / Curing"
+msgstr "Coulé / en cure"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__produced_at
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__produced_at
+msgid "Poured At"
+msgstr "Coulé le"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__produced_by
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__produced_by
+msgid "Poured By"
+msgstr "Coulé par"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__mold_pours
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__mold_pours
+msgid "Pours Counted on Mold"
+msgstr "Coulées comptées sur le moule"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch_trace__product_id
+msgid "Product"
+msgstr "Produit"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch_trace__qty
+msgid "Quantity"
+msgstr "Quantité"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,help:alter3d_candles.field_res_company__alter3d_candles_enabled
+msgid "R-18: only an Operational Owner can activate Make-to-Stock candle batches, in the Candle company."
+msgstr "Seul un propriétaire peut activer les lots de bougies sur stock."
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__state__ready
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__state__ready
+msgid "Ready"
+msgstr "Prêt"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Recipe"
+msgstr "Recette"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__bom_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__bom_id
+msgid "Recipe (BOM)"
+msgstr "Recette (nomenclature)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__ready_at
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__ready_at
+msgid "Released At"
+msgstr "Libéré le"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__ready_by
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__ready_by
+msgid "Released By"
+msgstr "Libéré par"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch_trace__role
+msgid "Role"
+msgstr "Rôle"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:344
+msgid "Selected mold %(mold)s has insufficient cycles left (%(cur)d + %(add)d > %(max)d)."
+msgstr "Le moule sélectionné %(mold)s n'a plus assez de cycles (%(cur)d + %(add)d > %(max)d)."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__state
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__state
+msgid "Status"
+msgstr "Statut"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:450
+msgid "The manufacturing order could not be completed."
+msgstr "L'ordre de fabrication n'a pas pu être terminé."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:225
+msgid "The recipe does not produce the selected candle variant."
+msgstr "La recette ne produit pas la variante de bougie sélectionnée."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:227
+msgid "The recipe does not produce the selected candle."
+msgstr "La recette ne produit pas la bougie sélectionnée."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:231
+msgid "The recipe is missing the components: %s."
+msgstr "Il manque des composants dans la recette : %s."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:329
+msgid "The recipe line for %s must use the product unit of measure."
+msgstr "La ligne de recette de %s doit utiliser l'unité de mesure du produit."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:327
+msgid "The recipe must contain exactly one line for %s."
+msgstr "La recette doit contenir exactement une ligne pour %s."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:342
+msgid "The selected mold is retired or in maintenance."
+msgstr "Le moule sélectionné est retiré du service ou en maintenance."
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Tooling"
+msgstr "Outillage"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__total_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__total_cost_dzd
+msgid "Total Batch Cost"
+msgstr "Coût total du lot"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Traceability"
+msgstr "Traçabilité"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:559
+msgid "Traceability lines are created by the batch pour only."
+msgstr "Les lignes de traçabilité sont créées uniquement par la coulée du lot."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:569
+#: code:addons/alter3d_candles/models/candle_batch.py:572
+msgid "Traceability lines are immutable."
+msgstr "Les lignes de traçabilité ne sont pas modifiables."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/res_company.py:37
+msgid "Unauthorized candle activation mutation refused."
+msgstr "Modification non autorisée de l'activation des bougies : refusée."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:242
+msgid "Unauthorized candle batch mutation refused."
+msgstr "Modification non autorisée d'un lot de bougies : refusée."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:565
+msgid "Unauthorized traceability mutation refused."
+msgstr "Modification non autorisée de la traçabilité : refusée."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__unit_sale_price_dzd
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__unit_sale_price_dzd
+msgid "Unit Sale Price"
+msgstr "Prix de vente unitaire"
+
+#. module: alter3d_candles
+#: model_terms:ir.ui.view,arch_db:alter3d_candles.view_alter3d_candle_batch_form
+msgid "Waste & Pricing"
+msgstr "Rebut et tarification"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__waste_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__waste_cost_dzd
+msgid "Waste Cost Snapshot"
+msgstr "Coût figé du rebut"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:204
+msgid "Waste and scrap quantities cannot be negative."
+msgstr "Les quantités de rebut ne peuvent pas être négatives."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:287
+msgid "Waste is recorded before the pour."
+msgstr "Le rebut s'enregistre avant la coulée."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__wax_product_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__wax_product_id
+msgid "Wax"
+msgstr "Cire"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__wax_qty
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__wax_qty
+msgid "Wax Load (product unit, e.g. kg)"
+msgstr "Charge en cire (unité du produit, ex. kg)"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__waste_wax_qty
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__waste_wax_qty
+msgid "Wax Waste"
+msgstr "Perte de cire"
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:218
+msgid "Wax and fragrance must use the same unit of measure."
+msgstr "La cire et le parfum doivent utiliser la même unité de mesure."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:188
+#: code:addons/alter3d_candles/models/candle_batch.py:264
+msgid "Wax load must be strictly positive."
+msgstr "La charge en cire doit être strictement positive."
+
+#. module: alter3d_candles
+#. odoo-python
+#: code:addons/alter3d_candles/models/candle_batch.py:216
+msgid "Wax, fragrance, wick and jar must be four distinct components."
+msgstr "La cire, le parfum, la mèche et le pot doivent être quatre composants distincts."
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__wick_product_id
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__wick_product_id
+msgid "Wick"
+msgstr "Mèche"
+
+#. module: alter3d_candles
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_candle_batch__wick_size
+#: model:ir.model.fields,field_description:alter3d_candles.field_alter3d_maint_stock_mixin__wick_size
+msgid "Wick Size"
+msgstr "Taille de mèche"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__wick_size__wood_m
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__wick_size__wood_m
+msgid "Wooden Wick M"
+msgstr "Mèche en bois M"
+
+#. module: alter3d_candles
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_candle_batch__wick_size__wood_s
+#: model:ir.model.fields.selection,name:alter3d_candles.selection__alter3d_maint_stock_mixin__wick_size__wood_s
+msgid "Wooden Wick S"
+msgstr "Mèche en bois S"

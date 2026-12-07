@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- ================================================================ -->
+        <!-- 1. Storefront Configuration (Dual-Brand Alter 3D Print / Layl)   -->
+        <!-- ================================================================ -->
+        <record id="view_alter3d_storefront_list" model="ir.ui.view">
+            <field name="name">alter3d.storefront.list</field>
+            <field name="model">alter3d.storefront</field>
+            <field name="arch" type="xml">
+                <list string="E-Commerce Storefronts">
+                    <field name="sequence" widget="handle"/>
+                    <field name="name"/>
+                    <field name="code"/>
+                    <field name="brand_profile" widget="badge" decoration-info="brand_profile == 'alter_studio'" decoration-muted="brand_profile == 'layl'"/>
+                    <field name="brand_theme_code"/>
+                    <field name="primary_color_hex"/>
+                    <field name="domain_name"/>
+                    <field name="storefront_state" widget="badge" decoration-success="storefront_state == 'active'" decoration-warning="storefront_state == 'on_hold'" decoration-danger="storefront_state == 'maintenance'"/>
+                    <field name="enable_dynamic_wilaya_cod"/>
+                    <field name="enable_drawer_cart"/>
+                    <field name="collection_count"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_storefront_form" model="ir.ui.view">
+            <field name="name">alter3d.storefront.form</field>
+            <field name="model">alter3d.storefront</field>
+            <field name="arch" type="xml">
+                <form string="E-Commerce Storefront">
+                    <header>
+                        <field name="storefront_state" widget="statusbar" statusbar_visible="on_hold,active,maintenance"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" placeholder="e.g. Alter 3D Print Online Store"/></h1>
+                        </div>
+                        <group>
+                            <group string="Dual-Brand Identity">
+                                <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                                <field name="currency_id" invisible="1"/>
+                                <field name="code"/>
+                                <field name="brand_profile"/>
+                                <field name="brand_theme_code"/>
+                                <field name="primary_color_hex"/>
+                                <field name="secondary_color_hex"/>
+                                <field name="domain_name"/>
+                                <field name="default_lang"/>
+                                <field name="is_default"/>
+                                <field name="active"/>
+                            </group>
+                            <group string="Storefront Features">
+                                <field name="enable_drawer_cart"/>
+                                <field name="drawer_cart_show_upsells" invisible="not enable_drawer_cart"/>
+                                <field name="drawer_cart_free_shipping_bar_dzd" invisible="not enable_drawer_cart"/>
+                                <field name="enable_dynamic_wilaya_cod"/>
+                                <field name="enable_order_tracking_portal"/>
+                                <field name="enable_3d_glb_showcase"/>
+                                <field name="enable_reviews"/>
+                                <field name="require_review_moderation" invisible="not enable_reviews"/>
+                                <field name="abandoned_cart_delay_minutes"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Courier &amp; COD Policy" name="cod_policy">
+                                <group>
+                                    <group string="58-Wilaya Courier Integration">
+                                        <field name="default_courier_code"/>
+                                        <field name="default_courier_account_id"/>
+                                    </group>
+                                    <group string="High-Risk COD Deposit">
+                                        <field name="high_risk_cod_deposit_pct"/>
+                                        <field name="high_risk_cod_min_deposit_dzd"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="SEO &amp; OpenGraph Defaults" name="seo_og">
+                                <group>
+                                    <field name="seo_default_title"/>
+                                    <field name="seo_default_description"/>
+                                    <field name="og_image_url"/>
+                                </group>
+                            </page>
+                            <page string="Collections" name="collections">
+                                <field name="collection_ids">
+                                    <list>
+                                        <field name="sequence" widget="handle"/>
+                                        <field name="name"/>
+                                        <field name="slug"/>
+                                        <field name="collection_type"/>
+                                        <field name="product_count"/>
+                                        <field name="is_published"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_storefront" model="ir.actions.act_window">
+            <field name="name">Storefronts</field>
+            <field name="res_model">alter3d.storefront</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- ================================================================ -->
+        <!-- 2. Storefront Collections (Smart / Manual)                       -->
+        <!-- ================================================================ -->
+        <record id="view_alter3d_store_collection_list" model="ir.ui.view">
+            <field name="name">alter3d.store.collection.list</field>
+            <field name="model">alter3d.store.collection</field>
+            <field name="arch" type="xml">
+                <list string="Store Collections">
+                    <field name="sequence" widget="handle"/>
+                    <field name="name"/>
+                    <field name="slug"/>
+                    <field name="storefront_id"/>
+                    <field name="collection_type" widget="badge"/>
+                    <field name="product_count"/>
+                    <field name="is_published"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_store_collection_form" model="ir.ui.view">
+            <field name="name">alter3d.store.collection.form</field>
+            <field name="model">alter3d.store.collection</field>
+            <field name="arch" type="xml">
+                <form string="Store Collection">
+                    <header>
+                        <button name="action_refresh_smart_products" string="Refresh Smart Products" type="object" class="btn-primary" invisible="collection_type != 'smart'"/>
+                        <button name="action_toggle_publish" string="Toggle Publish" type="object" class="btn-secondary"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" placeholder="e.g. Moules Pâtisserie Alimentaires"/></h1>
+                        </div>
+                        <group>
+                            <group string="Collection Settings">
+                                <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                                <field name="storefront_id"/>
+                                <field name="slug"/>
+                                <field name="collection_type"/>
+                                <field name="is_published"/>
+                                <field name="active"/>
+                            </group>
+                            <group string="Smart Collection Filters" invisible="collection_type != 'smart'">
+                                <field name="smart_catalog_type"/>
+                                <field name="smart_only_web_ready"/>
+                                <field name="smart_min_price_dzd"/>
+                                <field name="smart_max_price_dzd"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Products" name="products">
+                                <field name="product_tmpl_ids">
+                                    <list>
+                                        <field name="default_code"/>
+                                        <field name="name"/>
+                                        <field name="list_price"/>
+                                        <field name="alter3d_web_publish_ready"/>
+                                    </list>
+                                </field>
+                            </page>
+                            <page string="SEO Metadata" name="seo">
+                                <group>
+                                    <field name="seo_title"/>
+                                    <field name="seo_description"/>
+                                </group>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_store_collection" model="ir.actions.act_window">
+            <field name="name">Collections</field>
+            <field name="res_model">alter3d.store.collection</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- ================================================================ -->
+        <!-- 3. Product Bundles & Quantity-Break Upsells                      -->
+        <!-- ================================================================ -->
+        <record id="view_alter3d_product_bundle_list" model="ir.ui.view">
+            <field name="name">alter3d.product.bundle.list</field>
+            <field name="model">alter3d.product.bundle</field>
+            <field name="arch" type="xml">
+                <list string="Product Bundles &amp; Upsells">
+                    <field name="sequence" widget="handle"/>
+                    <field name="code"/>
+                    <field name="name"/>
+                    <field name="bundle_type" widget="badge"/>
+                    <field name="discount_mode"/>
+                    <field name="discount_pct"/>
+                    <field name="regular_total_dzd"/>
+                    <field name="bundle_price_dzd"/>
+                    <field name="savings_dzd"/>
+                    <field name="price_floor_compliant"/>
+                    <field name="is_published"/>
+                    <field name="currency_id" column_invisible="True"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_product_bundle_form" model="ir.ui.view">
+            <field name="name">alter3d.product.bundle.form</field>
+            <field name="model">alter3d.product.bundle</field>
+            <field name="arch" type="xml">
+                <form string="Product Bundle &amp; Quantity-Break Upsell">
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" placeholder="e.g. Pack 2 Pièces (-10%)"/></h1>
+                        </div>
+                        <group>
+                            <group string="Bundle Configuration">
+                                <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                                <field name="currency_id" invisible="1"/>
+                                <field name="code"/>
+                                <field name="storefront_id"/>
+                                <field name="bundle_type"/>
+                                <field name="min_trigger_qty"/>
+                                <field name="promo_badge_label"/>
+                                <field name="is_published"/>
+                                <field name="active"/>
+                            </group>
+                            <group string="Pricing &amp; Floor Compliance">
+                                <field name="discount_mode"/>
+                                <field name="discount_pct" invisible="discount_mode != 'percentage'"/>
+                                <field name="fixed_bundle_price_dzd" invisible="discount_mode != 'fixed_price'"/>
+                                <field name="regular_total_dzd" readonly="1"/>
+                                <field name="bundle_price_dzd" readonly="1"/>
+                                <field name="savings_dzd" readonly="1"/>
+                                <field name="floor_total_dzd" readonly="1"/>
+                                <field name="price_floor_compliant" readonly="1"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Component Products" name="components">
+                                <field name="line_ids">
+                                    <list editable="bottom">
+                                        <field name="sequence" widget="handle"/>
+                                        <field name="product_id"/>
+                                        <field name="quantity"/>
+                                        <field name="unit_price_dzd"/>
+                                        <field name="subtotal_dzd" readonly="1"/>
+                                        <field name="currency_id" column_invisible="True"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_product_bundle" model="ir.actions.act_window">
+            <field name="name">Bundles &amp; Upsells</field>
+            <field name="res_model">alter3d.product.bundle</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- ================================================================ -->
+        <!-- 4. Promo & Discount Coupons                                      -->
+        <!-- ================================================================ -->
+        <record id="view_alter3d_promo_coupon_list" model="ir.ui.view">
+            <field name="name">alter3d.promo.coupon.list</field>
+            <field name="model">alter3d.promo.coupon</field>
+            <field name="arch" type="xml">
+                <list string="Promo Coupons">
+                    <field name="code"/>
+                    <field name="name"/>
+                    <field name="discount_type" widget="badge"/>
+                    <field name="discount_value"/>
+                    <field name="min_order_dzd"/>
+                    <field name="date_start"/>
+                    <field name="date_end"/>
+                    <field name="usage_count"/>
+                    <field name="max_uses"/>
+                    <field name="active"/>
+                    <field name="currency_id" column_invisible="True"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_promo_coupon_form" model="ir.ui.view">
+            <field name="name">alter3d.promo.coupon.form</field>
+            <field name="model">alter3d.promo.coupon</field>
+            <field name="arch" type="xml">
+                <form string="Promo Coupon">
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="code" placeholder="e.g. ALTER10"/></h1>
+                            <h3><field name="name" placeholder="Promotion label"/></h3>
+                        </div>
+                        <group>
+                            <group string="Discount Rules">
+                                <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                                <field name="currency_id" invisible="1"/>
+                                <field name="storefront_id"/>
+                                <field name="discount_type"/>
+                                <field name="discount_value" invisible="discount_type == 'free_shipping'"/>
+                                <field name="min_order_dzd"/>
+                                <field name="max_discount_dzd" invisible="discount_type == 'free_shipping'"/>
+                                <field name="active"/>
+                            </group>
+                            <group string="Validity &amp; Redemptions">
+                                <field name="date_start"/>
+                                <field name="date_end"/>
+                                <field name="max_uses"/>
+                                <field name="usage_count" readonly="1"/>
+                                <field name="remaining_uses" readonly="1"/>
+                            </group>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_promo_coupon" model="ir.actions.act_window">
+            <field name="name">Promo Coupons</field>
+            <field name="res_model">alter3d.promo.coupon</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- ================================================================ -->
+        <!-- 5. Abandoned Carts & PRO-12 Darja WhatsApp Recovery              -->
+        <!-- ================================================================ -->
+        <record id="view_alter3d_abandoned_cart_list" model="ir.ui.view">
+            <field name="name">alter3d.abandoned.cart.list</field>
+            <field name="model">alter3d.abandoned.cart</field>
+            <field name="arch" type="xml">
+                <list string="Abandoned Carts">
+                    <field name="name"/>
+                    <field name="storefront_id"/>
+                    <field name="partner_id"/>
+                    <field name="customer_name"/>
+                    <field name="customer_phone_masked"/>
+                    <field name="wilaya_id"/>
+                    <field name="delivery_type"/>
+                    <field name="estimated_total_dzd" sum="Total"/>
+                    <field name="abandoned_at"/>
+                    <field name="state" widget="badge" decoration-warning="state == 'open'" decoration-info="state == 'recovery_sent'" decoration-success="state == 'converted'" decoration-muted="state == 'expired'"/>
+                    <field name="currency_id" column_invisible="True"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_abandoned_cart_form" model="ir.ui.view">
+            <field name="name">alter3d.abandoned.cart.form</field>
+            <field name="model">alter3d.abandoned.cart</field>
+            <field name="arch" type="xml">
+                <form string="Abandoned Cart Recovery">
+                    <header>
+                        <button name="action_ui_queue_recovery" string="Send WhatsApp Recovery" type="object" class="btn-primary" invisible="state != 'open'"/>
+                        <button name="action_ui_convert_to_sale_order" string="1-Click Convert to Sales Order" type="object" class="btn-success" invisible="state not in ('open', 'recovery_sent')"/>
+                        <button name="action_mark_expired" string="Mark Expired" type="object" class="btn-secondary" invisible="state in ('converted', 'expired')"/>
+                        <field name="state" widget="statusbar" statusbar_visible="open,recovery_sent,converted"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" readonly="1"/></h1>
+                        </div>
+                        <group>
+                            <group string="Customer &amp; Checkout Context">
+                                <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                                <field name="currency_id" invisible="1"/>
+                                <field name="storefront_id"/>
+                                <field name="cart_token"/>
+                                <field name="partner_id"/>
+                                <field name="customer_name"/>
+                                <field name="customer_phone"/>
+                                <field name="wilaya_id"/>
+                                <field name="commune_id"/>
+                                <field name="delivery_type"/>
+                                <field name="street_address"/>
+                                <field name="coupon_code"/>
+                                <field name="abandoned_at"/>
+                            </group>
+                            <group string="Recovery Status &amp; Totals">
+                                <field name="cart_subtotal_dzd" readonly="1"/>
+                                <field name="estimated_shipping_dzd" readonly="1"/>
+                                <field name="estimated_total_dzd" readonly="1"/>
+                                <field name="recovery_sent_at" readonly="1"/>
+                                <field name="recovery_wa_message_id" readonly="1"/>
+                                <field name="converted_order_id" readonly="1"/>
+                                <field name="converted_at" readonly="1"/>
+                                <field name="recovered_by" readonly="1"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Cart Items" name="cart_lines">
+                                <field name="line_ids">
+                                    <list editable="bottom">
+                                        <field name="product_id"/>
+                                        <field name="bundle_id"/>
+                                        <field name="quantity"/>
+                                        <field name="unit_price_dzd"/>
+                                        <field name="subtotal_dzd" readonly="1"/>
+                                        <field name="currency_id" column_invisible="True"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_abandoned_cart" model="ir.actions.act_window">
+            <field name="name">Abandoned Carts</field>
+            <field name="res_model">alter3d.abandoned.cart</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- ================================================================ -->
+        <!-- 6. Moderated Customer Product Reviews                            -->
+        <!-- ================================================================ -->
+        <record id="view_alter3d_product_review_list" model="ir.ui.view">
+            <field name="name">alter3d.product.review.list</field>
+            <field name="model">alter3d.product.review</field>
+            <field name="arch" type="xml">
+                <list string="Moderated Product Reviews">
+                    <field name="name"/>
+                    <field name="product_tmpl_id"/>
+                    <field name="reviewer_name"/>
+                    <field name="rating"/>
+                    <field name="is_verified_buyer"/>
+                    <field name="sale_order_id"/>
+                    <field name="state" widget="badge" decoration-warning="state == 'pending'" decoration-success="state == 'approved'" decoration-danger="state == 'rejected'"/>
+                    <field name="moderated_by"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_product_review_form" model="ir.ui.view">
+            <field name="name">alter3d.product.review.form</field>
+            <field name="model">alter3d.product.review</field>
+            <field name="arch" type="xml">
+                <form string="Customer Product Review">
+                    <header>
+                        <button name="action_approve_review" string="Approve &amp; Publish" type="object" class="btn-primary" invisible="state == 'approved'"/>
+                        <button name="action_reject_review" string="Reject" type="object" class="btn-danger" invisible="state == 'rejected'"/>
+                        <button name="action_reset_pending" string="Reset Pending" type="object" class="btn-secondary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager" invisible="state == 'pending'"/>
+                        <field name="state" widget="statusbar" statusbar_visible="pending,approved,rejected"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" readonly="1"/></h1>
+                        </div>
+                        <group>
+                            <group string="Review Details">
+                                <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                                <field name="storefront_id"/>
+                                <field name="product_tmpl_id"/>
+                                <field name="partner_id"/>
+                                <field name="reviewer_name"/>
+                                <field name="rating"/>
+                                <field name="title"/>
+                            </group>
+                            <group string="Verified Buyer &amp; Moderation">
+                                <field name="sale_order_id"/>
+                                <field name="is_verified_buyer" readonly="1"/>
+                                <field name="moderated_by" readonly="1"/>
+                                <field name="moderated_at" readonly="1"/>
+                                <field name="moderation_note" readonly="1"/>
+                            </group>
+                        </group>
+                        <group string="Review Comment">
+                            <field name="comment" nolabel="1"/>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_product_review" model="ir.actions.act_window">
+            <field name="name">Product Reviews</field>
+            <field name="res_model">alter3d.product.review</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- ================================================================ -->
+        <!-- 7. Inherit Sale Order Form to expose E-Commerce & Promo fields   -->
+        <!-- ================================================================ -->
+        <record id="view_order_form_inherit_alter3d_ecommerce" model="ir.ui.view">
+            <field name="name">sale.order.form.inherit.alter3d.ecommerce</field>
+            <field name="model">sale.order</field>
+            <field name="inherit_id" ref="alter3d_sales.view_order_form_inherit_alter3d_sales"/>
+            <field name="arch" type="xml">
+                <xpath expr="//page[@name='alter3d_sales']" position="inside">
+                    <group string="E-Commerce Storefront &amp; Promo Coupon">
+                        <group>
+                            <field name="is_cod"/>
+                            <field name="alter3d_storefront_id"/>
+                        </group>
+                        <group>
+                            <field name="alter3d_promo_coupon_id" readonly="1"/>
+                            <field name="alter3d_promo_discount_dzd" readonly="1"/>
+                            <field name="alter3d_free_shipping_applied" readonly="1"/>
+                            <button name="action_remove_promo_coupon"
+                                    string="Remove Promo Coupon"
+                                    type="object"
+                                    class="btn-secondary"
+                                    invisible="not alter3d_promo_coupon_id or state not in ('draft', 'sent')"/>
+                        </group>
+                    </group>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- ================================================================ -->
+        <!-- 8. Root App Menu & Submenus                                      -->
+        <!-- ================================================================ -->
+        <menuitem id="menu_alter3d_ecommerce_root"
+                  name="ALTER3D E-Commerce"
+                  sequence="72"
+                  web_icon="alter3d_ecommerce,static/description/icon.svg"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_reporting,alter3d_security.group_alter3d_partner"/>
+
+        <menuitem id="menu_alter3d_storefronts"
+                  name="Storefronts"
+                  parent="menu_alter3d_ecommerce_root"
+                  action="action_alter3d_storefront"
+                  sequence="10"/>
+
+        <menuitem id="menu_alter3d_store_collections"
+                  name="Collections"
+                  parent="menu_alter3d_ecommerce_root"
+                  action="action_alter3d_store_collection"
+                  sequence="20"/>
+
+        <menuitem id="menu_alter3d_product_bundles"
+                  name="Bundles &amp; Upsells"
+                  parent="menu_alter3d_ecommerce_root"
+                  action="action_alter3d_product_bundle"
+                  sequence="30"/>
+
+        <menuitem id="menu_alter3d_promo_coupons"
+                  name="Promo Coupons"
+                  parent="menu_alter3d_ecommerce_root"
+                  action="action_alter3d_promo_coupon"
+                  sequence="40"/>
+
+        <menuitem id="menu_alter3d_abandoned_carts"
+                  name="Abandoned Carts"
+                  parent="menu_alter3d_ecommerce_root"
+                  action="action_alter3d_abandoned_cart"
+                  sequence="50"/>
+
+        <menuitem id="menu_alter3d_product_reviews"
+                  name="Product Reviews"
+                  parent="menu_alter3d_ecommerce_root"
+                  action="action_alter3d_product_review"
+                  sequence="60"/>
+    </data>
+</odoo>

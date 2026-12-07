@@ -1,0 +1,575 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ================================================================ -->
+    <!-- Brain #2: In-ERP Role-Scoped Darja AI Co-Pilot Threads (P16-02)  -->
+    <!-- ================================================================ -->
+    <record id="view_alter3d_ai_thread_list" model="ir.ui.view">
+        <field name="name">alter3d.ai.thread.list</field>
+        <field name="model">alter3d.ai.thread</field>
+        <field name="arch" type="xml">
+            <list string="In-ERP Darja AI Co-Pilot Threads">
+                <field name="name"/>
+                <field name="title"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="user_id"/>
+                <field name="script_preference"/>
+                <field name="turn_count"/>
+                <field name="proposal_count"/>
+                <field name="blocked_count"/>
+                <field name="state" widget="badge" decoration-success="state == 'active'" decoration-muted="state == 'archived'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_ai_thread_form" model="ir.ui.view">
+        <field name="name">alter3d.ai.thread.form</field>
+        <field name="model">alter3d.ai.thread</field>
+        <field name="arch" type="xml">
+            <form string="In-ERP Darja AI Co-Pilot">
+                <header>
+                    <button name="action_ask_copilot" string="Ask Darja Co-Pilot" type="object" class="btn-primary" invisible="not is_my_thread"/>
+                    <button name="action_open_my_copilot_thread" string="Ouvrir ma console IA" type="object" class="btn-primary" invisible="is_my_thread"/>
+                    <field name="state" widget="statusbar" statusbar_visible="active,archived"/>
+                </header>
+                <sheet>
+                    <field name="is_my_thread" invisible="1"/>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                        <h3><field name="title" placeholder="Topic (e.g. Stock filament, Devis client, Queue Atelier)"/></h3>
+                    </div>
+                    <group>
+                        <group string="Role-Scoped Session (Strictly self.env.user)">
+                            <field name="company_id" options="{'no_create': True}"/>
+                            <field name="user_id" readonly="1"/>
+                            <field name="provider_id" options="{'no_create': True}"/>
+                            <field name="script_preference"/>
+                        </group>
+                        <group string="Session Counters">
+                            <field name="turn_count" readonly="1"/>
+                            <field name="proposal_count" readonly="1"/>
+                            <field name="blocked_count" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Ask Darja / Arabizi / Français / English Co-Pilot" invisible="not is_my_thread">
+                        <field name="prompt_input" nolabel="1" placeholder="Ex: Ventes du mois / État des imprimantes / Qu'a fait Chahine ? / Créer un devis brouillon"/>
+                    </group>
+                    <group string="Latest Co-Pilot Reply" invisible="not last_reply">
+                        <field name="last_reply" nolabel="1" readonly="1"/>
+                    </group>
+                    <notebook>
+                        <page string="Conversation Turns" name="turns">
+                            <field name="ai_message_ids" nolabel="1" readonly="1">
+                                <list decoration-danger="status in ('blocked_injection', 'access_denied')" decoration-info="status == 'proposal_created'">
+                                    <field name="created_at"/>
+                                    <field name="detected_script"/>
+                                    <field name="prompt_text"/>
+                                    <field name="tool_used"/>
+                                    <field name="reply_text"/>
+                                    <field name="proposal_id"/>
+                                    <field name="status" widget="badge" decoration-success="status == 'ok'" decoration-info="status == 'proposal_created'" decoration-danger="status in ('blocked_injection', 'access_denied')"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Draft Proposals (Human Approval Required)" name="proposals">
+                            <field name="proposal_ids" nolabel="1" readonly="1">
+                                <list decoration-warning="state == 'draft'" decoration-success="state == 'approved_executed'" decoration-danger="state == 'rejected'">
+                                    <field name="name"/>
+                                    <field name="proposal_type"/>
+                                    <field name="summary"/>
+                                    <field name="approved_by"/>
+                                    <field name="state" widget="badge"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- ================================================================ -->
+    <!-- P16-04 / P16-05: Draft-Only AI Proposals (Approval Inbox)        -->
+    <!-- ================================================================ -->
+    <record id="view_alter3d_ai_proposal_list" model="ir.ui.view">
+        <field name="name">alter3d.ai.proposal.list</field>
+        <field name="model">alter3d.ai.proposal</field>
+        <field name="arch" type="xml">
+            <list string="AI Draft Proposals (Human Approval Inbox)" decoration-warning="state == 'draft'" decoration-success="state == 'approved_executed'" decoration-danger="state == 'rejected'" decoration-muted="state == 'cancelled'">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="proposal_type"/>
+                <field name="target_model"/>
+                <field name="summary"/>
+                <field name="requested_by"/>
+                <field name="approved_by"/>
+                <field name="approved_at"/>
+                <field name="state" widget="badge" decoration-warning="state == 'draft'" decoration-success="state == 'approved_executed'" decoration-danger="state == 'rejected'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_ai_proposal_form" model="ir.ui.view">
+        <field name="name">alter3d.ai.proposal.form</field>
+        <field name="model">alter3d.ai.proposal</field>
+        <field name="arch" type="xml">
+            <form string="AI Draft Proposal (Human Approval Required)">
+                <header>
+                    <button name="action_approve_and_execute" string="Approve &amp; Execute Draft (Human)" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_reject" string="Reject Proposal" type="object" class="btn-danger" invisible="state != 'draft'"/>
+                    <button name="action_cancel" string="Cancel" type="object" class="btn-secondary" invisible="state != 'draft'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,approved_executed,rejected,cancelled"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Draft-Only Proposal Metadata">
+                            <field name="company_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="thread_id" readonly="1"/>
+                            <field name="proposal_type" readonly="state != 'draft'"/>
+                            <field name="target_model" readonly="1"/>
+                            <field name="ai_originated" readonly="1"/>
+                            <field name="provider_model_ref" readonly="1"/>
+                            <field name="requested_by" readonly="1"/>
+                        </group>
+                        <group string="Human Approval &amp; Audit">
+                            <field name="approved_by" readonly="1"/>
+                            <field name="approved_at" readonly="1"/>
+                            <field name="decision_note" readonly="state != 'draft'"/>
+                            <field name="executed_model" readonly="1"/>
+                            <field name="executed_res_id" readonly="1"/>
+                            <field name="payload_sha256" readonly="1"/>
+                            <field name="idempotency_key" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Proposed Summary &amp; Rationale">
+                        <field name="summary" readonly="state != 'draft'"/>
+                        <field name="rationale" readonly="state != 'draft'"/>
+                    </group>
+                    <notebook>
+                        <page string="Canonical Draft Payload (JSON)" name="payload">
+                            <field name="payload_json" nolabel="1" readonly="1"/>
+                        </page>
+                        <page string="Execution Result" name="result">
+                            <field name="execution_result_summary" nolabel="1" readonly="1"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- ================================================================ -->
+    <!-- Brain #2: Morning/Evening Owner Briefings & Missed-Task Watchdog -->
+    <!-- ================================================================ -->
+    <record id="view_alter3d_ai_briefing_list" model="ir.ui.view">
+        <field name="name">alter3d.ai.briefing.list</field>
+        <field name="model">alter3d.ai.briefing</field>
+        <field name="arch" type="xml">
+            <list string="Owner Daily Briefings &amp; Missed-Task Watchdog" decoration-warning="total_watchdog_alerts &gt; 0" decoration-success="state == 'notified'">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="briefing_date"/>
+                <field name="briefing_type"/>
+                <field name="stalled_print_job_count"/>
+                <field name="overdue_repair_count"/>
+                <field name="overdue_client_piece_count"/>
+                <field name="expired_desiccant_spool_count"/>
+                <field name="high_risk_cod_hold_count"/>
+                <field name="unconfirmed_cod_30m_count"/>
+                <field name="total_watchdog_alerts"/>
+                <field name="state" widget="badge" decoration-info="state == 'generated'" decoration-success="state == 'notified'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_ai_briefing_form" model="ir.ui.view">
+        <field name="name">alter3d.ai.briefing.form</field>
+        <field name="model">alter3d.ai.briefing</field>
+        <field name="arch" type="xml">
+            <form string="Owner Briefing &amp; Missed-Task Watchdog">
+                <header>
+                    <button name="action_generate_briefing" string="Run Watchdog &amp; Generate Briefing" type="object" class="btn-primary"/>
+                    <button name="action_notify_owners" string="Push &amp; WhatsApp Owners" type="object" class="btn-warning" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager" invisible="state == 'notified'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,generated,notified"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Briefing Configuration">
+                            <field name="company_id" options="{'no_create': True}"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="briefing_type"/>
+                            <field name="briefing_date"/>
+                            <field name="language"/>
+                            <field name="stalled_hours_threshold"/>
+                            <field name="overdue_repair_hours_threshold"/>
+                        </group>
+                        <group string="Watchdog Queue Counters (Live Scan)">
+                            <field name="stalled_print_job_count" readonly="1"/>
+                            <field name="overdue_repair_count" readonly="1"/>
+                            <field name="overdue_client_piece_count" readonly="1"/>
+                            <field name="expired_desiccant_spool_count" readonly="1"/>
+                            <field name="high_risk_cod_hold_count" readonly="1"/>
+                            <field name="unconfirmed_cod_30m_count" readonly="1"/>
+                            <field name="pending_ai_proposal_count" readonly="1"/>
+                            <field name="total_watchdog_alerts" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Financial Snapshot (Owner / Finance / Manager Only)" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance">
+                        <field name="sales_today_dzd" readonly="1" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance"/>
+                        <field name="pending_receivables_dzd" readonly="1" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance"/>
+                        <field name="owner_alert_id" readonly="1"/>
+                    </group>
+                    <group string="Executive Briefing Summary">
+                        <field name="summary_text" nolabel="1" readonly="1"/>
+                    </group>
+                    <notebook>
+                        <page string="Watchdog Matched Items (JSON)" name="watchdog_json">
+                            <field name="watchdog_items_json" nolabel="1" readonly="1"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- ================================================================ -->
+    <!-- Brain #1: External Human-Like Public Closer & PRO-12 COD Rescue  -->
+    <!-- ================================================================ -->
+    <record id="view_alter3d_ai_public_closer_list" model="ir.ui.view">
+        <field name="name">alter3d.ai.public.closer.list</field>
+        <field name="model">alter3d.ai.public.closer</field>
+        <field name="arch" type="xml">
+            <list string="Public Closer" decoration-warning="handoff_triggered" decoration-danger="injection_blocked" decoration-success="state == 'replied'">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="requester_phone_masked"/>
+                <field name="detected_script"/>
+                <field name="intent_code"/>
+                <field name="bubble_count"/>
+                <field name="typing_delay_sec"/>
+                <field name="handoff_triggered"/>
+                <field name="handoff_reason"/>
+                <field name="injection_blocked"/>
+                <field name="state" widget="badge" decoration-success="state == 'replied'" decoration-warning="state == 'handed_off'" decoration-danger="state == 'blocked'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_ai_public_closer_form" model="ir.ui.view">
+        <field name="name">alter3d.ai.public.closer.form</field>
+        <field name="model">alter3d.ai.public.closer</field>
+        <field name="arch" type="xml">
+            <form string="Public Closer">
+                <header>
+                    <button name="action_process_inquiry" string="Generate Darja Closer Reply" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,replied,handed_off,blocked"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Isolated Public Inquiry">
+                            <field name="company_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="requester_phone" readonly="state != 'draft'" invisible="state != 'draft'"/>
+                            <field name="requester_phone_masked" readonly="1"/>
+                            <field name="matched_partner_id" readonly="1"/>
+                            <field name="include_voice_note" readonly="state != 'draft'"/>
+                            <field name="provider_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="voice_engine_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                        </group>
+                        <group string="Human Cadence &amp; Silent Handoff">
+                            <field name="detected_script" readonly="1"/>
+                            <field name="intent_code" readonly="1"/>
+                            <field name="bubble_count" readonly="1"/>
+                            <field name="typing_delay_sec" readonly="1"/>
+                            <field name="handoff_triggered" readonly="1"/>
+                            <field name="handoff_reason" readonly="1"/>
+                            <field name="owner_alert_id" readonly="1"/>
+                            <field name="injection_blocked" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Inbound Customer Message">
+                        <field name="inbound_text" nolabel="1" readonly="state != 'draft'"/>
+                    </group>
+                    <group string="Human-Like 1–3 Bubble Reply Preview">
+                        <field name="reply_preview" nolabel="1" readonly="1"/>
+                    </group>
+                    <notebook>
+                        <page string="Reply Bubbles JSON" name="bubbles">
+                            <field name="reply_bubbles_json" nolabel="1" readonly="1"/>
+                        </page>
+                        <page string="Vocaux .ogg/opus Metadata" name="vocaux">
+                            <field name="voice_spec_json" nolabel="1" readonly="1"/>
+                        </page>
+                        <page string="Isolated Catalog-Only Snapshot (Zero Costs)" name="surface">
+                            <field name="public_context_json" nolabel="1" readonly="1"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- ================================================================ -->
+    <!-- P16-01: AI Providers, Voice Engines & Usage Audit Logs           -->
+    <!-- ================================================================ -->
+    <record id="view_alter3d_ai_provider_list" model="ir.ui.view">
+        <field name="name">alter3d.ai.provider.list</field>
+        <field name="model">alter3d.ai.provider</field>
+        <field name="arch" type="xml">
+            <list string="AI Provider Gateways">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="provider_kind"/>
+                <field name="model_name"/>
+                <field name="transport_mode" widget="badge" decoration-info="transport_mode == 'simulation'" decoration-warning="transport_mode == 'live'"/>
+                <field name="max_daily_tokens"/>
+                <field name="tokens_used_today"/>
+                <field name="total_calls_count"/>
+                <field name="api_key_masked"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_ai_provider_form" model="ir.ui.view">
+        <field name="name">alter3d.ai.provider.form</field>
+        <field name="model">alter3d.ai.provider</field>
+        <field name="arch" type="xml">
+            <form string="AI Provider Gateway">
+                <sheet>
+                    <group>
+                        <group string="Provider &amp; Zero-Trust Budget">
+                            <field name="name"/>
+                            <field name="company_id" options="{'no_create': True}"/>
+                            <field name="provider_kind"/>
+                            <field name="model_name"/>
+                            <field name="endpoint_url"/>
+                            <field name="transport_mode"/>
+                            <field name="is_default"/>
+                            <field name="allow_external_pii" readonly="1"/>
+                        </group>
+                        <group string="Daily Token Cap &amp; Masked Status">
+                            <field name="max_daily_tokens"/>
+                            <field name="tokens_used_today" readonly="1"/>
+                            <field name="usage_date" readonly="1"/>
+                            <field name="total_calls_count" readonly="1"/>
+                            <field name="api_key_masked" readonly="1"/>
+                            <field name="org_token_masked" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Owner API Credentials" groups="alter3d_security.group_alter3d_owner">
+                        <field name="live_authorized" groups="alter3d_security.group_alter3d_owner"/>
+                        <field name="api_key_secret" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                        <field name="org_secret_token" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                        <field name="webhook_secret" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alter3d_ai_voice_engine_list" model="ir.ui.view">
+        <field name="name">alter3d.ai.voice.engine.list</field>
+        <field name="model">alter3d.ai.voice.engine</field>
+        <field name="arch" type="xml">
+            <list string="Vocaux Voice Engines (.ogg/opus)">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="adapter_kind"/>
+                <field name="voice_profile_name"/>
+                <field name="transport_mode" widget="badge"/>
+                <field name="require_human_approval"/>
+                <field name="api_key_masked"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_ai_voice_engine_form" model="ir.ui.view">
+        <field name="name">alter3d.ai.voice.engine.form</field>
+        <field name="model">alter3d.ai.voice.engine</field>
+        <field name="arch" type="xml">
+            <form string="Vocaux Voice Engine (.ogg/opus)">
+                <sheet>
+                    <group>
+                        <group string="Adapter Configuration">
+                            <field name="name"/>
+                            <field name="company_id" options="{'no_create': True}"/>
+                            <field name="adapter_kind"/>
+                            <field name="voice_profile_name"/>
+                            <field name="elevenlabs_voice_id" invisible="adapter_kind != 'elevenlabs'"/>
+                            <field name="elevenlabs_model_id" invisible="adapter_kind != 'elevenlabs'"/>
+                            <field name="endpoint_url"/>
+                            <field name="transport_mode"/>
+                            <field name="is_default"/>
+                        </group>
+                        <group string="Safety &amp; Status">
+                            <field name="default_duration_sec"/>
+                            <field name="require_human_approval"/>
+                            <field name="api_key_masked" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Owner Voice Credentials" groups="alter3d_security.group_alter3d_owner">
+                        <field name="live_authorized" groups="alter3d_security.group_alter3d_owner"/>
+                        <field name="api_key_secret" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alter3d_ai_usage_log_list" model="ir.ui.view">
+        <field name="name">alter3d.ai.usage.log.list</field>
+        <field name="model">alter3d.ai.usage.log</field>
+        <field name="arch" type="xml">
+            <list string="AI Call Usage Audit Log (Append-Only)" create="false" edit="false" delete="false">
+                <field name="called_at"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="provider_id"/>
+                <field name="brain_type"/>
+                <field name="purpose"/>
+                <field name="actor_user_id"/>
+                <field name="total_tokens" sum="Total Tokens"/>
+                <field name="redactions_count" sum="Total Redactions"/>
+                <field name="transport_mode" widget="badge"/>
+                <field name="status" widget="badge"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Inherit sale.order form for PRO-12 COD Rescue visibility -->
+    <record id="view_sale_order_form_inherit_alter3d_ai_pro12" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.alter3d.ai.pro12</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="COD Recovery" name="alter3d_ai_pro12"
+                      groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales">
+                    <group>
+                        <field name="alter3d_is_cod_order"/>
+                        <field name="alter3d_cod_rescue_sent_at" readonly="1"/>
+                        <field name="alter3d_cod_rescue_msg_id" readonly="1"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- ================================================================ -->
+    <!-- Actions & Darja AI Co-Pilot App Drawer Menus                     -->
+    <!-- ================================================================ -->
+    <record id="action_alter3d_ai_threads" model="ir.actions.act_window">
+        <field name="name">In-ERP Darja Co-Pilot</field>
+        <field name="res_model">alter3d.ai.thread</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_ai_proposals" model="ir.actions.act_window">
+        <field name="name">AI Draft Proposals (Approval Inbox)</field>
+        <field name="res_model">alter3d.ai.proposal</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_ai_briefings" model="ir.actions.act_window">
+        <field name="name">Owner Briefings &amp; Watchdog</field>
+        <field name="res_model">alter3d.ai.briefing</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_ai_public_closer" model="ir.actions.act_window">
+        <field name="name">Public Closer</field>
+        <field name="res_model">alter3d.ai.public.closer</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_ai_providers" model="ir.actions.act_window">
+        <field name="name">AI Providers &amp; Token Caps</field>
+        <field name="res_model">alter3d.ai.provider</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_ai_voice_engines" model="ir.actions.act_window">
+        <field name="name">Vocaux Voice Engines (.ogg/opus)</field>
+        <field name="res_model">alter3d.ai.voice.engine</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_ai_usage_logs" model="ir.actions.act_window">
+        <field name="name">AI Usage Audit Logs</field>
+        <field name="res_model">alter3d.ai.usage.log</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <menuitem id="menu_alter3d_ai_copilot_root"
+              name="Darja AI Co-Pilot"
+              sequence="65"
+              web_icon="alter3d_ai_copilot,static/description/icon.svg"
+              groups="alter3d_core.group_alter3d_core_user"/>
+
+    <menuitem id="menu_alter3d_ai_threads"
+              name="In-ERP Co-Pilot"
+              parent="menu_alter3d_ai_copilot_root"
+              action="action_alter3d_ai_threads"
+              sequence="10"
+              groups="alter3d_core.group_alter3d_core_user"/>
+
+    <menuitem id="menu_alter3d_ai_proposals"
+              name="Draft Proposals"
+              parent="menu_alter3d_ai_copilot_root"
+              action="action_alter3d_ai_proposals"
+              sequence="20"
+              groups="alter3d_core.group_alter3d_core_user"/>
+
+    <menuitem id="menu_alter3d_ai_public_closer"
+              name="Public Closer"
+              parent="menu_alter3d_ai_copilot_root"
+              action="action_alter3d_ai_public_closer"
+              sequence="30"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_reporting"/>
+
+    <menuitem id="menu_alter3d_ai_briefings"
+              name="Owner Briefings &amp; Watchdog"
+              parent="menu_alter3d_ai_copilot_root"
+              action="action_alter3d_ai_briefings"
+              sequence="40"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"/>
+
+    <menuitem id="menu_alter3d_ai_config"
+              name="AI Gateway &amp; Vocaux"
+              parent="menu_alter3d_ai_copilot_root"
+              sequence="50"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"/>
+
+    <menuitem id="menu_alter3d_ai_providers"
+              name="AI Providers &amp; Token Caps"
+              parent="menu_alter3d_ai_config"
+              action="action_alter3d_ai_providers"
+              sequence="10"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+
+    <menuitem id="menu_alter3d_ai_voice_engines"
+              name="Vocaux Voice Engines"
+              parent="menu_alter3d_ai_config"
+              action="action_alter3d_ai_voice_engines"
+              sequence="20"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales"/>
+
+    <menuitem id="menu_alter3d_ai_usage_logs"
+              name="AI Usage Audit Logs"
+              parent="menu_alter3d_ai_config"
+              action="action_alter3d_ai_usage_logs"
+              sequence="30"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"/>
+</odoo>

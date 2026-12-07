@@ -1,0 +1,164 @@
+/* License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). */
+
+.rb-photo-preview-field {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+}
+
+.rb-photo-thumb-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    min-height: 42px;
+    padding: 0;
+    border-radius: 10px;
+    border: 1px solid var(--edge, rgba(255, 255, 255, 0.14));
+    background: var(--surface-raised, #1b1824);
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+
+    &:hover,
+    &:focus-visible {
+        transform: translateY(-1px) scale(1.06);
+        border-color: #4c8dff;
+        box-shadow: 0 8px 18px -6px rgba(22, 111, 255, 0.52);
+    }
+}
+
+.rb-photo-thumb-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: #0e0c14;
+}
+
+.rb-photo-thumb-fallback {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: var(--accent, #4c8dff);
+    font-size: 16px;
+}
+
+.rb-photo-empty-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    min-height: 42px;
+    border-radius: 10px;
+    border: 1px dashed var(--edge, rgba(255, 255, 255, 0.14));
+    background: var(--hover, rgba(255, 255, 255, 0.03));
+    color: var(--muted, #9ca3af);
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.rb-photo-empty {
+    color: var(--muted, #9ca3af);
+    font-size: 12px;
+}
+
+.rb-tilted-popover {
+    position: fixed;
+    z-index: 10950;
+    width: 244px;
+    pointer-events: none;
+}
+
+.rb-tilted-card {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #14121b;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 22px 44px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(22, 111, 255, 0.26);
+    transition: transform 0.1s ease-out;
+}
+
+.rb-tilted-card__img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    background: #0e0c14;
+}
+
+.rb-tilted-card__glare {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.rb-tilted-card__caption {
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #f3f4f6;
+    background: rgba(16, 14, 22, 0.92);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.rb-photo-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 10980;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(8, 7, 13, 0.72);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.rb-photo-lightbox__panel {
+    width: unquote("min(92vw, 560px)");
+    border-radius: 18px;
+    overflow: hidden;
+    background: #17151f;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 28px 60px rgba(0, 0, 0, 0.56);
+}
+
+.rb-photo-lightbox__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    color: #f8fafc;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.rb-photo-lightbox__close {
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.rb-photo-lightbox__img {
+    display: block;
+    width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+    background: #0d0b12;
+}

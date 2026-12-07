@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.AlterLateralRail">
+        <div
+            t-if="isMobileOpen"
+            class="alter-rail-backdrop"
+            role="presentation"
+            data-testid="alter-rail-backdrop"
+            t-on-click="onCloseMobileDrawer"
+        />
+
+        <aside
+            t-ref="rail"
+            class="alter-lateral-rail d-print-none"
+            t-att-data-theme="shellTone"
+            t-att-data-expanded="isExpandedEffective ? '' : undefined"
+            t-att-data-mobile-open="isMobileOpen ? '' : undefined"
+            role="navigation"
+            t-att-aria-label="labels.erpNav"
+            data-testid="alter-lateral-rail"
+            t-on-pointerenter="onRailPointerEnter"
+            t-on-pointermove="onRailPointerMove"
+            t-on-pointerleave="onRailPointerLeave"
+        >
+            <!-- Top Header: Desktop Rail Toggle Directly Underneath Alter Logo + Mobile Close Button -->
+            <div class="alter-rail-head">
+                <button
+                    type="button"
+                    class="alter-rail-top-toggle"
+                    data-testid="shell-rail-toggle"
+                    t-att-aria-expanded="isExpanded ? 'true' : 'false'"
+                    t-att-aria-label="isExpanded ? labels.collapseRail : labels.expandRail"
+                    t-att-title="isExpanded ? labels.collapseRail : labels.expandRail"
+                    t-on-click="onToggleRailExpanded"
+                >
+                    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="4" width="18" height="16" rx="3"/>
+                        <path d="M9 4v16"/>
+                    </svg>
+                    <span class="alter-rail-top-toggle__label" t-esc="isExpanded ? labels.collapseRail : labels.expandRail"/>
+                </button>
+
+                <div class="alter-rail-mobile-bar">
+                    <span class="alter-rail-mobile-brand">Alter 3D Print</span>
+                    <button
+                        type="button"
+                        class="alter-rail-mobile-close"
+                        data-testid="rail-mobile-close-btn"
+                        t-att-aria-label="labels.closeNav"
+                        t-att-title="labels.closeNav"
+                        t-on-click="onCloseMobileDrawer"
+                    >×</button>
+                </div>
+            </div>
+
+            <div class="alter-rail-scroll">
+                <ul
+                    t-ref="routeList"
+                    class="alter-rail-list"
+                    t-on-pointermove="onListPointerMove"
+                    t-on-pointerleave="onListPointerLeave"
+                >
+                    <span t-ref="glide" class="alter-rail-glide" aria-hidden="true"/>
+
+                    <li
+                        t-foreach="navItems"
+                        t-as="item"
+                        t-key="item.key"
+                        class="alter-rail-slot"
+                        t-att-data-active="item.value === activeRouteValue ? '' : undefined"
+                        t-on-pointerenter="(ev) => this.onRouteSlotEnter(item, item_index, ev)"
+                        t-on-pointerleave="onRouteSlotLeave"
+                    >
+                        <div class="alter-rail-row">
+                            <button
+                                type="button"
+                                class="alter-rail-item pill-nav__item"
+                                t-att-data-pill-value="item.value"
+                                t-att-data-testid="item.testid || undefined"
+                                t-att-aria-current="item.value === activeRouteValue ? 'page' : undefined"
+                                t-att-aria-label="item.label"
+                                t-on-click="() => this.onSelectRoute(item)"
+                            >
+                                <span class="alter-rail-item__icon" aria-hidden="true">
+                                    <svg
+                                        class="alter-rail-svg"
+                                        viewBox="0 0 24 24"
+                                        width="20"
+                                        height="20"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.8"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    >
+                                        <path t-foreach="item.iconPaths" t-as="d" t-key="d_index" t-att-d="d"/>
+                                    </svg>
+                                </span>
+                                <span class="alter-rail-item__label" t-esc="item.label"/>
+                                <span t-if="!isExpandedEffective and !item.subItems.length" class="alter-rail-tooltip" aria-hidden="true" t-esc="item.label"/>
+                            </button>
+
+                            <button
+                                t-if="isExpandedEffective and item.subItems.length"
+                                type="button"
+                                class="alter-rail-subtoggle"
+                                t-att-data-testid="'rail-subtoggle-' + item.key"
+                                t-att-aria-expanded="state.openRouteKey === item.key ? 'true' : 'false'"
+                                t-att-aria-label="item.label"
+                                t-on-click.stop="() => this.onToggleRouteSubList(item.key)"
+                            >
+                                <span
+                                    class="fa"
+                                    t-att-class="state.openRouteKey === item.key ? 'fa-chevron-down' : 'fa-chevron-right'"
+                                    aria-hidden="true"
+                                />
+                            </button>
+                        </div>
+
+                        <!-- Expanded Inline Accordion Sub-List -->
+                        <div
+                            t-if="isExpandedEffective and item.subItems.length and state.openRouteKey === item.key"
+                            class="alter-rail-sub-accordion alter-rail-route-accordion"
+                            t-att-data-testid="'rail-sublist-' + item.key"
+                            role="menu"
+                        >
+                            <t t-foreach="item.subItems" t-as="sub" t-key="sub.uid">
+                                <div
+                                    t-if="sub.isGroupHeader"
+                                    class="alter-rail-sub-hdr"
+                                    t-esc="sub.label"
+                                />
+                                <button
+                                    t-else=""
+                                    type="button"
+                                    role="menuitem"
+                                    class="alter-rail-sub-leaf"
+                                    t-att-data-menu-xmlid="sub.xmlid || undefined"
+                                    t-on-click="() => this.onSelectSubItem(sub)"
+                                    t-esc="sub.label"
+                                />
+                            </t>
+                        </div>
+                    </li>
+                </ul>
+
+                <!-- Active Odoo App Sections (for any non-mapped ERP module) -->
+                <div
+                    t-if="showSubNav"
+                    class="alter-rail-subnav"
+                    role="region"
+                    t-att-aria-label="currentApp ? currentApp.name : labels.appSections"
+                    data-testid="alter-app-subnav"
+                >
+                    <div class="alter-rail-divider" aria-hidden="true"/>
+                    <div t-if="isExpandedEffective and currentApp" class="alter-rail-section-label alter-rail-app-heading">
+                        <span class="alter-rail-app-dot" aria-hidden="true"/>
+                        <span class="alter-rail-app-name" t-esc="currentApp.name"/>
+                    </div>
+
+                    <div class="alter-rail-subnav-list">
+                        <t t-foreach="appSections" t-as="sec" t-key="sec.id">
+                            <div class="alter-rail-sub-group">
+                                <button
+                                    type="button"
+                                    class="alter-rail-sub-btn"
+                                    t-att-data-menu-xmlid="sec.xmlid"
+                                    t-att-aria-expanded="sec.hasChildren ? (state.openSectionId === sec.id ? 'true' : 'false') : undefined"
+                                    t-att-aria-haspopup="sec.hasChildren ? 'menu' : undefined"
+                                    t-att-aria-label="sec.name"
+                                    t-on-click="(ev) => this.onSectionClick(sec, ev)"
+                                >
+                                    <span class="alter-rail-sub-badge" aria-hidden="true" t-esc="sec.monogram"/>
+                                    <span class="alter-rail-sub-name" t-esc="sec.name"/>
+                                    <span
+                                        t-if="sec.hasChildren and isExpandedEffective"
+                                        class="fa alter-rail-sub-caret"
+                                        t-att-class="state.openSectionId === sec.id ? 'fa-chevron-down' : 'fa-chevron-right'"
+                                        aria-hidden="true"
+                                    />
+                                    <span t-if="!isExpandedEffective" class="alter-rail-tooltip" aria-hidden="true" t-esc="sec.name"/>
+                                </button>
+
+                                <div
+                                    t-if="isExpandedEffective and sec.hasChildren and state.openSectionId === sec.id"
+                                    class="alter-rail-sub-accordion"
+                                    role="menu"
+                                >
+                                    <t t-foreach="sec.items" t-as="entry" t-key="entry.id">
+                                        <div
+                                            t-if="entry.isGroupHeader"
+                                            class="alter-rail-sub-hdr"
+                                            t-att-data-menu-xmlid="entry.xmlid"
+                                            t-esc="entry.name"
+                                        />
+                                        <button
+                                            t-else=""
+                                            type="button"
+                                            role="menuitem"
+                                            class="alter-rail-sub-leaf"
+                                            t-att-data-menu-xmlid="entry.xmlid"
+                                            t-on-click="() => this.onSelectLeaf(entry)"
+                                            t-esc="entry.name"
+                                        />
+                                    </t>
+                                </div>
+                            </div>
+                        </t>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Collapsed 68px Route Sub-List Flyout -->
+            <div
+                t-if="!isExpandedEffective and flyoutRoute"
+                class="alter-subnav-dropdown alter-rail-flyout"
+                role="menu"
+                t-att-style="state.routeFlyoutStyle"
+                data-testid="rail-route-flyout"
+                t-on-pointerenter="onFlyoutPointerEnter"
+                t-on-pointerleave="onFlyoutPointerLeave"
+            >
+                <button
+                    type="button"
+                    class="alter-rail-flyout__head"
+                    t-on-click="() => this.onSelectRoute(flyoutRoute)"
+                >
+                    <span t-esc="flyoutRoute.label"/>
+                    <span class="fa fa-arrow-right" aria-hidden="true"/>
+                </button>
+                <t t-foreach="flyoutRoute.subItems" t-as="sub" t-key="sub.uid">
+                    <div
+                        t-if="sub.isGroupHeader"
+                        class="alter-subnav-group-hdr"
+                        t-esc="sub.label"
+                    />
+                    <button
+                        t-else=""
+                        type="button"
+                        role="menuitem"
+                        class="alter-subnav-menu-item"
+                        t-att-data-menu-xmlid="sub.xmlid || undefined"
+                        t-on-click="() => this.onSelectSubItem(sub)"
+                        t-esc="sub.label"
+                    />
+                </t>
+            </div>
+
+            <div
+                t-if="!isExpandedEffective and openSection"
+                class="alter-subnav-dropdown alter-rail-flyout"
+                role="menu"
+                t-att-style="state.flyoutStyle"
+                data-testid="alter-subnav-dropdown"
+            >
+                <div class="alter-subnav-group-hdr" t-esc="openSection.name"/>
+                <t t-foreach="openSection.items" t-as="entry" t-key="entry.id">
+                    <div
+                        t-if="entry.isGroupHeader"
+                        class="alter-subnav-group-hdr"
+                        t-att-data-menu-xmlid="entry.xmlid"
+                        t-esc="entry.name"
+                    />
+                    <button
+                        t-else=""
+                        type="button"
+                        role="menuitem"
+                        class="alter-subnav-menu-item"
+                        t-att-data-menu-xmlid="entry.xmlid"
+                        t-on-click="() => this.onSelectLeaf(entry)"
+                        t-esc="entry.name"
+                    />
+                </t>
+            </div>
+        </aside>
+    </t>
+</templates>

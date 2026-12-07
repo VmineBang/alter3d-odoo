@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_company_form_inherit_alter3d_finance" model="ir.ui.view">
+        <field name="name">res.company.form.inherit.alter3d.finance</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="ALTER3D Fiscal Identity (official documents)">
+                    <field name="alter3d_company_rc"/>
+                    <field name="alter3d_company_nif"/>
+                    <field name="alter3d_company_nis"/>
+                    <field name="alter3d_company_ai"/>
+                </group>
+                <group string="ALTER3D Finance Policy">
+                    <field name="alter3d_petty_cash_limit"/>
+                    <field name="alter3d_po_owner_threshold"/>
+                    <field name="alter3d_tap_enabled"/>
+                    <field name="alter3d_tap_rate" invisible="not alter3d_tap_enabled"/>
+                    <field name="alter3d_timbre_enabled"/>
+                    <field name="alter3d_scf_fixups_applied"/>
+                    <button name="action_alter3d_apply_scf_fixups" type="object" string="Apply SCF Fix-ups (411 / 4191 / 401)"
+                            invisible="alter3d_scf_fixups_applied"/>
+                </group>
+                <group string="La Règle des 3 Caisses (Fayda Safya)">
+                    <group string="Caisse 1 — Production &amp; Provisions Intouchables">
+                        <field name="alter3d_bambu_avg_kw"/>
+                        <field name="alter3d_sonelgaz_kwh_ttc_dzd"/>
+                        <field name="alter3d_wear_reserve_per_hr_dzd"/>
+                        <field name="alter3d_scrap_reserve_pct"/>
+                    </group>
+                    <group string="Caisse 2 &amp; Caisse 3 — Répartition Fayda Safya">
+                        <field name="alter3d_caisse2_reinvest_pct"/>
+                        <field name="alter3d_caisse3_dividends_pct"/>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

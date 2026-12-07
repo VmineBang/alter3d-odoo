@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.AnimatedList">
+        <div
+            t-ref="root"
+            t-att-class="rootClass"
+            t-att-role="props.role || undefined"
+            t-att-aria-label="props.ariaLabel || undefined"
+            t-on-keydown="onKeyDown"
+        >
+            <div
+                t-ref="scroll"
+                class="alter-animated-list__scroll"
+                t-on-scroll="onScroll"
+            >
+                <div t-ref="content" t-att-class="listClass">
+                    <t t-if="hasItemsProp">
+                        <div
+                            t-foreach="itemsList"
+                            t-as="item"
+                            t-key="itemKey(item, item_index)"
+                            t-att-class="itemClass(item_index)"
+                            t-att-data-al-index="item_index"
+                            t-on-pointerenter="() => this.onItemMouseEnter(item_index)"
+                            t-on-click="(ev) => this.onItemClick(item, item_index, ev)"
+                        >
+                            <t t-slot="item" item="item" index="item_index" isSelected="state.selectedIndex === item_index">
+                                <span class="alter-animated-list__label" t-esc="itemLabel(item)"/>
+                            </t>
+                        </div>
+                    </t>
+                    <t t-else="">
+                        <t t-slot="default"/>
+                    </t>
+                </div>
+            </div>
+            <div
+                t-if="showGradientsVal"
+                class="alter-animated-list__gradient alter-animated-list__gradient--top"
+                t-att-style="topGradientStyle"
+                aria-hidden="true"
+            />
+            <div
+                t-if="showGradientsVal"
+                class="alter-animated-list__gradient alter-animated-list__gradient--bottom"
+                t-att-style="bottomGradientStyle"
+                aria-hidden="true"
+            />
+        </div>
+    </t>
+</templates>

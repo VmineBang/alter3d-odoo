@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Physical Filament Spools (P6-01..P6-06 & R-16) -->
+    <record id="view_alter3d_filament_spool_list" model="ir.ui.view">
+        <field name="name">alter3d.filament.spool.list</field>
+        <field name="model">alter3d.filament.spool</field>
+        <field name="arch" type="xml">
+            <list string="Filament Spools" decoration-success="state == 'active'" decoration-muted="state in ('depleted', 'scrapped')" decoration-warning="needs_drying">
+                <field name="image_128" string="Photo" widget="alter_hover_preview"/>
+                <field name="name" string="Spool No."/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="filament_brand" optional="show"/>
+                <field name="material_type" string="Material"/>
+                <field name="color_name" string="Color"/>
+                <field name="finish" optional="show" widget="badge" decoration-info="finish == 'matte'" decoration-primary="finish == 'brillant'"/>
+                <field name="color_hex" optional="hide"/>
+                <field name="diameter_mm" optional="hide"/>
+                <field name="product_id" optional="hide"/>
+                <field name="lot_id" optional="hide"/>
+                <field name="is_food_contact" optional="hide"/>
+                <field name="remaining_grams" string="Remaining Weight" sum="Total Remaining (g)"/>
+                <field name="gross_weight_grams" optional="hide"/>
+                <field name="in_drybox" optional="hide"/>
+                <field name="relative_humidity_pct" string="Humidity (%)"/>
+                <field name="needs_drying" optional="show"/>
+                <field name="unit_cost_per_g" optional="hide" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                <field name="remaining_value_dzd" sum="Total Value (DA)" optional="hide" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="state" string="Status" widget="badge" decoration-info="state == 'sealed'" decoration-success="state == 'active'" decoration-warning="state == 'quarantined'" decoration-danger="state in ('depleted', 'scrapped')"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_filament_spool_form" model="ir.ui.view">
+        <field name="name">alter3d.filament.spool.form</field>
+        <field name="model">alter3d.filament.spool</field>
+        <field name="arch" type="xml">
+            <form string="Physical Filament Spool">
+                <header>
+                    <button name="action_activate" string="Open / Activate Spool (0g)" type="object" class="btn-primary" invisible="state != 'sealed'"/>
+                    <button name="action_open_update_weight_wizard" string="Update Spool Weight" type="object" class="btn-secondary" invisible="state in ('quarantined', 'scrapped')"/>
+                    <button name="action_remove_from_drybox" string="Take Out of Dry-Box" type="object" class="btn-secondary" invisible="not in_drybox"/>
+                    <button name="action_return_to_drybox" string="Return to Dry-Box / Dried" type="object" class="btn-secondary" invisible="in_drybox"/>
+                    <button name="action_regenerate_spool_photo" string="Generate Spool Photo" type="object" class="btn-secondary"/>
+                    <field name="state" widget="statusbar" statusbar_visible="sealed,active,depleted"/>
+                </header>
+                <sheet>
+                    <field name="image_1920" widget="image" class="oe_avatar"/>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Identity &amp; Lot Traceability">
+                            <field name="company_id" readonly="state != 'sealed'" options="{'no_create': True}"/>
+                            <field name="product_id" readonly="state != 'sealed'"/>
+                            <field name="lot_id" readonly="state != 'sealed'"/>
+                            <field name="warehouse_id" readonly="state != 'sealed'"/>
+                            <field name="location_id" readonly="1"/>
+                            <field name="filament_brand"/>
+                            <field name="material_type" readonly="state != 'sealed'"/>
+                            <field name="color_name"/>
+                            <field name="color_hex"/>
+                            <field name="finish"/>
+                            <field name="image_auto_generated"/>
+                            <field name="diameter_mm" readonly="state != 'sealed'"/>
+                            <field name="is_food_contact" readonly="1"/>
+                            <field name="food_grade_cert_ref" readonly="1" invisible="not is_food_contact"/>
+                        </group>
+                        <group string="Gram Ledger &amp; Dry-Box Timer">
+                            <field name="initial_net_grams" readonly="state != 'sealed'"/>
+                            <field name="tare_weight_grams" readonly="state != 'sealed'"/>
+                            <field name="remaining_grams" readonly="1"/>
+                            <field name="consumed_grams" readonly="1"/>
+                            <field name="gross_weight_grams" readonly="1"/>
+                            <field name="drybox_code"/>
+                            <field name="in_drybox" readonly="1"/>
+                            <field name="relative_humidity_pct"/>
+                            <field name="max_ambient_hours"/>
+                            <field name="ambient_exposed_hours" readonly="1"/>
+                            <field name="needs_drying" readonly="1"/>
+                            <field name="opened_at" readonly="1"/>
+                            <field name="activation_picking_id" readonly="1"/>
+                        </group>
+                    </group>
+
+                    <group string="Internal Costing (Owner / Finance / Manager)" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager">
+                        <field name="currency_id" invisible="1"/>
+                        <field name="spool_purchase_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                        <field name="unit_cost_per_g" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                        <field name="remaining_value_dzd" readonly="1" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                    </group>
+
+                    <notebook>
+                        <page string="Consumption Ledger" name="consumptions">
+                            <field name="consumption_ids" readonly="1">
+                                <list decoration-danger="is_waste">
+                                    <field name="name"/>
+                                    <field name="recorded_at"/>
+                                    <field name="job_id"/>
+                                    <field name="attempt_id"/>
+                                    <field name="estimated_grams"/>
+                                    <field name="consumed_grams" sum="Total Consumed (g)"/>
+                                    <field name="remaining_after_grams"/>
+                                    <field name="within_purge_tolerance"/>
+                                    <field name="is_waste"/>
+                                    <field name="failure_tag"/>
+                                    <field name="stock_picking_id"/>
+                                    <field name="cost_snapshot_dzd" sum="Total Cost (DA)" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="currency_id" column_invisible="True"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alter3d_filament_spool_search" model="ir.ui.view">
+        <field name="name">alter3d.filament.spool.search</field>
+        <field name="model">alter3d.filament.spool</field>
+        <field name="arch" type="xml">
+            <search string="Search Filament Spools">
+                <field name="name"/>
+                <field name="filament_brand"/>
+                <field name="material_type"/>
+                <field name="color_name"/>
+                <field name="color_hex"/>
+                <field name="finish"/>
+                <field name="product_id"/>
+                <field name="lot_id"/>
+                <filter name="filter_active" string="Active" domain="[('state', '=', 'active')]"/>
+                <filter name="filter_sealed" string="Sealed" domain="[('state', '=', 'sealed')]"/>
+                <separator/>
+                <filter name="filter_matte" string="Matte" domain="[('finish', '=', 'matte')]"/>
+                <filter name="filter_brillant" string="Brillant" domain="[('finish', '=', 'brillant')]"/>
+                <filter name="filter_finish_unassigned" string="Unassigned" domain="[('finish', '=', False)]"/>
+                <separator/>
+                <filter name="filter_needs_drying" string="Needs Drying" domain="[('needs_drying', '=', True)]"/>
+                <group>
+                    <filter name="group_by_brand" string="Brand" context="{'group_by': 'filament_brand'}"/>
+                    <filter name="group_by_material" string="Material" context="{'group_by': 'material_type'}"/>
+                    <filter name="group_by_finish" string="Surface Finish" context="{'group_by': 'finish'}"/>
+                    <filter name="group_by_color" string="Color" context="{'group_by': 'color_name'}"/>
+                    <filter name="group_by_state" string="State" context="{'group_by': 'state'}"/>
+                </group>
+                <searchpanel>
+                    <field name="material_type" string="Material" icon="fa-circle" enable_counters="1"/>
+                    <field name="state" string="Status" icon="fa-check-circle" enable_counters="1"/>
+                </searchpanel>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_alter3d_filament_spool" model="ir.actions.act_window">
+        <field name="name">Filament Spools</field>
+        <field name="res_model">alter3d.filament.spool</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_alter3d_filament_spool_search"/>
+    </record>
+
+    <record id="view_alter3d_filament_consumption_list" model="ir.ui.view">
+        <field name="name">alter3d.filament.consumption.list</field>
+        <field name="model">alter3d.filament.consumption</field>
+        <field name="arch" type="xml">
+            <list string="Filament Consumption Ledger" create="0" edit="0" delete="0" decoration-danger="is_waste">
+                <field name="name"/>
+                <field name="recorded_at"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="spool_id"/>
+                <field name="lot_id" optional="hide"/>
+                <field name="job_id"/>
+                <field name="attempt_id" optional="hide"/>
+                <field name="consumed_grams" sum="Total g"/>
+                <field name="remaining_after_grams"/>
+                <field name="within_purge_tolerance" optional="hide"/>
+                <field name="is_waste"/>
+                <field name="failure_tag" optional="show"/>
+                <field name="stock_picking_id" optional="hide"/>
+                <field name="cost_snapshot_dzd" sum="Total Cost (DA)" optional="show" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                <field name="currency_id" column_invisible="True"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_alter3d_filament_consumption" model="ir.actions.act_window">
+        <field name="name">Consumption Ledger</field>
+        <field name="res_model">alter3d.filament.consumption</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <!-- Extend Print Job form with Auto-Allocate Spool & Consumption tab -->
+    <record id="view_alter3d_print_job_form_inherit_filament" model="ir.ui.view">
+        <field name="name">alter3d.print.job.form.inherit.filament</field>
+        <field name="model">alter3d.print.job</field>
+        <field name="inherit_id" ref="alter3d_print_engine.view_alter3d_print_job_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_auto_allocate_spool" string="Auto-Allocate Compatible Spool" type="object" class="btn-secondary" invisible="state in ('ready', 'delivered', 'cancelled')"/>
+            </xpath>
+            <xpath expr="//field[@name='assigned_operator_id']" position="after">
+                <field name="allocated_spool_id" readonly="1"/>
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page string="Filament Deductions" name="filament_deductions">
+                    <field name="filament_consumption_ids" readonly="1"/>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- ALTER3D Filaments App Menu -->
+    <menuitem
+        id="menu_alter3d_filaments_root"
+        name="ALTER3D Filaments"
+        sequence="56"
+        web_icon="alter3d_filament,static/description/icon.svg"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_warehouse,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_purchasing,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_reporting"
+    />
+    <record id="menu_alter3d_filaments_root" model="ir.ui.menu">
+        <field name="action" eval="False"/>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_filament_spools"
+        name="Filament Spools"
+        parent="menu_alter3d_filaments_root"
+        action="action_alter3d_filament_spool"
+        sequence="10"
+    />
+
+    <menuitem
+        id="menu_alter3d_filament_consumptions"
+        name="Consumption Ledger"
+        parent="menu_alter3d_filaments_root"
+        action="action_alter3d_filament_consumption"
+        sequence="20"
+    />
+
+    <!-- Extend Product Template form with Filament 3D Brand & Auto Spool Photo Catalog -->
+    <record id="product_template_form_view_alter3d_filament" model="ir.ui.view">
+        <field name="name">product.template.form.alter3d.filament</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="alter3d_inventory.product_template_form_view_alter3d_inventory"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='alter3d_specs']/group" position="inside">
+                <group string="Filament 3D — Marque &amp; Photo">
+                    <field name="is_alter3d_filament"/>
+                    <field name="filament_brand" invisible="not is_alter3d_filament"/>
+                    <field name="filament_material" invisible="not is_alter3d_filament"/>
+                    <field name="filament_color_name" invisible="not is_alter3d_filament"/>
+                    <field name="filament_color_hex" invisible="not is_alter3d_filament"/>
+                    <field name="filament_finish" invisible="not is_alter3d_filament"/>
+                    <field name="filament_official_url" widget="url" readonly="1" invisible="not is_alter3d_filament or not filament_official_url"/>
+                    <field name="filament_image_auto" invisible="not is_alter3d_filament"/>
+                    <button name="action_regenerate_filament_photo" string="Generate Spool Photo" type="object" class="btn-secondary" invisible="not is_alter3d_filament"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

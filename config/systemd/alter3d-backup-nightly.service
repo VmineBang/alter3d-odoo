@@ -1,0 +1,18 @@
+# Nightly production backup: database plus filestore, both required off-site (Playbook §1.4).
+# Triggers alter3d-backup-alert@%n.service locally if the backup or off-site verification fails.
+# Adjust User=, WorkingDirectory= and the two Environment= lines to the server.
+[Unit]
+Description=ALTER3D nightly database and filestore backup (encrypted off-site copy required)
+Wants=network-online.target
+After=network-online.target docker.service
+Requires=docker.service
+OnFailure=alter3d-backup-alert@%n.service
+
+[Service]
+Type=oneshot
+User=deploy
+WorkingDirectory=/srv/alter3d_odoo
+Environment=ALTER3D_BACKUP_SECRETS=/home/deploy/alter3d-backup
+Environment=ALTER3D_REMOTE=alter3d_gdrive:AlterStudioBackups
+ExecStart=/usr/bin/flock -w 900 /run/lock/alter3d-backup.lock /usr/bin/pwsh -NoProfile -File scripts/backup-split-online.ps1 -ComposeFilePath compose.prod.yaml -ServiceName odoo-prod -TargetDb alter3d_prod -FilestoreVolume alter3d_odoo_prod_filestore -IncludeNightlyMedia -RemoteTarget "${ALTER3D_REMOTE}" -KeyPath "${ALTER3D_BACKUP_SECRETS}/gdrive_backup.key" -KeyArchiveDir "${ALTER3D_BACKUP_SECRETS}/key_archive" -RcloneConfigPath "${ALTER3D_BACKUP_SECRETS}/rclone.conf"
+TimeoutStartSec=7200

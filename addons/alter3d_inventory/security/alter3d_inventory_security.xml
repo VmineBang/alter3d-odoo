@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- B-01 / B-04 / FD-5: Dedicated cost & valuation viewer capability group -->
+        <record model="res.groups.privilege" id="res_groups_privilege_cost_viewer">
+            <field name="name">Cost &amp; Valuation Visibility</field>
+            <field name="sequence">130</field>
+            <field name="category_id" ref="alter3d_core.module_category_alter3d"/>
+        </record>
+        <record id="group_alter3d_cost_viewer" model="res.groups">
+            <field name="name">View Product Costs &amp; Stock Valuation</field>
+            <field name="sequence">10</field>
+            <field name="privilege_id" ref="res_groups_privilege_cost_viewer"/>
+            <field name="implied_by_ids" eval="[
+                Command.link(ref('alter3d_security.group_alter3d_owner')),
+                Command.link(ref('alter3d_security.group_alter3d_partner')),
+                Command.link(ref('alter3d_security.group_alter3d_manager')),
+                Command.link(ref('alter3d_security.group_alter3d_finance')),
+                Command.link(ref('alter3d_security.group_alter3d_purchasing')),
+                Command.link(ref('base.group_system')),
+            ]"/>
+        </record>
+
+        <!-- Safe UI feature toggles for ALTER3D roles + minimal native stock/product UI visibility -->
+        <record id="alter3d_core.group_alter3d_core_user" model="res.groups">
+            <field name="implied_ids" eval="[
+                Command.link(ref('uom.group_uom')),
+                Command.link(ref('product.group_product_variant')),
+                Command.link(ref('stock.group_production_lot')),
+                Command.link(ref('stock.group_stock_multi_locations')),
+            ]"/>
+        </record>
+        <record id="alter3d_security.group_alter3d_owner" model="res.groups">
+            <field name="implied_ids" eval="[
+                Command.link(ref('stock.group_stock_manager')),
+                Command.link(ref('product.group_product_manager')),
+            ]"/>
+        </record>
+        <record id="alter3d_security.group_alter3d_manager" model="res.groups">
+            <field name="implied_ids" eval="[
+                Command.link(ref('stock.group_stock_user')),
+                Command.link(ref('product.group_product_manager')),
+            ]"/>
+        </record>
+        <record id="alter3d_security.group_alter3d_warehouse" model="res.groups">
+            <field name="implied_ids" eval="[Command.link(ref('stock.group_stock_user'))]"/>
+        </record>
+
+        <!-- Strict non-null owning-company global rules (closing Odoo company_id=False / parent_of leaks) -->
+        <record id="alter3d_product_template_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Product Template: Strict Owning Company</field>
+            <field name="model_id" ref="product.model_product_template"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_product_product_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Product Variant: Strict Owning Company</field>
+            <field name="model_id" ref="product.model_product_product"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_product_category_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Product Category: Owning Company or System Root</field>
+            <field name="model_id" ref="product.model_product_category"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">['|', ('alter3d_is_system_category', '=', True), ('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_stock_lot_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Stock Lot: Strict Owning Company</field>
+            <field name="model_id" ref="stock.model_stock_lot"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_stock_quant_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Stock Quant: Strict Owning Company</field>
+            <field name="model_id" ref="stock.model_stock_quant"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_stock_move_line_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Stock Move Line: Strict Owning Company</field>
+            <field name="model_id" ref="stock.model_stock_move_line"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_barcode_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Barcode: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_barcode"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_stock_request_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Stock Request: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_stock_request"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_stock_request_line_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Stock Request Line: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_stock_request_line"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <!-- Supplierinfo & valuation models hidden from non-cost roles -->
+        <record id="alter3d_supplierinfo_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Supplierinfo: Strict Owning Company</field>
+            <field name="model_id" ref="product.model_product_supplierinfo"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_supplierinfo_deny_non_cost_rule" model="ir.rule">
+            <field name="name">ALTER3D Supplierinfo: Deny Non-Cost Roles</field>
+            <field name="model_id" ref="product.model_product_supplierinfo"/>
+            <field name="groups" eval="[Command.link(ref('alter3d_core.group_alter3d_core_user'))]"/>
+            <field name="domain_force">[(0, '=', 1)]</field>
+        </record>
+
+        <record id="alter3d_supplierinfo_allow_cost_viewer_rule" model="ir.rule">
+            <field name="name">ALTER3D Supplierinfo: Allow Cost Viewer Roles</field>
+            <field name="model_id" ref="product.model_product_supplierinfo"/>
+            <field name="groups" eval="[Command.link(ref('group_alter3d_cost_viewer'))]"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+        </record>
+    </data>
+</odoo>

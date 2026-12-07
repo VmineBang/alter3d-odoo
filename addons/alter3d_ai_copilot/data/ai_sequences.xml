@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="seq_alter3d_ai_public_closer" model="ir.sequence">
+            <field name="name">ALTER3D AI Public Closer Session</field>
+            <field name="code">alter3d.ai.public.closer</field>
+            <field name="prefix">AIC/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_alter3d_ai_thread" model="ir.sequence">
+            <field name="name">ALTER3D AI Co-Pilot Thread</field>
+            <field name="code">alter3d.ai.thread</field>
+            <field name="prefix">AIT/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_alter3d_ai_proposal" model="ir.sequence">
+            <field name="name">ALTER3D AI Draft Proposal</field>
+            <field name="code">alter3d.ai.proposal</field>
+            <field name="prefix">AIP/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_alter3d_ai_briefing" model="ir.sequence">
+            <field name="name">ALTER3D AI Owner Briefing</field>
+            <field name="code">alter3d.ai.briefing</field>
+            <field name="prefix">AIB/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+    </data>
+</odoo>

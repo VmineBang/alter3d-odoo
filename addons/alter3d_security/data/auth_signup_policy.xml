@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- F2: Enforce invitation-only signup ('b2b') on both fresh install (-i) and upgrade (-u) -->
+        <function model="ir.config_parameter" name="set_param">
+            <value eval="'auth_signup.invitation_scope'"/>
+            <value eval="'b2b'"/>
+        </function>
+    </data>
+</odoo>

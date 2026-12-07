@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="seq_alter3d_bambu_command" model="ir.sequence">
+            <field name="name">ALTER3D Bambu Command</field>
+            <field name="code">alter3d.bambu.command</field>
+            <field name="prefix">BCMD/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_alter3d_bambu_studio_import" model="ir.sequence">
+            <field name="name">ALTER3D Bambu Studio Import</field>
+            <field name="code">alter3d.bambu.studio.import</field>
+            <field name="prefix">BIMP/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_alter3d_bambu_media" model="ir.sequence">
+            <field name="name">ALTER3D Bambu Media</field>
+            <field name="code">alter3d.bambu.media</field>
+            <field name="prefix">BMED/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="paperformat_layl_brand_a4" model="report.paperformat">
+        <field name="name">Layl Brand A4 (210x297mm, Night &amp; Wax)</field>
+        <field name="default" eval="False"/>
+        <field name="format">custom</field>
+        <field name="page_width">210</field>
+        <field name="page_height">297</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">0</field>
+        <field name="margin_bottom">0</field>
+        <field name="margin_left">0</field>
+        <field name="margin_right">0</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">0</field>
+        <field name="dpi">96</field>
+        <field name="disable_shrinking" eval="True"/>
+    </record>
+
+    <record id="action_report_layl_candle_batch_a4" model="ir.actions.report">
+        <field name="name">Layl — Fiche de Lot &amp; Étiquette Bougie (A4)</field>
+        <field name="model">alter3d.candle.batch</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_candles.report_layl_candle_batch_a4</field>
+        <field name="report_file">alter3d_candles.report_layl_candle_batch_a4</field>
+        <field name="print_report_name">'Layl_Batch_%s' % (object.name or 'draft').replace('/', '_')</field>
+        <field name="binding_model_id" ref="model_alter3d_candle_batch"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_layl_brand_a4"/>
+        <field name="group_ids" eval="[Command.set([ref('alter3d_candles.group_alter3d_candle_ui_enabled'), ref('alter3d_security.group_alter3d_owner')])]"/>
+    </record>
+
+    <template id="report_layl_candle_batch_a4">
+        <t t-call="web.html_container">
+            <meta charset="utf-8"/>
+            <style>
+                @page { margin: 0mm; }
+                html, body, #wrapwrap, main, body.container, .container, .container-fluid {
+                    margin: 0 !important;
+                    padding: 0 !important;
+                    min-width: 0 !important;
+                    max-width: none !important;
+                    width: 100% !important;
+                    background: #F6F0E6;
+                    font-family: Georgia, "Times New Roman", serif;
+                    color: #221E1B;
+                }
+                .layl-page { width: 210mm; min-height: 296mm; padding: 14mm 16mm; box-sizing: border-box; background: #F6F0E6; border-top: 8px solid #221E1B; }
+                .layl-head { display: table; width: 100%; border-bottom: 1px solid #CEC2B4; padding-bottom: 10px; margin-bottom: 16px; }
+                .layl-head-cell { display: table-cell; vertical-align: middle; }
+                .layl-logo svg { height: 42px; width: auto; }
+                .layl-banner { background: #221E1B; color: #F6F0E6; padding: 10px 14px; letter-spacing: 0.12em; font-size: 14px; text-transform: uppercase; margin-bottom: 16px; }
+                .layl-table { width: 100%; border-collapse: collapse; margin-bottom: 16px; font-family: Arial, sans-serif; font-size: 11px; }
+                .layl-table th { background: #221E1B; color: #F6F0E6; text-align: left; padding: 6px 8px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; font-size: 10px; }
+                .layl-table td { border-bottom: 1px solid #CEC2B4; padding: 7px 8px; color: #221E1B; }
+                .layl-label-preview { border: 1px solid #CEC2B4; background: #FFFFFF; padding: 12px; margin-top: 12px; text-align: center; }
+                .layl-foot { margin-top: 18px; padding-top: 8px; border-top: 1px solid #CEC2B4; font-family: Arial, sans-serif; font-size: 10px; color: #6A6158; display: table; width: 100%; }
+            </style>
+            <t t-foreach="docs" t-as="doc">
+                <div class="article" t-att-data-oe-model="doc._name" t-att-data-oe-id="doc.id"
+                     t-att-style="'page-break-after: always;' if not doc_last else 'page-break-after: auto;'">
+                    <div class="layl-page">
+                        <div class="layl-head">
+                            <div class="layl-head-cell layl-logo" style="width: 55%;">
+                                <t t-if="layl_logo_svg" t-out="layl_logo_svg"/>
+                                <strong t-else="">LAYL · ليل</strong>
+                            </div>
+                            <div class="layl-head-cell" style="width: 45%; text-align: right; font-family: Arial, sans-serif; font-size: 11px; color: #6A6158;">
+                                <div><strong style="color:#221E1B;" t-out="doc.company_id.name"/></div>
+                                <div>Night &amp; Wax · Atelier Bougies Parfumées</div>
+                                <div>Lot : <strong style="color:#221E1B;" t-out="doc.name"/></div>
+                            </div>
+                        </div>
+
+                        <div class="layl-banner">
+                            FICHE DE PRODUCTION LOT BOUGIE · <span t-out="doc.name"/>
+                        </div>
+
+                        <table class="layl-table">
+                            <thead>
+                                <tr>
+                                    <th>Produit Bougie</th>
+                                    <th>Quantité Prévue</th>
+                                    <th>Bougies Conformes</th>
+                                    <th>Parfum (%)</th>
+                                    <th>Mèche</th>
+                                    <th>Cure (h)</th>
+                                    <th>Statut</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong t-out="doc.product_id.display_name"/></td>
+                                    <td t-out="doc.qty"/>
+                                    <td t-out="doc.good_qty"/>
+                                    <td><span t-out="'%.2f' % doc.fragrance_pct"/>%</td>
+                                    <td t-out="doc.wick_size"/>
+                                    <td t-out="doc.cure_hours"/>
+                                    <td t-out="doc.state"/>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <table class="layl-table">
+                            <thead>
+                                <tr>
+                                    <th>Cire (Wax)</th>
+                                    <th>Charge Cire</th>
+                                    <th>Huile Parfumée</th>
+                                    <th>Charge Parfum</th>
+                                    <th>Contenant / Jarre</th>
+                                    <th>Lot Fini</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td t-out="doc.wax_product_id.display_name"/>
+                                    <td t-out="doc.wax_qty"/>
+                                    <td t-out="doc.fragrance_product_id.display_name"/>
+                                    <td t-out="doc.fragrance_qty"/>
+                                    <td t-out="doc.jar_product_id.display_name"/>
+                                    <td t-out="doc.lot_id.name if doc.lot_id else '-'"/>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div class="layl-label-preview" t-if="labels_by_doc.get(doc.id)">
+                            <div style="font-family: Arial, sans-serif; font-size: 10px; color: #6A6158; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px;">
+                                Gabarit Officiel Étiquette Layl (Wax Edition)
+                            </div>
+                            <div style="max-width: 110mm; margin: 0 auto;">
+                                <t t-out="labels_by_doc.get(doc.id)"/>
+                            </div>
+                        </div>
+
+                        <div class="layl-foot">
+                            <div style="display:table-cell;">LAYL · ليل — Night and Wax</div>
+                            <div style="display:table-cell;text-align:right;">Édité le <span t-out="printed_date"/></div>
+                        </div>
+                    </div>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>

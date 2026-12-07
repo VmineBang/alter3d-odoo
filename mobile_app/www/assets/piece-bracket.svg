@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="PETG Mounting Bracket">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1714"/>
+      <stop offset="100%" stop-color="#110e15"/>
+    </linearGradient>
+    <linearGradient id="petg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df9a64"/>
+      <stop offset="100%" stop-color="#a66232"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg3)"/>
+  <path d="M84,64 L132,64 L132,144 L236,144 L236,184 L84,184 Z" fill="url(#petg)" stroke="#f6c79c" stroke-width="1.6"/>
+  <circle cx="108" cy="92" r="10" fill="#16131a" stroke="#f6c79c" stroke-width="1.3"/>
+  <circle cx="188" cy="164" r="10" fill="#16131a" stroke="#f6c79c" stroke-width="1.3"/>
+  <circle cx="216" cy="164" r="7" fill="#16131a" stroke="#f6c79c" stroke-width="1.1"/>
+  <text x="18" y="26" fill="#f6c79c" font-family="monospace" font-size="11">PETG ORANGE · ±0.15MM QC PASS</text>
+</svg>

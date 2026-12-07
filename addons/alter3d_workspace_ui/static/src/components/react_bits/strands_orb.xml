@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.StrandsOrb">
+        <div
+            class="rb-strands-orb"
+            t-att-style="'width:' + (props.size || 88) + 'px;height:' + (props.size || 88) + 'px;'"
+            t-on-pointermove="onPointerMove"
+            t-on-pointerleave="onPointerLeave"
+            t-on-click="onClickOrb"
+            title="Alter 3D Print"
+        >
+            <canvas
+                t-ref="orbCanvas"
+                class="rb-strands-orb__canvas"
+                t-att-width="(props.size || 88) * 2"
+                t-att-height="(props.size || 88) * 2"
+            />
+        </div>
+    </t>
+</templates>

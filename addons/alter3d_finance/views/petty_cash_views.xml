@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_alter3d_expense_category_list" model="ir.ui.view">
+        <field name="name">alter3d.expense.category.list</field>
+        <field name="model">alter3d.expense.category</field>
+        <field name="arch" type="xml">
+            <list string="Catégories de Dépenses (Algérie)">
+                <field name="sequence" widget="handle"/>
+                <field name="code"/>
+                <field name="name"/>
+                <field name="default_spread_months"/>
+                <field name="scf_account_prefix" optional="hide"/>
+                <field name="active" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_expense_category_form" model="ir.ui.view">
+        <field name="name">alter3d.expense.category.form</field>
+        <field name="model">alter3d.expense.category</field>
+        <field name="arch" type="xml">
+            <form string="Catégorie de Dépense">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="sequence"/>
+                            <field name="code"/>
+                            <field name="name"/>
+                            <field name="active"/>
+                        </group>
+                        <group>
+                            <field name="default_spread_months"/>
+                            <field name="scf_account_prefix"/>
+                            <field name="default_description"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alter3d_petty_cash_list" model="ir.ui.view">
+        <field name="name">alter3d.petty.cash.expense.list</field>
+        <field name="model">alter3d.petty.cash.expense</field>
+        <field name="arch" type="xml">
+            <list string="Dépenses de la Société" decoration-success="state == 'posted'" decoration-muted="state == 'cancelled'">
+                <field name="name"/>
+                <field name="date"/>
+                <field name="category_id" optional="show"/>
+                <field name="description"/>
+                <field name="journal_id" optional="show"/>
+                <field name="amount" sum="Total TTC"/>
+                <field name="spread_months" optional="hide"/>
+                <field name="monthly_smoothed_amount_dzd" sum="Total Mensuel Lissé" optional="show"/>
+                <field name="receipt_attachment_id" optional="hide"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="state" widget="badge" decoration-success="state == 'posted'" decoration-info="state == 'draft'" decoration-muted="state == 'cancelled'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_petty_cash_form" model="ir.ui.view">
+        <field name="name">alter3d.petty.cash.expense.form</field>
+        <field name="model">alter3d.petty.cash.expense</field>
+        <field name="arch" type="xml">
+            <form string="Dépense / Charge Société">
+                <header>
+                    <button name="action_post" type="object" string="Comptabiliser" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_cancel" type="object" string="Annuler" invisible="state != 'draft'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,posted"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group string="Catégorie &amp; Trésorerie">
+                            <field name="name"/>
+                            <field name="company_id" groups="base.group_multi_company" readonly="state != 'draft'"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="category_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="journal_id" readonly="state != 'draft'"/>
+                            <field name="expense_account_id" readonly="state != 'draft'"/>
+                            <field name="partner_id" readonly="state != 'draft'"/>
+                        </group>
+                        <group string="Montant, Lissage &amp; Justificatif">
+                            <field name="date" readonly="state != 'draft'"/>
+                            <field name="description" readonly="state != 'draft'"/>
+                            <field name="receipt_ref" readonly="state != 'draft'"/>
+                            <field name="amount" readonly="state != 'draft'"/>
+                            <field name="spread_months" readonly="state != 'draft'"/>
+                            <field name="monthly_smoothed_amount_dzd"/>
+                            <field name="receipt_photo_filename" invisible="1"/>
+                            <field name="receipt_photo" filename="receipt_photo_filename" readonly="state != 'draft'"/>
+                            <field name="receipt_attachment_id" invisible="not receipt_attachment_id"/>
+                            <field name="requires_owner"/>
+                            <field name="move_id"/>
+                        </group>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_petty_cash" model="ir.actions.act_window">
+        <field name="name">Petite Caisse (Petty Cash)</field>
+        <field name="res_model">alter3d.petty.cash.expense</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_petty_cash_expense" model="ir.actions.act_window">
+        <field name="name">Dépenses Petite Caisse</field>
+        <field name="res_model">alter3d.petty.cash.expense</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_workshop_expenses" model="ir.actions.act_window">
+        <field name="name">Dépenses de la Société</field>
+        <field name="res_model">alter3d.petty.cash.expense</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_expense_categories" model="ir.actions.act_window">
+        <field name="name">Catégories de Dépenses (Algérie)</field>
+        <field name="res_model">alter3d.expense.category</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

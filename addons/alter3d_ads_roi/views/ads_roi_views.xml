@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Parallel Market FX Rates -->
+        <record id="view_alter3d_parallel_fx_rate_list" model="ir.ui.view">
+            <field name="name">alter3d.parallel.fx.rate.list</field>
+            <field name="model">alter3d.parallel.fx.rate</field>
+            <field name="arch" type="xml">
+                <list string="Parallel-Market FX Rates (ADS-FX-01)">
+                    <field name="rate_date"/>
+                    <field name="currency_code" widget="badge"/>
+                    <field name="rate_source"/>
+                    <field name="parallel_rate_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="card_topup_fee_pct" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="effective_rate_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="notes"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_parallel_fx_rate_form" model="ir.ui.view">
+            <field name="name">alter3d.parallel.fx.rate.form</field>
+            <field name="model">alter3d.parallel.fx.rate</field>
+            <field name="arch" type="xml">
+                <form string="Parallel-Market Exchange Rate (ADS-FX-01)">
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" readonly="1"/></h1>
+                        </div>
+                        <group>
+                            <group string="Currency &amp; Source (Black / Square Market Only)">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="currency_code"/>
+                                <field name="rate_date"/>
+                                <field name="rate_source"/>
+                                <field name="is_bank_rate"/>
+                            </group>
+                            <group string="Parallel DZD Cost Valuation" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance">
+                                <field name="parallel_rate_dzd"/>
+                                <field name="card_topup_fee_pct"/>
+                                <field name="effective_rate_dzd"/>
+                                <field name="notes"/>
+                            </group>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_parallel_fx_rate" model="ir.actions.act_window">
+            <field name="name">Parallel-Market FX Rates (EUR / USD)</field>
+            <field name="res_model">alter3d.parallel.fx.rate</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- Paid Ad Campaigns & True ROAS -->
+        <record id="view_alter3d_ad_campaign_list" model="ir.ui.view">
+            <field name="name">alter3d.ad.campaign.list</field>
+            <field name="model">alter3d.ad.campaign</field>
+            <field name="arch" type="xml">
+                <list string="Ad Campaigns &amp; True Parallel-FX ROAS">
+                    <field name="campaign_code"/>
+                    <field name="name"/>
+                    <field name="platform" widget="badge"/>
+                    <field name="state" widget="badge"/>
+                    <field name="foreign_currency"/>
+                    <field name="spend_foreign" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="parallel_rate_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="true_spend_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="orders_count"/>
+                    <field name="delivered_orders_count"/>
+                    <field name="returned_shipments_count"/>
+                    <field name="retour_shipping_loss_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="delivered_net_revenue_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="true_cpa_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="net_roas_ratio" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="net_profit_after_ads_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_ad_campaign_form" model="ir.ui.view">
+            <field name="name">alter3d.ad.campaign.form</field>
+            <field name="model">alter3d.ad.campaign</field>
+            <field name="arch" type="xml">
+                <form string="Paid Ad Campaign &amp; True ROAS">
+                    <header>
+                        <button name="action_recompute_roas"
+                                string="Recompute True ROAS &amp; Retours"
+                                type="object"
+                                class="btn-primary"
+                                groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                        <field name="state" widget="statusbar" statusbar_visible="draft,running,paused,completed"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <span class="o_form_label"><field name="campaign_code" readonly="1"/></span>
+                            <h1><field name="name"/></h1>
+                        </div>
+                        <group>
+                            <group string="Campaign Setup">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="platform"/>
+                                <field name="foreign_currency"/>
+                                <field name="date_start"/>
+                                <field name="date_end"/>
+                                <field name="orders_count"/>
+                                <field name="delivered_orders_count"/>
+                                <field name="returned_shipments_count"/>
+                            </group>
+                            <group string="Parallel-FX Spend &amp; True Net ROAS (Owner / Finance Only)"
+                                   groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance">
+                                <field name="fx_rate_id"/>
+                                <field name="parallel_rate_dzd"/>
+                                <field name="manual_spend_foreign"/>
+                                <field name="spend_foreign" readonly="1"/>
+                                <field name="true_spend_dzd"/>
+                                <field name="gross_orders_dzd"/>
+                                <field name="retour_shipping_loss_dzd"/>
+                                <field name="delivered_net_revenue_dzd"/>
+                                <field name="estimated_cogs_dzd"/>
+                                <field name="true_cpa_dzd"/>
+                                <field name="net_roas_ratio"/>
+                                <field name="net_profit_after_ads_dzd"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Daily Spend Logs" name="spend_logs"
+                                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance">
+                                <field name="spend_log_ids">
+                                    <list editable="bottom">
+                                        <field name="spend_date"/>
+                                        <field name="foreign_currency"/>
+                                        <field name="spend_foreign"/>
+                                        <field name="parallel_rate_dzd"/>
+                                        <field name="true_spend_dzd"/>
+                                        <field name="impressions"/>
+                                        <field name="clicks"/>
+                                        <field name="cpc_dzd"/>
+                                        <field name="notes"/>
+                                    </list>
+                                </field>
+                            </page>
+                            <page string="Attributed Sales Orders" name="attributed_orders">
+                                <field name="sale_order_ids"/>
+                            </page>
+                            <page string="Notes" name="notes">
+                                <field name="notes"/>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_ad_campaign" model="ir.actions.act_window">
+            <field name="name">Ad Campaigns &amp; True ROAS</field>
+            <field name="res_model">alter3d.ad.campaign</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <record id="view_alter3d_ad_spend_log_list" model="ir.ui.view">
+            <field name="name">alter3d.ad.spend.log.list</field>
+            <field name="model">alter3d.ad.spend.log</field>
+            <field name="arch" type="xml">
+                <list string="Daily Parallel-FX Ad Spend Logs">
+                    <field name="spend_date"/>
+                    <field name="campaign_id"/>
+                    <field name="platform" widget="badge"/>
+                    <field name="foreign_currency"/>
+                    <field name="spend_foreign"/>
+                    <field name="parallel_rate_dzd"/>
+                    <field name="true_spend_dzd"/>
+                    <field name="impressions"/>
+                    <field name="clicks"/>
+                    <field name="cpc_dzd"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="action_alter3d_ad_spend_log" model="ir.actions.act_window">
+            <field name="name">Daily Ad Spend Logs</field>
+            <field name="res_model">alter3d.ad.spend.log</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- Reporting Sub-Menu under Reporting (alter3d_analytics.menu_alter3d_analytics_root) -->
+        <menuitem id="menu_alter3d_ads_roi_root"
+                  name="Ads &amp; Parallel ROAS"
+                  parent="alter3d_analytics.menu_alter3d_analytics_root"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"
+                  sequence="40"/>
+
+        <menuitem id="menu_alter3d_ad_campaigns"
+                  name="Ad Campaigns &amp; True ROAS"
+                  parent="menu_alter3d_ads_roi_root"
+                  action="action_alter3d_ad_campaign"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"
+                  sequence="10"/>
+
+        <menuitem id="menu_alter3d_ad_spend_logs"
+                  name="Daily Ad Spend Logs"
+                  parent="menu_alter3d_ads_roi_root"
+                  action="action_alter3d_ad_spend_log"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"
+                  sequence="20"/>
+
+        <menuitem id="menu_alter3d_parallel_fx_rates"
+                  name="Parallel-Market FX Rates (EUR/USD)"
+                  parent="menu_alter3d_ads_roi_root"
+                  action="action_alter3d_parallel_fx_rate"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"
+                  sequence="30"/>
+    </data>
+</odoo>

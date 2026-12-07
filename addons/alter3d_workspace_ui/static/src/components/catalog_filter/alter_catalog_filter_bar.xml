@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-inherit="web.Layout" t-inherit-mode="extension">
+        <xpath expr="//main[@t-ref='content']" position="before">
+            <t
+                t-component="components.AlterCatalogFilterBar"
+                t-if="showAlterCatalogFilterBar"
+                resModel="alterCatalogResModel"
+            />
+        </xpath>
+    </t>
+
+    <t t-name="alter3d_workspace_ui.AlterCatalogFilterBar">
+        <div
+            class="alter-catalog-filter-bar d-print-none"
+            t-att-data-surface="surfaceTone"
+            t-att-data-model="props.resModel"
+            role="region"
+            t-att-aria-label="ariaLabels.bar"
+            data-testid="alter-catalog-filter-bar"
+        >
+            <div class="alter-catalog-filter-bar__pills">
+                <AlterPillNav
+                    items="primaryPillItems"
+                    activeValue="state.activePrimary"
+                    onSelect="boundOnSelectPrimary"
+                    theme="surfaceTone"
+                    size="'sm'"
+                    surface="'solid'"
+                    itemStyle="'pill'"
+                    hoverEffect="'fill'"
+                    indicator="'pill'"
+                    collapse="'never'"
+                    highlightColor="'#166FFF'"
+                    highlightTextColor="'#ffffff'"
+                    barColor="pillBarColor"
+                    textColor="pillTextColor"
+                    disableAnimations="isReducedMotion"
+                    ariaLabel="ariaLabels.pills"
+                    className="'alter-catalog-pill-nav'"
+                />
+            </div>
+
+            <div t-if="isSpoolModel" class="alter-catalog-filter-bar__segment">
+                <RubberSegment
+                    items="spoolStateItems"
+                    value="state.activeSpoolState"
+                    onChange="boundOnSelectSpoolState"
+                    size="'sm'"
+                    radius="999"
+                    inset="3"
+                    equalSlots="false"
+                    trackColor="segmentTrackColor"
+                    thumbColor="'#166FFF'"
+                    textColor="segmentTextColor"
+                    activeTextColor="'#ffffff'"
+                    disableAnimations="isReducedMotion"
+                    ariaLabel="ariaLabels.segment"
+                    className="'alter-catalog-spool-segment'"
+                />
+            </div>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_alter3d_social_account_core_ro,alter3d.social.account.core.ro,model_alter3d_social_account,alter3d_core.group_alter3d_core_user,1,0,0,0
+access_alter3d_social_account_owner,alter3d.social.account.owner,model_alter3d_social_account,alter3d_security.group_alter3d_owner,1,1,1,1
+access_alter3d_social_account_manager,alter3d.social.account.manager,model_alter3d_social_account,alter3d_security.group_alter3d_manager,1,1,1,0
+access_alter3d_social_snapshot_core_ro,alter3d.social.metric.snapshot.core.ro,model_alter3d_social_metric_snapshot,alter3d_core.group_alter3d_core_user,1,0,0,0
+access_alter3d_social_snapshot_owner,alter3d.social.metric.snapshot.owner,model_alter3d_social_metric_snapshot,alter3d_security.group_alter3d_owner,1,1,1,1
+access_alter3d_social_snapshot_manager,alter3d.social.metric.snapshot.manager,model_alter3d_social_metric_snapshot,alter3d_security.group_alter3d_manager,1,1,1,0
+access_alter3d_social_post_owner,alter3d.social.post.owner,model_alter3d_social_post,alter3d_security.group_alter3d_owner,1,1,1,1
+access_alter3d_social_post_manager,alter3d.social.post.manager,model_alter3d_social_post,alter3d_security.group_alter3d_manager,1,1,1,0
+access_alter3d_social_post_sales,alter3d.social.post.sales,model_alter3d_social_post,alter3d_security.group_alter3d_sales,1,1,1,0
+access_alter3d_social_comment_owner,alter3d.social.comment.owner,model_alter3d_social_comment,alter3d_security.group_alter3d_owner,1,1,1,1
+access_alter3d_social_comment_manager,alter3d.social.comment.manager,model_alter3d_social_comment,alter3d_security.group_alter3d_manager,1,1,1,0
+access_alter3d_social_comment_sales,alter3d.social.comment.sales,model_alter3d_social_comment,alter3d_security.group_alter3d_sales,1,1,1,0

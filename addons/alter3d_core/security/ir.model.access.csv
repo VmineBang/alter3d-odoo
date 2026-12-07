@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_alter3d_phase_probe_user,alter3d.phase.probe.user,model_alter3d_phase_probe,group_alter3d_core_user,1,1,1,0
+access_alter3d_phase_probe_manager,alter3d.phase.probe.manager,model_alter3d_phase_probe,group_alter3d_core_manager,1,1,1,1
+access_alter3d_job_queue_user,alter3d.job.queue.user,model_alter3d_job_queue,group_alter3d_core_user,1,1,1,0
+access_alter3d_job_queue_manager,alter3d.job.queue.manager,model_alter3d_job_queue,group_alter3d_core_manager,1,1,1,1

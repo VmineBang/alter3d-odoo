@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Product Category: company ownership (P2-05 / PD-7) -->
+    <record id="product_category_form_view_alter3d_inventory" model="ir.ui.view">
+        <field name="name">product.category.form.alter3d.inventory</field>
+        <field name="model">product.category</field>
+        <field name="inherit_id" ref="product.product_category_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='parent_id']" position="after">
+                <field name="alter3d_is_system_category" invisible="1"/>
+                <field name="company_id" groups="base.group_multi_company" required="not alter3d_is_system_category" readonly="alter3d_is_system_category"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Product Template: cost-hiding UI wrapper, R-05 lock, 3D specs, and LEGAL-01 food contact -->
+    <record id="product_template_form_view_alter3d_inventory" model="ir.ui.view">
+        <field name="name">product.template.form.alter3d.inventory</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//label[@id='standard_price_label']" position="attributes">
+                <attribute name="groups">alter3d_inventory.group_alter3d_cost_viewer</attribute>
+            </xpath>
+            <xpath expr="//div[@name='standard_price_uom']" position="attributes">
+                <attribute name="groups">alter3d_inventory.group_alter3d_cost_viewer</attribute>
+            </xpath>
+            <xpath expr="//div[@name='standard_price_uom']" position="after">
+                <field name="alter3d_landed_shipping_dzd" groups="alter3d_inventory.group_alter3d_cost_viewer"/>
+                <field name="alter3d_effective_landed_cost" groups="alter3d_inventory.group_alter3d_cost_viewer" readonly="1"/>
+            </xpath>
+            <xpath expr="//page[@name='general_information']//field[@name='company_id'][@groups='base.group_multi_company']" position="attributes">
+                <attribute name="readonly">alter3d_has_transactions</attribute>
+                <attribute name="required">1</attribute>
+                <attribute name="placeholder">Select Owning Company</attribute>
+            </xpath>
+            <xpath expr="//page[@name='general_information']//field[@name='categ_id']" position="after">
+                <field name="alter3d_has_transactions" invisible="1"/>
+                <field name="alter3d_catalog_type"/>
+                <field name="alter3d_min_sale_price_dzd"/>
+                <field name="is_food_contact"/>
+                <field name="food_grade_cert_ref" invisible="not is_food_contact"/>
+                <field name="food_grade_status" widget="badge" invisible="not is_food_contact" decoration-success="food_grade_status == 'certified'" decoration-warning="food_grade_status == 'pending_cert'"/>
+            </xpath>
+            <xpath expr="//notebook[1]" position="inside">
+                <page string="ALTER3D 3D / Material / Food-Grade" name="alter3d_specs">
+                    <group>
+                        <group string="Filament &amp; Material Specs" invisible="alter3d_catalog_type not in ('filament', 'print_service', 'mold_silicone', 'candle')">
+                            <field name="alter3d_material_type"/>
+                            <field name="alter3d_color_name"/>
+                            <field name="alter3d_diameter_mm" invisible="alter3d_catalog_type != 'filament'"/>
+                            <field name="alter3d_spool_net_grams" invisible="alter3d_catalog_type != 'filament'"/>
+                            <field name="alter3d_spool_tare_grams" invisible="alter3d_catalog_type != 'filament'"/>
+                            <field name="alter3d_density_g_cm3" invisible="alter3d_catalog_type not in ('filament', 'mold_silicone')"/>
+                            <field name="alter3d_nozzle_temp_c" invisible="alter3d_catalog_type not in ('filament', 'print_service')"/>
+                            <field name="alter3d_bed_temp_c" invisible="alter3d_catalog_type not in ('filament', 'print_service')"/>
+                            <field name="alter3d_mold_shore_hardness" invisible="alter3d_catalog_type != 'mold_silicone'"/>
+                            <field name="alter3d_scent_profile" invisible="alter3d_catalog_type != 'candle'"/>
+                        </group>
+                        <group string="Printer / Spare Part Specs" invisible="alter3d_catalog_type not in ('printer', 'spare_part')">
+                            <field name="alter3d_printer_brand"/>
+                            <field name="alter3d_printer_model"/>
+                            <field name="alter3d_nozzle_size_mm"/>
+                        </group>
+                        <group string="Food-Contact Compliance">
+                            <field name="is_food_contact"/>
+                            <field name="food_grade_cert_ref" invisible="not is_food_contact"/>
+                            <field name="food_grade_compliance_note" invisible="not is_food_contact"/>
+                            <button name="action_generate_alter3d_barcode" string="Generate ALTER-XXXXXX Barcode" type="object" class="btn-secondary"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="product_template_only_form_view_alter3d_inventory" model="ir.ui.view">
+        <field name="name">product.template.only.form.alter3d.inventory</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='default_code']" position="attributes">
+                <attribute name="readonly">alter3d_has_transactions</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Remove stock's duplicate searchpanel before adding the unified product searchpanel -->
+    <record id="product_search_form_view_stock_report_alter3d_inventory" model="ir.ui.view">
+        <field name="name">product.product.search.stock.report.alter3d.inventory</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="stock.product_search_form_view_stock_report"/>
+        <field name="arch" type="xml">
+            <xpath expr="//searchpanel[field[@icon='fa-filter']]" position="replace"/>
+        </field>
+    </record>
+
+    <!-- Unified Product SearchPanel (Famille + Catégorie) -->
+    <record id="product_template_search_view_alter3d_inventory" model="ir.ui.view">
+        <field name="name">product.template.search.alter3d.inventory</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_search_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <searchpanel>
+                    <field name="alter3d_catalog_type" string="Family" icon="fa-th-large" enable_counters="1"/>
+                    <field name="categ_id" string="Category" icon="fa-folder-open" enable_counters="1"/>
+                </searchpanel>
+            </xpath>
+        </field>
+    </record>
+</odoo>

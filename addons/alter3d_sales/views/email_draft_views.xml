@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Option 4A Email Draft Modal (NEVER auto-sends on open!) -->
+    <record id="view_alter3d_document_email_draft_wizard_form" model="ir.ui.view">
+        <field name="name">alter3d.document.email.draft.wizard.form</field>
+        <field name="model">alter3d.document.email.draft.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Brouillon Email Document (Vérification avant envoi)">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="company_id" invisible="1"/>
+                            <field name="res_model" readonly="1"/>
+                            <field name="partner_id" readonly="1"/>
+                            <field name="recipient_email" placeholder="client@exemple.dz"/>
+                        </group>
+                        <group>
+                            <field name="state" widget="badge" decoration-info="state == 'draft'" decoration-warning="state == 'queued'" decoration-success="state == 'sent'"/>
+                            <field name="subject"/>
+                            <field name="attachment_ids" widget="many2many_binary"/>
+                        </group>
+                    </group>
+                    <group string="Aperçu &amp; Édition du Message (avec Signature 3D)">
+                        <field name="body_html" nolabel="1"/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="action_send_manual_email" string="Envoyer" type="object" class="btn-primary"/>
+                    <button name="action_save_outgoing_draft" string="Enregistrer brouillon" type="object" class="btn-secondary"/>
+                    <button string="Fermer" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- Editable 3D Email Signatures on User Form & Self-Preferences -->
+    <record id="view_users_form_inherit_alter3d_signature_3d" model="ir.ui.view">
+        <field name="name">res.users.form.inherit.alter3d.signature.3d</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Signature Email 3D" name="alter3d_signature_3d_page">
+                    <group>
+                        <button name="action_reset_3d_email_signature" string="Réinitialiser signature 3D" type="object" class="btn-secondary"/>
+                    </group>
+                    <group string="Signature HTML Alter 3D Print (Modifiable)">
+                        <field name="alter3d_email_signature_html" nolabel="1"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_users_simple_modif_inherit_alter3d_signature_3d" model="ir.ui.view">
+        <field name="name">res.users.preferences.inherit.alter3d.signature.3d</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form_simple_modif"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Signature Email 3D" name="alter3d_pref_signature_3d">
+                    <group>
+                        <button name="action_reset_3d_email_signature" string="Réinitialiser signature" type="object" class="btn-secondary"/>
+                    </group>
+                    <group string="Ma Signature Email 3D Alter 3D Print">
+                        <field name="alter3d_email_signature_html" nolabel="1"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_alter3d_users_signature_3d_list" model="ir.ui.view">
+        <field name="name">res.users.alter3d.signature.3d.list</field>
+        <field name="model">res.users</field>
+        <field name="priority">90</field>
+        <field name="arch" type="xml">
+            <list string="Signatures Email 3D Co-Fondateurs &amp; Équipe">
+                <field name="name"/>
+                <field name="login"/>
+                <field name="email"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_alter3d_email_signatures_settings" model="ir.actions.act_window">
+        <field name="name">Signatures Email 3D (Co-Fondateurs &amp; Équipe)</field>
+        <field name="res_model">res.users</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('share', '=', False)]</field>
+        <field name="view_id" ref="view_alter3d_users_signature_3d_list"/>
+    </record>
+</odoo>

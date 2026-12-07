@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <!-- 1. Operational Owner -->
+        <record id="role_profile_owner" model="alter3d.role.workspace.profile">
+            <field name="sequence">10</field>
+            <field name="role_code">owner</field>
+            <field name="name">Owner Cockpit</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_owner"/>
+            <field name="primary_focus">Owner approvals, cash &amp; CCP balances, dual margins, Bambu printers, social channels, WhatsApp &amp; 50/50 governance</field>
+            <field name="allow_financial_widgets" eval="True"/>
+            <field name="default_density">comfortable</field>
+            <field name="default_animation_level">subtle</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Sales", "Workshop", "Molds", "Printers", "Inventory", "Client Pieces", "Reporting", "Assistant", "Shipping", "WhatsApp", "Accounting", "Governance", "Backups"]</field>
+            <field name="hidden_menus_json">["Developer Internals", "Legacy Menus"]</field>
+            <field name="quick_actions_json">[{"label": "Verify Payments", "action": "alter3d_sales.action_alter3d_sale_payment"}, {"label": "Financial BI", "action": "alter3d_analytics.action_alter3d_kpi_financial"}, {"label": "Assistant", "action": "alter3d_ai_copilot.action_alter3d_ai_threads"}, {"label": "Client Pieces", "action": "alter3d_documents.action_alter3d_client_piece"}, {"label": "Partner Ops", "action": "alter3d_security.action_alter3d_partner_operation"}, {"label": "System Health", "action": "alter3d_ops_hardening.action_alter3d_system_health_check"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_live_pulse_radar", "ops_voice_quick_note", "ops_workshop_activity_chart", "ops_watchtower_printers", "ops_kpi_primary", "ops_kpi_active_jobs", "ops_kpi_dispatch", "ops_kpi_open_filament", "ops_print_queue", "ops_workspace_bento", "ops_live_whatsapp_inbox", "ops_live_ai_chat", "ops_social_accounts"]</field>
+        </record>
+
+        <!-- 2. Partner / Shareholder -->
+        <record id="role_profile_partner" model="alter3d.role.workspace.profile">
+            <field name="sequence">20</field>
+            <field name="role_code">partner</field>
+            <field name="name">Partner Workspace</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_partner"/>
+            <field name="primary_focus">50%/50% shareholding register, ownership events &amp; partner operations</field>
+            <field name="allow_financial_widgets" eval="False"/>
+            <field name="default_density">comfortable</field>
+            <field name="default_animation_level">subtle</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Governance (Partner Ops &amp; 50/50 Shareholding)"]</field>
+            <field name="hidden_menus_json">["Printer Commands", "Spool Scales", "PM Rules", "Courier APIs", "WhatsApp Sessions"]</field>
+            <field name="quick_actions_json">[{"label": "Partner Operations", "action": "alter3d_security.action_alter3d_partner_operation"}, {"label": "50%/50% Shareholding", "action": "alter3d_security.action_alter3d_company_shareholding"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_live_pulse_radar", "ops_workshop_activity_chart", "ops_kpi_primary", "ops_kpi_active_jobs", "ops_kpi_dispatch", "ops_kpi_open_filament", "ops_print_queue", "ops_workspace_bento", "ops_live_ai_chat", "ops_social_accounts"]</field>
+        </record>
+
+        <!-- 3. Workshop / Operations Manager -->
+        <record id="role_profile_manager" model="alter3d.role.workspace.profile">
+            <field name="sequence">30</field>
+            <field name="role_code">manager</field>
+            <field name="name">Workshop Manager Hub</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_manager"/>
+            <field name="primary_focus">Print queue orchestration, molds, Bambu fleet, stock requests, shipping &amp; operational BI</field>
+            <field name="allow_financial_widgets" eval="False"/>
+            <field name="default_density">compact</field>
+            <field name="default_animation_level">subtle</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Workshop", "Molds", "Printers", "Inventory", "Maintenance &amp; Repairs", "Client Pieces", "Shipping", "Operational BI", "System Health"]</field>
+            <field name="hidden_menus_json">["50%/50% Shareholding", "Partner Loans", "Inter-Company GL", "Halal Financing"]</field>
+            <field name="quick_actions_json">[{"label": "Print Queue", "action": "alter3d_printer_hub.action_alter3d_printer_queue_slot"}, {"label": "Print Jobs", "action": "alter3d_print_engine.action_alter3d_print_job"}, {"label": "Mold Jobs", "action": "alter3d_molds.action_alter3d_mold_job"}, {"label": "Client Pieces", "action": "alter3d_documents.action_alter3d_client_piece"}, {"label": "Operational BI", "action": "alter3d_analytics.action_alter3d_kpi_operational"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_live_pulse_radar", "ops_voice_quick_note", "ops_workshop_activity_chart", "ops_watchtower_printers", "ops_kpi_primary", "ops_kpi_active_jobs", "ops_kpi_dispatch", "ops_kpi_open_filament", "ops_print_queue", "ops_workspace_bento", "ops_live_whatsapp_inbox", "ops_live_ai_chat", "ops_social_accounts"]</field>
+        </record>
+
+        <!-- 4. Sales -->
+        <record id="role_profile_sales" model="alter3d.role.workspace.profile">
+            <field name="sequence">40</field>
+            <field name="role_code">sales</field>
+            <field name="name">Commercial &amp; Intake</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_sales"/>
+            <field name="primary_focus">Quotes, client piece reception, mold weight quotes, pickups &amp; WhatsApp order updates</field>
+            <field name="allow_financial_widgets" eval="False"/>
+            <field name="default_density">comfortable</field>
+            <field name="default_animation_level">subtle</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Sales &amp; Quotations", "Customers", "Client Pieces &amp; Media", "Customer Printer Repair Intake", "Customer Pickups", "Shipments", "WhatsApp", "Assistant"]</field>
+            <field name="hidden_menus_json">["Accounting &amp; Bank", "Suppliers &amp; Costs", "Stock Adjustments", "Printer Commands", "Governance", "System Health"]</field>
+            <field name="quick_actions_json">[{"label": "Client Piece Intake", "action": "alter3d_documents.action_alter3d_client_piece"}, {"label": "New Repair Intake", "action": "alter3d_maintenance.action_alter3d_repair_ticket"}, {"label": "Customers", "action": "alter3d_contacts.action_alter3d_customers"}, {"label": "Mold Weight Calc", "action": "alter3d_documents.action_alter3d_mold_weight_wizard"}, {"label": "Pickups", "action": "alter3d_print_engine.action_alter3d_print_handover"}, {"label": "Shipments", "action": "alter3d_shipping.action_alter3d_shipments"}, {"label": "WhatsApp Messages", "action": "alter3d_whatsapp.action_alter3d_whatsapp_messages"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_live_pulse_radar", "ops_voice_quick_note", "ops_kpi_primary", "ops_kpi_active_jobs", "ops_kpi_dispatch", "ops_kpi_open_filament", "ops_print_queue", "ops_workspace_bento", "ops_live_whatsapp_inbox", "ops_live_ai_chat", "ops_social_accounts"]</field>
+        </record>
+
+        <!-- 5. Accounting / Finance -->
+        <record id="role_profile_finance" model="alter3d.role.workspace.profile">
+            <field name="sequence">50</field>
+            <field name="role_code">finance</field>
+            <field name="name">Finance &amp; Treasury</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_finance"/>
+            <field name="primary_focus">SCF journals, petty cash, 50/50 governance, COD reconciliation &amp; dual margins</field>
+            <field name="allow_financial_widgets" eval="True"/>
+            <field name="default_density">compact</field>
+            <field name="default_animation_level">subtle</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Accounting (SCF)", "Petty Cash &amp; Partner Ops", "Halal Contracts", "Payments &amp; Invoices", "COD Reconciliation", "Financial BI"]</field>
+            <field name="hidden_menus_json">["3MF / STL Parser", "AMS Calibration", "PM Rules", "Dry-Box Controls"]</field>
+            <field name="quick_actions_json">[{"label": "Sale Payments", "action": "alter3d_sales.action_alter3d_sale_payment"}, {"label": "Petty Cash", "action": "alter3d_finance.action_alter3d_petty_cash"}, {"label": "Inter-Company", "action": "alter3d_finance.action_alter3d_intercompany"}, {"label": "Halal Contracts", "action": "alter3d_finance.action_alter3d_halal_contract"}, {"label": "Financial BI", "action": "alter3d_analytics.action_alter3d_kpi_financial"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_live_pulse_radar", "ops_kpi_primary", "ops_kpi_active_jobs", "ops_kpi_dispatch", "ops_kpi_open_filament", "ops_workspace_bento", "fin_cash_custody", "fin_dual_margin_pro05", "fin_receivables_po_gates", "fin_consolidated_companies", "ops_live_ai_chat"]</field>
+        </record>
+
+        <!-- 6. Warehouse -->
+        <record id="role_profile_warehouse" model="alter3d.role.workspace.profile">
+            <field name="sequence">60</field>
+            <field name="role_code">warehouse</field>
+            <field name="name">Warehouse &amp; Stock</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_warehouse"/>
+            <field name="primary_focus">Stock, open spools, scrap &amp; quarantine zones, stock requests, barcodes &amp; spool activation</field>
+            <field name="allow_financial_widgets" eval="False"/>
+            <field name="default_density">compact</field>
+            <field name="default_animation_level">none</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Inventory &amp; 4 Zones", "Stock Requests", "Filaments", "Barcode Lookup"]</field>
+            <field name="hidden_menus_json">["Sales Quotations", "Customer Balances", "Accounting", "Governance", "WhatsApp", "Financial BI"]</field>
+            <field name="quick_actions_json">[{"label": "Stock Requests", "action": "alter3d_inventory.action_alter3d_stock_request"}, {"label": "Physical Spools", "action": "alter3d_filament.action_alter3d_filament_spool"}, {"label": "Barcode Lookup", "action": "alter3d_inventory.action_alter3d_barcode"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_live_pulse_radar", "ops_workshop_activity_chart", "ops_kpi_primary", "ops_kpi_active_jobs", "ops_kpi_open_filament", "ops_workspace_bento"]</field>
+        </record>
+
+        <!-- 7. Purchasing -->
+        <record id="role_profile_purchasing" model="alter3d.role.workspace.profile">
+            <field name="sequence">70</field>
+            <field name="role_code">purchasing</field>
+            <field name="name">Procurement &amp; Suppliers</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_purchasing"/>
+            <field name="primary_focus">Suppliers, filament &amp; silicone replenishment, PO approvals &amp; lot certificates</field>
+            <field name="allow_financial_widgets" eval="False"/>
+            <field name="default_density">comfortable</field>
+            <field name="default_animation_level">subtle</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Purchase Orders", "Suppliers", "Filaments"]</field>
+            <field name="hidden_menus_json">["Customer Orders", "Customer WhatsApp", "Printer Queue", "Governance"]</field>
+            <field name="quick_actions_json">[{"label": "Suppliers", "action": "alter3d_contacts.action_alter3d_suppliers"}, {"label": "Filament Spools", "action": "alter3d_filament.action_alter3d_filament_spool"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_kpi_primary", "ops_kpi_open_filament", "ops_workspace_bento", "ops_molds_shot_life"]</field>
+        </record>
+
+        <!-- 8. Shipping / Dispatch -->
+        <record id="role_profile_shipping" model="alter3d.role.workspace.profile">
+            <field name="sequence">80</field>
+            <field name="role_code">shipping</field>
+            <field name="name">Shipping &amp; Handover</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_shipping"/>
+            <field name="primary_focus">58-Wilaya home &amp; stop-desk bookings, bordereau PDF, barcode pickup &amp; WhatsApp tracking</field>
+            <field name="allow_financial_widgets" eval="False"/>
+            <field name="default_density">compact</field>
+            <field name="default_animation_level">subtle</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Shipments (Yalidine / ZR / Ecom)", "58 Wilayas", "Customer Pickups", "WhatsApp Tracking"]</field>
+            <field name="hidden_menus_json">["Accounting", "Suppliers", "Cost Profiles", "Bambu IoT", "Mold Recipes", "Governance"]</field>
+            <field name="quick_actions_json">[{"label": "Shipments", "action": "alter3d_shipping.action_alter3d_shipments"}, {"label": "58 Wilayas", "action": "alter3d_shipping.action_alter3d_dz_wilayas"}, {"label": "Barcode Handover", "action": "alter3d_documents.action_alter3d_barcode_handover_wizard"}, {"label": "WhatsApp Messages", "action": "alter3d_whatsapp.action_alter3d_whatsapp_messages"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_live_pulse_radar", "ops_kpi_active_jobs", "ops_kpi_dispatch", "ops_print_queue", "ops_workspace_bento", "ops_live_whatsapp_inbox"]</field>
+        </record>
+
+        <!-- 9. Production / Workshop -->
+        <record id="role_profile_production" model="alter3d.role.workspace.profile">
+            <field name="sequence">90</field>
+            <field name="role_code">production</field>
+            <field name="name">Production Floor</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_production"/>
+            <field name="primary_focus">Mold casting &amp; thermoforming, 3D print execution, Bambu fleet &amp; scrap control</field>
+            <field name="allow_financial_widgets" eval="False"/>
+            <field name="default_density">compact</field>
+            <field name="default_animation_level">none</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Workshop", "Molds", "Printers", "Filaments", "Client Pieces in Work"]</field>
+            <field name="hidden_menus_json">["Sales Pricing", "Accounting", "Suppliers", "Courier Accounts", "WhatsApp Sessions", "Governance"]</field>
+            <field name="quick_actions_json">[{"label": "Mold Jobs", "action": "alter3d_molds.action_alter3d_mold_job"}, {"label": "Print Jobs", "action": "alter3d_print_engine.action_alter3d_print_job"}, {"label": "Spools", "action": "alter3d_filament.action_alter3d_filament_spool"}, {"label": "Printers", "action": "alter3d_printer_hub.action_alter3d_printer"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_live_pulse_radar", "ops_workshop_activity_chart", "ops_watchtower_printers", "ops_kpi_primary", "ops_kpi_active_jobs", "ops_kpi_open_filament", "ops_print_queue", "ops_workspace_bento"]</field>
+        </record>
+
+        <!-- 10. Printer Operator -->
+        <record id="role_profile_printer_operator" model="alter3d.role.workspace.profile">
+            <field name="sequence">100</field>
+            <field name="role_code">printer_operator</field>
+            <field name="name">Printer Operator Station</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_printer_operator"/>
+            <field name="primary_focus">Bambu printers, operator queue, print attempts &amp; open spools</field>
+            <field name="allow_financial_widgets" eval="False"/>
+            <field name="default_density">compact</field>
+            <field name="default_animation_level">none</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Operator Queue &amp; Print Jobs", "Printers &amp; 3MF Parser", "Filaments", "Client Pieces (Tech Photos Only)"]</field>
+            <field name="hidden_menus_json">["Sales &amp; Customers", "Prices &amp; Margins", "Accounting", "Purchasing", "Shipping", "WhatsApp", "Governance"]</field>
+            <field name="quick_actions_json">[{"label": "Operator Queue", "action": "alter3d_printer_hub.action_alter3d_printer_queue_slot"}, {"label": "Print Jobs", "action": "alter3d_print_engine.action_alter3d_print_job"}, {"label": "Print Attempts", "action": "alter3d_print_engine.action_alter3d_print_attempt"}, {"label": "Client Piece Photos", "action": "alter3d_documents.action_alter3d_client_piece"}, {"label": "Physical Spools", "action": "alter3d_filament.action_alter3d_filament_spool"}, {"label": "3MF / STL Parser", "action": "alter3d_bambu_iot.action_alter3d_bambu_studio_import"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_live_pulse_radar", "ops_watchtower_printers", "ops_kpi_primary", "ops_kpi_active_jobs", "ops_kpi_open_filament", "ops_print_queue", "ops_workspace_bento"]</field>
+        </record>
+
+        <!-- 11. Technician / Maintenance -->
+        <record id="role_profile_technician" model="alter3d.role.workspace.profile">
+            <field name="sequence">110</field>
+            <field name="role_code">technician</field>
+            <field name="name">Maintenance &amp; Repair Bench</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_technician"/>
+            <field name="primary_focus">Fleet telemetry, preventive maintenance schedules &amp; spare parts</field>
+            <field name="allow_financial_widgets" eval="False"/>
+            <field name="default_density">compact</field>
+            <field name="default_animation_level">none</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Equipment &amp; PM Schedules", "Maintenance Requests", "Printers"]</field>
+            <field name="hidden_menus_json">["Sales Orders", "Accounting", "Suppliers", "Courier Bookings", "WhatsApp", "Governance"]</field>
+            <field name="quick_actions_json">[{"label": "Maintenance Requests", "action": "alter3d_maintenance.action_alter3d_machine_requests"}, {"label": "Equipment Fleet", "action": "alter3d_maintenance.action_alter3d_machine_equipment"}, {"label": "PM Rules", "action": "alter3d_maintenance.action_alter3d_pm_rule"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_live_pulse_radar", "ops_watchtower_printers", "ops_kpi_primary", "ops_kpi_active_jobs", "ops_workspace_bento", "ops_client_pieces_repairs"]</field>
+        </record>
+
+        <!-- 12. Reporting (Read-Only) -->
+        <record id="role_profile_reporting" model="alter3d.role.workspace.profile">
+            <field name="sequence">120</field>
+            <field name="role_code">reporting</field>
+            <field name="name">Operational Reporting</field>
+            <field name="group_id" ref="alter3d_security.group_alter3d_reporting"/>
+            <field name="primary_focus">Read-only operational KPI snapshots, workshop utilization &amp; fulfillment metrics</field>
+            <field name="allow_financial_widgets" eval="False"/>
+            <field name="default_density">comfortable</field>
+            <field name="default_animation_level">subtle</field>
+            <field name="recommended_theme">dark</field>
+            <field name="visible_menus_json">["Operations", "Operational BI", "Workshop Views"]</field>
+            <field name="hidden_menus_json">["Creation Wizards", "Accounting", "Security Settings", "API Sessions", "WhatsApp", "Financial Margins"]</field>
+            <field name="quick_actions_json">[{"label": "Operational BI", "action": "alter3d_analytics.action_alter3d_kpi_operational"}]</field>
+            <field name="default_widgets_json">["ops_brand_welcome", "ops_workshop_activity_chart", "ops_kpi_primary", "ops_kpi_active_jobs", "ops_kpi_dispatch", "ops_kpi_open_filament", "ops_print_queue", "ops_workspace_bento", "ops_social_accounts"]</field>
+        </record>
+    </data>
+</odoo>

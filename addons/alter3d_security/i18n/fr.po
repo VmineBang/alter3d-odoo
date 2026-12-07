@@ -1,0 +1,917 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_security
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:80
+msgid "A founder user can appear at most once per company shareholding."
+msgstr "Un fondateur ne peut apparaître qu'une seule fois par actionnariat de société."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:282
+msgid "A founder user can appear at most once per ownership event."
+msgstr "Un fondateur ne peut apparaître qu'une seule fois par événement d'actionnariat."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:259
+msgid "A written reason is required to approve an ownership event."
+msgstr "Un motif écrit est obligatoire pour approuver un événement d'actionnariat."
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_res_company__alter3d_audit_seq
+msgid "ALTER3D Audit Sequence Counter"
+msgstr "Compteur de séquence d'audit ALTER3D"
+
+#. module: alter3d_security
+#: model:ir.model,name:alter3d_security.model_alter3d_company_shareholding
+msgid "ALTER3D Company Shareholding"
+msgstr "Actionnariat de la société ALTER3D"
+
+#. module: alter3d_security
+#: model:ir.ui.menu,name:alter3d_security.menu_alter3d_governance_root
+msgid "ALTER3D Governance"
+msgstr "Gouvernance ALTER3D"
+
+#. module: alter3d_security
+#: model:ir.model,name:alter3d_security.model_alter3d_guarded_workflow_mixin
+msgid "ALTER3D Guarded Workflow State Boundary Mixin"
+msgstr "Garde des transitions d'état ALTER3D"
+
+#. module: alter3d_security
+#: model:ir.model,name:alter3d_security.model_alter3d_audit_log
+msgid "ALTER3D Immutable Hash-Chained Audit Ledger"
+msgstr "Journal d'audit ALTER3D non modifiable, chaîné par hachage"
+
+#. module: alter3d_security
+#: model:ir.model,name:alter3d_security.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_security.model_alter3d_ownership_event
+msgid "ALTER3D Ownership Change Event"
+msgstr "Événement de changement d'actionnariat ALTER3D"
+
+#. module: alter3d_security
+#: model:ir.model,name:alter3d_security.model_alter3d_ownership_event_line
+msgid "ALTER3D Ownership Event Line"
+msgstr "Ligne d'événement d'actionnariat ALTER3D"
+
+#. module: alter3d_security
+#: model:ir.model,name:alter3d_security.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_security.model_alter3d_partner_operation
+msgid "ALTER3D Partner Operation"
+msgstr "Opération d'associé ALTER3D"
+
+#. module: alter3d_security
+#: model:ir.model,name:alter3d_security.model_alter3d_security_settings
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_security_settings_form
+msgid "ALTER3D Security Settings"
+msgstr "Paramètres de sécurité ALTER3D"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:192
+msgid "ALTER3D Security Settings record cannot be deleted."
+msgstr "L'enregistrement des paramètres de sécurité ALTER3D ne peut pas être supprimé."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_audit_log.py:262
+msgid "ALTER3D audit ledger entries are strictly append-only and cannot be deleted."
+msgstr "Les lignes du journal d'audit ALTER3D sont en ajout seul et ne peuvent pas être supprimées."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_audit_log.py:258
+msgid "ALTER3D audit ledger entries are strictly immutable and cannot be modified."
+msgstr "Les lignes du journal d'audit ALTER3D sont non modifiables."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_company_account_stock.py:14
+msgid "ALTER3D isolation (B-02a): every GL account must belong to exactly one owning company."
+msgstr "Isolation ALTER3D (B-02a) : chaque compte comptable doit appartenir à une seule société."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_company_account_stock.py:67
+msgid "ALTER3D isolation (R2-A-003): internal and company-owned stock locations require an owning company."
+msgstr "Isolation ALTER3D (R2-A-003) : les emplacements de stock internes ou propres à une société exigent une société propriétaire."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_company_account_stock.py:74
+msgid "ALTER3D isolation (R2-A-003): parent location must belong to the same owning company."
+msgstr "Isolation ALTER3D (R2-A-003) : l'emplacement parent doit appartenir à la même société propriétaire."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_company_account_stock.py:78
+msgid "ALTER3D isolation (R2-A-003): shared location cannot have a company-owned parent location."
+msgstr "Isolation ALTER3D (R2-A-003) : un emplacement partagé ne peut pas avoir un emplacement parent propre à une société."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_company_account_stock.py:52
+msgid "ALTER3D isolation (R2-A-003): warehouse location %(field)s must belong to the same owning company."
+msgstr "Isolation ALTER3D (R2-A-003) : le champ %(field)s de l'emplacement d'entrepôt doit appartenir à la même société propriétaire."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_company_account_stock.py:44
+msgid "ALTER3D isolation: every warehouse must belong to an owning company."
+msgstr "Isolation ALTER3D : chaque entrepôt doit appartenir à une société."
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_finance
+msgid "Accounting / Finance"
+msgstr "Comptabilité / Finance"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__actor_user_id
+msgid "Actor"
+msgstr "Auteur"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__actor_login
+msgid "Actor Login"
+msgstr "Identifiant de l'auteur"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__amount
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__amount
+msgid "Amount"
+msgstr "Montant"
+
+#. module: alter3d_security
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_partner_operation_form
+msgid "Approve"
+msgstr "Approuver"
+
+#. module: alter3d_security
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_ownership_event_form
+msgid "Approve Ownership Change"
+msgstr "Approuver le changement d'actionnariat"
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__state__approved
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_ownership_event__state__approved
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__state__approved
+msgid "Approved"
+msgstr "Approuvé"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__approved_at
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event__approved_at
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__approved_at
+msgid "Approved At"
+msgstr "Approuvé le"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__approved_by
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event__approved_by
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__approved_by
+msgid "Approved By"
+msgstr "Approuvé par"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:40
+msgid "Approved or cancelled governance records are immutable."
+msgstr "Les enregistrements de gouvernance approuvés ou annulés ne sont pas modifiables."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:45
+msgid "Approved or cancelled governance records cannot be deleted."
+msgstr "Les enregistrements de gouvernance approuvés ou annulés ne peuvent pas être supprimés."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:226
+msgid "Approver does not hold a valid grant for the owning company."
+msgstr "L'approbateur n'a pas d'accès valide à la société propriétaire."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:261
+msgid "At least one target shareholding allocation is required."
+msgstr "Il faut au moins une répartition cible de l'actionnariat."
+
+#. module: alter3d_security
+#: model:ir.actions.act_window,name:alter3d_security.action_alter3d_audit_log
+#: model:ir.ui.menu,name:alter3d_security.menu_alter3d_audit_log
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_audit_log_list
+msgid "Audit Log"
+msgstr "Journal d'audit"
+
+#. module: alter3d_security
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_audit_log_form
+msgid "Audit Log Entry"
+msgstr "Ligne du journal d'audit"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_audit_log.py:315
+msgid "Audit chain entry_hash tamper detected at seq %(seq)s."
+msgstr "Chaîne d'audit : entry_hash altéré à la séquence %(seq)s."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_audit_log.py:298
+msgid "Audit chain prev_hash mismatch at seq %(seq)s."
+msgstr "Chaîne d'audit : prev_hash incohérent à la séquence %(seq)s."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_audit_log.py:294
+msgid "Audit chain sequence gap detected at seq %(seq)s (expected %(exp)s)."
+msgstr "Chaîne d'audit : séquence manquante à %(seq)s (attendue : %(exp)s)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_audit_log.py:270
+msgid "Audit event requires a valid owning company."
+msgstr "Un événement d'audit exige une société propriétaire valide."
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_security_settings__bootstrap_admin_login
+msgid "Bootstrap Recovery Login"
+msgstr "Identifiant de secours (bootstrap)"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:83
+msgid "Bootstrap administrator or SUPERUSER_ID cannot be designated as an ownership approver (P1-03 R1)."
+msgstr "L'administrateur bootstrap ou SUPERUSER_ID ne peut pas être désigné approbateur d'actionnariat (P1-03 R1)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:148
+msgid "Bootstrap recovery administrator account is excluded from operational owner approvals (P1-03 R1)."
+msgstr "Le compte administrateur de secours (bootstrap) est exclu des approbations du propriétaire opérationnel (P1-03 R1)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:222
+msgid "Bootstrap recovery administrator cannot approve ownership changes (P1-03 R1)."
+msgstr "L'administrateur de secours (bootstrap) ne peut pas approuver les changements d'actionnariat (P1-03 R1)."
+
+#. module: alter3d_security
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_ownership_event_form
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_partner_operation_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_ownership_event__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:422
+msgid "Cannot add allocation lines to a non-draft ownership event (RC-1)."
+msgstr "Impossible d'ajouter des lignes de répartition à un événement d'actionnariat qui n'est plus en brouillon (RC-1)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:439
+msgid "Cannot delete allocation lines of a non-draft ownership event (RC-1)."
+msgstr "Impossible de supprimer les lignes de répartition d'un événement d'actionnariat qui n'est plus en brouillon (RC-1)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:431
+msgid "Cannot modify allocation lines of a non-draft ownership event (RC-1)."
+msgstr "Impossible de modifier les lignes de répartition d'un événement d'actionnariat qui n'est plus en brouillon (RC-1)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:434
+msgid "Cannot move allocation lines onto a non-draft ownership event (RC-1)."
+msgstr "Impossible de déplacer des lignes de répartition vers un événement d'actionnariat qui n'est plus en brouillon (RC-1)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_users_security.py:108
+msgid "Cannot switch active company to an ungranted company."
+msgstr "Impossible de passer à une société à laquelle vous n'avez pas accès."
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__operation_type__capital_contribution
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__operation_type__capital_contribution
+msgid "Capital Contribution"
+msgstr "Apport en capital"
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__operation_type__capital_withdrawal
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__operation_type__capital_withdrawal
+msgid "Capital Withdrawal"
+msgstr "Retrait de capital"
+
+#. module: alter3d_security
+#: model:ir.ui.menu,name:alter3d_security.menu_alter3d_companies_fiscal
+msgid "Companies & Fiscal Mode"
+msgstr "Sociétés et régime fiscal"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__company_id
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_company_shareholding__company_id
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event__company_id
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event_line__company_id
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_security
+#: model:ir.actions.act_window,name:alter3d_security.action_alter3d_company_shareholding
+#: model:ir.ui.menu,name:alter3d_security.menu_alter3d_shareholding
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_company_shareholding_form
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_company_shareholding_list
+msgid "Company Shareholding"
+msgstr "Actionnariat de la société"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__currency_id
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__date
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__date
+msgid "Date"
+msgstr "Date"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_users_security.py:176
+msgid "Deleting user accounts is permanently disabled (P1-04). Disable the user account (active=False) instead."
+msgstr "La suppression des comptes utilisateurs est définitivement désactivée (P1-04). Désactivez plutôt le compte (actif = faux)."
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event_line__is_designated_approver
+msgid "Designated Approver"
+msgstr "Approbateur désigné"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_company_shareholding__is_designated_approver
+msgid "Designated Ownership Approver"
+msgstr "Approbateur d'actionnariat désigné"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:409
+msgid "Designated approver line must point to a named non-bootstrap user (P1-03 R1)."
+msgstr "La ligne d'approbateur désigné doit pointer vers un utilisateur nominatif, hors compte bootstrap (P1-03 R1)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:87
+msgid "Designated ownership approver requires a named Founder Login (P1-03 R1)."
+msgstr "Un approbateur d'actionnariat désigné exige un identifiant de fondateur nominatif (P1-03 R1)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:29
+msgid "Direct assignment of approval metadata is forbidden (RC-2)."
+msgstr "L'attribution directe des données d'approbation est interdite (RC-2)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:27
+msgid "Direct creation in a non-draft workflow state is forbidden (RC-2)."
+msgstr "La création directe dans un état de workflow autre que brouillon est interdite (RC-2)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:126
+msgid "Direct deletion of shareholding records is forbidden (P1-03). Use a reasoned Ownership Event instead."
+msgstr "La suppression directe des enregistrements d'actionnariat est interdite (P1-03). Passez par un événement d'actionnariat avec motif."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:120
+msgid "Direct modification of shareholding percentages is forbidden (P1-03). Use a reasoned Ownership Event instead."
+msgstr "La modification directe des pourcentages d'actionnariat est interdite (P1-03). Passez par un événement d'actionnariat avec motif."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:34
+msgid "Direct modification of workflow state or approval metadata is forbidden (RC-2). Use the authorized workflow action instead."
+msgstr "La modification directe de l'état du workflow ou des données d'approbation est interdite (RC-2). Utilisez l'action autorisée du workflow."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:93
+msgid "Direct shareholding creation is forbidden (P1-03). Create and approve an Ownership Event instead."
+msgstr "La création directe d'actionnariat est interdite (P1-03). Créez et approuvez un événement d'actionnariat."
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__state__draft
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_ownership_event__state__draft
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__operation_type__drawings
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__operation_type__drawings
+msgid "Drawings"
+msgstr "Plans"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__effective_date
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event__effective_date
+msgid "Effective Date"
+msgstr "Date d'effet"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__entry_hash
+msgid "Entry Hash (SHA-256)"
+msgstr "Empreinte de la ligne (SHA-256)"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__event_code
+msgid "Event Code"
+msgstr "Code de l'événement"
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__operation_type__expense_reimbursement
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__operation_type__expense_reimbursement
+msgid "Expense Reimbursement"
+msgstr "Remboursement de frais"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_company_shareholding__founder_name
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event_line__founder_name
+msgid "Founder / Shareholder"
+msgstr "Fondateur / Actionnaire"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_company_shareholding__partner_user_id
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event_line__partner_user_id
+msgid "Founder Login"
+msgstr "Identifiant du fondateur"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:218
+msgid "Inactive user cannot approve ownership events."
+msgstr "Un utilisateur inactif ne peut pas approuver d'événements d'actionnariat."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:145
+msgid "Inactive user cannot perform operational owner approvals."
+msgstr "Un utilisateur inactif ne peut pas effectuer d'approbations de propriétaire opérationnel."
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_company_shareholding__last_event_id
+msgid "Last Approved Event"
+msgstr "Dernier événement approuvé"
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__operation_type__loan_repayment
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__operation_type__loan_repayment
+msgid "Loan Repayment"
+msgstr "Remboursement de prêt"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__logged_at
+msgid "Logged At"
+msgstr "Enregistré le"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__res_model
+msgid "Model"
+msgstr "Modèle"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__notes
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__notes
+msgid "Notes"
+msgstr "Notes"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_users_security.py:59
+#: code:addons/alter3d_security/models/res_users_security.py:62
+#: code:addons/alter3d_security/models/res_users_security.py:64
+msgid "Only bootstrap administrator may grant Odoo system-manager groups."
+msgstr "Seul l'administrateur bootstrap peut attribuer les groupes de gestion système d'Odoo."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_users_security.py:54
+msgid "Only bootstrap administrator may grant System Administrator role."
+msgstr "Seul l'administrateur bootstrap peut attribuer le rôle d'administrateur système."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_users_security.py:120
+msgid "Only bootstrap administrator may modify the bootstrap recovery account."
+msgstr "Seul l'administrateur bootstrap peut modifier le compte de secours (bootstrap)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:257
+msgid "Only draft ownership events can be approved."
+msgstr "Seuls les événements d'actionnariat en brouillon peuvent être approuvés."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:345
+msgid "Only draft ownership events can be cancelled."
+msgstr "Seuls les événements d'actionnariat en brouillon peuvent être annulés."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_partner_operation.py:128
+msgid "Only draft partner operations can be approved."
+msgstr "Seules les opérations d'associé en brouillon peuvent être approuvées."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_partner_operation.py:159
+msgid "Only draft partner operations can be cancelled."
+msgstr "Seules les opérations d'associé en brouillon peuvent être annulées."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:162
+msgid "Only one ALTER3D Security Settings record may exist."
+msgstr "Un seul enregistrement de paramètres de sécurité ALTER3D peut exister."
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_owner
+msgid "Operational Owner"
+msgstr "Propriétaire opérationnel"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:140
+msgid "Operational Owner approval refuses superuser/sudo execution (P1-02 / P1-03 R1)."
+msgstr "L'approbation du propriétaire opérationnel refuse l'exécution en superutilisateur / sudo (P1-02 / P1-03 R1)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:155
+msgid "Operational Owner is not granted access to the record owning company."
+msgstr "Le propriétaire opérationnel n'a pas accès à la société propriétaire de cet enregistrement."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:152
+msgid "Operational Owner role is required for this approval."
+msgstr "Le rôle de propriétaire opérationnel est requis pour cette approbation."
+
+#. module: alter3d_security
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_partner_operation_form
+msgid "Optional transaction reference or notes..."
+msgstr "Référence de transaction ou notes, facultatif..."
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__operation_type__other
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__operation_type__other
+msgid "Other"
+msgstr "Autre"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event_line__event_id
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_ownership_event_form
+msgid "Ownership Event"
+msgstr "Événement d'actionnariat"
+
+#. module: alter3d_security
+#: model:ir.actions.act_window,name:alter3d_security.action_alter3d_ownership_event
+#: model:ir.ui.menu,name:alter3d_security.menu_alter3d_ownership_events
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_ownership_event_list
+msgid "Ownership Events"
+msgstr "Événements d'actionnariat"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:215
+msgid "Ownership event approval refuses superuser/sudo execution (P1-03 R1)."
+msgstr "L'approbation d'un événement d'actionnariat refuse l'exécution en superutilisateur / sudo (P1-03 R1)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:239
+msgid "Ownership event approval requires Primary Security Admin or a designated Founder for this company."
+msgstr "L'approbation d'un événement d'actionnariat exige l'administrateur sécurité principal ou un fondateur désigné pour cette société."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_audit_log.py:182
+#: code:addons/alter3d_security/models/alter3d_audit_log.py:205
+msgid "Owning company is mandatory for alter3d.audit.log."
+msgstr "La société propriétaire est obligatoire pour alter3d.audit.log."
+
+#. module: alter3d_security
+#: model:ir.model.fields,help:alter3d_security.field_alter3d_company_shareholding__is_designated_approver
+msgid "P1-03 D2/D3: Set solely by Primary Security Admin or bootstrap recovery admin."
+msgstr "P1-03 D2/D3 : défini uniquement par l'administrateur sécurité principal ou l'administrateur de secours (bootstrap)."
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__partner_label
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__partner_label
+msgid "Partner / Founder"
+msgstr "Associé / fondateur"
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_partner
+msgid "Partner / Shareholder"
+msgstr "Associé / actionnaire"
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__operation_type__partner_loan
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__operation_type__partner_loan
+msgid "Partner Loan"
+msgstr "Prêt d'associé"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__partner_user_id
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__partner_user_id
+msgid "Partner Login"
+msgstr "Identifiant de l'associé"
+
+#. module: alter3d_security
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_partner_operation_form
+msgid "Partner Operation"
+msgstr "Opération d'associé"
+
+#. module: alter3d_security
+#: model:ir.actions.act_window,name:alter3d_security.action_alter3d_partner_operation
+#: model:ir.ui.menu,name:alter3d_security.menu_alter3d_partner_operations
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_partner_operation_list
+msgid "Partner Operations"
+msgstr "Opérations d'associés"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_partner_operation.py:109
+#: code:addons/alter3d_security/models/alter3d_partner_operation.py:119
+#: code:addons/alter3d_security/models/alter3d_partner_operation.py:94
+msgid "Partner operation amount must be strictly positive."
+msgstr "Le montant de l'opération d'associé doit être strictement positif."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_partner_operation.py:97
+msgid "Partner operation currency must match the company currency."
+msgstr "La devise de l'opération d'associé doit être celle de la société."
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_security_settings__name
+msgid "Policy Name"
+msgstr "Nom de la politique"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__prev_hash
+msgid "Previous Hash"
+msgstr "Hachage précédent"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_security_settings__primary_security_admin_user_id
+msgid "Primary Security Admin"
+msgstr "Administrateur sécurité principal"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:85
+msgid "Primary Security Admin must be a dedicated named user, never SUPERUSER_ID or bootstrap admin."
+msgstr "L'administrateur sécurité principal doit être un utilisateur nominatif dédié, jamais SUPERUSER_ID ni l'administrateur bootstrap."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:89
+msgid "Primary Security Admin must be an active internal user."
+msgstr "L'administrateur sécurité principal doit être un utilisateur interne actif."
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_printer_operator
+msgid "Printer Operator"
+msgstr "Opérateur d'imprimante 3D"
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_production
+msgid "Production / Workshop"
+msgstr "Production / Atelier"
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__operation_type__profit_distribution
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__operation_type__profit_distribution
+msgid "Profit Distribution"
+msgstr "Distribution de bénéfices"
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_purchasing
+msgid "Purchasing"
+msgstr "Achats"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__reason
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event__reason
+msgid "Reason"
+msgstr "Motif"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__res_id
+msgid "Record ID"
+msgstr "ID de l'enregistrement"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__details_json
+msgid "Redacted Details (JSON)"
+msgstr "Détails masqués (JSON)"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__name
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event__name
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__name
+msgid "Reference"
+msgstr "Référence"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:121
+msgid "Refused %(action)s: escalated sudo() bypass is not permitted for non-superuser actors."
+msgstr "%(action)s refusé : le contournement par sudo() n'est pas autorisé pour un acteur qui n'est pas superutilisateur."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:126
+msgid "Refused %(action)s: inactive or missing user."
+msgstr "%(action)s refusé : utilisateur inactif ou introuvable."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:132
+msgid "Refused %(action)s: only Primary Security Admin or bootstrap recovery administrator is authorized."
+msgstr "%(action)s refusé : seul l'administrateur sécurité principal ou l'administrateur de secours (bootstrap) est autorisé."
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_reporting
+msgid "Reporting (Read-Only)"
+msgstr "Rapports (lecture seule)"
+
+#. module: alter3d_security
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_guarded_workflow_mixin__operation_type__salary
+#: model:ir.model.fields.selection,name:alter3d_security.selection__alter3d_partner_operation__operation_type__salary
+msgid "Salary"
+msgstr "Salaire"
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_sales
+msgid "Sales"
+msgstr "Ventes"
+
+#. module: alter3d_security
+#: model:ir.actions.act_window,name:alter3d_security.action_alter3d_security_settings
+#: model:ir.ui.menu,name:alter3d_security.menu_alter3d_security_settings
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_security_settings_list
+msgid "Security Settings"
+msgstr "Paramètres de Sécurité"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__seq_num
+msgid "Sequence #"
+msgstr "N° de séquence"
+
+#. module: alter3d_security
+#: model:ir.model.fields,help:alter3d_security.field_alter3d_security_settings__bootstrap_admin_login
+msgid "Setup/recovery bootstrap administrator login excluded from operational approvals."
+msgstr "Identifiant de l'administrateur de secours (bootstrap), exclu des approbations opérationnelles."
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_company_shareholding__share_pct
+msgid "Share (%)"
+msgstr "Part (%)"
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_shipping
+msgid "Shipping / Dispatch"
+msgstr "Expédition / envoi"
+
+#. module: alter3d_security
+#: model:ir.model.fields,help:alter3d_security.field_alter3d_security_settings__primary_security_admin_user_id
+msgid "Single named security administrator authorized alongside bootstrap recovery admin to manage ALTER3D roles, company grants, and founder approval designations."
+msgstr "Administrateur sécurité nominatif unique, autorisé en plus de l'administrateur de secours (bootstrap) à gérer les rôles ALTER3D, les accès aux sociétés et les désignations d'approbateurs fondateurs."
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__state
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event__state
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__state
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_audit_log__summary
+msgid "Summary"
+msgstr "Résumé"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__line_ids
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event__line_ids
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_ownership_event_form
+msgid "Target Allocations"
+msgstr "Répartitions cibles"
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_ownership_event_line__target_share_pct
+msgid "Target Share (%)"
+msgstr "Part cible (%)"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:418
+#: code:addons/alter3d_security/models/alter3d_ownership.py:429
+msgid "Target share percentage must be > 0% and <= 100%."
+msgstr "La part cible doit être supérieure à 0 % et au plus égale à 100 %."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:265
+msgid "Target shareholding allocations must total > 0%% and <= 100.00%% (got %(total).2f%%)."
+msgstr "Le total des répartitions cibles doit être supérieur à 0 %% et au plus égal à 100,00 %% (reçu : %(total).2f%%)."
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_technician
+msgid "Technician / Maintenance"
+msgstr "Technicien / Maintenance"
+
+#. module: alter3d_security
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_partner_operation_list
+msgid "Total"
+msgstr "Total"
+
+#. module: alter3d_security
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_company_shareholding_list
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_ownership_event_form
+msgid "Total %"
+msgstr "Total %"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:65
+msgid "Total shareholding per company cannot exceed 100.00%% (got %(total).2f%%)."
+msgstr "Le total de l'actionnariat d'une société ne peut pas dépasser 100,00 %% (reçu : %(total).2f%%)."
+
+#. module: alter3d_security
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_guarded_workflow_mixin__operation_type
+#: model:ir.model.fields,field_description:alter3d_security.field_alter3d_partner_operation__operation_type
+msgid "Transaction Type"
+msgstr "Type de transaction"
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_ownership.py:135
+msgid "Unauthorized shareholding mutation refused."
+msgstr "Modification d'actionnariat non autorisée, refusée."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/alter3d_security_settings.py:51
+msgid "Unauthorized workflow state transition attempt refused (RC-2)."
+msgstr "Tentative de transition d'état de workflow non autorisée, refusée (RC-2)."
+
+#. module: alter3d_security
+#. odoo-python
+#: code:addons/alter3d_security/models/res_users_security.py:216
+msgid "User account deletion requests are disabled by ALTER3D policy (P1-04)."
+msgstr "La suppression des comptes utilisateurs est désactivée par la politique ALTER3D (P1-04)."
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_warehouse
+msgid "Warehouse"
+msgstr "Entrepôt"
+
+#. module: alter3d_security
+#: model:res.groups,name:alter3d_security.group_alter3d_manager
+msgid "Workshop / Operations Manager"
+msgstr "Responsable atelier / opérations"
+
+#. module: alter3d_security
+#: model_terms:ir.ui.view,arch_db:alter3d_security.view_alter3d_ownership_event_form
+msgid "Written reason for ownership structure update..."
+msgstr "Motif écrit de la modification de la structure d'actionnariat..."

@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Interactive OWL 2 Client Action: ALTER3D Adjustable Home Workspace (Operations) -->
+    <record id="action_alter3d_adjustable_workspace_client" model="ir.actions.client">
+        <field name="name">Operations</field>
+        <field name="tag">alter3d_adjustable_workspace</field>
+        <field name="target">main</field>
+    </record>
+
+    <!-- Standard Form / List Fallback Views for User Dashboards -->
+    <record id="view_alter3d_user_dashboard_list" model="ir.ui.view">
+        <field name="name">alter3d.user.dashboard.list</field>
+        <field name="model">alter3d.user.dashboard</field>
+        <field name="arch" type="xml">
+            <list string="User Workspace Dashboards">
+                <field name="name"/>
+                <field name="user_id"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="role_profile_id"/>
+                <field name="ui_theme_mode"/>
+                <field name="density"/>
+                <field name="animation_level"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_user_dashboard_form" model="ir.ui.view">
+        <field name="name">alter3d.user.dashboard.form</field>
+        <field name="model">alter3d.user.dashboard</field>
+        <field name="arch" type="xml">
+            <form string="My Dashboard Preferences">
+                <header>
+                    <button name="action_reset_default_widgets" string="Reset to Role Defaults" type="object" class="btn-secondary"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group string="Identity &amp; Role Profile">
+                            <field name="name"/>
+                            <field name="user_id" readonly="1"/>
+                            <field name="company_id" readonly="1"/>
+                            <field name="role_profile_id" readonly="1"/>
+                        </group>
+                        <group string="Display, Motion &amp; Theme">
+                            <field name="ui_theme_mode"/>
+                            <field name="density"/>
+                            <field name="animation_level"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Overview Widgets" name="widgets">
+                            <field name="widget_ids">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="widget_key"/>
+                                    <field name="title" readonly="1"/>
+                                    <field name="widget_category" readonly="1" widget="badge" decoration-info="widget_category == 'operational'" decoration-warning="widget_category == 'financial'"/>
+                                    <field name="width_mode"/>
+                                    <field name="height_mode"/>
+                                    <field name="is_pinned"/>
+                                    <field name="is_collapsed"/>
+                                    <field name="is_visible"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_my_dashboard_settings" model="ir.actions.act_window">
+        <field name="name">My Dashboard Preferences</field>
+        <field name="res_model">alter3d.user.dashboard</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('user_id', '=', uid)]</field>
+    </record>
+
+    <!-- 12-Role Workspace Simplification Profiles -->
+    <record id="view_alter3d_role_workspace_profile_list" model="ir.ui.view">
+        <field name="name">alter3d.role.workspace.profile.list</field>
+        <field name="model">alter3d.role.workspace.profile</field>
+        <field name="arch" type="xml">
+            <list string="12-Role Workspace Simplification Profiles" create="0" delete="0">
+                <field name="sequence"/>
+                <field name="role_code"/>
+                <field name="name"/>
+                <field name="group_id"/>
+                <field name="allow_financial_widgets"/>
+                <field name="default_density"/>
+                <field name="default_animation_level"/>
+                <field name="recommended_theme"/>
+                <field name="primary_focus"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_role_workspace_profile_form" model="ir.ui.view">
+        <field name="name">alter3d.role.workspace.profile.form</field>
+        <field name="model">alter3d.role.workspace.profile</field>
+        <field name="arch" type="xml">
+            <form string="Role Workspace Profile" create="0" delete="0">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="sequence"/>
+                            <field name="role_code" readonly="1"/>
+                            <field name="name"/>
+                            <field name="group_id" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="allow_financial_widgets" readonly="1"/>
+                            <field name="default_density"/>
+                            <field name="default_animation_level"/>
+                            <field name="recommended_theme"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="primary_focus"/>
+                        <field name="visible_menus_json"/>
+                        <field name="hidden_menus_json"/>
+                        <field name="quick_actions_json"/>
+                        <field name="default_widgets_json"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_role_workspace_profiles" model="ir.actions.act_window">
+        <field name="name">12-Role Workspace Profiles</field>
+        <field name="res_model">alter3d.role.workspace.profile</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Single Canonical Dashboard Root Menu: Operations -->
+    <menuitem
+        id="menu_alter3d_workspace_home_root"
+        name="Operations"
+        sequence="1"
+        web_icon="alter3d_workspace_ui,static/description/icon.svg"
+        action="action_alter3d_adjustable_workspace_client"
+        groups="alter3d_core.group_alter3d_core_user"
+    />
+
+    <menuitem
+        id="menu_alter3d_workspace_home_board"
+        name="Overview"
+        parent="menu_alter3d_workspace_home_root"
+        action="action_alter3d_adjustable_workspace_client"
+        sequence="10"
+        groups="alter3d_core.group_alter3d_core_user"
+    />
+
+    <menuitem
+        id="menu_alter3d_my_dashboard_prefs"
+        name="My Dashboard Settings"
+        parent="menu_alter3d_workspace_home_root"
+        action="action_alter3d_my_dashboard_settings"
+        sequence="20"
+        groups="alter3d_core.group_alter3d_core_user"
+    />
+
+    <record id="action_alter3d_whatsapp_web_client" model="ir.actions.client">
+        <field name="name">WhatsApp</field>
+        <field name="tag">alter3d_whatsapp_web</field>
+    </record>
+
+    <record id="action_alter3d_team_users" model="ir.actions.act_window">
+        <field name="name">Team &amp; Access</field>
+        <field name="res_model">res.users</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('share', '=', False), ('active', '=', True)]</field>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_role_profiles"
+        name="12-Role Simplification Profiles"
+        parent="menu_alter3d_workspace_home_root"
+        action="action_alter3d_role_workspace_profiles"
+        sequence="30"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"
+    />
+
+    <menuitem
+        id="menu_alter3d_team_users"
+        name="Team &amp; Access"
+        parent="menu_alter3d_workspace_home_root"
+        action="action_alter3d_team_users"
+        sequence="35"
+        groups="alter3d_security.group_alter3d_owner,base.group_system"
+    />
+
+    <menuitem
+        id="menu_alter3d_whatsapp_web"
+        name="WhatsApp Web"
+        parent="alter3d_whatsapp.menu_alter3d_whatsapp_root"
+        action="action_alter3d_whatsapp_web_client"
+        sequence="5"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_shipping"
+    />
+</odoo>

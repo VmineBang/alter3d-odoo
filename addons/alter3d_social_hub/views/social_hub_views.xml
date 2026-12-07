@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Connected Social Media Accounts (Kanban, List, Form) -->
+        <record id="view_alter3d_social_account_kanban" model="ir.ui.view">
+            <field name="name">alter3d.social.account.kanban</field>
+            <field name="model">alter3d.social.account</field>
+            <field name="arch" type="xml">
+                <kanban>
+                    <field name="name"/>
+                    <field name="platform"/>
+                    <field name="handle"/>
+                    <field name="subscribers_count"/>
+                    <field name="subscribers_growth_30d"/>
+                    <field name="posts_count"/>
+                    <field name="total_views_30d"/>
+                    <field name="engagement_rate_pct"/>
+                    <field name="messages_unread_count"/>
+                    <field name="transport_mode"/>
+                    <field name="connection_state"/>
+                    <templates>
+                        <t t-name="card">
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <strong class="fs-5"><field name="name"/></strong>
+                                <div class="d-flex align-items-center gap-1">
+                                    <field name="platform" widget="badge"/>
+                                    <field name="connection_state" widget="badge" decoration-success="connection_state == 'connected'" decoration-warning="connection_state == 'on_hold'" decoration-danger="connection_state == 'error'" decoration-muted="connection_state == 'not_connected'"/>
+                                </div>
+                            </div>
+                            <div class="text-muted small mb-2">
+                                <field name="handle"/> · <field name="transport_mode"/>
+                            </div>
+                            <div class="row g-2 border-top pt-2 mt-1">
+                                <div class="col-6">
+                                    <div class="text-muted small">Subscribers</div>
+                                    <strong class="fs-4"><field name="subscribers_count"/></strong>
+                                </div>
+                                <div class="col-6">
+                                    <div class="text-muted small">30d Growth</div>
+                                    <strong class="text-success">+<field name="subscribers_growth_30d"/></strong>
+                                </div>
+                                <div class="col-4">
+                                    <div class="text-muted small">Posts</div>
+                                    <span class="fw-semibold"><field name="posts_count"/></span>
+                                </div>
+                                <div class="col-4">
+                                    <div class="text-muted small">30d Views</div>
+                                    <span class="fw-semibold"><field name="total_views_30d"/></span>
+                                </div>
+                                <div class="col-4">
+                                    <div class="text-muted small">Engagement</div>
+                                    <span class="fw-semibold"><field name="engagement_rate_pct"/>%</span>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+        <record id="view_alter3d_social_account_list" model="ir.ui.view">
+            <field name="name">alter3d.social.account.list</field>
+            <field name="model">alter3d.social.account</field>
+            <field name="arch" type="xml">
+                <list string="Connected Social Media Accounts">
+                    <field name="sequence" widget="handle"/>
+                    <field name="platform" widget="badge"/>
+                    <field name="name"/>
+                    <field name="handle"/>
+                    <field name="subscribers_count"/>
+                    <field name="subscribers_growth_30d"/>
+                    <field name="posts_count"/>
+                    <field name="total_views_30d"/>
+                    <field name="engagement_rate_pct"/>
+                    <field name="messages_unread_count"/>
+                    <field name="connection_state" widget="badge" decoration-success="connection_state == 'connected'" decoration-warning="connection_state == 'on_hold'" decoration-danger="connection_state == 'error'" decoration-muted="connection_state == 'not_connected'"/>
+                    <field name="transport_mode" widget="badge"/>
+                    <field name="last_synced_at"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_social_account_form" model="ir.ui.view">
+            <field name="name">alter3d.social.account.form</field>
+            <field name="model">alter3d.social.account</field>
+            <field name="arch" type="xml">
+                <form string="Connected Social Media Account">
+                    <header>
+                        <button name="action_sync_metrics"
+                                string="Sync Subscribers &amp; Metrics"
+                                type="object"
+                                class="btn-primary"/>
+                        <button name="action_check_connection"
+                                string="Check Connection"
+                                type="object"
+                                class="btn-secondary"/>
+                        <button name="action_put_on_hold"
+                                string="Put On Hold (En pause)"
+                                type="object"
+                                class="btn-secondary"
+                                invisible="connection_state == 'on_hold'"
+                                groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                        <field name="connection_state" widget="statusbar" statusbar_visible="on_hold,not_connected,connected,error" readonly="1"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name"/></h1>
+                        </div>
+                        <div class="alert alert-info mb-3" role="alert">
+                            <strong>Connexion directe des messages :</strong>
+                            <ul class="mb-0 mt-1 ps-3">
+                                <li><strong>Meta (Facebook, Instagram &amp; Messenger) :</strong> l'API officielle <strong>Meta Graph API</strong> (permissions <code>pages_messaging</code> + <code>instagram_manage_messages</code>) permet de recevoir et répondre directement aux DM Instagram et Messenger dans l'ERP.</li>
+                                <li><strong>TikTok :</strong> pas de réponse DM directe par API ; pointez le lien bio TikTok vers votre lien <strong>WhatsApp</strong> (<code>wa.me/...</code>) et votre <strong>page COD</strong>.</li>
+                            </ul>
+                        </div>
+                        <group>
+                            <group string="Platform Identity">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="platform"/>
+                                <field name="handle"/>
+                                <field name="profile_url" widget="url"/>
+                                <field name="is_on_hold"/>
+                                <field name="connection_state" widget="badge" readonly="1" decoration-success="connection_state == 'connected'" decoration-warning="connection_state == 'on_hold'" decoration-danger="connection_state == 'error'" decoration-muted="connection_state == 'not_connected'"/>
+                                <field name="connection_error_message" invisible="not connection_error_message"/>
+                                <field name="sequence"/>
+                                <field name="active"/>
+                            </group>
+                            <group string="Live Subscribers, Reach &amp; Engagement">
+                                <field name="subscribers_count"/>
+                                <field name="subscribers_growth_30d"/>
+                                <field name="posts_count"/>
+                                <field name="total_views_30d"/>
+                                <field name="engagement_rate_pct"/>
+                                <field name="messages_unread_count"/>
+                                <field name="last_synced_at"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Meta Configuration (FB / IG / Messenger)" name="meta_config" invisible="platform not in ('facebook', 'instagram', 'messenger')">
+                                <group>
+                                    <group string="Meta Graph Identity">
+                                        <field name="meta_app_id"/>
+                                        <field name="meta_page_or_ig_id"/>
+                                        <field name="transport_mode"/>
+                                        <field name="access_token_masked"/>
+                                        <field name="has_live_credentials"/>
+                                    </group>
+                                    <group string="Owner-Only Meta Graph Secrets" groups="alter3d_security.group_alter3d_owner">
+                                        <field name="live_authorized"/>
+                                        <field name="access_token_secret" password="True"/>
+                                        <field name="webhook_verify_secret" password="True"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="Telegram Configuration" name="telegram_config" invisible="platform != 'telegram'">
+                                <group>
+                                    <group string="Telegram Bot &amp; Channel">
+                                        <field name="telegram_bot_username"/>
+                                        <field name="telegram_chat_id"/>
+                                        <field name="transport_mode"/>
+                                        <field name="telegram_bot_token_masked"/>
+                                        <field name="has_telegram_credentials"/>
+                                    </group>
+                                    <group string="Owner-Only Telegram Bot Secrets" groups="alter3d_security.group_alter3d_owner">
+                                        <field name="live_authorized"/>
+                                        <field name="telegram_bot_token_secret" password="True"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="API Transport &amp; Credentials" name="credentials">
+                                <group>
+                                    <group string="Transport Safety">
+                                        <field name="transport_mode"/>
+                                        <field name="access_token_masked"/>
+                                        <field name="has_live_credentials"/>
+                                    </group>
+                                    <group string="Owner-Only Graph OAuth Secrets" groups="alter3d_security.group_alter3d_owner">
+                                        <field name="live_authorized"/>
+                                        <field name="access_token_secret" password="True"/>
+                                        <field name="webhook_verify_secret" password="True"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="Historical Metric Snapshots" name="snapshots">
+                                <field name="snapshot_ids" readonly="1">
+                                    <list>
+                                        <field name="captured_at"/>
+                                        <field name="subscribers_count"/>
+                                        <field name="views_count"/>
+                                        <field name="engagement_rate_pct"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_alter3d_social_account_search" model="ir.ui.view">
+            <field name="name">alter3d.social.account.search</field>
+            <field name="model">alter3d.social.account</field>
+            <field name="arch" type="xml">
+                <search string="Search Social Accounts">
+                    <field name="name"/>
+                    <field name="platform"/>
+                    <field name="handle"/>
+                    <field name="meta_page_or_ig_id"/>
+                    <field name="telegram_bot_username"/>
+                    <field name="telegram_chat_id"/>
+                    <filter name="filter_on_hold" string="On hold (En pause)" domain="[('connection_state', '=', 'on_hold')]"/>
+                    <filter name="filter_connected" string="Connected" domain="[('connection_state', '=', 'connected')]"/>
+                    <filter name="filter_not_connected" string="Not connected" domain="[('connection_state', '=', 'not_connected')]"/>
+                    <filter name="filter_error" string="Error" domain="[('connection_state', '=', 'error')]"/>
+                    <separator/>
+                    <filter name="filter_meta" string="Meta (Facebook / Instagram / Messenger)" domain="[('platform', 'in', ('facebook', 'instagram', 'messenger'))]"/>
+                    <filter name="filter_telegram" string="Telegram" domain="[('platform', '=', 'telegram')]"/>
+                    <filter name="filter_tiktok" string="TikTok" domain="[('platform', '=', 'tiktok')]"/>
+                </search>
+            </field>
+        </record>
+
+        <record id="action_alter3d_social_account" model="ir.actions.act_window">
+            <field name="name">Social Accounts &amp; Subscribers</field>
+            <field name="res_model">alter3d.social.account</field>
+            <field name="view_mode">kanban,list,form</field>
+            <field name="domain">[('platform', '!=', 'youtube')]</field>
+        </record>
+
+        <!-- SOCIAL-01 Hybrid Posts & Reels -->
+        <record id="view_alter3d_social_post_list" model="ir.ui.view">
+            <field name="name">alter3d.social.post.list</field>
+            <field name="model">alter3d.social.post</field>
+            <field name="arch" type="xml">
+                <list string="Hybrid Posts, Reels &amp; Calendar">
+                    <field name="name"/>
+                    <field name="account_id"/>
+                    <field name="platform" widget="badge"/>
+                    <field name="content_format"/>
+                    <field name="publish_mode"/>
+                    <field name="scheduled_at"/>
+                    <field name="is_calendar_approved"/>
+                    <field name="state" widget="badge"/>
+                    <field name="published_at"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_social_post_form" model="ir.ui.view">
+            <field name="name">alter3d.social.post.form</field>
+            <field name="model">alter3d.social.post</field>
+            <field name="arch" type="xml">
+                <form string="Hybrid Social Post / Reel">
+                    <header>
+                        <button name="action_approve_and_publish_now"
+                                string="Approve &amp; Publish Immediately"
+                                type="object"
+                                class="btn-primary"
+                                invisible="state in ('published', 'cancelled')"
+                                groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                        <button name="action_approve_calendar_slot"
+                                string="Approve Calendar Auto-Publish"
+                                type="object"
+                                class="btn-secondary"
+                                invisible="state != 'draft' or publish_mode != 'approved_calendar_auto'"
+                                groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                        <button name="action_run_scheduled_autopublish"
+                                string="Run Due Auto-Publish"
+                                type="object"
+                                class="btn-secondary"
+                                invisible="state != 'scheduled_approved'"
+                                groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                        <button name="action_load_product_media"
+                                string="Load Product Gallery Media"
+                                type="object"
+                                invisible="state == 'published'"/>
+                        <button name="action_cancel_post"
+                                string="Cancel"
+                                type="object"
+                                invisible="state in ('published', 'cancelled')"
+                                groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                        <field name="state" widget="statusbar" statusbar_visible="draft,scheduled_approved,published"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name"/></h1>
+                        </div>
+                        <group>
+                            <group string="Channel &amp; Publishing Mode">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="account_id"/>
+                                <field name="platform"/>
+                                <field name="content_format"/>
+                                <field name="publish_mode"/>
+                                <field name="scheduled_at" invisible="publish_mode != 'approved_calendar_auto'"/>
+                            </group>
+                            <group string="Approval &amp; Product Link">
+                                <field name="product_tmpl_id"/>
+                                <field name="is_calendar_approved"/>
+                                <field name="approved_by"/>
+                                <field name="approved_at"/>
+                                <field name="published_at"/>
+                                <field name="external_post_ref"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Caption &amp; Hashtags" name="caption">
+                                <group>
+                                    <field name="caption_body"/>
+                                    <field name="hashtags"/>
+                                </group>
+                            </page>
+                            <page string="Product Gallery Media" name="media">
+                                <field name="product_media_ids"/>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_social_post" model="ir.actions.act_window">
+            <field name="name">Posts, Reels &amp; Calendar</field>
+            <field name="res_model">alter3d.social.post</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- SOCIAL-01 Hybrid Comments & DM Triage -->
+        <record id="view_alter3d_social_comment_list" model="ir.ui.view">
+            <field name="name">alter3d.social.comment.list</field>
+            <field name="model">alter3d.social.comment</field>
+            <field name="arch" type="xml">
+                <list string="Comments &amp; DM Triage Queue">
+                    <field name="name"/>
+                    <field name="received_at"/>
+                    <field name="account_id"/>
+                    <field name="platform" widget="badge"/>
+                    <field name="interaction_channel"/>
+                    <field name="author_handle"/>
+                    <field name="comment_text"/>
+                    <field name="classification" widget="badge"/>
+                    <field name="state" widget="badge"/>
+                    <field name="public_reply_sent"/>
+                    <field name="dm_followup_sent"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_social_comment_form" model="ir.ui.view">
+            <field name="name">alter3d.social.comment.form</field>
+            <field name="model">alter3d.social.comment</field>
+            <field name="arch" type="xml">
+                <form string="Hybrid Comment &amp; DM Triage">
+                    <header>
+                        <button name="action_triage_comment"
+                                string="Run Hybrid Triage (FAQ Auto-Reply vs Queue)"
+                                type="object"
+                                class="btn-primary"
+                                invisible="state != 'new'"/>
+                        <button name="action_approve_and_send_reply"
+                                string="1-Tap Approve &amp; Send Reply"
+                                type="object"
+                                class="btn-success"
+                                invisible="state not in ('new', 'pending_human_approval')"/>
+                        <button name="action_ignore_comment"
+                                string="Ignore"
+                                type="object"
+                                invisible="state in ('auto_replied', 'human_approved_sent', 'ignored')"/>
+                        <field name="state" widget="statusbar" statusbar_visible="new,pending_human_approval,auto_replied,human_approved_sent"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" readonly="1"/></h1>
+                        </div>
+                        <group>
+                            <group string="Inbound Comment / DM">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="account_id"/>
+                                <field name="post_id"/>
+                                <field name="interaction_channel"/>
+                                <field name="author_handle"/>
+                                <field name="received_at"/>
+                            </group>
+                            <group string="Triage &amp; Dispatch">
+                                <field name="classification"/>
+                                <field name="public_reply_sent"/>
+                                <field name="dm_followup_sent"/>
+                                <field name="moderated_by"/>
+                                <field name="moderated_at"/>
+                            </group>
+                        </group>
+                        <group string="Customer Message &amp; Replies">
+                            <field name="comment_text"/>
+                            <field name="suggested_public_reply"/>
+                            <field name="suggested_dm_followup"/>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_social_comment" model="ir.actions.act_window">
+            <field name="name">Comments &amp; 1-Tap Approval Queue</field>
+            <field name="res_model">alter3d.social.comment</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- Root App Menu -->
+        <menuitem id="menu_alter3d_social_hub_root"
+                  name="Social Hub &amp; Subscribers"
+                  web_icon="alter3d_social_hub,static/description/icon.svg"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales"
+                  sequence="74"/>
+
+        <menuitem id="menu_alter3d_social_accounts"
+                  name="Social Accounts &amp; Subscribers"
+                  parent="menu_alter3d_social_hub_root"
+                  action="action_alter3d_social_account"
+                  sequence="10"/>
+
+        <menuitem id="menu_alter3d_social_posts"
+                  name="Posts, Reels &amp; Calendar"
+                  parent="menu_alter3d_social_hub_root"
+                  action="action_alter3d_social_post"
+                  sequence="20"/>
+
+        <menuitem id="menu_alter3d_social_comments"
+                  name="Comments &amp; 1-Tap Queue"
+                  parent="menu_alter3d_social_hub_root"
+                  action="action_alter3d_social_comment"
+                  sequence="30"/>
+    </data>
+</odoo>

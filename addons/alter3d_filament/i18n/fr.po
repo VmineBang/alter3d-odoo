@@ -1,0 +1,981 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_filament
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__ABS
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__abs
+msgid "ABS"
+msgstr "ABS"
+
+#. module: alter3d_filament
+#: model:ir.model,name:alter3d_filament.model_alter3d_spool_weight_wizard
+msgid "ALTER3D 1-Click Update Spool Weight Wizard"
+msgstr "Assistant de pesée rapide de la bobine ALTER3D"
+
+#. module: alter3d_filament
+#: model:ir.model,name:alter3d_filament.model_alter3d_filament_consumption
+msgid "ALTER3D Filament Consumption Event"
+msgstr "Événement de consommation de filament ALTER3D"
+
+#. module: alter3d_filament
+#: model:ir.ui.menu,name:alter3d_filament.menu_alter3d_filaments_root
+msgid "ALTER3D Filaments"
+msgstr "Filaments ALTER3D"
+
+#. module: alter3d_filament
+#: model:ir.model,name:alter3d_filament.model_alter3d_filament_spool
+msgid "ALTER3D Physical Filament Spool"
+msgstr "Bobine de filament physique ALTER3D"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_spool_weight_wizard__reason_tag__purge_poop_sync
+msgid "AMS Purge / Poop Chute Sync"
+msgstr "Purge AMS / goulotte de rebuts"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__slot_number
+msgid "AMS Slot #"
+msgstr "N° d'emplacement AMS"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__ASA
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__asa
+msgid "ASA"
+msgstr "ASA"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__opened_at
+msgid "Activated / Opened At"
+msgstr "Ouverte le"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__state__active
+msgid "Active (Open Spool)"
+msgstr "Active (bobine ouverte)"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:326
+msgid "Active user required for spool operations."
+msgstr "Un utilisateur actif est nécessaire pour les opérations sur les bobines."
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_consumption__failure_tag__adhesion
+msgid "Adhesion"
+msgstr "Adhérence"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_print_job_form_inherit_filament
+msgid "Auto-Allocate Compatible Spool"
+msgstr "Affecter automatiquement une bobine compatible"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_spool_weight_wizard_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:398
+msgid "Cannot activate spool %s: remaining filament must be strictly greater than 0g and spool must not be depleted, quarantined, or scrapped."
+msgstr "Impossible d'ouvrir la bobine %s : il faut plus de 0 g de filament restant, et la bobine ne doit être ni épuisée, ni en quarantaine, ni mise au rebut."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:287
+msgid "Cannot create a new physical spool with <= 0g remaining filament."
+msgstr "Impossible de créer une bobine physique avec 0 g de filament restant ou moins."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__food_grade_cert_ref
+msgid "Certificat d'Alimentarite / CACQE"
+msgstr "Certificat d'alimentarité / CACQE"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__color_name
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_list
+msgid "Color"
+msgstr "Couleur"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__color_hex
+msgid "Color Hex"
+msgstr "Couleur (hex)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__company_id
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__company_id
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_spool_weight_wizard__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/print_job_filament.py:45
+msgid "Compatible spool %s requires filament drying (humidity / exposure exceeded) before printing."
+msgstr "La bobine compatible %s doit être séchée avant l'impression (humidité ou exposition à l'air dépassée)."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:627
+msgid "Concurrent spool deduction conflict: insufficient remaining filament on %s."
+msgstr "Conflit de déduction simultanée : filament restant insuffisant sur la bobine %s."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__consumed_grams
+msgid "Consumed (g)"
+msgstr "Consommé (g)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_print_attempt__spool_id
+msgid "Consumed Spool"
+msgstr "Bobine consommée"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__consumption_ids
+msgid "Consumption History"
+msgstr "Historique de consommation"
+
+#. module: alter3d_filament
+#: model:ir.actions.act_window,name:alter3d_filament.action_alter3d_filament_consumption
+#: model:ir.ui.menu,name:alter3d_filament.menu_alter3d_filament_consumptions
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+msgid "Consumption Ledger"
+msgstr "Journal de consommation"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:643
+msgid "Cross-company filament consumption is forbidden."
+msgstr "La consommation de filament entre sociétés est interdite."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__consumed_grams
+msgid "Cumulative Consumed (g)"
+msgstr "Consommé (g)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__currency_id
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__ambient_exposed_hours
+msgid "Current Ambient Exposure (hrs)"
+msgstr "Exposition actuelle (h)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__gross_weight_grams
+msgid "Current Gross Weight (g)"
+msgstr "Poids brut actuel (g)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__location_id
+msgid "Current Zone"
+msgstr "Zone actuelle"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__stock_picking_id
+msgid "D-4 Stock Move"
+msgstr "Mouvement de stock D-4"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__state__depleted
+msgid "Depleted (0g)"
+msgstr "Épuisée (0 g)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__diameter_mm
+msgid "Diameter (mm)"
+msgstr "Diamètre (mm)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_spool_weight_wizard__input_mode__net_grams
+msgid "Direct Net Filament (g)"
+msgstr "Filament net direct (g)"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:283
+msgid "Direct assignment of spool consumption or activation metadata is forbidden."
+msgstr "Il est interdit de modifier directement la consommation ou les données d'ouverture d'une bobine."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:310
+msgid "Direct modification of spool state, remaining/consumed grams, or zone is forbidden (F4 / RC-2). Use Activate Spool, Consume Filament, or Update Spool Weight."
+msgstr "Il est interdit de modifier directement l'état, les grammes restants ou consommés, ou la zone d'une bobine (F4 / RC-2). Utilisez Ouvrir la bobine, Consommer du filament ou Peser la bobine."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__drybox_code
+msgid "Dry-Box / Storage Slot"
+msgstr "Emplacement sécheur"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__tare_weight_grams
+msgid "Empty Spool Tare (g)"
+msgstr "Tare bobine vide (g)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__estimated_grams
+msgid "Estimated (g)"
+msgstr "Estimé (g)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__name
+msgid "Event Ref"
+msgstr "Réf. événement"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__ambient_exposed_since
+msgid "Exposed to Ambient Since"
+msgstr "Exposée à l'air depuis"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__is_waste
+msgid "Failed / Waste Print"
+msgstr "Impression ratée / rebut"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__failure_tag
+msgid "Failure Tag"
+msgstr "Étiquette d'échec"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_consumption__failure_tag__filament_jam
+msgid "Filament / AMS"
+msgstr "Filament / AMS"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_print_job__filament_consumption_ids
+msgid "Filament Consumption Events"
+msgstr "Événements de consommation de filament"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_consumption_list
+msgid "Filament Consumption Ledger"
+msgstr "Journal de consommation de filament"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_print_job_form_inherit_filament
+msgid "Filament Deductions"
+msgstr "Déductions de filament"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__product_id
+msgid "Filament Product"
+msgstr "Produit filament"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__spool_id
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_spool_weight_wizard__spool_id
+msgid "Filament Spool"
+msgstr "Bobine de filament"
+
+#. module: alter3d_filament
+#: model:ir.actions.act_window,name:alter3d_filament.action_alter3d_filament_spool
+#: model:ir.ui.menu,name:alter3d_filament.menu_alter3d_filament_spools
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_list
+msgid "Filament Spools"
+msgstr "Bobines de filament"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:901
+msgid "Filament consumption ledger entries and cost snapshots are strictly immutable (P6-06)."
+msgstr "Les lignes du journal de consommation et les coûts figés ne sont pas modifiables (P6-06)."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:904
+msgid "Filament consumption ledger entries are append-only and cannot be deleted."
+msgstr "Les lignes du journal de consommation sont en ajout seul et ne peuvent pas être supprimées."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:536
+msgid "Filament consumption must be strictly greater than 0g."
+msgstr "La consommation de filament doit être supérieure à 0 g."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:893
+msgid "Filament consumption records can only be created through spool consumption actions."
+msgstr "Les consommations de filament ne se créent que par les actions de consommation de la bobine."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:271
+msgid "Filament diameter must be strictly positive."
+msgstr "Le diamètre du filament doit être supérieur à 0."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__is_food_contact
+msgid "Food-Contact (Alimentaire)"
+msgstr "Contact alimentaire"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+msgid "Gram Ledger & Dry-Box Timer"
+msgstr "Suivi du poids et séchage"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__idempotency_key
+msgid "Idempotency Key"
+msgstr "Clé d'idempotence"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+msgid "Identity & Lot Traceability"
+msgstr "Identification et lot"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/wizard/spool_weight_wizard.py:111
+msgid "Increasing spool net weight beyond R-16 scale tolerance or initial spool capacity requires Owner/Manager approval."
+msgstr "Augmenter le poids net d'une bobine au-delà de la tolérance de balance R-16 ou de sa capacité initiale demande la validation du propriétaire ou d'un responsable."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__initial_net_grams
+msgid "Initial Net Weight (g)"
+msgstr "Poids net initial (g)"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:285
+msgid "Initial net spool weight must be strictly greater than 0g."
+msgstr "Le poids net initial de la bobine doit être supérieur à 0 g."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:591
+msgid "Insufficient filament on spool %(spool)s: requested %(req).2fg exceeds remaining %(rem).2fg."
+msgstr "Filament insuffisant sur la bobine %(spool)s : %(req).2f g demandés, %(rem).2f g restants."
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+msgid "Internal Costing (Owner / Finance / Manager)"
+msgstr "Coût de revient (propriétaire / finance / responsable)"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:645
+msgid "LEGAL-01: Food-contact Print Job %s cannot consume non-food-certified filament spool %s."
+msgstr "LEGAL-01 : le travail d'impression %s (contact alimentaire) ne peut pas utiliser la bobine %s, dont le filament n'est pas certifié alimentaire."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__last_dried_at
+msgid "Last Dried At"
+msgstr "Dernier séchage le"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__lot_id
+msgid "Lot / Batch"
+msgstr "Lot / série"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__material_type
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_list
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_search
+msgid "Material"
+msgstr "Matière"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__max_ambient_hours
+msgid "Max Ambient Exposure (hrs)"
+msgstr "Exposition max à l'air (h)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_spool_weight_wizard__measured_weight_grams
+msgid "Measured Weight (g)"
+msgstr "Poids mesuré (g)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_spool_weight_wizard__input_mode
+msgid "Measurement Type"
+msgstr "Type de mesure"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_consumption__failure_tag__model_slice
+msgid "Model / Slice"
+msgstr "Modèle / découpage"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_spool_weight_wizard__reason_tag__moisture_scrap
+msgid "Moisture / Degraded Filament"
+msgstr "Humide / filament dégradé"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__needs_drying
+msgid "Needs Filament Drying"
+msgstr "Filament à sécher"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:281
+msgid "New filament spools must be created in Sealed state; use Open / Activate Spool (0g)."
+msgstr "Une nouvelle bobine de filament doit être créée à l'état Scellée. Utilisez ensuite Ouvrir la bobine (0 g)."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/print_job_filament.py:36
+msgid "No active compatible filament spool with >= %(grams).2fg found for %(mat)s in %(co)s."
+msgstr "Aucune bobine active compatible avec au moins %(grams).2f g de %(mat)s trouvée pour %(co)s."
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_consumption__failure_tag__nozzle
+msgid "Nozzle"
+msgstr "Buse"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/wizard/spool_weight_wizard.py:107
+msgid "Only an Operational Owner or Manager can reactivate a depleted (0g) spool via weight correction."
+msgstr "Seul le propriétaire opérationnel ou un responsable peut réactiver une bobine épuisée (0 g) par correction de poids."
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+msgid "Open / Activate Spool (0g)"
+msgstr "Ouvrir la bobine (0 g)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_consumption__failure_tag__operator
+msgid "Operator"
+msgstr "Opérateur"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_spool_weight_wizard__notes
+msgid "Optional Note"
+msgstr "Note (facultative)"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_spool_weight_wizard_form
+msgid "Optional scale note..."
+msgstr "Note sur la pesée (facultative)..."
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_consumption__failure_tag__other
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__OTHER
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__other
+msgid "Other"
+msgstr "Autre"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__PA_CF
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__pa_cf
+msgid "PA-CF"
+msgstr "PA-CF"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__PETG
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__petg
+msgid "PETG"
+msgstr "PETG"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__PLA
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__pla
+msgid "PLA"
+msgstr "PLA"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__PLA+
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__pla+
+msgid "PLA+"
+msgstr "PLA+"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__PVA
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__pva
+msgid "PVA / Support"
+msgstr "PVA / support"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+msgid "Physical Filament Spool"
+msgstr "Bobine de filament physique"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_consumption__failure_tag__power
+msgid "Power"
+msgstr "Coupure de courant"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_print_job__allocated_spool_id
+msgid "Primary Allocated Spool"
+msgstr "Bobine principale affectée"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__attempt_id
+msgid "Print Attempt"
+msgstr "Tentative d'impression"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__job_id
+msgid "Print Job"
+msgstr "Travail d'impression"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__state__quarantined
+msgid "Quarantined"
+msgstr "En quarantaine"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:585
+msgid "R-16: Measured consumption (%(act).2fg) differs from estimate (%(est).2fg) by more than auto-purge tolerance (±15g or ±10%%). Provide a variance reason or Owner/Manager approval."
+msgstr "R-16 : la consommation mesurée (%(act).2f g) s'écarte de l'estimation (%(est).2f g) au-delà de la tolérance de purge automatique (±15 g ou ±10 %%). Indiquez le motif de l'écart ou obtenez la validation du propriétaire ou d'un responsable."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_spool_weight_wizard__reason_tag
+msgid "Reason Tag"
+msgstr "Étiquette de motif"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__recorded_at
+msgid "Recorded At"
+msgstr "Enregistré le"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__recorded_by
+msgid "Recorded By"
+msgstr "Enregistré par"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__relative_humidity_pct
+msgid "Relative Humidity (%)"
+msgstr "Humidité (%)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__remaining_after_grams
+msgid "Remaining After (g)"
+msgstr "Reste après (g)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__remaining_grams
+msgid "Remaining Net Filament (g)"
+msgstr "Poids net restant (g)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__remaining_value_dzd
+msgid "Remaining Value (DA)"
+msgstr "Valeur restante (DA)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_spool_weight_wizard__preview_net_grams
+msgid "Resulting Net Filament (g)"
+msgstr "Poids net obtenu (g)"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/wizard/spool_weight_wizard.py:93
+msgid "Resulting net filament weight (%.2fg) cannot be negative (check empty spool tare weight %.2fg)."
+msgstr "Le poids net obtenu (%.2f g) ne peut pas être négatif. Vérifiez la tare de la bobine vide (%.2f g)."
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+msgid "Return to Dry-Box / Dried"
+msgstr "Remettre au sécheur"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_spool_weight_wizard__reason_tag__scale_sync
+msgid "Routine Scale Check"
+msgstr "Contrôle de balance de routine"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_spool_weight_wizard__input_mode__gross_scale
+msgid "Scale Gross Weight (Spool + Filament g)"
+msgstr "Poids brut sur la balance (bobine + filament, g)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__state__scrapped
+msgid "Scrapped"
+msgstr "Mise au rebut"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__state__sealed
+msgid "Sealed (Stock)"
+msgstr "Scellée (en stock)"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/print_job_filament.py:86
+msgid "Select an active filament spool before recording consumption."
+msgstr "Choisissez une bobine active avant d'enregistrer la consommation."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__cost_snapshot_dzd
+msgid "Snapshot Material Cost (DA)"
+msgstr "Coût matière figé (DA)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__unit_cost_per_g_snapshot
+msgid "Snapshot Unit Cost (DA/g)"
+msgstr "Coût au gramme figé (DA/g)"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:565
+msgid "Spool %(spool)s cannot be consumed (state=%(state)s, remaining=%(rem).2fg). Activate an open spool with > 0g first."
+msgstr "Impossible de consommer la bobine %(spool)s (état : %(state)s, reste : %(rem).2f g). Ouvrez d'abord une bobine avec plus de 0 g."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_print_attempt__filament_consumption_ids
+msgid "Spool Deductions"
+msgstr "Déductions de bobine"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__spool_purchase_cost_dzd
+msgid "Spool Purchase Cost (DA)"
+msgstr "Prix d'achat (DA)"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__name
+msgid "Spool Serial"
+msgstr "N° de série de la bobine"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__state
+msgid "Spool State"
+msgstr "État de la bobine"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:269
+msgid "Spool lot must belong to the selected filament product."
+msgstr "Le lot de la bobine doit correspondre au produit filament choisi."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:557
+msgid "Spool no longer exists."
+msgstr "Cette bobine n'existe plus."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/wizard/spool_weight_wizard.py:84
+msgid "Spool not found."
+msgstr "Bobine introuvable."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:316
+msgid "Spool product, lot, initial weight, tare, and material are locked once activated."
+msgstr "Le produit, le lot, le poids initial, la tare et la matière d'une bobine sont verrouillés une fois la bobine ouverte."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:393
+msgid "Spool record not found."
+msgstr "Fiche de bobine introuvable."
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:273
+msgid "Spool weights cannot be negative."
+msgstr "Les poids de la bobine ne peuvent pas être négatifs."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__lot_id
+msgid "Stock Lot / Batch"
+msgstr "Lot de stock"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__in_drybox
+msgid "Stored in Dry-Box / Sealed AMS"
+msgstr "En sécheur / AMS"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__TPU
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__material_type__tpu
+msgid "TPU"
+msgstr "TPU"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+msgid "Take Out of Dry-Box"
+msgstr "Sortir du sécheur"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_spool_weight_wizard__reason_tag__tangle_trim
+msgid "Tangled / Brittle End Trimmed"
+msgstr "Fil emmêlé / bout cassant coupé"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+msgid "Total Consumed (g)"
+msgstr "Total consommé (g)"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_consumption_list
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+msgid "Total Cost (DA)"
+msgstr "Coût total (DA)"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_list
+msgid "Total Remaining (g)"
+msgstr "Total restant (g)"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_list
+msgid "Total Value (DA)"
+msgstr "Valeur totale (DA)"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_consumption_list
+msgid "Total g"
+msgstr "Total (g)"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:305
+msgid "Unauthorized spool gram ledger or state mutation refused (F4 / RC-2)."
+msgstr "Modification non autorisée du journal des grammes ou de l'état de la bobine refusée (F4 / RC-2)."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__unit_cost_per_g
+msgid "Unit Cost (DA/g)"
+msgstr "Coût au gramme (DA/g)"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:481
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_spool_weight_wizard_form
+msgid "Update Spool Weight"
+msgstr "Peser la bobine"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:328
+msgid "User is not granted access to the spool owning company."
+msgstr "Vous n'avez pas accès à la société propriétaire de cette bobine."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__variance_reason
+msgid "Variance / Waste Note"
+msgstr "Note d'écart / rebut"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__warehouse_id
+msgid "Warehouse"
+msgstr "Entrepôt"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_consumption__within_purge_tolerance
+msgid "Within R-16 Purge Tolerance"
+msgstr "Dans la tolérance de purge"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:337
+msgid "Your role is not authorized to operate physical filament spools."
+msgstr "Votre rôle ne permet pas de gérer les bobines de filament physiques."
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__activation_picking_id
+msgid "Zone Transfer (D-4)"
+msgstr "Transfert atelier"
+
+#. module: alter3d_filament
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:1
+msgid "Active"
+msgstr "Active"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__finish__brillant
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__product_template__filament_finish__brillant
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_search
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:1
+msgid "Brillant"
+msgstr "Brillant"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__finish__matte
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__product_template__filament_finish__matte
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_search
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:1
+msgid "Matte"
+msgstr "Mat"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__state
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_search
+msgid "Sealed"
+msgstr "Scellée"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,help:alter3d_filament.field_alter3d_filament_spool__color_hex
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:1
+msgid "Canonical hex color e.g. #1f1c24"
+msgstr "Couleur au format hex, par exemple #1f1c24"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__finish
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_search
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:1
+msgid "Surface Finish"
+msgstr "Finition"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,help:alter3d_filament.field_alter3d_filament_spool__finish
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:1
+msgid "Explicit recorded surface finish (Matte or Brillant). Leave empty for unrecorded/unassigned spools."
+msgstr "Finition enregistrée (Mat ou Brillant). Laissez vide si elle n'est pas renseignée."
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_search
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:1
+msgid "Search Filament Spools"
+msgstr "Rechercher une bobine"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_search
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:1
+msgid "Unassigned"
+msgstr "Non affectée"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_search
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:1
+msgid "Needs Drying"
+msgstr "Séchage requis"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_search
+#. odoo-python
+#: code:addons/alter3d_filament/models/filament_spool.py:1
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.product_template_form_view_alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_form
+msgid "Generate Spool Photo"
+msgstr "Générer photo bobine"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__image_auto_generated
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_product__filament_image_auto
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_template__filament_image_auto
+msgid "Auto Spool Photo"
+msgstr "Photo bobine auto"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__filament_brand
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_product__filament_brand
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_template__filament_brand
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_search
+msgid "Brand"
+msgstr "Marque"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_product__is_alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_template__is_alter3d_filament
+msgid "Is 3D Filament"
+msgstr "Filament 3D"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_product__filament_material
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_template__filament_material
+msgid "Filament Material"
+msgstr "Matière du filament"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_product__filament_color_name
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_template__filament_color_name
+msgid "Filament Color"
+msgstr "Couleur du filament"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_product__filament_color_hex
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_template__filament_color_hex
+msgid "Filament Color Hex"
+msgstr "Code couleur hex"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_product__filament_finish
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_template__filament_finish
+msgid "Filament Finish"
+msgstr "Finition du filament"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_product__filament_official_url
+#: model:ir.model.fields,field_description:alter3d_filament.field_product_template__filament_official_url
+msgid "Official Brand Page"
+msgstr "Page officielle de la marque"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.product_template_form_view_alter3d_filament
+msgid "Filament 3D — Marque & Photo"
+msgstr "Filament 3D — Marque et photo"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__image_1920
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_list
+msgid "Photo"
+msgstr "Photo"
+
+#. module: alter3d_filament
+#: model:ir.model.fields,field_description:alter3d_filament.field_alter3d_filament_spool__image_128
+msgid "Thumbnail"
+msgstr "Miniature"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__filament_brand__generic_local
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__product_template__filament_brand__generic_local
+msgid "Generic / Local"
+msgstr "Générique / Local"
+
+#. module: alter3d_filament
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__alter3d_filament_spool__filament_brand__unknown
+#: model:ir.model.fields.selection,name:alter3d_filament.selection__product_template__filament_brand__unknown
+msgid "Unknown / Unbranded"
+msgstr "Sans marque / Inconnue"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_list
+msgid "Spool No."
+msgstr "N° Bobine"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_list
+msgid "Remaining Weight"
+msgstr "Poids restant"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_list
+msgid "Humidity (%)"
+msgstr "Humidité (%)"
+
+#. module: alter3d_filament
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_list
+#: model_terms:ir.ui.view,arch_db:alter3d_filament.view_alter3d_filament_spool_search
+msgid "Status"
+msgstr "État"

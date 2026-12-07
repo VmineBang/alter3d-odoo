@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Opt-in UI visibility group: Layl / Candle ERP is strictly ON HOLD by default -->
+        <record id="group_alter3d_candle_ui_enabled" model="res.groups">
+            <field name="name">Layl / Candle Standalone ERP UI Active (On Hold)</field>
+        </record>
+
+        <record id="alter3d_candle_batch_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Candle Batch: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_candle_batch"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_candle_batch_trace_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Candle Batch Trace: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_candle_batch_trace"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_mrp_bom_company_rule" model="ir.rule">
+            <field name="name">ALTER3D MRP BOM: Strict Owning Company</field>
+            <field name="model_id" ref="mrp.model_mrp_bom"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_mrp_production_company_rule" model="ir.rule">
+            <field name="name">ALTER3D MRP Production: Strict Owning Company</field>
+            <field name="model_id" ref="mrp.model_mrp_production"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+    </data>
+</odoo>

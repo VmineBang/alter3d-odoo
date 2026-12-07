@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.SpotlightCard">
+        <div
+            t-ref="root"
+            t-att-class="rootClass"
+            t-att-style="rootStyle || undefined"
+            t-on-pointerenter="onPointerEnter"
+            t-on-pointermove="onPointerMove"
+            t-on-pointerleave="onPointerLeave"
+            t-on-focusin="onFocusIn"
+            t-on-focusout="onFocusOut"
+            t-on-click="onCardClick"
+        >
+            <div class="alter-spotlight-card__content">
+                <t t-slot="default"/>
+            </div>
+        </div>
+    </t>
+</templates>

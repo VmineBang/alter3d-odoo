@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.VoicePill">
+        <div t-att-class="rootClass">
+            <button
+                t-if="!isActive"
+                type="button"
+                class="alter-voice-pill__trigger"
+                t-att-disabled="props.disabled ? 'disabled' : undefined"
+                t-att-aria-label="idleLabel"
+                t-on-click="onStartClick"
+            >
+                <span class="fa fa-microphone alter-voice-pill__mic" aria-hidden="true"/>
+                <span t-if="props.label" class="alter-voice-pill__label" t-esc="props.label"/>
+            </button>
+
+            <div t-else="" class="alter-voice-pill__capsule" role="group" t-att-aria-label="idleLabel">
+                <span class="alter-voice-pill__dot" aria-hidden="true"/>
+                <span class="alter-voice-pill__wave" aria-hidden="true">
+                    <span
+                        t-foreach="state.levels"
+                        t-as="lvl"
+                        t-key="lvl_index"
+                        class="alter-voice-pill__bar"
+                        t-att-style="barStyle(lvl)"
+                    />
+                </span>
+                <span class="alter-voice-pill__timer" t-esc="elapsedLabel"/>
+                <button
+                    type="button"
+                    class="alter-voice-pill__btn alter-voice-pill__btn--stop"
+                    t-att-aria-label="stopAriaLabel"
+                    t-on-click="onStopClick"
+                >
+                    <span class="fa fa-check" aria-hidden="true"/>
+                </button>
+                <button
+                    type="button"
+                    class="alter-voice-pill__btn alter-voice-pill__btn--cancel"
+                    t-att-aria-label="cancelAriaLabel"
+                    t-on-click="onCancelClick"
+                >
+                    <span class="fa fa-times" aria-hidden="true"/>
+                </button>
+            </div>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_alter3d_file_asset_list" model="ir.ui.view">
+        <field name="name">alter3d.file.asset.list</field>
+        <field name="model">alter3d.file.asset</field>
+        <field name="arch" type="xml">
+            <list string="File Vault Assets" decoration-success="state == 'approved'" decoration-muted="state == 'trashed'">
+                <field name="name"/>
+                <field name="asset_kind"/>
+                <field name="file_format"/>
+                <field name="res_model"/>
+                <field name="res_id"/>
+                <field name="estimated_grams"/>
+                <field name="estimated_hours"/>
+                <field name="printer_model_hint"/>
+                <field name="nozzle_hint"/>
+                <field name="version_count"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="state" widget="badge" decoration-info="state == 'draft'" decoration-success="state == 'approved'" decoration-danger="state == 'trashed'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_file_asset_form" model="ir.ui.view">
+        <field name="name">alter3d.file.asset.form</field>
+        <field name="model">alter3d.file.asset</field>
+        <field name="arch" type="xml">
+            <form string="ALTER3D File Asset">
+                <header>
+                    <button name="action_approve" string="Approve &amp; Lock" type="object" class="btn-primary" invisible="state != 'draft'" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                    <button name="action_move_to_trash" string="Move to 90d Trash" type="object" class="btn-secondary" invisible="state != 'approved'"/>
+                    <button name="action_restore_from_trash" string="Restore from Trash" type="object" class="btn-primary" invisible="state != 'trashed'" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                    <button name="action_purge_expired" string="Purge Expired (90d+)" type="object" class="btn-danger" invisible="state != 'trashed'" groups="alter3d_security.group_alter3d_owner"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,approved,trashed"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="state != 'draft'"/></h1>
+                    </div>
+                    <group>
+                        <group string="Asset Ownership &amp; Format">
+                            <field name="company_id" readonly="state != 'draft'" groups="base.group_multi_company"/>
+                            <field name="res_model" readonly="state != 'draft'"/>
+                            <field name="res_id" readonly="state != 'draft'"/>
+                            <field name="asset_kind" readonly="state != 'draft'"/>
+                            <field name="file_format" readonly="state != 'draft'"/>
+                            <field name="source_asset_id" readonly="1" invisible="not source_asset_id"/>
+                        </group>
+                        <group string="CAD / Slicing Hints">
+                            <field name="estimated_grams" readonly="state != 'draft'"/>
+                            <field name="estimated_hours" readonly="state != 'draft'"/>
+                            <field name="printer_model_hint" readonly="state != 'draft'"/>
+                            <field name="nozzle_hint" readonly="state != 'draft'"/>
+                            <field name="current_version_id" readonly="1"/>
+                            <field name="current_sha256" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="File Upload" invisible="state != 'draft'">
+                        <field name="draft_file_data" filename="draft_filename"/>
+                        <field name="draft_filename" invisible="1"/>
+                    </group>
+                    <group string="Approval &amp; 90-Day Trash Metadata" invisible="state == 'draft'">
+                        <field name="approved_by" readonly="1"/>
+                        <field name="approved_at" readonly="1"/>
+                        <field name="in_trash" readonly="1" invisible="not in_trash"/>
+                        <field name="trashed_by" readonly="1" invisible="not in_trash"/>
+                        <field name="trashed_at" readonly="1" invisible="not in_trash"/>
+                        <field name="purge_after" readonly="1" invisible="not in_trash"/>
+                        <field name="trash_reason" readonly="1" invisible="not in_trash"/>
+                    </group>
+                    <notebook>
+                        <page string="Version History" name="versions">
+                            <field name="version_ids" readonly="1">
+                                <list>
+                                    <field name="version_number"/>
+                                    <field name="filename"/>
+                                    <field name="file_format"/>
+                                    <field name="file_size"/>
+                                    <field name="sha256_hash"/>
+                                    <field name="estimated_grams"/>
+                                    <field name="estimated_hours"/>
+                                    <field name="uploaded_by"/>
+                                    <field name="uploaded_at"/>
+                                    <field name="is_locked"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_file_assets" model="ir.actions.act_window">
+        <field name="name">File Vault</field>
+        <field name="res_model">alter3d.file.asset</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_file_trash" model="ir.actions.act_window">
+        <field name="name">90-Day Recoverable Trash</field>
+        <field name="res_model">alter3d.file.asset</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('in_trash', '=', True)]</field>
+        <field name="context">{'active_test': False}</field>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_files_root"
+        name="ALTER3D Files"
+        sequence="55"
+        web_icon="alter3d_files,static/description/icon.svg"
+        groups="alter3d_core.group_alter3d_core_user"
+    />
+    <record id="menu_alter3d_files_root" model="ir.ui.menu">
+        <field name="action" eval="False"/>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_file_assets"
+        name="CAD &amp; File Vault"
+        parent="menu_alter3d_files_root"
+        action="action_alter3d_file_assets"
+        sequence="10"
+    />
+
+    <menuitem
+        id="menu_alter3d_file_trash"
+        name="90-Day Trash"
+        parent="menu_alter3d_files_root"
+        action="action_alter3d_file_trash"
+        sequence="20"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"
+    />
+
+    <!-- Show effective_image_1920 on product variant easy edit form -->
+    <record id="product_variant_easy_edit_view_alter3d_files" model="ir.ui.view">
+        <field name="name">product.product.easy.edit.alter3d.files</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="product.product_variant_easy_edit_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='image_1920']" position="after">
+                <field name="has_own_variant_image" invisible="1"/>
+                <field name="effective_image_1920" widget="image" class="oe_avatar" invisible="1"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="seq_alter3d_product_code" model="ir.sequence">
+            <field name="name">ALTER3D Product Code</field>
+            <field name="code">alter3d.product.code</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+        <record id="seq_alter3d_stock_lot" model="ir.sequence">
+            <field name="name">ALTER3D Internal Lot / Spool Series</field>
+            <field name="code">alter3d.stock.lot</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+        <record id="seq_alter3d_barcode" model="ir.sequence">
+            <field name="name">ALTER3D Barcode (ALTER-000001)</field>
+            <field name="code">alter3d.barcode</field>
+            <field name="padding">6</field>
+            <field name="company_id" eval="False"/>
+        </record>
+        <record id="seq_alter3d_stock_request" model="ir.sequence">
+            <field name="name">ALTER3D Stock Request</field>
+            <field name="code">alter3d.stock.request</field>
+            <field name="prefix">STK/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+    </data>
+    <data>
+        <!-- Ensure 1 Main Warehouse + 4 internal zones + company categories on install & upgrade -->
+        <function model="stock.warehouse" name="_bootstrap_company_warehouses_and_zones"/>
+    </data>
+</odoo>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="seq_alter3d_mold_master" model="ir.sequence">
+            <field name="name">ALTER3D Mold Positive Master</field>
+            <field name="code">alter3d.mold.master</field>
+            <field name="prefix">MST/%(year)s/</field>
+            <field name="padding">4</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_alter3d_mold_tooling" model="ir.sequence">
+            <field name="name">ALTER3D Reusable Mold Tooling</field>
+            <field name="code">alter3d.mold.tooling</field>
+            <field name="prefix">MTOL/%(year)s/</field>
+            <field name="padding">4</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_alter3d_mold_job" model="ir.sequence">
+            <field name="name">ALTER3D Mold Job</field>
+            <field name="code">alter3d.mold.job</field>
+            <field name="prefix">MOLD/%(year)s/</field>
+            <field name="padding">4</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_alter3d_mold_consumption" model="ir.sequence">
+            <field name="name">ALTER3D Mold Material Consumption</field>
+            <field name="code">alter3d.mold.consumption</field>
+            <field name="prefix">MCON/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+    </data>
+</odoo>

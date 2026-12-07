@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <function model="alter3d.document.layout.config" name="_bootstrap_default_layouts"/>
+    </data>
+</odoo>

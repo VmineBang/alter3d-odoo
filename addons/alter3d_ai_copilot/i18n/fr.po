@@ -1,0 +1,2036 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_ai_copilot
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__intent_code__shipping_tariff
+msgid "58-Wilaya Shipping Tariff"
+msgstr "Tarif de livraison des 58 wilayas"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__provider_kind
+msgid "AI Backend Engine"
+msgstr "Moteur IA"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__brain_type
+msgid "AI Brain"
+msgstr "Cerveau IA"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_sale_order_form_inherit_alter3d_ai_pro12
+msgid "AI COD Rescue (PRO-12)"
+msgstr "Relance COD par IA"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_usage_log_list
+msgid "AI Call Usage Audit Log (Append-Only)"
+msgstr "Journal d'audit des appels IA (ajout seul)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_proposal_form
+msgid "AI Draft Proposal (Human Approval Required)"
+msgstr "Brouillon proposé par l'IA (validation humaine requise)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.actions.act_window,name:alter3d_ai_copilot.action_alter3d_ai_proposals
+msgid "AI Draft Proposals (Approval Inbox)"
+msgstr "Brouillons IA à valider"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_proposal_list
+msgid "AI Draft Proposals (Human Approval Inbox)"
+msgstr "Brouillons IA à valider (validation humaine)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.ui.menu,name:alter3d_ai_copilot.menu_alter3d_ai_config
+msgid "AI Gateway & Vocaux"
+msgstr "Passerelle IA et vocaux"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_owner_alert__alert_type__ai_watchdog_alert
+msgid "AI Missed-Task Watchdog / Briefing Alert"
+msgstr "Alerte de tâche oubliée / briefing"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__provider_model_ref
+msgid "AI Model Attribution"
+msgstr "Modèle IA utilisé"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__ai_originated
+msgid "AI Originated"
+msgstr "Généré par l'IA"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__provider_id
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__provider_id
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__provider_id
+msgid "AI Provider"
+msgstr "Fournisseur IA"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_provider_form
+msgid "AI Provider Gateway"
+msgstr "Passerelle du fournisseur IA"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_provider_list
+msgid "AI Provider Gateways"
+msgstr "Passerelles des fournisseurs IA"
+
+#. module: alter3d_ai_copilot
+#: model:ir.actions.act_window,name:alter3d_ai_copilot.action_alter3d_ai_providers
+#: model:ir.ui.menu,name:alter3d_ai_copilot.menu_alter3d_ai_providers
+msgid "AI Providers & Token Caps"
+msgstr "Fournisseurs IA et plafonds de jetons"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_owner_alert__alert_type__ai_closer_handoff
+msgid "AI Public Closer Silent Human Handoff"
+msgstr "Closer public IA : passage discret à un humain"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__rationale
+msgid "AI Rationale & Context"
+msgstr "Justification et contexte IA"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__thread_id
+msgid "AI Thread"
+msgstr "Conversation IA"
+
+#. module: alter3d_ai_copilot
+#: model:ir.actions.act_window,name:alter3d_ai_copilot.action_alter3d_ai_usage_logs
+#: model:ir.ui.menu,name:alter3d_ai_copilot.menu_alter3d_ai_usage_logs
+msgid "AI Usage Audit Logs"
+msgstr "Journaux d'audit d'usage IA"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_briefing.py:191
+msgid "AI briefing metrics and states are server-computed only (RC-2)."
+msgstr "Les indicateurs et l'état du briefing IA sont calculés par le serveur uniquement (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:1129
+msgid "AI conversation turns are created strictly by the Co-Pilot engine."
+msgstr "Les messages de conversation IA sont créés uniquement par le moteur du copilote."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:1133
+msgid "AI conversation turns are immutable audit records."
+msgstr "Les messages de conversation IA sont des enregistrements d'audit non modifiables."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:1136
+msgid "AI conversation turns cannot be deleted."
+msgstr "Impossible de supprimer les messages de conversation IA."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:307
+msgid "AI proposal payload is immutable after creation; cancel and create a new proposal instead."
+msgstr "Le contenu d'une proposition IA ne peut plus être modifié après sa création. Annulez-la et créez-en une nouvelle."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:221
+msgid "AI thread ownership cannot be reassigned."
+msgstr "Impossible de réattribuer une conversation IA à un autre utilisateur."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:603
+msgid "AI usage audit logs are server-generated append-only records."
+msgstr "Les journaux d'audit d'usage IA sont générés par le serveur, en ajout seul."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:610
+msgid "AI usage audit logs are strictly append-only and cannot be deleted."
+msgstr "Les journaux d'audit d'usage IA sont en ajout seul : impossible de les supprimer."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:607
+msgid "AI usage audit logs are strictly immutable and cannot be modified."
+msgstr "Les journaux d'audit d'usage IA sont non modifiables : impossible de les changer."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:345
+msgid "AI usage counters are server-managed and cannot be forged (RC-2)."
+msgstr "Les compteurs d'usage IA sont gérés par le serveur et ne peuvent pas être falsifiés (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:356
+msgid "AI usage counters are server-managed and cannot be modified directly (RC-2)."
+msgstr "Les compteurs d'usage IA sont gérés par le serveur : modification directe impossible (RC-2)."
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_voice_engine_form
+msgid "AI-01 Safety & Status"
+msgstr "AI-01 Sécurité et statut"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:455
+msgid "AI-01 Token Budget Exceeded: daily cap (%(cap)s tokens) reached for provider %(name)s."
+msgstr "AI-01 Budget de jetons dépassé : le plafond quotidien (%(cap)s jetons) est atteint pour le fournisseur %(name)s."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:343
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:354
+msgid "AI-01: External PII transmission is locked OFF by Zero-Trust policy."
+msgstr "AI-01 : l'envoi de données personnelles vers l'extérieur est bloqué par la politique zéro confiance."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,help:alter3d_ai_copilot.field_alter3d_ai_provider__allow_external_pii
+msgid "AI-01: Raw customer PII, costs, margins, bank balances, and 60/40 equity are scrubbed server-side."
+msgstr "AI-01 : les données personnelles des clients, coûts, marges, soldes bancaires et répartition 60/40 sont retirés côté serveur avant l'envoi."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model,name:alter3d_ai_copilot.model_alter3d_ai_message
+msgid "ALTER3D AI Co-Pilot Message Turn"
+msgstr "Message du copilote IA ALTER3D"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model,name:alter3d_ai_copilot.model_alter3d_ai_usage_log
+msgid "ALTER3D AI Provider Call Usage Audit Log"
+msgstr "Journal d'audit des appels au fournisseur IA ALTER3D"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model,name:alter3d_ai_copilot.model_alter3d_ai_provider
+msgid "ALTER3D AI Provider Gateway"
+msgstr "Passerelle du fournisseur IA ALTER3D"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model,name:alter3d_ai_copilot.model_alter3d_ai_public_closer
+msgid "ALTER3D Brain #1 External Human-Like Public Closer"
+msgstr "Cerveau n°1 ALTER3D : closer public externe, ton naturel"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model,name:alter3d_ai_copilot.model_alter3d_ai_proposal
+msgid "ALTER3D Draft-Only AI Action Proposal"
+msgstr "Proposition d'action IA ALTER3D (brouillon uniquement)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model,name:alter3d_ai_copilot.model_alter3d_ai_thread
+msgid "ALTER3D In-ERP Role-Scoped AI Co-Pilot Thread"
+msgstr "Conversation avec le copilote IA ALTER3D (selon le rôle)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model,name:alter3d_ai_copilot.model_alter3d_ai_briefing
+msgid "ALTER3D Owner Daily Briefing & Missed-Task Watchdog"
+msgstr "Briefing quotidien du propriétaire et suivi des tâches oubliées"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model,name:alter3d_ai_copilot.model_alter3d_ai_voice_engine
+msgid "ALTER3D Pluggable AI Voice Engine (Vocaux .ogg/opus)"
+msgstr "Moteur vocal IA ALTER3D (vocaux .ogg/opus)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model,name:alter3d_ai_copilot.model_alter3d_ai_scrubber
+msgid "ALTER3D Zero-Trust AI Payload Scrubber & Injection Guard"
+msgstr "Filtre de données IA et protection anti-injection ALTER3D (zéro confiance)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__endpoint_url
+msgid "API Endpoint URL"
+msgstr "URL du point d'accès API"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__api_key_masked
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__api_key_masked
+msgid "API Key Status"
+msgstr "Statut de la clé API"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_message__status__access_denied
+msgid "Access Denied (P16-03)"
+msgstr "Accès refusé"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__active
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__active
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_thread__state__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__actor_user_id
+msgid "Actor User"
+msgstr "Utilisateur à l'origine"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_voice_engine_form
+msgid "Adapter Configuration"
+msgstr "Configuration de l'adaptateur"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_owner_alert__alert_type
+msgid "Alert Type"
+msgstr "Type d'alerte"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__detected_script__arabizi
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_thread__script_preference__arabizi
+msgid "Algerian Arabizi"
+msgstr "Arabizi algérien"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_message__status__ok
+msgid "Answered"
+msgstr "Répondu"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_proposal_form
+msgid "Approve & Execute Draft (Human)"
+msgstr "Valider et exécuter le brouillon"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_proposal__state__approved_executed
+msgid "Approved & Executed"
+msgstr "Validé et exécuté"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__approved_at
+msgid "Approved / Decided At"
+msgstr "Validé / décidé le"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_thread__state__archived
+msgid "Archived"
+msgstr "Archivé"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_thread_form
+msgid "Ask Darja / Arabizi / Français / English Co-Pilot"
+msgstr "Demander au copilote (Darja, arabizi, français, anglais)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__prompt_input
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_thread_form
+msgid "Ask Darja Co-Pilot"
+msgstr "Demander au copilote Darja"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__include_voice_note
+msgid "Attach .ogg/opus Vocaux Metadata"
+msgstr "Joindre les métadonnées du vocal .ogg/opus"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_thread__script_preference__auto
+msgid "Auto-Mirror (Darja / Arabizi / FR / EN)"
+msgstr "Même langue que le client (Darja, arabizi, FR, EN)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__status__blocked
+msgid "Blocked"
+msgstr "Bloqué"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__blocked_count
+msgid "Blocked Attempts"
+msgstr "Tentatives bloquées"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__intent_code__blocked_injection
+msgid "Blocked — Prompt Injection"
+msgstr "Bloqué : injection de consigne"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_public_closer_list
+msgid "Brain #1 — External Darja Public Closer"
+msgstr "Cerveau n°1 : closer public externe en darja"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__brain_type__public_closer
+msgid "Brain #1 — External Public Closer"
+msgstr "Cerveau n°1 : closer public externe"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_public_closer_form
+msgid "Brain #1 — Isolated Public Closer"
+msgstr "Cerveau n°1 : closer public isolé"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__brain_type__cod_rescue
+msgid "Brain #1 — PRO-12 COD Rescue"
+msgstr "Relance COD (assistant client)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__brain_type__internal_copilot
+msgid "Brain #2 — In-ERP Role Co-Pilot"
+msgstr "Cerveau n°2 : copilote interne selon le rôle"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__brain_type__briefing_watchdog
+msgid "Brain #2 — Owner Briefing & Watchdog"
+msgstr "Cerveau n°2 : briefing du propriétaire et suivi des tâches"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_briefing_form
+msgid "Briefing Configuration"
+msgstr "Configuration du briefing"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__briefing_date
+msgid "Briefing Date"
+msgstr "Date du briefing"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__name
+msgid "Briefing Ref"
+msgstr "Réf. du briefing"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__briefing_type
+msgid "Briefing Slot"
+msgstr "Créneau du briefing"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__language
+msgid "Briefing Style"
+msgstr "Style du briefing"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__status__budget_exceeded
+msgid "Budget Exceeded"
+msgstr "Budget dépassé"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_sale_order__alter3d_is_cod_order
+msgid "COD Order (Contre-Remboursement)"
+msgstr "Commande COD (contre-remboursement)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__purpose
+msgid "Call Purpose (Sanitized)"
+msgstr "Objet de l'appel (nettoyé)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__status
+msgid "Call Status"
+msgstr "Statut de l'appel"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__webhook_secret
+msgid "Callback Webhook Secret"
+msgstr "Secret du webhook de rappel"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__called_at
+msgid "Called At"
+msgstr "Appelé le"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_proposal_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_proposal__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:213
+msgid "Cannot create an AI Co-Pilot thread owned by another user."
+msgstr "Impossible de créer une conversation du copilote IA au nom d'un autre utilisateur."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__payload_json
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_proposal_form
+msgid "Canonical Draft Payload (JSON)"
+msgstr "Contenu du brouillon (JSON)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__intent_code__catalog_price
+msgid "Catalog & Public Price"
+msgstr "Catalogue et prix public"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__name
+msgid "Closer Ref"
+msgstr "Réf. du closer"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__reply_text
+msgid "Co-Pilot Reply"
+msgstr "Réponse du copilote"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__company_id
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__company_id
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__company_id
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__company_id
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__company_id
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__company_id
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__company_id
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__completion_tokens
+msgid "Completion Tokens"
+msgstr "Jetons de réponse"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__handoff_reason__complex_cad_upload
+msgid "Complex CAD / Custom Engineering File"
+msgstr "Fichier CAO complexe / étude sur mesure"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__sales_today_dzd
+msgid "Confirmed Sales Today (DA)"
+msgstr "Ventes confirmées aujourd'hui (DA)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__name
+msgid "Conversation Ref"
+msgstr "Réf. de la conversation"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__ai_message_ids
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_thread_form
+msgid "Conversation Turns"
+msgstr "Messages"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__proposal_id
+msgid "Created Draft Proposal"
+msgstr "Proposition créée"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:237
+msgid "Cross-company AI Co-Pilot access refused."
+msgstr "Accès refusé : ce copilote IA appartient à une autre société."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:331
+msgid "Cross-company AI proposal approval refused."
+msgstr "Validation refusée : cette proposition IA appartient à une autre société."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:842
+msgid "Cross-company PRO-12 COD rescue refused."
+msgstr "Sauvetage COD PRO-12 refusé : la commande appartient à une autre société."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:453
+msgid "Cross-company activity target refused."
+msgstr "Activité refusée : la cible appartient à une autre société."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_briefing.py:181
+msgid "Cross-company briefing access refused."
+msgstr "Accès refusé : ce briefing appartient à une autre société."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__handoff_reason__customer_anger
+msgid "Customer Anger / Complaint"
+msgstr "Client mécontent / réclamation"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__inbound_text
+msgid "Customer Inquiry"
+msgstr "Demande du client"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:371
+msgid "Daily AI token budget cap must be strictly positive."
+msgstr "Le plafond quotidien de jetons IA doit être supérieur à zéro."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__max_daily_tokens
+msgid "Daily Token Budget Cap"
+msgstr "Plafond quotidien de jetons"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_provider_form
+msgid "Daily Token Cap & Masked Status"
+msgstr "Plafond quotidien de jetons et statut masqué"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_briefing__language__darja_fr
+msgid "Darja + Français"
+msgstr "Darja + Français"
+
+#. module: alter3d_ai_copilot
+#: model:ir.ui.menu,name:alter3d_ai_copilot.menu_alter3d_ai_copilot_root
+msgid "Darja AI Co-Pilot"
+msgstr "Copilote IA Darja"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__detected_script__darja_arabic
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_thread__script_preference__darja_arabic
+msgid "Darja Arabic (الدارجة)"
+msgstr "Arabe darja (الدارجة)"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:305
+msgid "Decided or executed AI proposals are immutable audit records."
+msgstr "Les propositions IA décidées ou exécutées sont des enregistrements d'audit non modifiables."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:312
+msgid "Decided or executed AI proposals cannot be deleted."
+msgstr "Impossible de supprimer une proposition IA décidée ou exécutée."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_provider__provider_kind__deepseek_v4_flash
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__provider_kind__deepseek_v4_flash
+msgid "DeepSeek V4.1 Flash API"
+msgstr "DeepSeek V4.1 Flash API"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__default_duration_sec
+msgid "Default Clip Duration (s)"
+msgstr "Durée d'extrait par défaut (s)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__is_default
+msgid "Default Company Provider"
+msgstr "Fournisseur par défaut de la société"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__is_default
+msgid "Default Voice Engine"
+msgstr "Moteur vocal par défaut"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__intent_code
+msgid "Detected Intent"
+msgstr "Intention détectée"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__detected_script
+msgid "Detected Script"
+msgstr "Écriture détectée"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:336
+msgid "Direct AI provider counter/state mutation refused (RC-2)."
+msgstr "Modification directe des compteurs ou de l'état du fournisseur IA refusée (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:417
+msgid "Direct AI provider gateway invocation requires internal capability token (RC-2)."
+msgstr "L'appel direct à la passerelle du fournisseur IA exige un jeton interne d'autorisation (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:98
+msgid "Direct PRO-12 rescue tracking write refused (RC-2)."
+msgstr "Modification directe du suivi de sauvetage PRO-12 refusée (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:262
+msgid "Direct assignment of AI approval or execution metadata is forbidden (RC-2)."
+msgstr "Il est interdit de renseigner directement les données de validation ou d'exécution d'une proposition IA (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:1123
+msgid "Direct creation of AI conversation turns is forbidden (RC-2)."
+msgstr "Il est interdit de créer directement des messages de conversation IA (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:260
+msgid "Direct creation of AI proposals in non-draft state is forbidden (RC-2)."
+msgstr "Il est interdit de créer directement une proposition IA hors de l'état brouillon (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:597
+msgid "Direct creation of AI usage audit logs is forbidden (RC-2)."
+msgstr "Il est interdit de créer directement des journaux d'audit d'usage IA (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_briefing.py:163
+msgid "Direct modification of AI briefing counters or state is forbidden (RC-2)."
+msgstr "Il est interdit de modifier directement les compteurs ou l'état d'un briefing IA (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_briefing.py:200
+msgid "Direct modification of AI briefing metrics or state is forbidden (RC-2)."
+msgstr "Il est interdit de modifier directement les indicateurs ou l'état d'un briefing IA (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:300
+msgid "Direct modification of AI proposal state, approval, or execution metadata is forbidden (RC-2)."
+msgstr "Il est interdit de modifier directement l'état, la validation ou l'exécution d'une proposition IA (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:263
+msgid "Direct modification of Public Closer output or state is forbidden (RC-2)."
+msgstr "Il est interdit de modifier directement la réponse ou l'état du closer public (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:278
+msgid "Direct modification of Public Closer outputs or states is forbidden (RC-2)."
+msgstr "Il est interdit de modifier directement les réponses ou les états du closer public (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:317
+msgid "Direct voice engine synthesis requires internal capability token (RC-2)."
+msgstr "La synthèse vocale directe exige un jeton interne d'autorisation (RC-2)."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__owner_alert_id
+msgid "Dispatched Owner Push/WhatsApp Alert"
+msgstr "Alerte push/WhatsApp envoyée au propriétaire"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_briefing__state__notified
+msgid "Dispatched to Owners"
+msgstr "Envoyé aux propriétaires"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_briefing__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_proposal__proposal_type__draft_quotation
+msgid "Draft Customer Quotation (sale.order draft)"
+msgstr "Devis client en brouillon (sale.order)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_proposal__proposal_type__draft_stock_request
+msgid "Draft Internal Stock Request"
+msgstr "Demande de stock interne en brouillon"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_message__status__proposal_created
+msgid "Draft Proposal Created"
+msgstr "Proposition en brouillon créée"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__proposal_type
+msgid "Draft Proposal Type"
+msgstr "Type de proposition"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__proposal_ids
+#: model:ir.ui.menu,name:alter3d_ai_copilot.menu_alter3d_ai_proposals
+msgid "Draft Proposals"
+msgstr "Brouillons IA"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_thread_form
+msgid "Draft Proposals (Human Approval Required)"
+msgstr "Brouillons IA (validation humaine requise)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_proposal__proposal_type__draft_purchase_request
+msgid "Draft Purchase Request (purchase.order draft)"
+msgstr "Demande d'achat en brouillon (purchase.order)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_proposal__proposal_type__draft_whatsapp_message
+msgid "Draft Transactional WhatsApp Confirmation (R-21)"
+msgstr "Brouillon confirmation WhatsApp"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_proposal__state__draft
+msgid "Draft — Pending Human Approval"
+msgstr "Brouillon : en attente de validation humaine"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_proposal_form
+msgid "Draft-Only Proposal Metadata"
+msgstr "Données de la proposition (brouillon uniquement)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_voice_engine__adapter_kind__elevenlabs
+msgid "ElevenLabs Approved Voice Clone"
+msgstr "Voix clonée ElevenLabs approuvée"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__provider_kind
+msgid "Engine"
+msgstr "Moteur"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__detected_script__english
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_thread__script_preference__english
+msgid "English"
+msgstr "Anglais"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:774
+msgid "Enter a prompt before asking the Darja AI Co-Pilot."
+msgstr "Saisissez une consigne avant d'interroger le copilote IA Darja."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_briefing__briefing_type__evening
+msgid "Evening Owner Briefing (Msa)"
+msgstr "Briefing du soir du propriétaire (Msa)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_thread_form
+msgid "Ex: Quelle est la liste des spools PLA ? / Create draft quote / Watchdog"
+msgstr "Ex : Quelle est la liste des bobines PLA ? / Créer un devis en brouillon / Tâches oubliées"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__executed_model
+msgid "Executed Target Model"
+msgstr "Modèle cible exécuté"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__executed_res_id
+msgid "Executed Target Record ID"
+msgstr "ID de l'enregistrement cible exécuté"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__execution_result_summary
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_proposal_form
+msgid "Execution Result"
+msgstr "Résultat de l'exécution"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__summary_text
+msgid "Executive Briefing & Watchdog Summary"
+msgstr "Résumé du briefing et des tâches oubliées"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_briefing_form
+msgid "Executive Briefing Summary"
+msgstr "Résumé du briefing"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__expired_desiccant_spool_count
+msgid "Expired Desiccant / Wet Spools"
+msgstr "Bobines humides / dessiccant expiré"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__allow_external_pii
+msgid "External PII Transmission (Locked OFF)"
+msgstr "Envoi de données personnelles à l'extérieur (bloqué)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_briefing_form
+msgid "Financial Snapshot (Owner / Finance / Manager Only)"
+msgstr "Situation financière (propriétaire, finance et responsable uniquement)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_briefing__language__french
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__detected_script__french
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_thread__script_preference__french
+msgid "Français"
+msgstr "Français"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__intent_code__general_greeting
+msgid "General Warm Greeting"
+msgstr "Salutation simple"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_public_closer_form
+msgid "Generate Darja Closer Reply"
+msgstr "Générer la réponse en darja"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_briefing__state__generated
+msgid "Generated"
+msgstr "Généré"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__generated_at
+msgid "Generated At"
+msgstr "Généré le"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__generated_by
+msgid "Generated By"
+msgstr "Généré par"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__handoff_reason
+msgid "Handoff Reason"
+msgstr "Motif du passage à un humain"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_proposal_form
+msgid "Human Approval & Audit Attribution (P16-05)"
+msgstr "Validation humaine et suivi"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__approved_by
+msgid "Human Approver"
+msgstr "Validé par"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_public_closer_form
+msgid "Human Cadence & Silent Handoff"
+msgstr "Rythme humain et passage discret"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__decision_note
+msgid "Human Decision Note"
+msgstr "Note de décision"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__typing_delay_sec
+msgid "Human Typing Delay (4–12s)"
+msgstr "Délai de frappe humain (4 à 12 s)"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:565
+msgid "Human actor required to cancel AI proposals."
+msgstr "Seul un utilisateur humain peut annuler une proposition IA."
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_public_closer_form
+msgid "Human-Like 1–3 Bubble Reply Preview"
+msgstr "Aperçu de la réponse (1 à 3 bulles)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__reply_preview
+msgid "Human-Like Reply Preview"
+msgstr "Aperçu de la réponse"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__idempotency_key
+msgid "Idempotency Key"
+msgstr "Clé anti-doublon"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:235
+msgid "In-ERP AI Co-Pilot requires an active internal user."
+msgstr "Le copilote IA de l'ERP exige un utilisateur interne actif."
+
+#. module: alter3d_ai_copilot
+#: model:ir.ui.menu,name:alter3d_ai_copilot.menu_alter3d_ai_threads
+msgid "In-ERP Co-Pilot"
+msgstr "Copilote IA interne"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_thread_form
+msgid "In-ERP Darja AI Co-Pilot"
+msgstr "Copilote IA Darja interne"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_thread_list
+msgid "In-ERP Darja AI Co-Pilot Threads"
+msgstr "Conversations du copilote IA Darja"
+
+#. module: alter3d_ai_copilot
+#: model:ir.actions.act_window,name:alter3d_ai_copilot.action_alter3d_ai_threads
+msgid "In-ERP Darja Co-Pilot"
+msgstr "Copilote IA Darja interne"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_public_closer_form
+msgid "Inbound Customer Message"
+msgstr "Message reçu du client"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__state__blocked
+msgid "Injection Blocked"
+msgstr "Injection bloquée"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__public_context_json
+msgid "Isolated Catalog-Only Context (Scrubbed)"
+msgstr "Contexte catalogue uniquement (nettoyé)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_public_closer_form
+msgid "Isolated Catalog-Only Snapshot (Zero Costs)"
+msgstr "Aperçu catalogue uniquement (sans aucun coût)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_public_closer_form
+msgid "Isolated Public Inquiry"
+msgstr "Demande publique isolée"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__script_preference
+msgid "Language Mode"
+msgstr "Mode de langue"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__last_reply
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_thread_form
+msgid "Latest Co-Pilot Reply"
+msgstr "Dernière réponse du copilote"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__transport_mode__live
+msgid "Live"
+msgstr "Réel"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:290
+msgid "Live ElevenLabs voice engine requires an API key secret."
+msgstr "Le moteur vocal ElevenLabs en mode réel exige une clé API secrète."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_provider__transport_mode__live
+msgid "Live External API (Owner Authorized)"
+msgstr "API externe en réel (autorisée par le propriétaire)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_voice_engine__transport_mode__live
+msgid "Live Voice Synthesis (Owner Authorized)"
+msgstr "Synthèse vocale en réel (autorisée par le propriétaire)"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:424
+msgid "Live external AI inference is not authorized by an Operational Owner."
+msgstr "L'IA externe en mode réel n'a pas été autorisée par un propriétaire opérationnel."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:288
+msgid "Live voice synthesis requires Operational Owner authorization."
+msgstr "La synthèse vocale en réel exige l'autorisation d'un propriétaire opérationnel."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_provider__provider_kind__simulation_local
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__provider_kind__simulation_local
+msgid "Local Deterministic ERP Engine ($0 Offline)"
+msgstr "Moteur ERP local à règles fixes (0 $, hors ligne)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_voice_engine__adapter_kind__f5_tts_local
+msgid "Local F5-TTS (Algerian Darja)"
+msgstr "F5-TTS local (darja algérienne)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_provider__provider_kind__ollama_local
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__provider_kind__ollama_local
+msgid "Local Open-Source LLM via Ollama ($0 Offline — Qwen / Gemma)"
+msgstr "Modèle open source local via Ollama (0 $, hors ligne : Qwen / Gemma)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__matched_partner_id
+msgid "Matched Own Customer"
+msgstr "Client reconnu"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_briefing__briefing_type__watchdog
+msgid "Missed-Task Watchdog Scan"
+msgstr "Analyse des tâches oubliées"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__model_name
+msgid "Model"
+msgstr "Modèle"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__model_name
+msgid "Model Identifier"
+msgstr "Identifiant du modèle"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_briefing__briefing_type__morning
+msgid "Morning Owner Briefing (Sabah)"
+msgstr "Briefing du matin du propriétaire (Sabah)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__handoff_reason__none
+msgid "None"
+msgstr "Aucun"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__status__ok
+msgid "OK"
+msgstr "OK"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_provider__transport_mode__simulation
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_voice_engine__transport_mode__simulation
+msgid "Offline Simulation ($0, Zero External HTTP)"
+msgstr "Simulation hors ligne (0 $, aucun appel externe)"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_briefing.py:183
+msgid "Only Operational Owners, Managers, or Finance may generate AI Owner Briefings."
+msgstr "Seuls les propriétaires opérationnels, les responsables ou la finance peuvent générer un briefing IA du propriétaire."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:844
+msgid "Only Owner, Manager, or Sales may run PRO-12 COD confirmation rescue."
+msgstr "Seuls le propriétaire, un responsable ou les ventes peuvent lancer le sauvetage de confirmation COD (PRO-12)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:567
+msgid "Only draft proposals can be cancelled."
+msgstr "Seules les propositions en brouillon peuvent être annulées."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:535
+msgid "Only draft proposals can be rejected."
+msgstr "Seules les propositions en brouillon peuvent être rejetées."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__pending_receivables_dzd
+msgid "Open Customer Balances (DA)"
+msgstr "Soldes clients ouverts (DA)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_provider__provider_kind__opencode_api
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__provider_kind__opencode_api
+msgid "OpenCode Cheap Gateway API"
+msgstr "API passerelle OpenCode (économique)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__org_token_masked
+msgid "Org Token Status"
+msgstr "Statut du jeton de l'organisation"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__org_secret_token
+msgid "Organization / Gateway Secret Token"
+msgstr "Jeton secret de l'organisation / passerelle"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__overdue_client_piece_count
+msgid "Overdue Client Pieces (INTAKE-01)"
+msgstr "Pièces clients en retard"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__overdue_repair_count
+msgid "Overdue Customer Repairs"
+msgstr "Réparations clients en retard"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__overdue_repair_hours_threshold
+msgid "Overdue Repair Threshold (hrs)"
+msgstr "Seuil de retard des réparations (h)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__intent_code__own_order_status
+msgid "Own Order Status"
+msgstr "Statut de sa commande"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__live_authorized
+msgid "Owner Authorized Live Inference"
+msgstr "Inférence réelle autorisée par le propriétaire"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__live_authorized
+msgid "Owner Authorized Live Voice Synthesis"
+msgstr "Synthèse vocale réelle autorisée par le propriétaire"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_briefing_form
+msgid "Owner Briefing & Missed-Task Watchdog"
+msgstr "Briefing du propriétaire et tâches oubliées"
+
+#. module: alter3d_ai_copilot
+#: model:ir.actions.act_window,name:alter3d_ai_copilot.action_alter3d_ai_briefings
+#: model:ir.ui.menu,name:alter3d_ai_copilot.menu_alter3d_ai_briefings
+msgid "Owner Briefings & Watchdog"
+msgstr "Briefings du propriétaire et tâches oubliées"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_briefing_list
+msgid "Owner Daily Briefings & Missed-Task Watchdog"
+msgstr "Briefings quotidiens du propriétaire et tâches oubliées"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_briefing.py:179
+msgid "Owner briefings require an active internal management user."
+msgstr "Les briefings du propriétaire exigent un utilisateur interne actif de la direction."
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_provider_form
+msgid "Owner-Only API Credentials (RC-4 Protected)"
+msgstr "Identifiants API (propriétaire uniquement, protégés RC-4)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_voice_engine_form
+msgid "Owner-Only Voice API Credentials (RC-4)"
+msgstr "Identifiants API vocale (propriétaire uniquement, RC-4)"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:377
+msgid "P16-01: Live external AI inference requires Operational Owner authorization and API key."
+msgstr "P16-01 : l'IA externe en mode réel exige l'autorisation d'un propriétaire opérationnel et une clé API."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:523
+msgid "P16-03 / AI-PARTNER-AUDIT-01: Access denied — only Operational Owners can query partner and team activity."
+msgstr "P16-03 / AI-PARTNER-AUDIT-01 : accès refusé. Seuls les propriétaires opérationnels peuvent consulter l'activité des partenaires et de l'équipe."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:392
+msgid "P16-03 / B-01: Access denied — your role cannot read company bank or cash balances."
+msgstr "P16-03 / B-01 : accès refusé. Votre rôle ne permet pas de consulter les soldes bancaires ou de caisse de la société."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:377
+msgid "P16-03 / B-01: Access denied — your role cannot read financial margins."
+msgstr "P16-03 / B-01 : accès refusé. Votre rôle ne permet pas de consulter les marges."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:407
+msgid "P16-03 / B-01: Access denied — your role cannot read shareholding or 60/40 equity data."
+msgstr "P16-03 / B-01 : accès refusé. Votre rôle ne permet pas de consulter l'actionnariat ou la répartition 60/40."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:361
+msgid "P16-03 / B-01: Access denied — your role cannot read supplier or product costs."
+msgstr "P16-03 / B-01 : accès refusé. Votre rôle ne permet pas de consulter les coûts fournisseurs ou produits."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:422
+msgid "P16-03 / P15-03: Access denied — your role cannot read Financial BI KPI snapshots."
+msgstr "P16-03 / P15-03 : accès refusé. Votre rôle ne permet pas de consulter les indicateurs financiers (KPI)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:232
+msgid "P16-03: In-ERP AI Co-Pilot tools must execute under a real logged-in human user, never sudo()."
+msgstr "P16-03 : les outils du copilote IA doivent s'exécuter sous un vrai utilisateur connecté, jamais en sudo()."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:322
+msgid "P16-04: AI agent is strictly forbidden from self-approving proposals."
+msgstr "P16-04 : l'agent IA n'a pas le droit de valider ses propres propositions."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:247
+msgid "P16-04: AI proposals are strictly Draft-Only and cannot auto-post or auto-confirm records."
+msgstr "P16-04 : les propositions IA restent en brouillon. Elles ne peuvent ni comptabiliser ni confirmer un document seules."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:320
+msgid "P16-04: AI proposals cannot be approved under sudo() or SUPERUSER_ID; a real human must approve."
+msgstr "P16-04 : une proposition IA ne peut pas être validée en sudo() ou SUPERUSER_ID. Un vrai utilisateur doit la valider."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:325
+msgid "P16-04: Active internal human user is required to approve AI proposals."
+msgstr "P16-04 : un utilisateur interne actif est requis pour valider une proposition IA."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:328
+msgid "P16-04: Bootstrap recovery admin cannot approve operational AI proposals."
+msgstr "P16-04 : le compte administrateur de secours ne peut pas valider les propositions IA opérationnelles."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:258
+msgid "P16-04: Forging requested_by on AI proposal creation is forbidden."
+msgstr "P16-04 : il est interdit de falsifier le champ requested_by à la création d'une proposition IA."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:484
+msgid "P16-04: Proposal %s payload SHA-256 integrity mismatch; execution refused."
+msgstr "P16-04 : le contenu de la proposition %s ne correspond plus à son empreinte SHA-256. Exécution refusée."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:236
+msgid "P16-05: AI proposals cannot target restricted or posted accounting model \"%s\"."
+msgstr "P16-05 : une proposition IA ne peut pas viser le modèle comptable restreint ou comptabilisé « %s »."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:243
+msgid "P16-05: AI proposals may never target %s."
+msgstr "P16-05 : une proposition IA ne peut jamais viser %s."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:448
+msgid "P16-05: Cannot schedule AI activity on restricted model %s."
+msgstr "P16-05 : impossible de planifier une activité IA sur le modèle restreint %s."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:249
+msgid "P16-06: Prompt injection or exfiltration attempt blocked (%s)."
+msgstr "P16-06 : tentative d'injection de consigne ou d'extraction de données bloquée (%s)."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__high_risk_cod_hold_count
+msgid "PRO-08 High-Risk COD Holds"
+msgstr "Commandes COD à risque"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_sale_order__alter3d_cod_rescue_sent_at
+msgid "PRO-12 COD Rescue Queued At"
+msgstr "Relance COD planifiée le"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:840
+msgid "PRO-12 COD rescue requires an active internal staff user."
+msgstr "Le sauvetage COD PRO-12 exige un utilisateur interne actif."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_sale_order__alter3d_cod_rescue_msg_id
+msgid "PRO-12 Rescue WhatsApp Draft"
+msgstr "Brouillon WhatsApp relance COD"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__unconfirmed_cod_30m_count
+msgid "PRO-12 Unconfirmed COD >=30m"
+msgstr "COD non confirmés (30 min+)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,help:alter3d_ai_copilot.field_sale_order__alter3d_is_cod_order
+msgid "PRO-12: Flags draft quotations intended for Algerian Cash-on-Delivery (COD) confirmation."
+msgstr "Signale les devis en brouillon destinés à une confirmation paiement à la livraison (COD)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:856
+msgid "PRO-12: Order %s is already confirmed or closed."
+msgstr "PRO-12 : la commande %s est déjà confirmée ou clôturée."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:864
+msgid "PRO-12: Order %s is newer than %s minutes; wait until 30 minutes elapse before COD rescue."
+msgstr "PRO-12 : la commande %s date de moins de %s minutes. Attendez 30 minutes avant le sauvetage COD."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:858
+msgid "PRO-12: Order %s is not marked as a Cash-on-Delivery (COD) order."
+msgstr "PRO-12 : la commande %s n'est pas marquée comme commande COD."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:870
+msgid "PRO-12: Valid company Customer is required before queuing COD rescue."
+msgstr "PRO-12 : un client valide de la société est requis avant de mettre le sauvetage COD en file."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__payload_sha256
+msgid "Payload SHA-256 Binding"
+msgstr "Empreinte SHA-256 du contenu"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__state__draft
+msgid "Pending"
+msgstr "En attente"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__pending_ai_proposal_count
+msgid "Pending AI Proposals"
+msgstr "Propositions IA en attente"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__tool_result_json
+msgid "Permitted Tool Snapshot (JSON)"
+msgstr "Outils autorisés (JSON)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_voice_engine__adapter_kind__prerecorded_clip
+msgid "Pre-Recorded Approved Darja Clip"
+msgstr "Extrait darja pré-enregistré et approuvé"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__handoff_reason__price_floor_haggle
+msgid "Price-Floor Haggling"
+msgstr "Marchandage sous le prix plancher"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__intent_code__lead_time
+msgid "Production & Delivery Lead Time"
+msgstr "Délais de production et de livraison"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__prompt_text
+msgid "Prompt (Sanitized)"
+msgstr "Consigne (nettoyée)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__injection_blocked
+msgid "Prompt Injection Blocked"
+msgstr "Injection de consigne bloquée"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_message__status__blocked_injection
+msgid "Prompt Injection Blocked (P16-06)"
+msgstr "Instruction suspecte bloquée"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__handoff_reason__prompt_injection
+msgid "Prompt Injection Refused"
+msgstr "Injection de consigne refusée"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__prompt_tokens
+msgid "Prompt Tokens"
+msgstr "Jetons de consigne"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:480
+msgid "Proposal %s is no longer pending approval (state=%s)."
+msgstr "La proposition %s n'est plus en attente de validation (état : %s)."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__name
+msgid "Proposal Ref"
+msgstr "Réf. de la proposition"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__proposal_count
+msgid "Proposals"
+msgstr "Propositions"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__summary
+msgid "Proposed Action Summary"
+msgstr "Résumé de l'action proposée"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_proposal_form
+msgid "Proposed Summary & Rationale"
+msgstr "Résumé proposé et justification"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_provider_form
+msgid "Provider & Zero-Trust Budget"
+msgstr "Fournisseur et budget (zéro confiance)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__api_key_secret
+msgid "Provider API Key"
+msgstr "Clé API du fournisseur"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__name
+msgid "Provider Label"
+msgstr "Nom du fournisseur"
+
+#. module: alter3d_ai_copilot
+#: model:ir.actions.act_window,name:alter3d_ai_copilot.action_alter3d_ai_public_closer
+#: model:ir.ui.menu,name:alter3d_ai_copilot.menu_alter3d_ai_public_closer
+msgid "Public Closer (Brain #1)"
+msgstr "Closer public (cerveau n°1)"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:271
+msgid "Public Closer outputs and states are server-computed only (RC-2)."
+msgstr "Les réponses et les états du closer public sont calculés par le serveur uniquement (RC-2)."
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_briefing_form
+msgid "Push & WhatsApp Owners"
+msgstr "Notifier les propriétaires (push et WhatsApp)"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:878
+msgid "R-21 / PRO-12: Customer has opted out (STOP / Refused); COD rescue WhatsApp draft refused."
+msgstr "R-21 / PRO-12 : le client s'est désinscrit (STOP / refusé). Brouillon WhatsApp de sauvetage COD refusé."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_public_closer.py:882
+msgid "R-21 / PRO-12: Customer transactional WhatsApp consent must be Granted before queuing COD rescue."
+msgstr "R-21 / PRO-12 : le consentement WhatsApp transactionnel du client doit être accordé avant de mettre le sauvetage COD en file."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:245
+msgid "R-21: AI proposals may never propose promotional or broadcast WhatsApp messages."
+msgstr "R-21 : une proposition IA ne peut jamais proposer de message WhatsApp promotionnel ou de diffusion de masse."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:183
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:194
+msgid "RC-4: AI provider API secrets are restricted strictly to Operational Owners."
+msgstr "RC-4 : les secrets API des fournisseurs IA sont réservés aux propriétaires opérationnels."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:212
+msgid "RC-4: Exporting AI provider secret fields is forbidden."
+msgstr "RC-4 : l'export des champs secrets des fournisseurs IA est interdit."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:155
+msgid "RC-4: Exporting voice engine secret fields is forbidden."
+msgstr "RC-4 : l'export des champs secrets des moteurs vocaux est interdit."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:270
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:275
+msgid "RC-4: Filtering aggregates on AI provider secret fields is forbidden."
+msgstr "RC-4 : le filtrage des totaux sur les champs secrets des fournisseurs IA est interdit."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:206
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:211
+msgid "RC-4: Filtering aggregates on voice engine secret fields is forbidden."
+msgstr "RC-4 : le filtrage des totaux sur les champs secrets des moteurs vocaux est interdit."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:265
+msgid "RC-4: Grouping or aggregating AI provider secret fields is forbidden."
+msgstr "RC-4 : le regroupement ou le calcul de totaux sur les champs secrets des fournisseurs IA est interdit."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:201
+msgid "RC-4: Grouping or aggregating voice engine secret fields is forbidden."
+msgstr "RC-4 : le regroupement ou le calcul de totaux sur les champs secrets des moteurs vocaux est interdit."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:254
+msgid "RC-4: Ordering by AI provider secret fields is forbidden."
+msgstr "RC-4 : le tri sur les champs secrets des fournisseurs IA est interdit."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:198
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:220
+msgid "RC-4: Ordering by voice engine secret fields is forbidden."
+msgstr "RC-4 : le tri sur les champs secrets des moteurs vocaux est interdit."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:173
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:181
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:185
+msgid "RC-4: Searching on voice engine secret fields is forbidden."
+msgstr "RC-4 : la recherche sur les champs secrets des moteurs vocaux est interdite."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:230
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:238
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:242
+msgid "RC-4: Searching or filtering on AI provider secret fields is forbidden."
+msgstr "RC-4 : la recherche ou le filtrage sur les champs secrets des fournisseurs IA est interdit."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:126
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:137
+msgid "RC-4: Voice engine API secrets are restricted strictly to Operational Owners."
+msgstr "RC-4 : les secrets API des moteurs vocaux sont réservés aux propriétaires opérationnels."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__tool_used
+msgid "Read Tool / Action"
+msgstr "Outil / action de lecture"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__target_res_id
+msgid "Referenced Record ID"
+msgstr "ID de l'enregistrement concerné"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__error_detail
+msgid "Refusal Detail (Redacted)"
+msgstr "Détail du refus (masqué)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_proposal_form
+msgid "Reject Proposal"
+msgstr "Rejeter la proposition"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_proposal__state__rejected
+msgid "Rejected by Human"
+msgstr "Rejeté par un humain"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__state__replied
+msgid "Replied (Isolated Catalog)"
+msgstr "Répondu (catalogue isolé)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__bubble_count
+msgid "Reply Bubbles (1–3)"
+msgstr "Bulles de réponse (1 à 3)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__reply_bubbles_json
+msgid "Reply Bubbles (JSON)"
+msgstr "Bulles de réponse (JSON)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_public_closer_form
+msgid "Reply Bubbles JSON"
+msgstr "Bulles de réponse JSON"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__requested_by
+msgid "Requested By"
+msgstr "Demandé par"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__requester_phone_masked
+msgid "Requester (Masked)"
+msgstr "Demandeur (masqué)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__requester_phone
+msgid "Requester WhatsApp Phone"
+msgstr "Téléphone WhatsApp du demandeur"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__require_human_approval
+msgid "Require Human Approval / Verified Clip (AI-01)"
+msgstr "Exiger une validation humaine / un extrait vérifié (AI-01)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_thread_form
+msgid "Role-Scoped Session (Strictly self.env.user)"
+msgstr "Session limitée au rôle (uniquement self.env.user)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_briefing_form
+msgid "Run Watchdog & Generate Briefing"
+msgstr "Analyser et générer le briefing"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:421
+msgid "Safety block: Live external AI HTTP calls are strictly disabled during tests."
+msgstr "Blocage de sécurité : les appels HTTP réels vers une IA externe sont désactivés pendant les tests."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:319
+msgid "Safety block: Live external voice synthesis HTTP calls are disabled in tests."
+msgstr "Blocage de sécurité : les appels HTTP réels de synthèse vocale externe sont désactivés pendant les tests."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_proposal__proposal_type__draft_activity_reminder
+msgid "Schedule Staff Follow-Up Activity"
+msgstr "Planifier une activité de suivi pour l'équipe"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__detected_script
+msgid "Script"
+msgstr "Écriture"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__payload_digest
+msgid "Scrubbed Payload Digest"
+msgstr "Empreinte du contenu nettoyé"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_thread_form
+msgid "Session Counters"
+msgstr "Compteurs de session"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__intent_code__handoff_cad_upload
+msgid "Silent Handoff — Complex CAD Upload"
+msgstr "Passage discret à un humain : fichier CAO complexe"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__intent_code__handoff_anger
+msgid "Silent Handoff — Customer Anger"
+msgstr "Passage discret à un humain : client mécontent"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__intent_code__handoff_price_floor
+msgid "Silent Handoff — Price-Floor Haggling"
+msgstr "Passage discret à un humain : marchandage sous le prix plancher"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_public_closer__state__handed_off
+msgid "Silent Human Handoff"
+msgstr "Passage discret à un humain"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__handoff_triggered
+msgid "Silent Human Handoff Triggered"
+msgstr "Passage discret à un humain déclenché"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__owner_alert_id
+msgid "Silent Owner Handoff Alert"
+msgstr "Alerte discrète au propriétaire"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_usage_log__transport_mode__simulation
+msgid "Simulation"
+msgstr "Simulation"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__thread_id
+msgid "Source AI Thread"
+msgstr "Conversation IA d'origine"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__stalled_print_job_count
+msgid "Stalled 3D Print Jobs"
+msgstr "Impressions 3D bloquées"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__stalled_hours_threshold
+msgid "Stalled Print Job Threshold (hrs)"
+msgstr "Seuil d'impression bloquée (h)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__state
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__state
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__state
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__state
+msgid "Status"
+msgstr "Statut"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_proposal__target_model
+msgid "Target ERP Model"
+msgstr "Modèle ERP visé"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__user_id
+msgid "Thread Owner"
+msgstr "Propriétaire de la conversation"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__created_at
+msgid "Timestamp"
+msgstr "Horodatage"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__tokens_used_today
+msgid "Tokens Used Today"
+msgstr "Jetons utilisés aujourd'hui"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__title
+msgid "Topic"
+msgstr "Sujet"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_thread_form
+msgid "Topic (e.g. Stock filament, Devis client, Queue Atelier)"
+msgstr "Sujet (ex. : stock filament, devis client, file d'attente atelier)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__total_calls_count
+msgid "Total Audited Calls"
+msgstr "Total des appels audités"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_usage_log_list
+msgid "Total Redactions"
+msgstr "Total des données masquées"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__total_tokens
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_usage_log_list
+msgid "Total Tokens"
+msgstr "Total des jetons"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__total_watchdog_alerts
+msgid "Total Watchdog Issues"
+msgstr "Total des anomalies détectées"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__transport_mode
+msgid "Transport"
+msgstr "Transport"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__transport_mode
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__transport_mode
+msgid "Transport Mode"
+msgstr "Mode de transport"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__status
+msgid "Turn Status"
+msgstr "Statut du message"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_thread__turn_count
+msgid "Turns"
+msgstr "Messages"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:220
+msgid "Unauthorized AI proposal state transition refused (RC-2)."
+msgstr "Changement d'état non autorisé d'une proposition IA refusé (RC-2)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:320
+msgid "Unauthorized AI provider secret access refused (RC-4)."
+msgstr "Accès non autorisé aux secrets du fournisseur IA refusé (RC-4)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:259
+msgid "Unauthorized voice engine secret access refused (RC-4)."
+msgstr "Accès non autorisé aux secrets du moteur vocal refusé (RC-4)."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:434
+msgid "Unknown or disallowed AI read tool: %s"
+msgstr "Outil de lecture IA inconnu ou non autorisé : %s"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:465
+msgid "Unsupported AI proposal execution type: %s"
+msgstr "Type d'exécution de proposition IA non pris en charge : %s"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:232
+msgid "Unsupported or forbidden AI proposal type: %s"
+msgstr "Type de proposition IA non pris en charge ou interdit : %s"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__usage_log_ids
+msgid "Usage Audit Logs"
+msgstr "Journaux d'audit d'usage"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_provider__usage_date
+msgid "Usage Counter Date"
+msgstr "Date du compteur d'usage"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_message__actor_user_id
+msgid "User"
+msgstr "Utilisateur"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_public_closer_form
+msgid "Vocaux .ogg/opus Metadata"
+msgstr "Métadonnées du vocal .ogg/opus"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__voice_spec_json
+msgid "Vocaux .ogg/opus Metadata (JSON)"
+msgstr "Métadonnées du vocal .ogg/opus (JSON)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_voice_engine_form
+msgid "Vocaux Voice Engine (.ogg/opus)"
+msgstr "Moteur vocal (.ogg/opus)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.ui.menu,name:alter3d_ai_copilot.menu_alter3d_ai_voice_engines
+msgid "Vocaux Voice Engines"
+msgstr "Moteurs vocaux"
+
+#. module: alter3d_ai_copilot
+#: model:ir.actions.act_window,name:alter3d_ai_copilot.action_alter3d_ai_voice_engines
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_voice_engine_list
+msgid "Vocaux Voice Engines (.ogg/opus)"
+msgstr "Moteurs vocaux (.ogg/opus)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__api_key_secret
+msgid "Voice API Key (ElevenLabs / TTS)"
+msgstr "Clé API vocale (ElevenLabs / TTS)"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__adapter_kind
+msgid "Voice Adapter"
+msgstr "Adaptateur vocal"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_public_closer__voice_engine_id
+msgid "Voice Engine (Vocaux)"
+msgstr "Moteur vocal"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__name
+msgid "Voice Engine Name"
+msgstr "Nom du moteur vocal"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__voice_profile_name
+msgid "Voice Profile / Clip Pack"
+msgstr "Profil vocal / pack d'extraits"
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_voice_engine__endpoint_url
+msgid "Voice Synthesis Endpoint"
+msgstr "Point d'accès de synthèse vocale"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:285
+msgid "Voice clip default duration must be > 0s and <= 300s."
+msgstr "La durée d'extrait par défaut doit être supérieure à 0 s et ne pas dépasser 300 s."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_voice_engine.py:324
+msgid "Voice note transcript cannot be empty."
+msgstr "La transcription du vocal ne peut pas être vide."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_briefing__watchdog_items_json
+msgid "Watchdog Details (JSON)"
+msgstr "Détails de l'analyse (JSON)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_briefing_form
+msgid "Watchdog Matched Items (JSON)"
+msgstr "Éléments signalés (JSON)"
+
+#. module: alter3d_ai_copilot
+#: model_terms:ir.ui.view,arch_db:alter3d_ai_copilot.view_alter3d_ai_briefing_form
+msgid "Watchdog Queue Counters (Live Scan)"
+msgstr "Compteurs des files (analyse en cours)"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:225
+msgid "You can only interact with your own AI Co-Pilot threads."
+msgstr "Vous ne pouvez utiliser que vos propres conversations avec le copilote IA."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_copilot_thread.py:239
+msgid "You cannot execute AI Co-Pilot queries inside another user's thread."
+msgstr "Vous ne pouvez pas interroger le copilote IA dans la conversation d'un autre utilisateur."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:334
+msgid "Your role is not authorized to approve \"%(ptype)s\" AI proposals."
+msgstr "Votre rôle ne permet pas de valider les propositions IA de type « %(ptype)s »."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields,field_description:alter3d_ai_copilot.field_alter3d_ai_usage_log__redactions_count
+msgid "Zero-Trust Redactions Applied"
+msgstr "Données masquées (zéro confiance)"
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:386
+msgid "draft_purchase_request partner must be a Supplier of the same company."
+msgstr "Pour draft_purchase_request, le partenaire doit être un fournisseur de la même société."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:382
+msgid "draft_purchase_request proposal payload requires supplier partner_id."
+msgstr "Pour draft_purchase_request, le contenu de la proposition doit inclure le partner_id du fournisseur."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:353
+msgid "draft_quotation partner must be an existing Customer of the same company."
+msgstr "Pour draft_quotation, le partenaire doit être un client existant de la même société."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:349
+msgid "draft_quotation proposal payload requires partner_id."
+msgstr "Pour draft_quotation, le contenu de la proposition doit inclure partner_id."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_proposal.py:436
+msgid "draft_stock_request requires a company warehouse."
+msgstr "draft_stock_request exige un entrepôt de la société."
+
+#. module: alter3d_ai_copilot
+#. odoo-python
+#: code:addons/alter3d_ai_copilot/models/ai_provider.py:374
+msgid "simulation_local provider runs strictly in offline simulation mode."
+msgstr "Le fournisseur simulation_local fonctionne uniquement en simulation hors ligne."
+
+#. module: alter3d_ai_copilot
+#: model:ir.model.fields.selection,name:alter3d_ai_copilot.selection__alter3d_ai_briefing__language__darja_arabic
+msgid "دارجة جزائرية"
+msgstr "دارجة جزائرية"
+
+#. module: alter3d_ai_copilot
+#: model:ir.actions.act_window,name:alter3d_ai_copilot.action_alter3d_ai_public_closer
+#: model:ir.ui.menu,name:alter3d_ai_copilot.menu_alter3d_ai_public_closer
+msgid "Public Closer"
+msgstr "Closer public"

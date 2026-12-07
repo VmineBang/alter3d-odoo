@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="seq_alter3d_petty_cash_expense" model="ir.sequence">
+            <field name="name">ALTER3D Petty Cash Expense</field>
+            <field name="code">alter3d.petty.cash.expense</field>
+            <field name="prefix">PCE/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+        <record id="seq_alter3d_intercompany_entry" model="ir.sequence">
+            <field name="name">ALTER3D Inter-Company Entry</field>
+            <field name="code">alter3d.intercompany.entry</field>
+            <field name="prefix">ICO/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+        <record id="seq_alter3d_halal_contract" model="ir.sequence">
+            <field name="name">ALTER3D Halal Contract</field>
+            <field name="code">alter3d.halal.contract</field>
+            <field name="prefix">HAL/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <!-- 12 Pre-seeded Algerian Operating Expense Categories -->
+        <record id="expense_cat_01_loyer_kra" model="alter3d.expense.category">
+            <field name="sequence">10</field>
+            <field name="code">LOYER_KRA</field>
+            <field name="name">Loyer / Kra (Mensuel ou Annuel)</field>
+            <field name="default_spread_months">12</field>
+            <field name="scf_account_prefix">613</field>
+            <field name="default_description">Loyer atelier / local (Kra)</field>
+        </record>
+        <record id="expense_cat_02_sonelgaz" model="alter3d.expense.category">
+            <field name="sequence">20</field>
+            <field name="code">SONELGAZ</field>
+            <field name="name">Électricité &amp; Gaz (Sonelgaz)</field>
+            <field name="default_spread_months">3</field>
+            <field name="scf_account_prefix">607</field>
+            <field name="default_description">Facture Électricité &amp; Gaz Sonelgaz</field>
+        </record>
+        <record id="expense_cat_03_eau" model="alter3d.expense.category">
+            <field name="sequence">30</field>
+            <field name="code">EAU_SEAAL_ADE</field>
+            <field name="name">Eau (SEAAL / ADE)</field>
+            <field name="default_spread_months">3</field>
+            <field name="scf_account_prefix">607</field>
+            <field name="default_description">Facture Eau SEAAL / ADE</field>
+        </record>
+        <record id="expense_cat_04_internet_tel" model="alter3d.expense.category">
+            <field name="sequence">40</field>
+            <field name="code">INTERNET_TEL</field>
+            <field name="name">Internet Fibre / 4G &amp; Téléphone</field>
+            <field name="default_spread_months">1</field>
+            <field name="scf_account_prefix">626</field>
+            <field name="default_description">Abonnement Fibre / 4G &amp; lignes téléphoniques</field>
+        </record>
+        <record id="expense_cat_05_transport" model="alter3d.expense.category">
+            <field name="sequence">50</field>
+            <field name="code">TRANSPORT_CARBURANT</field>
+            <field name="name">Transport / Carburant / Coursier</field>
+            <field name="default_spread_months">1</field>
+            <field name="scf_account_prefix">624</field>
+            <field name="default_description">Carburant, déplacements &amp; coursier atelier</field>
+        </record>
+        <record id="expense_cat_06_publicite_ads" model="alter3d.expense.category">
+            <field name="sequence">60</field>
+            <field name="code">PUBLICITE_ADS</field>
+            <field name="name">Publicité (Facebook / Instagram / TikTok Ads)</field>
+            <field name="default_spread_months">1</field>
+            <field name="scf_account_prefix">623</field>
+            <field name="default_description">Campagnes sponsorisées réseaux sociaux</field>
+        </record>
+        <record id="expense_cat_07_entretien_local" model="alter3d.expense.category">
+            <field name="sequence">70</field>
+            <field name="code">ENTRETIEN_LOCAL</field>
+            <field name="name">Entretien &amp; Aménagement local</field>
+            <field name="default_spread_months">1</field>
+            <field name="scf_account_prefix">615</field>
+            <field name="default_description">Entretien, nettoyage &amp; aménagement atelier</field>
+        </record>
+        <record id="expense_cat_08_fournitures_bureau" model="alter3d.expense.category">
+            <field name="sequence">80</field>
+            <field name="code">FOURNITURES_BUREAU</field>
+            <field name="name">Fournitures bureau / Imprimerie / Cachets</field>
+            <field name="default_spread_months">1</field>
+            <field name="scf_account_prefix">606</field>
+            <field name="default_description">Papeterie, étiquettes, imprimerie &amp; cachets</field>
+        </record>
+        <record id="expense_cat_09_repas_equipe" model="alter3d.expense.category">
+            <field name="sequence">90</field>
+            <field name="code">REPAS_EQUIPE</field>
+            <field name="name">Repas équipe</field>
+            <field name="default_spread_months">1</field>
+            <field name="scf_account_prefix">625</field>
+            <field name="default_description">Repas équipe atelier</field>
+        </record>
+        <record id="expense_cat_10_frais_bancaires" model="alter3d.expense.category">
+            <field name="sequence">100</field>
+            <field name="code">FRAIS_CCP_BANQUE</field>
+            <field name="name">Frais CCP / BaridiMob / Banque / Timbres</field>
+            <field name="default_spread_months">1</field>
+            <field name="scf_account_prefix">627</field>
+            <field name="default_description">Commissions CCP / BaridiMob / Banque &amp; timbres</field>
+        </record>
+        <record id="expense_cat_11_comptable_impots" model="alter3d.expense.category">
+            <field name="sequence">110</field>
+            <field name="code">COMPTABLE_CNRC_IMPOTS</field>
+            <field name="name">Comptable / CNRC / Impôts / CNAS-CASNOS</field>
+            <field name="default_spread_months">1</field>
+            <field name="scf_account_prefix">622</field>
+            <field name="default_description">Honoraires comptable, CNRC, fiscalité &amp; cotisations CNAS-CASNOS</field>
+        </record>
+        <record id="expense_cat_12_logiciels_vps" model="alter3d.expense.category">
+            <field name="sequence">120</field>
+            <field name="code">LOGICIELS_VPS</field>
+            <field name="name">Logiciels / Domaine / VPS Leaseweb</field>
+            <field name="default_spread_months">1</field>
+            <field name="scf_account_prefix">613</field>
+            <field name="default_description">Hébergement VPS Leaseweb, nom de domaine &amp; licences logiciels</field>
+        </record>
+    </data>
+</odoo>

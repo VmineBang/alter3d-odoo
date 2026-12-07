@@ -1,0 +1,1233 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_inventory
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_nozzle_size_mm__0_2
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_nozzle_size_mm__0_2
+msgid "0.2 mm"
+msgstr "0.2 mm"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_nozzle_size_mm__0_4
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_nozzle_size_mm__0_4
+msgid "0.4 mm"
+msgstr "0.4 mm"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_nozzle_size_mm__0_6
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_nozzle_size_mm__0_6
+msgid "0.6 mm"
+msgstr "0.6 mm"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_nozzle_size_mm__0_8
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_nozzle_size_mm__0_8
+msgid "0.8 mm"
+msgstr "0.8 mm"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.view_alter3d_stock_request_form
+msgid "2-Step Stock Request"
+msgstr "Demande de stock en 2 étapes"
+
+#. module: alter3d_inventory
+#: model:ir.actions.act_window,name:alter3d_inventory.action_alter3d_stock_request
+#: model:ir.ui.menu,name:alter3d_inventory.menu_alter3d_stock_request
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.view_alter3d_stock_request_list
+msgid "2-Step Stock Requests"
+msgstr "Demandes de stock en 2 étapes"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_catalog_type__print_service
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_catalog_type__print_service
+msgid "3D Printed Part / Custom Print"
+msgstr "Pièce imprimée en 3D / impression sur mesure"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_catalog_type__printer
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_catalog_type__printer
+msgid "3D Printer / Machine"
+msgstr "Imprimante 3D / machine"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:465
+msgid "A written reason or count note is required before submission."
+msgstr "Un motif écrit ou une note de comptage est requis avant la soumission."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_material_type__abs
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_material_type__abs
+msgid "ABS"
+msgstr "ABS"
+
+#. module: alter3d_inventory
+#: model:ir.model,name:alter3d_inventory.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_inventory.model_alter3d_stock_request
+msgid "ALTER3D 2-Step Stock Request"
+msgstr "Demande de stock en 2 étapes ALTER3D"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.product_template_form_view_alter3d_inventory
+msgid "ALTER3D 3D / Material / Food-Grade"
+msgstr "ALTER3D 3D / matière / qualité alimentaire"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.view_alter3d_barcode_form
+msgid "ALTER3D Barcode"
+msgstr "Code-barres ALTER3D"
+
+#. module: alter3d_inventory
+#: model:ir.actions.act_window,name:alter3d_inventory.action_alter3d_barcode
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_product__alter3d_barcode_ids
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.view_alter3d_barcode_list
+msgid "ALTER3D Barcodes"
+msgstr "Codes-barres"
+
+#. module: alter3d_inventory
+#: model:ir.model,name:alter3d_inventory.model_alter3d_barcode
+msgid "ALTER3D Company-Scoped Barcode Registry"
+msgstr "Registre des codes-barres par société ALTER3D"
+
+#. module: alter3d_inventory
+#: model:ir.model,name:alter3d_inventory.model_alter3d_cost_guard_mixin
+msgid "ALTER3D Cost & Valuation Access Guard Mixin"
+msgstr "Garde d'accès aux coûts et à la valorisation ALTER3D (mixin)"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_catalog_type
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_catalog_type
+msgid "ALTER3D Item Type"
+msgstr "Type d'article ALTER3D"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_picking__alter3d_stock_request_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_scrap__alter3d_stock_request_id
+msgid "ALTER3D Stock Request"
+msgstr "Demande de stock ALTER3D"
+
+#. module: alter3d_inventory
+#: model:ir.model,name:alter3d_inventory.model_alter3d_stock_request_line
+msgid "ALTER3D Stock Request Line"
+msgstr "Ligne de demande de stock ALTER3D"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_material_type__asa
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_material_type__asa
+msgid "ASA"
+msgstr "ASA"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_barcode__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:528
+msgid "Adjustment target zone must be an internal zone of the same company."
+msgstr "La zone cible de l'ajustement doit être une zone interne de la même société."
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.view_alter3d_stock_request_form
+msgid "Approve & Post"
+msgstr "Approuver et valider"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_guarded_workflow_mixin__state__approved_posted
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_stock_request__state__approved_posted
+msgid "Approved & Posted"
+msgstr "Approuvé et validé"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__approved_at
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__approved_at
+msgid "Approved & Posted At"
+msgstr "Approuvé et validé le"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__approved_by
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__approved_by
+msgid "Approved & Posted By"
+msgstr "Approuvé et validé par"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:467
+msgid "At least one product count/move line is required before submission."
+msgstr "Au moins une ligne de comptage ou de mouvement est requise avant la soumission."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/cost_guard.py:85
+msgid "B-01 / FD-5: Your role is not permitted to query cost, valuation, or margin field \"%(field)s\"."
+msgstr "B-01 / FD-5 : votre rôle n'est pas autorisé à interroger le champ de coût, de valorisation ou de marge « %(field)s »."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:484
+msgid "B-01 / OD-02: Your role cannot access vendor purchase prices."
+msgstr "B-01 / OD-02 : votre rôle ne peut pas accéder aux prix d'achat fournisseur."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:491
+msgid "B-01 / OD-02: Your role cannot read vendor purchase prices."
+msgstr "B-01 / OD-02 : votre rôle ne peut pas lire les prix d'achat fournisseur."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:376
+#: code:addons/alter3d_inventory/models/product_catalog.py:458
+msgid "B-01: Importing cost fields is forbidden for your role."
+msgstr "B-01 : l'import des champs de coût est interdit pour votre rôle."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_barcode__barcode
+msgid "Barcode"
+msgstr "Code-barres"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:274
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:308
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:328
+msgid "Barcode \"%(barcode)s\" already exists in this company."
+msgstr "Le code-barres « %(barcode)s » existe déjà dans cette société."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_barcode__barcode_type
+msgid "Barcode Type"
+msgstr "Type de code-barres"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:282
+msgid "Barcode lot must belong to the selected product."
+msgstr "Le lot du code-barres doit appartenir au produit sélectionné."
+
+#. module: alter3d_inventory
+#: model:ir.ui.menu,name:alter3d_inventory.menu_alter3d_barcode
+msgid "Barcodes (ALTER3D)"
+msgstr "Codes-barres"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_bed_temp_c
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_bed_temp_c
+msgid "Bed Temp (C)"
+msgstr "Temp. plateau (°C)"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.view_alter3d_stock_request_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_guarded_workflow_mixin__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_stock_request__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_catalog_type__candle
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_catalog_type__candle
+msgid "Candle / Wax & Fragrance"
+msgstr "Bougie / cire et parfum"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_scent_profile
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_scent_profile
+msgid "Candle Scent Profile"
+msgstr "Profil de parfum de la bougie"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_material_type__wax
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_material_type__wax
+msgid "Candle Wax / Fragrance"
+msgstr "Bougie : cire / parfum"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:805
+msgid "Cannot add lines to a non-draft stock request (RC-1)."
+msgstr "Impossible d'ajouter des lignes à une demande de stock qui n'est plus en brouillon (RC-1)."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:514
+msgid "Cannot approve and post an empty stock request."
+msgstr "Impossible d'approuver et de valider une demande de stock vide."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:818
+msgid "Cannot delete lines of a non-draft stock request (RC-1)."
+msgstr "Impossible de supprimer des lignes d'une demande de stock qui n'est plus en brouillon (RC-1)."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:810
+msgid "Cannot modify lines of a non-draft stock request (RC-1)."
+msgstr "Impossible de modifier les lignes d'une demande de stock qui n'est plus en brouillon (RC-1)."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:813
+msgid "Cannot move lines onto a non-draft stock request (RC-1)."
+msgstr "Impossible de déplacer des lignes vers une demande de stock qui n'est plus en brouillon (RC-1)."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__food_grade_cert_ref
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__food_grade_cert_ref
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_lot__food_grade_cert_ref
+msgid "Certificat d'Alimentarite / CACQE Ref"
+msgstr "Certificat d'alimentarité / réf. CACQE"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_color_name
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_color_name
+msgid "Color / Finish"
+msgstr "Couleur / finition"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_barcode__company_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__company_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request_line__company_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_category__company_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:595
+msgid "Company inventory scrap loss location not found."
+msgstr "Emplacement des rebuts de stock de la société introuvable."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_printer_model
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_printer_model
+msgid "Compatible Printer Model"
+msgstr "Modèle d'imprimante compatible"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.view_alter3d_stock_request_form
+msgid "Count & Submit"
+msgstr "Compter et soumettre"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request_line__counted_qty
+msgid "Counted / Move Qty"
+msgstr "Qté comptée / déplacée"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.view_alter3d_stock_request_form
+msgid "Counted / Movement Lines"
+msgstr "Lignes de comptage / mouvement"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__line_ids
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__line_ids
+msgid "Counted Lines"
+msgstr "Lignes comptées"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:470
+msgid "Counted quantities cannot be negative (F-04a)."
+msgstr "Les quantités comptées ne peuvent pas être négatives (F-04a)."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:394
+msgid "Cross-company manual barcode override is forbidden."
+msgstr "La dérogation manuelle de code-barres entre sociétés est interdite."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:690
+msgid "D-4 Option A lot does not match company or product."
+msgstr "D-4 option A : le lot ne correspond pas à la société ou au produit."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:686
+msgid "D-4 Option A move requires valid company, product, and positive quantity."
+msgstr "D-4 option A : le mouvement exige une société et un produit valides et une quantité positive."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:688
+msgid "D-4 Option A move violates owning-company consistency."
+msgstr "D-4 option A : le mouvement ne respecte pas la cohérence de la société propriétaire."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_density_g_cm3
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_density_g_cm3
+msgid "Density (g/cm3)"
+msgstr "Densité (g/cm3)"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request_line__location_dest_id
+msgid "Dest Zone Override"
+msgstr "Zone de destination forcée"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__location_dest_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__location_dest_id
+msgid "Destination Zone"
+msgstr "Zone de destination"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:427
+msgid "Direct assignment of workflow submission/posting metadata is forbidden (RC-2)."
+msgstr "Il est interdit d'affecter directement les métadonnées de soumission ou de validation du workflow (RC-2)."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_guarded_workflow_mixin__state__draft
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_stock_request__state__draft
+msgid "Draft (Counting)"
+msgstr "Brouillon (comptage en cours)"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_effective_landed_cost
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_product__alter3d_effective_landed_cost
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_effective_landed_cost
+msgid "Effective Landed Cost (DZD)"
+msgstr "Coût rendu effectif (DZD)"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_spool_tare_grams
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_spool_tare_grams
+msgid "Empty Spool Tare (g)"
+msgstr "Tare bobine vide (g)"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.view_warehouse_alter3d_inventory
+msgid "Ensure 4 Internal Zones"
+msgstr "Créer les 4 zones internes"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:166
+msgid "F-04a: Insufficient stock in \"%(loc)s\" for \"%(prod)s\" — negative quantity is forbidden."
+msgstr "F-04a : stock insuffisant dans « %(loc)s » pour « %(prod)s ». Une quantité négative est interdite."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:142
+msgid "F-04a: Negative stock is forbidden in internal location \"%(loc)s\" for \"%(prod)s\" (qty=%(qty).4f)."
+msgstr "F-04a : le stock négatif est interdit dans l'emplacement interne « %(loc)s » pour « %(prod)s » (quantité = %(qty).4f)."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:191
+msgid "FD-6 / R-07: Only Operational Owners may run bulk lot imports."
+msgstr "FD-6 / R-07 : seuls les propriétaires opérationnels peuvent lancer un import de lots en masse."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:210
+msgid "FD-6 / R-08: Opening/adjusting stock via import is forbidden; use an Owner-approved Stock Request."
+msgstr "FD-6 / R-08 : l'ouverture ou l'ajustement du stock par import est interdit. Utilisez une demande de stock approuvée par le propriétaire."
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.product_template_form_view_alter3d_inventory
+msgid "Filament & Material Specs"
+msgstr "Caractéristiques filament et matière"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_diameter_mm
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_diameter_mm
+msgid "Filament Diameter (mm)"
+msgstr "Diamètre du filament (mm)"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_barcode__barcode_type__spool_lot
+msgid "Filament Spool / Lot"
+msgstr "Bobine de filament / lot"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_catalog_type__filament
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_catalog_type__filament
+msgid "Filament Spool / Pellet"
+msgstr "Bobine de filament / granulés"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_min_sale_price_dzd
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_min_sale_price_dzd
+msgid "Floor Sale Price (DZD)"
+msgstr "Prix de vente plancher (DZD)"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:297
+msgid "Floor Sale Price cannot be negative."
+msgstr "Le prix de vente plancher ne peut pas être négatif."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__is_food_contact
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__is_food_contact
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_lot__is_food_contact
+msgid "Food-Contact (Alimentaire)"
+msgstr "Contact alimentaire"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__food_grade_status__pending_cert
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__food_grade_status__pending_cert
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__stock_lot__food_grade_status__pending_cert
+msgid "Food-Contact (Certificate Pending)"
+msgstr "Contact alimentaire (certificat en attente)"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__food_grade_status__certified
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__food_grade_status__certified
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__stock_lot__food_grade_status__certified
+msgid "Food-Contact Certified"
+msgstr "Contact alimentaire certifié"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.product_template_form_view_alter3d_inventory
+msgid "Food-Contact Compliance"
+msgstr "Contact alimentaire"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__food_grade_status
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__food_grade_status
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_lot__food_grade_status
+msgid "Food-Contact Status"
+msgstr "Statut contact alimentaire"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__food_grade_compliance_note
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__food_grade_compliance_note
+msgid "Food-Grade Compliance Note"
+msgstr "Note de conformité qualité alimentaire"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_catalog_type__resale
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_catalog_type__resale
+msgid "General Resale Item"
+msgstr "Article de revente général"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.product_template_form_view_alter3d_inventory
+msgid "Generate ALTER-XXXXXX Barcode"
+msgstr "Générer un code-barres ALTER-XXXXXX"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_guarded_workflow_mixin__request_type__transfer
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_stock_request__request_type__transfer
+msgid "Internal Zone Transfer"
+msgstr "Transfert entre zones internes"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_guarded_workflow_mixin__request_type__adjustment
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_stock_request__request_type__adjustment
+msgid "Inventory Count / Adjustment"
+msgstr "Comptage / ajustement de stock"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:182
+msgid "LEGAL-01: Food-Contact lots require a valid Certificat d'Alimentarite / CACQE reference."
+msgstr "LEGAL-01 : les lots à contact alimentaire exigent une référence valide de certificat d'alimentarité / CACQE."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_barcode__name
+msgid "Label"
+msgstr "Libellé"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_landed_shipping_dzd
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_landed_shipping_dzd
+msgid "Landed Shipping / Customs (DZD)"
+msgstr "Transport / douane (DZD)"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_has_transactions
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_has_transactions
+msgid "Locked by Transactions"
+msgstr "Verrouillé par des transactions"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_barcode__lot_id
+msgid "Lot / Serial"
+msgstr "Lot / n° de série"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request_line__lot_id
+msgid "Lot / Spool"
+msgstr "Lot / bobine"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:180
+msgid "Lot is not marked as Food-Contact (Alimentaire)."
+msgstr "Le lot n'est pas marqué comme contact alimentaire."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_warehouse__is_alter3d_main_warehouse
+msgid "Main Company Warehouse"
+msgstr "Entrepôt principal de la société"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__warehouse_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__warehouse_id
+msgid "Main Warehouse"
+msgstr "Entrepôt principal"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:696
+msgid "Main warehouse not found for company."
+msgstr "Entrepôt principal introuvable pour la société."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_barcode__barcode_type__override
+msgid "Manual Override Reference"
+msgstr "Référence de dérogation manuelle"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_guarded_workflow_mixin__request_type__scrap
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_stock_request__request_type__scrap
+msgid "Manual Scrap"
+msgstr "Rebut manuel"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_guarded_workflow_mixin__request_type__receipt
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_stock_request__request_type__receipt
+msgid "Manual Stock Receipt"
+msgstr "Réception de stock manuelle"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_material_type
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_material_type
+msgid "Material / Polymer"
+msgstr "Matière / polymère"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__food_grade_compliance_note
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_lot__food_grade_compliance_note
+msgid "Material Compliance Note"
+msgstr "Note de conformité matière"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,help:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_min_sale_price_dzd
+#: model:ir.model.fields,help:alter3d_inventory.field_product_template__alter3d_min_sale_price_dzd
+msgid "Minimum allowed selling price per unit (accessible to Sales without exposing cost)."
+msgstr "Prix de vente minimal autorisé par unité (accessible aux ventes sans exposer le coût)."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__name
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_lot__name
+msgid "Name"
+msgstr "Nom"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__food_grade_status__non_food
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__food_grade_status__non_food
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__stock_lot__food_grade_status__non_food
+msgid "Non-Food"
+msgstr "Non alimentaire"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_barcode__notes
+msgid "Notes"
+msgstr "Notes"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_nozzle_size_mm
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_nozzle_size_mm
+msgid "Nozzle Size"
+msgstr "Taille de buse"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_nozzle_temp_c
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_nozzle_temp_c
+msgid "Nozzle Temp (C)"
+msgstr "Temp. buse (°C)"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:669
+msgid "Only draft stock requests can be cancelled."
+msgstr "Seules les demandes de stock en brouillon peuvent être annulées."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:463
+msgid "Only draft stock requests can be submitted."
+msgstr "Seules les demandes de stock en brouillon peuvent être soumises."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:646
+msgid "Only submitted stock requests can be rejected."
+msgstr "Seules les demandes de stock soumises peuvent être rejetées."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:90
+msgid "Only system bootstrap may create system product categories."
+msgstr "Seul l'amorçage système peut créer des catégories de produits système."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:105
+msgid "Only system bootstrap may modify system product category flags."
+msgstr "Seul l'amorçage système peut modifier les indicateurs des catégories de produits système."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_warehouse__alter3d_open_spools_loc_id
+msgid "Open Spools Zone"
+msgstr "Zone des bobines ouvertes"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__request_type
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__request_type
+msgid "Operation Type"
+msgstr "Type d'opération"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_material_type__other
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_material_type__other
+msgid "Other"
+msgstr "Autre"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:403
+msgid "Override lot must match the selected product and company."
+msgstr "Le lot de dérogation doit correspondre au produit et à la société sélectionnés."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:327
+msgid "Owning company cannot be cleared on Product Template."
+msgstr "La société propriétaire ne peut pas être vidée sur le modèle de produit."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:108
+msgid "Owning company cannot be cleared on product categories."
+msgstr "La société propriétaire ne peut pas être vidée sur les catégories de produits."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:167
+msgid "Owning company cannot be cleared on stock.lot."
+msgstr "La société propriétaire ne peut pas être vidée sur stock.lot."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:78
+#: code:addons/alter3d_inventory/models/product_catalog.py:93
+msgid "Owning company is mandatory for product categories (P2-05)."
+msgstr "La société propriétaire est obligatoire pour les catégories de produits (P2-05)."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:124
+msgid "Owning company is mandatory for stock.lot (RB-2)."
+msgstr "La société propriétaire est obligatoire pour stock.lot (RB-2)."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:144
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:147
+msgid "Owning company is mandatory for stock.lot."
+msgstr "La société propriétaire est obligatoire pour stock.lot."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:292
+#: code:addons/alter3d_inventory/models/product_catalog.py:308
+msgid "Owning company is mandatory on Product Template (P2-04)."
+msgstr "La société propriétaire est obligatoire sur le modèle de produit (P2-04)."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:319
+msgid "P2-12: A written scrap reason or reason tag is required."
+msgstr "P2-12 : un motif de rebut écrit ou une étiquette de motif est requis."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_material_type__pa_cf
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_material_type__pa_cf
+msgid "PA-CF / Nylon Carbon"
+msgstr "PA-CF / nylon carbone"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,help:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_supplier_lot_ref
+#: model:ir.model.fields,help:alter3d_inventory.field_stock_lot__alter3d_supplier_lot_ref
+msgid "PD-8: Original manufacturer/supplier batch label, distinct from internal series."
+msgstr "PD-8 : étiquette de lot d'origine du fabricant ou du fournisseur, distincte de la série interne."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_material_type__petg
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_material_type__petg
+msgid "PETG (Food-Safe Candidate)"
+msgstr "PETG (candidat contact alimentaire)"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_material_type__pla
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_material_type__pla
+msgid "PLA / PLA+"
+msgstr "PLA / PLA+"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:299
+msgid "PRO-01: Landed Shipping / Customs cost cannot be negative."
+msgstr "PRO-01 : les frais de transport / douane ne peuvent pas être négatifs."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,help:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_landed_shipping_dzd
+#: model:ir.model.fields,help:alter3d_inventory.field_product_template__alter3d_landed_shipping_dzd
+#: model:ir.model.fields,help:alter3d_inventory.field_product_product__alter3d_landed_shipping_dzd
+msgid "PRO-01: Per-unit freight, customs, or delivery allocation added to purchase cost."
+msgstr "Frais de transport, de douane ou de livraison par unité, ajoutés au coût d'achat."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,help:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_effective_landed_cost
+#: model:ir.model.fields,help:alter3d_inventory.field_product_template__alter3d_effective_landed_cost
+msgid "PRO-01: Standard/purchase cost plus landed shipping/customs per unit."
+msgstr "Coût d'achat plus transport et douane par unité."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,help:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_effective_landed_cost
+#: model:ir.model.fields,help:alter3d_inventory.field_product_product__alter3d_effective_landed_cost
+msgid "PRO-01: Variant standard/purchase cost plus template landed shipping/customs per unit."
+msgstr "Coût d'achat de la variante plus transport et douane par unité."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:81
+#: code:addons/alter3d_inventory/models/product_catalog.py:99
+msgid "Parent product category must belong to the same owning company."
+msgstr "La catégorie de produit parente doit appartenir à la même société propriétaire."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_material_type__silicone_rtv2
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_material_type__silicone_rtv2
+msgid "Platinum RTV-2 Silicone"
+msgstr "Silicone RTV-2 platine"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__scrap_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__scrap_id
+msgid "Posted Scrap"
+msgstr "Rebut validé"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__picking_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__picking_id
+msgid "Posted Transfer/Receipt"
+msgstr "Transfert / réception validé"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_picking__alter3d_print_job_ref
+msgid "Print Job Reference (D-4 Option A)"
+msgstr "Référence du travail d'impression (D-4 option A)"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.product_template_form_view_alter3d_inventory
+msgid "Printer / Spare Part Specs"
+msgstr "Imprimante / pièces détachées : caractéristiques"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_printer_brand
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_printer_brand
+msgid "Printer Brand"
+msgstr "Marque de l'imprimante"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_barcode__product_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request_line__product_id
+msgid "Product"
+msgstr "Produit"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_barcode__barcode_type__product
+msgid "Product / Variant"
+msgstr "Produit / variante"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:295
+msgid "Product Category must belong to the same owning company."
+msgstr "La catégorie de produit doit appartenir à la même société propriétaire."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:358
+msgid "Product internal code \"%(code)s\" must be unique per owning company."
+msgstr "Le code interne « %(code)s » doit être unique par société propriétaire."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_warehouse__alter3d_quarantine_loc_id
+msgid "Quarantine Zone"
+msgstr "Zone de quarantaine"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:342
+msgid "R-05: Cannot delete product \"%(name)s\" because transactions or lots already exist."
+msgstr "R-05 : impossible de supprimer le produit « %(name)s », car des transactions ou des lots existent déjà."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:332
+msgid "R-05: Product company is locked after first transaction."
+msgstr "R-05 : la société du produit est verrouillée après la première transaction."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:334
+msgid "R-05: Product internal code is locked after first transaction."
+msgstr "R-05 : le code interne du produit est verrouillé après la première transaction."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:441
+msgid "R-05: Variant internal code is locked after first transaction."
+msgstr "R-05 : le code interne de la variante est verrouillé après la première transaction."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:382
+msgid "R-06: Manual barcode override must run as a named Owner or Manager."
+msgstr "R-06 : la dérogation manuelle de code-barres doit être faite par un propriétaire ou un responsable identifié nominativement."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:387
+msgid "R-06: Only Operational Owners or Managers can perform manual barcode overrides."
+msgstr "R-06 : seuls les propriétaires opérationnels ou les responsables peuvent faire une dérogation manuelle de code-barres."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:452
+msgid "R-07: Only Operational Owners or Managers may import product variants."
+msgstr "R-07 : seuls les propriétaires opérationnels ou les responsables peuvent importer des variantes de produit."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:370
+msgid "R-07: Only Operational Owners or Managers may import products."
+msgstr "R-07 : seuls les propriétaires opérationnels ou les responsables peuvent importer des produits."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:378
+msgid "R-07: Product bulk import requires explicit company_id or single company."
+msgstr "R-07 : l'import de produits en masse exige un company_id explicite ou une seule société."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:248
+msgid "R-08 / FD-3: Direct assignment of ALTER3D authorization references is forbidden."
+msgstr "R-08 / FD-3 : il est interdit d'affecter directement les références d'autorisation ALTER3D."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:302
+msgid "R-08 / FD-3: Direct assignment of Stock Request reference on scrap is forbidden."
+msgstr "R-08 / FD-3 : il est interdit d'affecter directement la référence de demande de stock sur un rebut."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:177
+msgid "R-08 / FD-3: Direct manual inventory adjustments are blocked. Submit an ALTER3D Stock Request for Operational Owner \"Approve & Post\"."
+msgstr "R-08 / FD-3 : les ajustements manuels directs de stock sont bloqués. Soumettez une demande de stock ALTER3D, qu'un propriétaire opérationnel validera avec « Approuver et valider »."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:254
+msgid "R-08 / FD-3: Direct modification of ALTER3D authorization references is forbidden."
+msgstr "R-08 / FD-3 : il est interdit de modifier directement les références d'autorisation ALTER3D."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:308
+msgid "R-08 / FD-3: Direct modification of Stock Request reference on scrap is forbidden."
+msgstr "R-08 / FD-3 : il est interdit de modifier directement la référence de demande de stock sur un rebut."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:186
+msgid "R-08 / FD-3: Direct stock quant creation is forbidden; use an Owner-approved Stock Request."
+msgstr "R-08 / FD-3 : il est interdit de créer directement des quants de stock. Utilisez une demande de stock approuvée par le propriétaire."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:194
+msgid "R-08 / FD-3: Direct stock quant modification is forbidden; use an Owner-approved Stock Request."
+msgstr "R-08 / FD-3 : il est interdit de modifier directement des quants de stock. Utilisez une demande de stock approuvée par le propriétaire."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:266
+msgid "R-08 / FD-3: Manual internal transfers must go through an ALTER3D Stock Request approved & posted by an Operational Owner (or an authorized D-4 Option A print job)."
+msgstr "R-08 / FD-3 : les transferts internes manuels doivent passer par une demande de stock ALTER3D approuvée et validée par un propriétaire opérationnel (ou par un travail d'impression D-4 option A autorisé)."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:313
+msgid "R-08 / FD-3: Manual scrap posting must go through an Operational Owner-approved Stock Request (or authorized D-4 Option A production job)."
+msgstr "R-08 / FD-3 : la mise au rebut manuelle doit passer par une demande de stock approuvée par un propriétaire opérationnel (ou par un travail de production D-4 option A autorisé)."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:512
+msgid "R-08: Only submitted stock requests can be approved and posted."
+msgstr "R-08 : seules les demandes de stock soumises peuvent être approuvées et validées."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:140
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:173
+msgid "RB-2 Option B: Lot company_id must match product company_id."
+msgstr "RB-2 option B : le company_id du lot doit correspondre au company_id du produit."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:126
+msgid "RB-2 Option B: Lot owning company must match product owning company."
+msgstr "RB-2 option B : la société propriétaire du lot doit correspondre à celle du produit."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__reason
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__reason
+msgid "Reason / Count Note"
+msgstr "Motif / note de comptage"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__name
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__name
+msgid "Reference"
+msgstr "Référence"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.view_alter3d_stock_request_form
+msgid "Reject"
+msgstr "Rejeter"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_guarded_workflow_mixin__state__rejected
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_stock_request__state__rejected
+msgid "Rejected"
+msgstr "Rejeté"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__rejection_reason
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__rejection_reason
+msgid "Rejection Reason"
+msgstr "Motif du rejet"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_scrap__alter3d_scrap_reason
+msgid "Scrap Reason Note"
+msgstr "Note du motif de rebut"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_warehouse__alter3d_scrap_loc_id
+msgid "Scrap Zone"
+msgstr "Zone de rebut"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:400
+msgid "Selected lot does not exist."
+msgstr "Le lot sélectionné n'existe pas."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:391
+msgid "Selected product does not exist."
+msgstr "Le produit sélectionné n'existe pas."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_catalog_type__service
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_catalog_type__service
+msgid "Service"
+msgstr "Service"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_mold_shore_hardness
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_mold_shore_hardness
+msgid "Shore Hardness"
+msgstr "Dureté Shore"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_catalog_type__mold_silicone
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_catalog_type__mold_silicone
+msgid "Silicone / Mold & Tooling"
+msgstr "Silicone / moule et outillage"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__location_id
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__location_id
+msgid "Source Zone"
+msgstr "Zone source"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request_line__location_id
+msgid "Source Zone Override"
+msgstr "Zone source forcée"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_catalog_type__spare_part
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_catalog_type__spare_part
+msgid "Spare Part / Nozzle / Build Plate"
+msgstr "Pièce détachée / buse / plateau d'impression"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_spool_net_grams
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_template__alter3d_spool_net_grams
+msgid "Spool Net Grams (g)"
+msgstr "Grammes nets de la bobine (g)"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__state
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__state
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request_line__request_id
+msgid "Stock Request"
+msgstr "Demande de stock"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:445
+msgid "Stock request submission requires a named staff/owner account."
+msgstr "La soumission d'une demande de stock exige un compte nominatif de personnel ou de propriétaire."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_guarded_workflow_mixin__state__submitted
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_stock_request__state__submitted
+msgid "Submitted (Awaiting Owner)"
+msgstr "Soumis (en attente du propriétaire)"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__submitted_at
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__submitted_at
+msgid "Submitted At"
+msgstr "Soumis le"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_guarded_workflow_mixin__submitted_by
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request__submitted_by
+msgid "Submitted By"
+msgstr "Soumis par"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_supplier_lot_ref
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_lot__alter3d_supplier_lot_ref
+msgid "Supplier Lot / Batch Ref"
+msgstr "Lot / réf. lot fournisseur"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_cost_guard_mixin__alter3d_supplier_lot_warning
+#: model:ir.model.fields,field_description:alter3d_inventory.field_stock_lot__alter3d_supplier_lot_warning
+msgid "Supplier Lot Repeat Warning"
+msgstr "Alerte lot fournisseur répété"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:477
+msgid "Supplier pricelist company must match product company."
+msgstr "Le tarif fournisseur doit appartenir à la même société que le produit."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:479
+msgid "Supplier pricelist company must match supplier company."
+msgstr "Le tarif fournisseur doit appartenir à la même société que le fournisseur."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/product_catalog.py:475
+msgid "Supplier pricelist requires an owning company."
+msgstr "Le tarif fournisseur exige une société propriétaire."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_product_category__alter3d_is_system_category
+msgid "System Root Category"
+msgstr "Catégorie racine système"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_cost_guard_mixin__alter3d_material_type__tpu
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__product_template__alter3d_material_type__tpu
+msgid "TPU Flexible"
+msgstr "TPU souple"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:472
+msgid "Transfer, receipt, and scrap quantities must be strictly positive."
+msgstr "Les quantités de transfert, de réception et de rebut doivent être strictement positives."
+
+#. module: alter3d_inventory
+#: model:ir.model.fields,field_description:alter3d_inventory.field_alter3d_stock_request_line__product_uom_id
+msgid "Unit"
+msgstr "Unité"
+
+#. module: alter3d_inventory
+#: model:res.groups,name:alter3d_inventory.group_alter3d_cost_viewer
+msgid "View Product Costs & Stock Valuation"
+msgstr "Voir les coûts produits et la valorisation du stock"
+
+#. module: alter3d_inventory
+#: model:ir.model.fields.selection,name:alter3d_inventory.selection__alter3d_barcode__barcode_type__location
+msgid "Warehouse Zone"
+msgstr "Zone d'entrepôt"
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:447
+msgid "You do not have access to this stock request owning company."
+msgstr "Vous n'avez pas accès à la société propriétaire de cette demande de stock."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_warehouse_request.py:456
+msgid "Your role is not permitted to submit stock requests."
+msgstr "Votre rôle n'autorise pas la soumission de demandes de stock."
+
+#. module: alter3d_inventory
+#. odoo-python
+#: code:addons/alter3d_inventory/models/stock_lot_barcode.py:106
+msgid "⚠️ Supplier lot \"%(ref)s\" was already recorded for this item in this company."
+msgstr "⚠️ Le lot fournisseur « %(ref)s » est déjà enregistré pour cet article dans cette société."
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.product_template_search_view_alter3d_inventory
+msgid "Family"
+msgstr "Famille"
+
+#. module: alter3d_inventory
+#: model_terms:ir.ui.view,arch_db:alter3d_inventory.product_template_search_view_alter3d_inventory
+msgid "Category"
+msgstr "Catégorie"

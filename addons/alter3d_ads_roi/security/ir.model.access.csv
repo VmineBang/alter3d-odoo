@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_alter3d_parallel_fx_rate_owner,alter3d.parallel.fx.rate.owner,model_alter3d_parallel_fx_rate,alter3d_security.group_alter3d_owner,1,1,1,1
+access_alter3d_parallel_fx_rate_finance,alter3d.parallel.fx.rate.finance,model_alter3d_parallel_fx_rate,alter3d_security.group_alter3d_finance,1,1,1,1
+access_alter3d_ad_campaign_owner,alter3d.ad.campaign.owner,model_alter3d_ad_campaign,alter3d_security.group_alter3d_owner,1,1,1,1
+access_alter3d_ad_campaign_finance,alter3d.ad.campaign.finance,model_alter3d_ad_campaign,alter3d_security.group_alter3d_finance,1,1,1,1
+access_alter3d_ad_campaign_sales_ro,alter3d.ad.campaign.sales.ro,model_alter3d_ad_campaign,alter3d_security.group_alter3d_sales,1,0,0,0
+access_alter3d_ad_campaign_manager_ro,alter3d.ad.campaign.manager.ro,model_alter3d_ad_campaign,alter3d_security.group_alter3d_manager,1,0,0,0
+access_alter3d_ad_spend_log_owner,alter3d.ad.spend.log.owner,model_alter3d_ad_spend_log,alter3d_security.group_alter3d_owner,1,1,1,1
+access_alter3d_ad_spend_log_finance,alter3d.ad.spend.log.finance,model_alter3d_ad_spend_log,alter3d_security.group_alter3d_finance,1,1,1,1

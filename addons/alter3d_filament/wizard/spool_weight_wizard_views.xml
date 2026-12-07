@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_alter3d_spool_weight_wizard_form" model="ir.ui.view">
+        <field name="name">alter3d.spool.weight.wizard.form</field>
+        <field name="model">alter3d.spool.weight.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Update Spool Weight">
+                <group>
+                    <group>
+                        <field name="spool_id" readonly="1"/>
+                        <field name="company_id" invisible="1"/>
+                        <field name="input_mode"/>
+                        <field name="measured_weight_grams"/>
+                        <field name="preview_net_grams" readonly="1"/>
+                    </group>
+                    <group>
+                        <field name="reason_tag"/>
+                        <field name="notes" placeholder="Optional scale note..."/>
+                    </group>
+                </group>
+                <footer>
+                    <button name="action_apply_weight_update" string="Update Spool Weight" type="object" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

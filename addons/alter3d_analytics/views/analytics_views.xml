@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- KPI Snapshots (Operational vs Financial vs Consolidated) -->
+        <record id="view_alter3d_kpi_snapshot_list" model="ir.ui.view">
+            <field name="name">alter3d.kpi.snapshot.list</field>
+            <field name="model">alter3d.kpi.snapshot</field>
+            <field name="arch" type="xml">
+                <list string="ALTER3D BI KPI Snapshots">
+                    <field name="name"/>
+                    <field name="dashboard_scope" widget="badge"/>
+                    <field name="date_from"/>
+                    <field name="date_to"/>
+                    <field name="printer_utilization_pct" optional="show"/>
+                    <field name="attempt_failure_rate_pct" optional="hide"/>
+                    <field name="filament_consumed_grams" optional="hide"/>
+                    <field name="open_client_pieces_count" optional="hide"/>
+                    <field name="invoiced_sales_untaxed_dzd" optional="show" groups="alter3d_analytics.group_alter3d_bi_financial"/>
+                    <field name="accounting_profit_dzd" optional="hide" groups="alter3d_analytics.group_alter3d_bi_financial"/>
+                    <field name="fayda_safya_net_profit_dzd" optional="show" groups="alter3d_analytics.group_alter3d_bi_financial"/>
+                    <field name="custody_total_liquid_dzd" optional="show" groups="alter3d_analytics.group_alter3d_bi_financial"/>
+                    <field name="reconciled_at" optional="hide"/>
+                    <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_kpi_snapshot_form" model="ir.ui.view">
+            <field name="name">alter3d.kpi.snapshot.form</field>
+            <field name="model">alter3d.kpi.snapshot</field>
+            <field name="arch" type="xml">
+                <form string="ALTER3D Reconciled BI Snapshot">
+                    <header>
+                        <button name="action_refresh_snapshot" string="Reconcile From Live Tables" type="object" class="btn-primary"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" readonly="1"/></h1>
+                        </div>
+                        <group>
+                            <group string="Snapshot Scope &amp; Period">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="dashboard_scope"/>
+                                <field name="date_from"/>
+                                <field name="date_to"/>
+                                <field name="as_of_date"/>
+                                <field name="capacity_hours_per_day"/>
+                                <field name="reconciled_at"/>
+                            </group>
+                            <group string="Consolidated Scope" groups="alter3d_analytics.group_alter3d_bi_financial" invisible="dashboard_scope != 'consolidated'">
+                                <field name="consolidation_label"/>
+                                <field name="consolidated_company_ids" widget="many2many_tags"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Workshop Operational BI (Zero Financial Data)" name="operational_bi">
+                                <group>
+                                    <group string="Printers &amp; Print Jobs">
+                                        <field name="total_fleet_printers"/>
+                                        <field name="active_printing_printers"/>
+                                        <field name="maintenance_hold_printers"/>
+                                        <field name="scheduled_print_hours"/>
+                                        <field name="actual_print_hours"/>
+                                        <field name="printer_utilization_pct"/>
+                                        <field name="attempts_total_count"/>
+                                        <field name="attempts_succeeded_count"/>
+                                        <field name="attempts_failed_count"/>
+                                        <field name="attempt_failure_rate_pct"/>
+                                        <field name="jobs_completed_count"/>
+                                        <field name="jobs_open_count"/>
+                                    </group>
+                                    <group string="Filament, Molds, Repairs &amp; Client Pieces">
+                                        <field name="filament_consumed_grams"/>
+                                        <field name="filament_waste_grams"/>
+                                        <field name="active_spool_remaining_grams"/>
+                                        <field name="spools_low_or_drying_count"/>
+                                        <field name="mold_tooling_warn_count"/>
+                                        <field name="mold_jobs_active_count"/>
+                                        <field name="open_pm_requests_count"/>
+                                        <field name="pm_rules_due_count"/>
+                                        <field name="open_repair_tickets_count"/>
+                                        <field name="open_client_pieces_count"/>
+                                        <field name="overdue_client_pieces_count"/>
+                                        <field name="candle_batches_active_count"/>
+                                        <field name="candle_units_good_qty"/>
+                                        <field name="shipments_active_count"/>
+                                        <field name="shipments_delivered_count"/>
+                                        <field name="shipments_returned_count"/>
+                                        <field name="cod_retour_rate_pct"/>
+                                        <field name="low_stock_products_count"/>
+                                    </group>
+                                </group>
+                                <group string="Entonnoir Leads WhatsApp (Onboarding /bienvenue)">
+                                    <group>
+                                        <field name="wa_new_leads_count"/>
+                                        <field name="wa_validated_leads_count"/>
+                                        <field name="wa_validation_rate_pct"/>
+                                    </group>
+                                    <group>
+                                        <field name="wa_lead_quotes_count"/>
+                                        <field name="wa_lead_confirmed_sales_count"/>
+                                        <field name="wa_lead_conversion_pct"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="Financial &amp; Custody BI (Owner / Finance Only)"
+                                  name="financial_bi"
+                                  groups="alter3d_analytics.group_alter3d_bi_financial"
+                                  invisible="dashboard_scope == 'operational'">
+                                <group>
+                                    <group string="Custody Cash, CCP, BaridiMob &amp; Bank">
+                                        <field name="custody_cash_main_dzd"/>
+                                        <field name="custody_petty_cash_dzd"/>
+                                        <field name="custody_ccp_dzd"/>
+                                        <field name="custody_baridimob_dzd"/>
+                                        <field name="custody_bank_dzd"/>
+                                        <field name="custody_total_liquid_dzd"/>
+                                        <field name="verified_payments_collected_dzd"/>
+                                        <field name="intercompany_exposure_dzd"/>
+                                    </group>
+                                    <group string="Sales, Expenses &amp; Margins">
+                                        <field name="yesterday_sales_dzd"/>
+                                        <field name="today_sales_dzd"/>
+                                        <field name="invoiced_sales_untaxed_dzd"/>
+                                        <field name="invoiced_sales_total_dzd"/>
+                                        <field name="yesterday_expenses_dzd"/>
+                                        <field name="today_expenses_dzd"/>
+                                        <field name="posted_expenses_dzd"/>
+                                        <field name="accounting_profit_dzd"/>
+                                        <field name="receivables_unpaid_dzd"/>
+                                        <field name="payables_unpaid_dzd"/>
+                                        <field name="inventory_valuation_dzd"/>
+                                        <field name="orders_confirmed_count"/>
+                                        <field name="quotations_total_count"/>
+                                        <field name="quote_to_order_conversion_pct"/>
+                                        <field name="orders_confirmed_value_dzd"/>
+                                        <field name="average_order_value_dzd"/>
+                                        <field name="pro05_margin_offbooks_dzd"/>
+                                        <field name="pro05_margin_official_tva_dzd"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="La Règle des 3 Caisses (Fayda Safya)"
+                                  name="fayda_safya_3_caisses"
+                                  groups="alter3d_analytics.group_alter3d_bi_financial"
+                                  invisible="dashboard_scope == 'operational'">
+                                <group>
+                                    <group string="Caisse 1 — Production Intouchable &amp; Charges Fixes Lissées">
+                                        <field name="caisse1_filament_cost_dzd"/>
+                                        <field name="caisse1_electricity_sonelgaz_dzd"/>
+                                        <field name="caisse1_wear_and_scrap_dzd"/>
+                                        <field name="caisse1_total_untouchable_dzd"/>
+                                        <field name="smoothed_fixed_expenses_dzd"/>
+                                    </group>
+                                    <group string="Fayda Safya — Caisse 2 (Croissance) &amp; Caisse 3 (Associés)">
+                                        <field name="fayda_safya_net_profit_dzd"/>
+                                        <field name="caisse2_reinvestment_dzd"/>
+                                        <field name="caisse3_dividends_total_dzd"/>
+                                        <field name="caisse3_amine_share_dzd"/>
+                                        <field name="caisse3_chahine_share_dzd"/>
+                                    </group>
+                                </group>
+                                <group string="Audit de Réconciliation (0.00 DA Drift)">
+                                    <field name="reconciliation_audit_json" nolabel="1" colspan="2"/>
+                                </group>
+                            </page>
+                            <page string="Channels, First Source, Customer Profit &amp; Company Subtotals"
+                                  name="breakdown_bi"
+                                  groups="alter3d_analytics.group_alter3d_bi_financial"
+                                  invisible="dashboard_scope == 'operational'">
+                                <field name="breakdown_line_ids">
+                                    <list>
+                                        <field name="dimension_type"/>
+                                        <field name="label"/>
+                                        <field name="order_count"/>
+                                        <field name="returned_shipment_count"/>
+                                        <field name="revenue_dzd"/>
+                                        <field name="estimated_cost_dzd"/>
+                                        <field name="shipping_fees_dzd"/>
+                                        <field name="retour_losses_dzd"/>
+                                        <field name="margin_offbooks_dzd"/>
+                                        <field name="margin_official_tva_dzd"/>
+                                        <field name="avg_order_value_dzd"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_kpi_operational" model="ir.actions.act_window">
+            <field name="name">Workshop Operational BI</field>
+            <field name="res_model">alter3d.kpi.snapshot</field>
+            <field name="view_mode">list,form</field>
+            <field name="domain">[('dashboard_scope', '=', 'operational')]</field>
+            <field name="context">{'default_dashboard_scope': 'operational'}</field>
+        </record>
+
+        <record id="action_alter3d_kpi_financial" model="ir.actions.act_window">
+            <field name="name">Financial &amp; Consolidated BI (Owner / Finance)</field>
+            <field name="res_model">alter3d.kpi.snapshot</field>
+            <field name="view_mode">list,form</field>
+            <field name="domain">[('dashboard_scope', 'in', ('financial', 'consolidated'))]</field>
+            <field name="context">{'default_dashboard_scope': 'financial'}</field>
+        </record>
+
+        <!-- Company Objectives (P15-06) -->
+        <record id="view_alter3d_company_objective_list" model="ir.ui.view">
+            <field name="name">alter3d.company.objective.list</field>
+            <field name="model">alter3d.company.objective</field>
+            <field name="arch" type="xml">
+                <list string="Company Objectives">
+                    <field name="name"/>
+                    <field name="fiscal_year"/>
+                    <field name="period_type"/>
+                    <field name="target_print_hours"/>
+                    <field name="actual_print_hours"/>
+                    <field name="print_hours_attainment_pct"/>
+                    <field name="target_revenue_dzd" groups="alter3d_analytics.group_alter3d_bi_financial"/>
+                    <field name="actual_revenue_dzd" groups="alter3d_analytics.group_alter3d_bi_financial"/>
+                    <field name="revenue_attainment_pct" groups="alter3d_analytics.group_alter3d_bi_financial"/>
+                    <field name="state" widget="badge"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_company_objective_form" model="ir.ui.view">
+            <field name="name">alter3d.company.objective.form</field>
+            <field name="model">alter3d.company.objective</field>
+            <field name="arch" type="xml">
+                <form string="Company Objective">
+                    <header>
+                        <button name="action_activate" string="Activate" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                        <button name="action_refresh_actuals" string="Refresh Actuals" type="object" class="btn-secondary"/>
+                        <button name="action_close" string="Close Period" type="object" class="btn-secondary" invisible="state != 'active'"/>
+                        <field name="state" widget="statusbar" statusbar_visible="draft,active,closed"/>
+                    </header>
+                    <sheet>
+                        <group>
+                            <group string="Objective Scope">
+                                <field name="name"/>
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="fiscal_year"/>
+                                <field name="period_type"/>
+                                <field name="date_from"/>
+                                <field name="date_to"/>
+                            </group>
+                            <group string="Workshop Targets &amp; Actuals">
+                                <field name="target_print_hours"/>
+                                <field name="actual_print_hours"/>
+                                <field name="print_hours_attainment_pct"/>
+                                <field name="target_completed_jobs"/>
+                                <field name="actual_completed_jobs"/>
+                                <field name="target_max_failure_rate_pct"/>
+                                <field name="actual_failure_rate_pct"/>
+                            </group>
+                        </group>
+                        <group string="Financial Targets &amp; Actuals (Owner / Finance Only)" groups="alter3d_analytics.group_alter3d_bi_financial">
+                            <field name="target_revenue_dzd"/>
+                            <field name="actual_revenue_dzd"/>
+                            <field name="revenue_attainment_pct"/>
+                            <field name="target_profit_dzd"/>
+                            <field name="actual_profit_dzd"/>
+                            <field name="profit_attainment_pct"/>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_company_objective" model="ir.actions.act_window">
+            <field name="name">Company Objectives</field>
+            <field name="res_model">alter3d.company.objective</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- PRO-08 Fake-COD Risk fields on Sale Order & Customer -->
+        <record id="view_order_form_inherit_pro08_cod_risk" model="ir.ui.view">
+            <field name="name">sale.order.form.inherit.pro08.cod.risk</field>
+            <field name="model">sale.order</field>
+            <field name="inherit_id" ref="alter3d_sales.view_order_form_inherit_alter3d_sales"/>
+            <field name="arch" type="xml">
+                <xpath expr="//page[@name='alter3d_sales']" position="inside">
+                    <group string="COD &amp; Return Risk">
+                        <group>
+                            <field name="alter3d_cod_retour_count"/>
+                            <field name="alter3d_zone_cod_retour_rate_pct"/>
+                            <field name="alter3d_cod_risk_level" widget="badge"
+                                   decoration-success="alter3d_cod_risk_level == 'low'"
+                                   decoration-warning="alter3d_cod_risk_level == 'medium'"
+                                   decoration-danger="alter3d_cod_risk_level == 'high_deposit_required'"/>
+                            <field name="alter3d_cod_risk_reason"/>
+                            <button name="action_score_cod_risk" string="Refresh COD Risk Score" type="object" class="btn-secondary"/>
+                        </group>
+                        <group>
+                            <field name="alter3d_cod_risk_override_by"/>
+                            <field name="alter3d_cod_risk_override_at"/>
+                            <field name="alter3d_cod_risk_override_reason"/>
+                            <button name="action_release_cod_risk_hold"
+                                    string="Release COD Risk Hold (Owner/Mgr)"
+                                    type="object"
+                                    class="btn-primary"
+                                    groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"
+                                    invisible="alter3d_cod_risk_level != 'high_deposit_required' or alter3d_cod_risk_override_by"/>
+                        </group>
+                    </group>
+                </xpath>
+            </field>
+        </record>
+
+        <record id="view_partner_form_inherit_pro08_cod_risk" model="ir.ui.view">
+            <field name="name">res.partner.form.inherit.pro08.cod.risk</field>
+            <field name="model">res.partner</field>
+            <field name="inherit_id" ref="base.view_partner_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//notebook[1]" position="inside">
+                    <page string="COD Return Risk" name="alter3d_pro08_cod_risk" invisible="alter3d_partner_role != 'customer'">
+                        <group>
+                            <field name="alter3d_cod_total_count"/>
+                            <field name="alter3d_cod_delivered_count"/>
+                            <field name="alter3d_cod_retour_count"/>
+                            <field name="alter3d_cod_retour_rate_pct"/>
+                            <field name="alter3d_cod_risk_level" widget="badge"/>
+                        </group>
+                    </page>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Menus -->
+        <menuitem id="menu_alter3d_analytics_root"
+                  name="Reporting"
+                  sequence="65"
+                  web_icon="alter3d_analytics,static/description/icon.svg"
+                  groups="alter3d_core.group_alter3d_core_user"/>
+
+        <menuitem id="menu_alter3d_kpi_operational"
+                  name="Workshop Operational BI"
+                  parent="menu_alter3d_analytics_root"
+                  action="action_alter3d_kpi_operational"
+                  sequence="10"
+                  groups="alter3d_core.group_alter3d_core_user"/>
+
+        <menuitem id="menu_alter3d_kpi_financial"
+                  name="Financial &amp; Consolidated BI"
+                  parent="menu_alter3d_analytics_root"
+                  action="action_alter3d_kpi_financial"
+                  sequence="20"
+                  groups="alter3d_analytics.group_alter3d_bi_financial"/>
+
+        <menuitem id="menu_alter3d_company_objectives"
+                  name="Company Objectives"
+                  parent="menu_alter3d_analytics_root"
+                  action="action_alter3d_company_objective"
+                  sequence="30"
+                  groups="alter3d_core.group_alter3d_core_user"/>
+    </data>
+</odoo>

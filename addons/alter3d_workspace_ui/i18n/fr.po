@@ -1,0 +1,4070 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_workspace_ui
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "% ·"
+msgstr "% ·"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "% · ETA"
+msgstr "% · ETA"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid ".ogg"
+msgstr ".ogg"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "1/2"
+msgstr "1/2"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__width_mode__medium
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "1/2 Width (6/12)"
+msgstr "1/2 Largeur (6/12)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "1/3"
+msgstr "1/3"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__width_mode__small
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "1/3 Width (4/12)"
+msgstr "1/3 Largeur (4/12)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "1/4"
+msgstr "1/4"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__width_mode__quarter
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "1/4 Width (3/12)"
+msgstr "1/4 Largeur (3/12)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "100%"
+msgstr "100%"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.ui.menu,name:alter3d_workspace_ui.menu_alter3d_role_profiles
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "12-Role Simplification Profiles"
+msgstr "Profils simplifiés des 12 rôles"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.actions.act_window,name:alter3d_workspace_ui.action_alter3d_role_workspace_profiles
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "12-Role Workspace Profiles"
+msgstr "Profils d'espace de travail (12 rôles)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model_terms:ir.ui.view,arch_db:alter3d_workspace_ui.view_alter3d_role_workspace_profile_list
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "12-Role Workspace Simplification Profiles"
+msgstr "Profils d'espace simplifié (12 rôles)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "2/3"
+msgstr "2/3"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__width_mode__wide
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "2/3 Width (8/12)"
+msgstr "2/3 Largeur (8/12)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "38%"
+msgstr "38%"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "38% φ"
+msgstr "38% φ"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "62%"
+msgstr "62%"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "62% φ"
+msgstr "62% φ"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2474
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "A valid personal dashboard is required."
+msgstr "Un tableau de bord personnel valide est requis."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:868
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "AI proposal not found in your active company."
+msgstr "Proposition IA introuvable dans votre société active."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model,name:alter3d_workspace_ui.model_alter3d_role_workspace_profile
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "ALTER3D 12-Role Simplified Workspace Profile"
+msgstr "Profil d'espace simplifié ALTER3D (12 rôles)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model,name:alter3d_workspace_ui.model_alter3d_dashboard_widget
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "ALTER3D Adjustable Dashboard Widget"
+msgstr "Widget de tableau de bord ajustable ALTER3D"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.actions.client,name:alter3d_workspace_ui.action_alter3d_adjustable_workspace_client
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "ALTER3D Adjustable Home Workspace"
+msgstr "Vue d'ensemble"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model,name:alter3d_workspace_ui.model_alter3d_user_dashboard
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "ALTER3D Adjustable User Home Workspace"
+msgstr "Espace d'accueil personnel ajustable ALTER3D"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.ui.menu,name:alter3d_workspace_ui.menu_alter3d_workspace_home_root
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "ALTER3D Home Workspace"
+msgstr "Espace d'accueil"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:386
+msgid "AMS Loaded Filament Slots"
+msgstr "Emplacements AMS chargés"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2452
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2463
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Access denied: searching WhatsApp dashboard widgets is forbidden for your role."
+msgstr "Accès refusé : votre rôle ne permet pas de rechercher les widgets WhatsApp du tableau de bord."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2446
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2450
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2457
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2461
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Access denied: searching financial dashboard widgets is forbidden."
+msgstr "Accès refusé : la recherche dans les widgets financiers du tableau de bord est interdite."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__finance
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Accounting / Finance"
+msgstr "Comptabilité / Finance"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__active
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Active Molds:"
+msgstr "Moules actifs :"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Active WhatsApp Business Line"
+msgstr "Ligne WhatsApp Business active"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:573
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Active user required."
+msgstr "Un utilisateur actif est requis."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:464
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:602
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Active user session required."
+msgstr "Une session utilisateur active est requise."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.ui.menu,name:alter3d_workspace_ui.menu_alter3d_workspace_home_board
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Adjustable Home Board"
+msgstr "Tableau d'accueil ajustable"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__recommended_theme__vision_cornell_dark
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__theme_preview__vision_cornell_dark
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Alter 3D Print — Carbon Night Mode"
+msgstr "Alter 3D Print — Carbon, mode nuit"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__recommended_theme__vision_cornell_light
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__theme_preview__vision_cornell_light
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Alter 3D Print — Cobalt & Carbon Light (Default)"
+msgstr "Alter 3D Print — Cobalt et Carbon clair (par défaut)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_user_dashboard__animation_level
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Animation Level"
+msgstr "Niveau d’animation"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:441
+msgid "Approve"
+msgstr "Approuver"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Attempts OK"
+msgstr "Tentatives réussies"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Aucun message WhatsApp pour cette sélection."
+msgstr "Aucun message WhatsApp pour cette sélection."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__height_mode__auto
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:349
+msgid "Auto"
+msgstr "Auto"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Available Catalog"
+msgstr "Catalogue disponible"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "BAMBU CLOUD"
+msgstr "BAMBU CLOUD"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "BAMBU CLOUD STREAM"
+msgstr "FLUX BAMBU CLOUD"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "BED"
+msgstr "PLATEAU"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Bambu Lab A1 + AMS Lite"
+msgstr "Bambu Lab A1 + AMS Lite"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Bambu Lab P1S + AMS"
+msgstr "Bambu Lab P1S + AMS"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:383
+msgid "Bed"
+msgstr "Plateau"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2599
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cannot delete widgets from another user's dashboard."
+msgstr "Impossible de supprimer les widgets du tableau de bord d'un autre utilisateur."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/role_workspace_profile.py:146
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cannot grant financial widget eligibility to non-Owner/non-Finance role profiles."
+msgstr "Impossible d'autoriser les widgets financiers pour un profil autre que Propriétaire ou Finance."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2581
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cannot modify widgets belonging to another user's dashboard."
+msgstr "Impossible de modifier les widgets du tableau de bord d'un autre utilisateur."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2565
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cannot move a widget to another dashboard."
+msgstr "Impossible de déplacer un widget vers un autre tableau de bord."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:506
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cannot reassign personal dashboard ownership to another user."
+msgstr "Impossible de transférer un tableau de bord personnel à un autre utilisateur."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:772
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cannot reorder a widget outside your authorized personal dashboard."
+msgstr "Impossible de réordonner un widget en dehors de votre tableau de bord personnel."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2575
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cannot switch a widget to a financial/cost widget without Owner/Finance role."
+msgstr "Impossible de passer à un widget financier ou de coût sans le rôle Propriétaire ou Finance."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2577
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cannot switch a widget to the WhatsApp Inbox without a customer-facing role."
+msgstr "Impossible de passer au widget Boîte WhatsApp sans un rôle en contact avec les clients."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/role_workspace_profile.py:150
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Canonical 12-role workspace profiles cannot be deleted."
+msgstr "Les profils d'espace de référence des 12 rôles ne peuvent pas être supprimés."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_dashboard_widget__height_mode
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Card Height"
+msgstr "Hauteur de carte"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_dashboard_widget__width_mode
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Card Width"
+msgstr "Largeur de carte"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Changes persist automatically to your profile."
+msgstr "Les modifications sont enregistrées automatiquement dans votre profil."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Client..."
+msgstr "Client..."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__recommended_theme__option_1_linear_atelier
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__theme_preview__option_1_linear_atelier
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cobalt Precision — High-Contrast Technical"
+msgstr "Cobalt Precision — technique, contraste élevé"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__default_density__comfortable
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__density__comfortable
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:341
+msgid "Comfortable"
+msgstr "Confortable"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__height_mode__compact
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__default_density__compact
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__density__compact
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:340
+msgid "Compact"
+msgstr "Compact"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_dashboard_widget__company_id
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_user_dashboard__company_id
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:471
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cross-company dashboard access is forbidden."
+msgstr "L'accès à un tableau de bord d'une autre société est interdit."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2482
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cross-company dashboard widget creation is forbidden."
+msgstr "Créer un widget sur le tableau de bord d'une autre société est interdit."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Customize"
+msgstr "Personnaliser"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Customize Workspace"
+msgstr "Personnaliser l’espace"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_dashboard_widget__dashboard_id
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:508
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Dashboard owning company cannot be reassigned."
+msgstr "La société propriétaire du tableau de bord ne peut pas être changée."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2593
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Dashboard widgets cannot be duplicated directly."
+msgstr "Les widgets du tableau de bord ne peuvent pas être dupliqués directement."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:861
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Decision must be approve or reject."
+msgstr "La décision doit être « approuver » ou « rejeter »."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__default_widgets_json
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Default Dashboard Widgets (JSON)"
+msgstr "Widgets par défaut du tableau de bord (JSON)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__default_density
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Default Density"
+msgstr "Densité par défaut"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__default_animation_level
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Default Motion Style"
+msgstr "Style d'animation par défaut"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Devis"
+msgstr "Devis"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Devis PDF · Suivi Yalidine · Vocaux .ogg"
+msgstr "Devis PDF · Suivi Yalidine · Vocaux .ogg"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:728
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Direction must be up or down."
+msgstr "La direction doit être « up » ou « down »."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Display & Density"
+msgstr "Affichage et densité"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model_terms:ir.ui.view,arch_db:alter3d_workspace_ui.view_alter3d_user_dashboard_form
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Display, Motion & Theme Preview"
+msgstr "Aperçu de l'affichage, des animations et du thème"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Document officiel Alter 3D Print"
+msgstr "Document officiel Alter 3D Print"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Done"
+msgstr "Terminé"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Drag"
+msgstr "Glisser"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Dry Spools Ready"
+msgstr "Bobines sèches prêtes"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "EN"
+msgstr "EN"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "ERP Language"
+msgstr "Langue de l'ERP"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:385
+msgid "ETA"
+msgstr "ETA"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Edit Layout"
+msgstr "Modifier la disposition"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__allow_financial_widgets
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Eligible for Financial/Cost Widgets"
+msgstr "Autorisé pour les widgets financiers et de coût"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Empty"
+msgstr "Vide"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:834
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Enter a prompt before asking the Darja AI Co-Pilot."
+msgstr "Saisissez une question avant de solliciter le copilote IA Darja."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Envoyer"
+msgstr "Envoyer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Envoyer Devis PDF"
+msgstr "Envoyer Devis PDF"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Envoyer sur WhatsApp"
+msgstr "Envoyer sur WhatsApp"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__primary_focus
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Everyday Focus Summary"
+msgstr "Résumé du jour"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__recommended_theme__option_2_mercury_executive
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__theme_preview__option_2_mercury_executive
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Executive Slate — Calm Financial"
+msgstr "Executive Slate — financier, sobre"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "FR"
+msgstr "FR"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/role_workspace_profile.py:129
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Field %s must contain a JSON list."
+msgstr "Le champ %s doit contenir une liste JSON."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Fil transactionnel clients (R-21)"
+msgstr "Fil transactionnel clients"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Filament by Material (g)"
+msgstr "Filament par matière (g)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__widget_category__financial
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Financial & Cost (Owner / Finance Only)"
+msgstr "Finance et coût (propriétaire / finance uniquement)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2487
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2491
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2569
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2583
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:646
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:691
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:717
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Financial dashboard widgets are restricted to Operational Owners and Finance."
+msgstr "Les widgets financiers du tableau de bord sont réservés aux propriétaires opérationnels et à la finance."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2077
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Financial metrics strictly restricted to Operational Owners and Finance."
+msgstr "Les indicateurs financiers sont strictement réservés aux propriétaires opérationnels et à la finance."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:1240
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Financial widget computation refused for non-Owner/non-Finance user."
+msgstr "Calcul du widget financier refusé : réservé au propriétaire et à la finance."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Full"
+msgstr "Complet"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__width_mode__full
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Full Width (12/12)"
+msgstr "Pleine largeur (12/12)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__width_mode__golden_major
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Golden Major 62% φ (7/12)"
+msgstr "Grande part dorée 62 % φ (7/12)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__width_mode__golden_minor
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Golden Minor 38% φ (5/12)"
+msgstr "Petite part dorée 38 % φ (5/12)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__height_mode__golden
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Golden Ratio φ"
+msgstr "Nombre d'or φ"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_user_dashboard__density
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Grid Density"
+msgstr "Densité de grille"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:327
+msgid "Height"
+msgstr "Hauteur"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__hidden_menus_json
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Hidden / Simplified Clutter (JSON)"
+msgstr "Éléments masqués / simplifiés (JSON)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Hide Card"
+msgstr "Masquer la carte"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Historique"
+msgstr "Historique"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model_terms:ir.ui.view,arch_db:alter3d_workspace_ui.view_alter3d_user_dashboard_form
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Identity & Role Profile"
+msgstr "Identité et profil de rôle"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Interrogez vos données ERP en direct (Français, Darja, Arabizi ou Anglais)."
+msgstr "Interrogez vos données ERP en direct (Français, Darja, Arabizi ou Anglais)."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/role_workspace_profile.py:127
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Invalid JSON in %s: %s"
+msgstr "JSON invalide dans %s : %s"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:629
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Invalid animation level: %s"
+msgstr "Niveau d'animation invalide : %s"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2492
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Invalid dashboard widget key: %s"
+msgstr "Clé de widget du tableau de bord invalide : %s"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:625
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Invalid density mode: %s"
+msgstr "Mode de densité invalide : %s"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:708
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Invalid height mode: %s"
+msgstr "Mode de hauteur invalide : %s"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:634
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Invalid visual theme option: %s"
+msgstr "Option de thème visuel invalide : %s"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:770
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Invalid widget ID in reorder list: %s"
+msgstr "ID de widget invalide dans la liste de réorganisation : %s"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2573
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Invalid widget key: %s"
+msgstr "Clé de widget invalide : %s"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:704
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Invalid width mode: %s"
+msgstr "Mode de largeur invalide : %s"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Journal complet"
+msgstr "Journal complet"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__visible_menus_json
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Kept Everyday Menus (JSON)"
+msgstr "Menus du quotidien conservés (JSON)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:609
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Language %s is not active in Odoo."
+msgstr "La langue %s n'est pas activée dans Odoo."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:607
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Language %s is not installed in Odoo."
+msgstr "La langue %s n'est pas installée dans Odoo."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:599
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Language must be fr_FR or en_US."
+msgstr "La langue doit être fr_FR ou en_US."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:384
+msgid "Layer"
+msgstr "Couche"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Light UI"
+msgstr "Interface claire"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Loading Workspace..."
+msgstr "Chargement de l’espace…"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Motion: Off"
+msgstr "Animations : désactivées"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Move Down"
+msgstr "Descendre"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Move Up"
+msgstr "Monter"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.actions.act_window,name:alter3d_workspace_ui.action_alter3d_my_dashboard_settings
+#: model_terms:ir.ui.view,arch_db:alter3d_workspace_ui.view_alter3d_user_dashboard_form
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "My Dashboard Preferences"
+msgstr "Préférences de mon tableau de bord"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.ui.menu,name:alter3d_workspace_ui.menu_alter3d_my_dashboard_prefs
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "My Dashboard Settings"
+msgstr "Paramètres de mon tableau de bord"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "NOZ"
+msgstr "BUSE"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "NOZZLE"
+msgstr "BUSE"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Night Mode"
+msgstr "Mode nuit"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "No owned fleet printers registered yet for"
+msgstr "Aucune imprimante du parc n'est encore enregistrée pour"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__default_animation_level__none
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "None (0ms)"
+msgstr "Aucune (0 ms)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__animation_level__none
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "None (Instant 0ms)"
+msgstr "Aucune (instantanée, 0 ms)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:382
+msgid "Nozzle"
+msgstr "Buse"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/role_workspace_profile.py:112
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Only an Operational Owner may modify 12-Role Workspace Simplification Profiles."
+msgstr "Seul un propriétaire opérationnel peut modifier les profils d'espace simplifié des 12 rôles."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:452
+msgid "Open"
+msgstr "Ouvrir"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Open BI"
+msgstr "Ouvrir BI"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Open Chamber Camera & Diagnostics"
+msgstr "Ouvrir la caméra et le diagnostic"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Open Fleet"
+msgstr "Ouvrir le parc"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:387
+msgid "Open Printer Record"
+msgstr "Ouvrir la fiche imprimante"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__widget_category__operational
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Operational (Zero Cost/Margin)"
+msgstr "Opérationnel (sans coût ni marge)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__owner
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Operational Owner"
+msgstr "Propriétaire opérationnel"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Order"
+msgstr "Commande"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Owner / Finance"
+msgstr "Propriétaire / Finance"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Owner / Finance Access"
+msgstr "Accès propriétaire / finance"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_dashboard_widget__user_id
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_user_dashboard__user_id
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Owner User"
+msgstr "Utilisateur propriétaire"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:831
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "P16-03: Dashboard AI Co-Pilot must execute under a real logged-in user, never sudo()."
+msgstr "P16-03 : le copilote IA du tableau de bord doit s'exécuter avec un vrai utilisateur connecté, jamais en sudo()."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:859
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "P16-04: AI proposal decisions require a real logged-in human user."
+msgstr "P16-04 : une décision sur une proposition IA exige un vrai utilisateur connecté."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "PDF"
+msgstr "PDF"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__partner
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Partner / Shareholder"
+msgstr "Associé / Actionnaire"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:512
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Personal user dashboards are unique per (user, company) and cannot be duplicated."
+msgstr "Chaque utilisateur n'a qu'un tableau de bord personnel par société. Il ne peut pas être dupliqué."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2478
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Phase 19A Access Denied: Cannot add or pin widgets onto another user's dashboard."
+msgstr "Phase 19A, accès refusé : impossible d'ajouter ou d'épingler un widget sur le tableau de bord d'un autre utilisateur."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2517
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Phase 19A Access Denied: Cannot read another user's dashboard widgets."
+msgstr "Phase 19A, accès refusé : impossible de lire les widgets du tableau de bord d'un autre utilisateur."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:499
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Phase 19A Access Denied: Cannot read another user's personal dashboard."
+msgstr "Phase 19A, accès refusé : impossible de lire le tableau de bord personnel d'un autre utilisateur."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:481
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Phase 19A Access Denied: You cannot create a personal dashboard for another user."
+msgstr "Phase 19A, accès refusé : vous ne pouvez pas créer un tableau de bord personnel pour un autre utilisateur."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:467
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Phase 19A Access Denied: You cannot customize, reorder, or modify another user's dashboard."
+msgstr "Phase 19A, accès refusé : vous ne pouvez pas personnaliser, réorganiser ou modifier le tableau de bord d'un autre utilisateur."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2497
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Phase 19A Security Refusal: Non-Owner / non-Finance users can NEVER add or pin financial/cost widgets."
+msgstr "Phase 19A, refus de sécurité : seuls le propriétaire et la finance peuvent ajouter ou épingler des widgets financiers ou de coût. Aucune exception."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:651
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Phase 19A Security Refusal: Non-Owner / non-Finance users cannot add or pin financial/cost widgets."
+msgstr "Phase 19A, refus de sécurité : seuls le propriétaire et la finance peuvent ajouter ou épingler des widgets financiers ou de coût."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2519
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Phase 19A Security Refusal: Reading financial/cost dashboard widgets is forbidden for your role."
+msgstr "Phase 19A, refus de sécurité : votre rôle ne permet pas de lire les widgets financiers ou de coût."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/role_workspace_profile.py:119
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Phase 19A Security Rule: Financial/cost dashboard eligibility can only be enabled for Owner or Finance."
+msgstr "Phase 19A, règle de sécurité : l'accès aux widgets financiers ou de coût n'est possible que pour le propriétaire ou la finance."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:332
+msgid "Pin"
+msgstr "Épingler"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: model_terms:ir.ui.view,arch_db:alter3d_workspace_ui.view_alter3d_user_dashboard_form
+msgid "Pinned Widgets"
+msgstr "Widgets épinglés"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Print Pipeline"
+msgstr "Chaîne d'impression"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__printer_operator
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Printer Operator"
+msgstr "Opérateur imprimante 3D"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:806
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Printer not found in your company owned fleet."
+msgstr "Imprimante introuvable dans le parc de votre société."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__production
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Production / Workshop"
+msgstr "Production / Atelier"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__purchasing
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Purchasing"
+msgstr "Achats"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:369
+msgid "QC Pass Rate"
+msgstr "Taux de réussite QC"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Question"
+msgstr "Question"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__quick_actions_json
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Quick Launch Shortcuts (JSON)"
+msgstr "Raccourcis de lancement rapide (JSON)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:955
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Quotation / Order not found in your active company."
+msgstr "Devis / commande introuvable dans votre société active."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Rechercher bobines, imprimantes, devis, colis..."
+msgstr "Rechercher bobines, imprimantes, devis, colis..."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__recommended_theme
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Recommended Visual Direction"
+msgstr "Direction visuelle recommandée"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Refresh Live Metrics"
+msgstr "Actualiser les indicateurs"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:442
+msgid "Reject"
+msgstr "Rejeter"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__reporting
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Reporting (Read-Only)"
+msgstr "Rapports (lecture seule)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Reset Defaults"
+msgstr "Valeurs par défaut"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model_terms:ir.ui.view,arch_db:alter3d_workspace_ui.view_alter3d_user_dashboard_form
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Reset to Role Defaults"
+msgstr "Rétablir les valeurs par défaut"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:345
+msgid "Rich"
+msgstr "Riche"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__animation_level__rich
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Rich (280ms Fluid Spring)"
+msgstr "Riche (ressort fluide, 280 ms)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__default_animation_level__rich
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Rich Spring (280ms)"
+msgstr "Riche (ressort, 280 ms)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model_terms:ir.ui.view,arch_db:alter3d_workspace_ui.view_alter3d_role_workspace_profile_form
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Role Workspace Profile"
+msgstr "Profil d'espace par rôle"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Run CONNECT_BAMBU_CLOUD.cmd to bind live Bambu Handy Cloud stream"
+msgstr "Lancez CONNECT_BAMBU_CLOUD.cmd pour connecter le flux en direct de Bambu Handy Cloud"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Réf commande ou note..."
+msgstr "Réf. commande ou note..."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "SN"
+msgstr "SN"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__sales
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:16
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:326
+msgid "Sales"
+msgstr "Ventes"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Search widgets, printers..."
+msgstr "Rechercher widgets, imprimantes..."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_dashboard_widget__widget_category
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Security Category"
+msgstr "Catégorie de sécurité"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__group_id
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Security Group"
+msgstr "Groupe de sécurité"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:901
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Select a valid customer transactional WhatsApp template family."
+msgstr "Choisissez une famille de modèles WhatsApp transactionnels valide."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:909
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Selected customer was not found in your active company."
+msgstr "Le client choisi est introuvable dans votre société active."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_dashboard_widget__sequence
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__sequence
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Sequence"
+msgstr "Séquence"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,help:alter3d_workspace_ui.field_alter3d_role_workspace_profile__allow_financial_widgets
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Server-enforced: True ONLY for Operational Owner and Accounting/Finance."
+msgstr "Contrôlé côté serveur : vrai uniquement pour le propriétaire opérationnel et la comptabilité / finance."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__shipping
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Shipping / Dispatch"
+msgstr "Expédition"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__recommended_theme__option_4_swiss_telemetry
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__theme_preview__option_4_swiss_telemetry
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Shop-Floor HUD — High-Density Telemetry"
+msgstr "Atelier HUD — télémétrie dense"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:331
+msgid "Show"
+msgstr "Afficher"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_user_dashboard__role_profile_id
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Simplified Role Profile"
+msgstr "Profil de rôle simplifié"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Size"
+msgstr "Taille"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:711
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Specify width_mode or height_mode to resize a widget."
+msgstr "Indiquez width_mode ou height_mode pour redimensionner un widget."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:344
+msgid "Subtle"
+msgstr "Discrète"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__animation_level__subtle
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Subtle (180ms Crisp)"
+msgstr "Discrète (nette, 180 ms)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__default_animation_level__subtle
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Subtle (180ms)"
+msgstr "Discrète (180 ms)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Switch White 60/30/10 / Night Mode"
+msgstr "Basculer entre le thème blanc 60/30/10 et le mode nuit"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:374
+msgid "Sync"
+msgstr "Synchro"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Sync Fleet"
+msgstr "Synchroniser le parc"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Sync Telemetry"
+msgstr "Synchroniser la télémétrie"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_dashboard_widget__height_mode__tall
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:352
+msgid "Tall"
+msgstr "Haute"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__technician
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Technician / Maintenance"
+msgstr "Technicien / Maintenance"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Tous les clients"
+msgstr "Tous les clients"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Télécharger le PDF"
+msgstr "Télécharger le PDF"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:647
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Unknown dashboard widget key: %s"
+msgstr "Clé de widget du tableau de bord inconnue : %s"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Used:"
+msgstr "Utilisé :"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model_terms:ir.ui.view,arch_db:alter3d_workspace_ui.view_alter3d_user_dashboard_list
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "User Workspace Dashboards"
+msgstr "Tableaux de bord des espaces utilisateurs"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:575
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "User is not granted access to company %s."
+msgstr "L'utilisateur n'a pas accès à la société %s."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_dashboard_widget__is_visible
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Visible on Home Grid"
+msgstr "Visible sur la grille d’accueil"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_user_dashboard__theme_preview
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Visual Direction Preview"
+msgstr "Aperçu de la direction visuelle"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Visual Theme Selector"
+msgstr "Choix du thème visuel"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__warehouse
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/open_shelf_launcher.esm.js:356
+msgid "Warehouse"
+msgstr "Entrepôt"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__recommended_theme__option_3_claude_editorial
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__theme_preview__option_3_claude_editorial
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Warm Paper — Editorial Light"
+msgstr "Warm Paper — clair, éditorial"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:410
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:949
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "WhatsApp Devis dispatch is restricted to authorized commercial roles."
+msgstr "L'envoi de devis par WhatsApp est réservé aux rôles commerciaux autorisés."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2585
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:693
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:719
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "WhatsApp Inbox dashboard widget is restricted to customer-facing roles."
+msgstr "Le widget Boîte WhatsApp est réservé aux rôles en contact avec les clients."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2502
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:655
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "WhatsApp Inbox dashboard widget is strictly restricted to Owner, Manager, Sales, and Shipping roles."
+msgstr "Le widget Boîte WhatsApp est strictement réservé aux rôles propriétaire, responsable, ventes et expédition."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:2523
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "WhatsApp Inbox dashboard widget is strictly restricted to customer-facing roles."
+msgstr "Le widget Boîte WhatsApp est strictement réservé aux rôles en contact avec les clients."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:896
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "WhatsApp Inbox dispatch is strictly restricted to Owner, Manager, Sales, and Shipping roles."
+msgstr "L'envoi depuis la boîte WhatsApp est strictement réservé aux rôles propriétaire, responsable, ventes et expédition."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:1245
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "WhatsApp Inbox widget computation refused for non-customer-facing role."
+msgstr "Calcul du widget Boîte WhatsApp refusé : votre rôle n'est pas en contact avec les clients."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Widget"
+msgstr "Widget"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_dashboard_widget__title
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Widget Title"
+msgstr "Titre du widget"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_dashboard_widget__widget_key
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Widget Type"
+msgstr "Type de widget"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:689
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:715
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Widget does not belong to your personal dashboard."
+msgstr "Ce widget n'appartient pas à votre tableau de bord personnel."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:739
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Widget not found on your dashboard."
+msgstr "Widget introuvable sur votre tableau de bord."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:326
+msgid "Width"
+msgstr "Largeur"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__role_code
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Work Role"
+msgstr "Rôle de travail"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__role_code__manager
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Workshop / Operations Manager"
+msgstr "Responsable atelier / opérations"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "Workspace Navigation"
+msgstr "Navigation de l’espace"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_role_workspace_profile__name
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Workspace Profile Title"
+msgstr "Titre du profil d'espace"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_user_dashboard__name
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Workspace Title"
+msgstr "Titre de l’espace"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields,field_description:alter3d_workspace_ui.field_alter3d_user_dashboard__widget_ids
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Workspace Widgets"
+msgstr "Widgets de l’espace"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:876
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "You may only approve or reject AI proposals that you requested yourself."
+msgstr "Vous ne pouvez approuver ou rejeter que les propositions IA que vous avez vous-même demandées."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:817
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Your role is not authorized to sync printer telemetry."
+msgstr "Votre rôle n'est pas autorisé à synchroniser la télémétrie des imprimantes."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "contacts liés"
+msgstr "contacts liés"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "g rem ·"
+msgstr "g rest. ·"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "g used"
+msgstr "g utilisés"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "mm"
+msgstr "mm"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:753
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "ordered_widget_ids must be a list of widget IDs."
+msgstr "ordered_widget_ids doit être une liste d'ID de widgets."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "° /"
+msgstr "° /"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "°C"
+msgstr "°C"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "· Accès strict selon rôle ($0 Local)"
+msgstr "· Accès strict selon rôle ($0 Local)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "· FW"
+msgstr "· FW"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "· SN:"
+msgstr "· SN:"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.xml:1
+msgid "✓✓"
+msgstr "✓✓"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__recommended_theme__react_bits_matte
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__theme_preview__react_bits_matte
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Alter 3D Print — Matte React Bits"
+msgstr "Alter 3D Print — Matte React Bits (par défaut)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__recommended_theme__coreui_cobalt_light
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__theme_preview__coreui_cobalt_light
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Alter 3D Print — CoreUI Cobalt Light"
+msgstr "Alter 3D Print — CoreUI Cobalt clair"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_role_workspace_profile__recommended_theme__vision_cornell_light
+#: model:ir.model.fields.selection,name:alter3d_workspace_ui.selection__alter3d_user_dashboard__theme_preview__vision_cornell_light
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Alter 3D Print — Cobalt & Carbon Light (Legacy)"
+msgstr "Alter 3D Print — Cobalt et Carbon clair (ancien)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:979
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Print Job not found in your active company."
+msgstr "Travail d'impression introuvable dans votre société active."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:983
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Print Job %s is already Ready or Handed Over."
+msgstr "Le travail d'impression %s est déjà prêt ou remis."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:985
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cannot accept QC on a Cancelled or Failed Print Job (%s)."
+msgstr "Impossible de valider le contrôle qualité d'un travail d'impression annulé ou échoué (%s)."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:988
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Record a succeeded physical print attempt on %s before accepting Quality Control."
+msgstr "Enregistrez d'abord une impression réussie sur %s avant de valider le contrôle qualité."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:994
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Print Job %s must be in Post-Processing or QC Pending state before accepting QC."
+msgstr "Le travail d'impression %s doit être en post-traitement ou en attente de contrôle qualité avant validation."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:1005
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Print Job %s has a recorded QC Fail; open the native Print Job form for full reinspection or reprint."
+msgstr "Le travail d'impression %s a un contrôle qualité en échec. Ouvrez sa fiche pour le réinspecter ou le relancer."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:1014
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Confirm both Dimensions OK and Surface & Layer Adhesion OK before accepting Quality Control."
+msgstr "Cochez Dimensions conformes et Surface et adhérence des couches OK avant de valider le contrôle qualité."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Alter 3D Print — Carbon Night Mode (Legacy)"
+msgstr "Alter 3D Print — Carbon, mode nuit (ancien)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Alter 3D Print — Matte React Bits (Legacy)"
+msgstr "Alter 3D Print — Matte React Bits (ancien)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:365
+msgid "Commercial"
+msgstr "Commercial"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Collapsed"
+msgstr "Réduit"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Overview Widgets"
+msgstr "Widgets de la vue d’ensemble"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/open_shelf_launcher.esm.js:425
+msgid "App launcher"
+msgstr "Lanceur d’applications"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:1059
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cannot update a widget outside your authorized personal dashboard."
+msgstr "Impossible de modifier un widget hors de votre tableau de bord personnel autorisé."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:19
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:329
+msgid "Client pieces"
+msgstr "Pièces clients"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:1036
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "widget_specs must be a list of widget layout descriptors."
+msgstr "widget_specs doit être une liste de descripteurs de disposition de widgets."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:15
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:325
+msgid "Customers"
+msgstr "Clients"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:264
+msgid "Light"
+msgstr "Clair"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:836
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Invalid display mode: %s"
+msgstr "Mode d'affichage invalide : %s"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Shop-Floor HUD — High-Density Telemetry (Legacy)"
+msgstr "Atelier HUD — télémétrie dense (ancien)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:12
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:317
+msgid "Overview"
+msgstr "Vue d’ensemble"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:351
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:311
+msgid "Operations"
+msgstr "Opérations"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Français"
+msgstr "Français"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "English"
+msgstr "Anglais"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:18
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:328
+msgid "Shipping"
+msgstr "Expédition"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:1057
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Invalid widget ID in layout snapshot."
+msgstr "ID de widget invalide dans la capture de disposition."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:284
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/open_shelf_launcher.esm.js:420
+msgid "Apps"
+msgstr "Applications"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:385
+msgid "Communication"
+msgstr "Communication"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:263
+msgid "Dark"
+msgstr "Sombre"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cobalt Precision — High-Contrast Technical (Legacy)"
+msgstr "Cobalt Precision — technique, contraste élevé (ancien)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:17
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:327
+msgid "Inventory"
+msgstr "Stock"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:401
+msgid "Settings"
+msgstr "Paramètres"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/react_bits/pill_nav.esm.js:344
+msgid "Open menu"
+msgstr "Ouvrir le menu"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:577
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:347
+msgid "Couldn’t save. Try again."
+msgstr "Échec de l’enregistrement. Réessayez."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Category dock"
+msgstr "Dock des catégories"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:281
+msgid "Skip to content"
+msgstr "Aller au contenu"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:14
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:324
+msgid "Discuss"
+msgstr "Discussions"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:282
+msgid "ERP navigation"
+msgstr "Navigation ERP"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:284
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/open_shelf_launcher.esm.js:424
+msgid "Back to ERP"
+msgstr "Retour à l’ERP"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:400
+msgid "Reporting"
+msgstr "Rapports"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Language"
+msgstr "Langue"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/open_shelf_launcher.esm.js:423
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:323
+msgid "Close"
+msgstr "Fermer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/react_bits/pill_nav.esm.js:344
+msgid "Close menu"
+msgstr "Fermer le menu"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Display Mode"
+msgstr "Mode d’affichage"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Executive Slate — Calm Financial (Legacy)"
+msgstr "Executive Slate — financier, sobre (ancien)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:285
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:322
+msgid "Restore"
+msgstr "Restaurer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:265
+msgid "Mix"
+msgstr "Mixte"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:605
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Display mode must be dark, light, or mix."
+msgstr "Le mode d'affichage doit être « dark » (sombre), « light » (clair) ou « mix » (mixte)."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Warm Paper — Editorial Light (Legacy)"
+msgstr "Warm Paper — clair, éditorial (ancien)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "ERP modules"
+msgstr "Modules ERP"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/open_shelf_launcher.esm.js:421
+msgid "Search apps"
+msgstr "Rechercher une application"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Alter 3D Print — CoreUI Cobalt Light (Legacy)"
+msgstr "Alter 3D Print — CoreUI Cobalt clair (ancien)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Display, Motion & Theme"
+msgstr "Affichage, animations et thème"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:283
+msgid "Display mode"
+msgstr "Mode d’affichage"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:855
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "The legacy duplicate fleet widget has been consolidated into the upper Printer fleet card."
+msgstr "Le widget du parc en double a été fusionné dans la carte « Parc d'imprimantes » du haut."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:397
+msgid "Settings & Reporting"
+msgstr "Paramètres et rapports"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:374
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:355
+msgid "Production"
+msgstr "Production"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:1053
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Each widget layout descriptor must be an object."
+msgstr "Chaque descripteur de disposition de widget doit être un objet."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:13
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:323
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:391
+msgid "Workshop"
+msgstr "Atelier"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Pinned"
+msgstr "Épinglé"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_ui_state_service.esm.js:692
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/open_shelf_launcher.esm.js:422
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:325
+msgid "No results"
+msgstr "Aucun résultat"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:373
+msgid "Printer fleet"
+msgstr "Parc d'imprimantes"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:317
+msgid "Print queue"
+msgstr "File d'impression"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Active jobs"
+msgstr "Travaux actifs"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:318
+msgid "Edit layout"
+msgstr "Modifier la disposition"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:328
+msgid "Move up"
+msgstr "Monter"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:329
+msgid "Move down"
+msgstr "Descendre"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:330
+msgid "Hide"
+msgstr "Masquer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:333
+msgid "Unpin"
+msgstr "Désépingler"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:346
+msgid "Layout saved"
+msgstr "Disposition enregistrée"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:348
+msgid "Restore default layout?"
+msgstr "Rétablir la disposition par défaut ?"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:356
+msgid "Jobs by filament"
+msgstr "Travaux par filament"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:366
+msgid "Matte"
+msgstr "Mat"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Glossy"
+msgstr "Brillant"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:368
+msgid "Unassigned"
+msgstr "Non affecté"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:335
+msgid "Expand"
+msgstr "Agrandir"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:413
+msgid "Minimize"
+msgstr "Réduire"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:412
+msgid "Open inbox"
+msgstr "Ouvrir la boîte de réception"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:416
+msgid "Search conversations"
+msgstr "Rechercher une conversation"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:417
+msgid "Reply"
+msgstr "Répondre"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:418
+msgid "Quote PDF"
+msgstr "Devis PDF"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:420
+msgid "Send"
+msgstr "Envoyer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:419
+msgid "Dispatch update"
+msgstr "Suivi d'expédition"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:421
+msgid "Disconnected"
+msgstr "Déconnecté"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:433
+msgid "You"
+msgstr "Vous"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:434
+msgid "Partner"
+msgstr "Partenaire"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:432
+msgid "ERP Assistant"
+msgstr "Assistant ERP"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:435
+msgid "History"
+msgstr "Historique"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:437
+msgid "Sources"
+msgstr "Sources"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:438
+msgid "Suggestions"
+msgstr "Suggestions"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Queued"
+msgstr "En attente"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Printing"
+msgstr "En impression"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:381
+msgid "Ready"
+msgstr "Prêt"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Quotes"
+msgstr "Devis"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Orders"
+msgstr "Commandes"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "To invoice"
+msgstr "À facturer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:316
+msgid "New quote"
+msgstr "Nouveau devis"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Save draft"
+msgstr "Enregistrer le brouillon"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:324
+msgid "Search"
+msgstr "Rechercher"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:313
+msgid "Loading…"
+msgstr "Chargement…"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:319
+msgid "Save"
+msgstr "Enregistrer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:320
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:321
+msgid "Reset"
+msgstr "Réinitialiser"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Navigation"
+msgstr "Navigation"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Segmented control"
+msgstr "Sélecteur segmenté"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:397
+msgid "Accept QC"
+msgstr "Valider le contrôle qualité"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:338
+msgid "Add widget"
+msgstr "Ajouter un widget"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:440
+msgid "Ask about active orders, print queue, spools, or dispatch."
+msgstr "Posez une question sur les commandes, la file d’impression, les bobines ou les expéditions."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:439
+msgid "Ask about orders, jobs or inventory…"
+msgstr "Posez une question sur les commandes, les travaux ou le stock…"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1842
+msgid "Assistant request failed."
+msgstr "La requête à l'assistant a échoué."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:415
+msgid "Back to dashboard"
+msgstr "Retour au tableau de bord"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:367
+msgid "Brillant"
+msgstr "Brillant"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:334
+msgid "Collapse"
+msgstr "Replier"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:448
+msgid "Connected"
+msgstr "Connecté"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:370
+msgid "Consumed filament"
+msgstr "Filament consommé"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:422
+msgid "Conversations"
+msgstr "Conversations"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1866
+msgid "Could not decide proposal."
+msgstr "Impossible de traiter la proposition."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:361
+msgid "Data table"
+msgstr "Tableau de données"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:339
+msgid "Density"
+msgstr "Densité"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:401
+msgid "Dimensions OK"
+msgstr "Dimensions conformes"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1861
+msgid "Draft proposal approved and executed."
+msgstr "Proposition approuvée et exécutée."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1837
+msgid "Draft proposal created awaiting your validation."
+msgstr "Proposition créée, en attente de votre validation."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1862
+msgid "Draft proposal rejected."
+msgstr "Proposition rejetée."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:453
+msgid "Drag corner to resize"
+msgstr "Faites glisser le coin pour redimensionner"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:450
+msgid "Error"
+msgstr "Erreur"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:362
+msgid "Filament"
+msgstr "Filament"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:363
+msgid "Finish"
+msgstr "Finition"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:378
+msgid "Fleet updated"
+msgstr "Parc synchronisé"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:425
+msgid "Full Log"
+msgstr "Journal complet"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:337
+msgid "Hidden widgets"
+msgstr "Widgets masqués"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:392
+msgid "Job"
+msgstr "Travail"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:399
+msgid "Job must finish printing before accepting QC."
+msgstr "L'impression doit être terminée avant le contrôle qualité."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:364
+msgid "Jobs"
+msgstr "Travaux"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:436
+msgid "Latest"
+msgstr "Récent"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:400
+msgid "Latest QC recorded FAIL. Open in Odoo for reinspection."
+msgstr "Le dernier contrôle qualité est en échec. Ouvrez-le dans Odoo pour réinspection."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:447
+msgid "Manage channels"
+msgstr "Gérer les canaux"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:351
+msgid "Medium"
+msgstr "Moyen"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:342
+msgid "Motion"
+msgstr "Animation"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:396
+msgid "No active print jobs in queue."
+msgstr "Aucun travail d'impression actif dans la file."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:424
+msgid "No conversations found."
+msgstr "Aucune conversation trouvée."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:359
+msgid "No jobs recorded in this period."
+msgstr "Aucun travail sur cette période."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:423
+msgid "No messages in this conversation."
+msgstr "Aucun message dans cette conversation."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:380
+msgid "No owned printers registered yet."
+msgstr "Aucune imprimante du parc n'est encore enregistrée."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:449
+msgid "Not connected"
+msgstr "Déconnecté"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:343
+msgid "Off"
+msgstr "Désactivée"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:403
+msgid "Open in Odoo"
+msgstr "Ouvrir dans Odoo"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:393
+msgid "Printer"
+msgstr "Imprimante"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:379
+msgid "Printer details"
+msgstr "Détails de l'imprimante"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:358
+msgid "Production detail"
+msgstr "Détail de la production"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:357
+msgid "Production period"
+msgstr "Période de production"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:312
+msgid "Production, orders and workshop activity"
+msgstr "Production, commandes et activité atelier"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:398
+msgid "QC accepted and marked Ready"
+msgstr "Contrôle qualité validé, travail marqué comme prêt"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:429
+msgid "Quote PDF dispatched on WhatsApp."
+msgstr "Devis PDF envoyé sur WhatsApp."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:337
+msgid "Replay effects"
+msgstr "Rejouer les effets"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:315
+msgid "Retry"
+msgstr "Réessayer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:426
+msgid "Select a consented customer first."
+msgstr "Choisissez d'abord un client qui a donné son consentement."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:427
+msgid "Select a quotation first."
+msgstr "Choisissez d'abord un devis."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:350
+msgid "Short"
+msgstr "Court"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:446
+msgid "Social channels"
+msgstr "Réseaux sociaux"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:394
+msgid "Status"
+msgstr "Statut"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:451
+msgid "Subscribers"
+msgstr "Abonnés"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:402
+msgid "Surface & layer adhesion OK"
+msgstr "Surface et adhérence des couches conformes"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:377
+msgid "Sync failed"
+msgstr "Échec de la synchro"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:376
+msgid "Synced"
+msgstr "Synchronisé"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:375
+msgid "Syncing"
+msgstr "Synchronisation"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:443
+msgid "Threads"
+msgstr "Discussions"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:360
+msgid "Total jobs"
+msgstr "Total des travaux"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:314
+msgid "Unable to load workspace"
+msgstr "Impossible de charger l'espace de travail"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:336
+msgid "Visible"
+msgstr "Visible"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:428
+msgid "WhatsApp update sent."
+msgstr "Mise à jour WhatsApp envoyée."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:406
+msgid "Workspace"
+msgstr "Espace de travail"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:407
+msgid "Workspace card groups"
+msgstr "Groupes de cartes de l'espace"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:482
+msgid "Workspace refreshed."
+msgstr "Espace actualisé."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:365
+msgid "jobs"
+msgstr "travaux"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Active file"
+msgstr "Fichier actif"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Add"
+msgstr "Ajouter"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "All"
+msgstr "Tout"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "All permitted cards are already on your grid."
+msgstr "Toutes les cartes autorisées sont déjà sur votre grille."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Available"
+msgstr "Disponible"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Card gallery"
+msgstr "Galerie de cartes"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cloud · Live"
+msgstr "Cloud · en direct"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Connecting"
+msgstr "Connexion en cours"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Connection"
+msgstr "Connexion"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "Discard"
+msgstr "Ignorer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Drag onto the grid or click + Add"
+msgstr "Glissez sur la grille ou cliquez sur + Ajouter"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Drop card here to place at the end"
+msgstr "Déposez la carte ici pour l’ajouter en fin de grille"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Hidden"
+msgstr "Masqué"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "Internal"
+msgstr "Interne"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Last sync"
+msgstr "Dernière synchro"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Link this number to a consented customer before sending templates or Quote PDFs."
+msgstr "Liez ce numéro à un client ayant donné son consentement avant d'envoyer des modèles ou des devis PDF."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Local / Simulation"
+msgstr "Local / simulation"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "Messages"
+msgstr "Messages"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "No messages"
+msgstr "Aucun message"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "Save or discard your changes before leaving this form?"
+msgstr "Enregistrer ou ignorer vos modifications avant de quitter ce formulaire ?"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "Stay"
+msgstr "Rester"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Unlinked"
+msgstr "Non lié"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "Unsaved changes"
+msgstr "Modifications non enregistrées"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Replay"
+msgstr "Rejouer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Quote"
+msgstr "Devis"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Assistant"
+msgstr "Assistant"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Details"
+msgstr "Détails"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Voice Memo"
+msgstr "Note vocale"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Quick Actions"
+msgstr "Actions rapides"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Send to Assistant"
+msgstr "Envoyer à l’assistant"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Sync All"
+msgstr "Tout synchroniser"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Accept Ready"
+msgstr "Valider (prêt)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Undo"
+msgstr "Annuler"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Ask about orders, jobs or stock…"
+msgstr "Posez une question sur les commandes, les travaux ou le stock…"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Drag to grid or click +"
+msgstr "Glissez sur la grille ou cliquez sur +"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Production, orders and workshop"
+msgstr "Production, commandes et atelier"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Record"
+msgstr "Enregistrer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Tap mic to capture a quick workshop note."
+msgstr "Appuyez sur le micro pour dicter une note d'atelier."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "All caught up — no pending actions."
+msgstr "Tout est à jour. Aucune action en attente."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Customer"
+msgstr "Client"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Studio Home"
+msgstr "Accueil du studio"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Printers"
+msgstr "Imprimantes"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Cash & Bank"
+msgstr "Caisse et banque"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Margins"
+msgstr "Marges"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "To Collect"
+msgstr "À encaisser"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Partners 60/40"
+msgstr "Associés 60/40"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Approvals"
+msgstr "Validations"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Quality"
+msgstr "Qualité"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Pieces & SAV"
+msgstr "Pièces et SAV"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Molds"
+msgstr "Moules"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "COD & Delivery"
+msgstr "COD et livraison"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Backups"
+msgstr "Sauvegardes"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Social"
+msgstr "Réseaux"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "Mark read"
+msgstr "Marquer comme lu"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "ERP Connection Lost"
+msgstr "Connexion ERP perdue"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "ERP unreachable"
+msgstr "Serveur ERP inaccessible"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "Reconnecting…"
+msgstr "Reconnexion…"
+
+#. module: alter3d_workspace_ui
+#. odoo-python
+msgid "Custom Grid Columns (2-12)"
+msgstr "Colonnes de grille personnalisées (2 à 12)"
+
+#. module: alter3d_workspace_ui
+#. odoo-python
+msgid "Custom Height (px)"
+msgstr "Hauteur personnalisée (px)"
+
+#. module: alter3d_workspace_ui
+msgid "Public Closer"
+msgstr "Closer public"
+
+#. module: alter3d_workspace_ui
+msgid "Owner API Credentials"
+msgstr "Identifiants API du propriétaire"
+
+#. module: alter3d_workspace_ui
+msgid "Owner Voice Credentials"
+msgstr "Identifiants vocaux du propriétaire"
+
+#. module: alter3d_workspace_ui
+msgid "Safety & Status"
+msgstr "Sécurité et statut"
+
+#. module: alter3d_workspace_ui
+msgid "COD Recovery"
+msgstr "Relance COD"
+
+#. module: alter3d_workspace_ui
+msgid "Printers & Print Jobs"
+msgstr "Imprimantes et travaux d'impression"
+
+#. module: alter3d_workspace_ui
+msgid "Sales, Expenses & Margins"
+msgstr "Ventes, dépenses et marges"
+
+#. module: alter3d_workspace_ui
+msgid "Company Objectives"
+msgstr "Objectifs de la société"
+
+#. module: alter3d_workspace_ui
+msgid "COD & Return Risk"
+msgstr "COD et risque de retour"
+
+#. module: alter3d_workspace_ui
+msgid "COD Return Risk"
+msgstr "Risque retour COD"
+
+#. module: alter3d_workspace_ui
+msgid "Bambu IoT & Capabilities"
+msgstr "Bambu IoT et capacités"
+
+#. module: alter3d_workspace_ui
+msgid "Connection & Mode"
+msgstr "Connexion et mode"
+
+#. module: alter3d_workspace_ui
+msgid "Capability Matrix"
+msgstr "Matrice des capacités"
+
+#. module: alter3d_workspace_ui
+msgid "Camera & Timelapse"
+msgstr "Caméra et timelapse"
+
+#. module: alter3d_workspace_ui
+msgid "3MF / STL Imports"
+msgstr "Imports 3MF / STL"
+
+#. module: alter3d_workspace_ui
+msgid "Analyze 3MF / STL"
+msgstr "Analyser 3MF / STL"
+
+#. module: alter3d_workspace_ui
+msgid "Mesh & Slicer Analysis"
+msgstr "Analyse du maillage et du tranchage"
+
+#. module: alter3d_workspace_ui
+msgid "3MF / STL Parser"
+msgstr "Analyseur 3MF / STL"
+
+#. module: alter3d_workspace_ui
+msgid "Trusted B2B Credit"
+msgstr "Crédit B2B de confiance"
+
+#. module: alter3d_workspace_ui
+msgid "Transaction Lock Status"
+msgstr "État du verrouillage des transactions"
+
+#. module: alter3d_workspace_ui
+msgid "Client Piece Custody"
+msgstr "Garde des pièces clients"
+
+#. module: alter3d_workspace_ui
+msgid "Return Handover (Barcode)"
+msgstr "Remise au client (code-barres)"
+
+#. module: alter3d_workspace_ui
+msgid "Client Pieces"
+msgstr "Pièces clients"
+
+#. module: alter3d_workspace_ui
+msgid "Media Gallery & Web Publish"
+msgstr "Galerie médias et publication web"
+
+#. module: alter3d_workspace_ui
+msgid "Mold Weight Calculator"
+msgstr "Calcul du poids du moule"
+
+#. module: alter3d_workspace_ui
+msgid "Print Food-Grade QR Label"
+msgstr "Imprimer l'étiquette QR alimentaire"
+
+#. module: alter3d_workspace_ui
+msgid "Barcode Handover"
+msgstr "Remise par code-barres"
+
+#. module: alter3d_workspace_ui
+msgid "Storefront Features"
+msgstr "Fonctions de la boutique"
+
+#. module: alter3d_workspace_ui
+msgid "Courier & COD Policy"
+msgstr "Transporteur et politique COD"
+
+#. module: alter3d_workspace_ui
+msgid "High-Risk COD Deposit"
+msgstr "Acompte COD à risque élevé"
+
+#. module: alter3d_workspace_ui
+msgid "Send WhatsApp Recovery"
+msgstr "Envoyer la relance WhatsApp"
+
+#. module: alter3d_workspace_ui
+msgid "Abandoned Carts"
+msgstr "Paniers abandonnés"
+
+#. module: alter3d_workspace_ui
+msgid "File Upload"
+msgstr "Envoi de fichier"
+
+#. module: alter3d_workspace_ui
+msgid "IP Ownership & Compliance"
+msgstr "Propriété intellectuelle et conformité"
+
+#. module: alter3d_workspace_ui
+msgid "Mold Specifications"
+msgstr "Caractéristiques du moule"
+
+#. module: alter3d_workspace_ui
+msgid "Commercial & Deposit"
+msgstr "Commercial et acompte"
+
+#. module: alter3d_workspace_ui
+msgid "Material & Waste Log"
+msgstr "Journal matière et pertes"
+
+#. module: alter3d_workspace_ui
+msgid "Audit Chain & Permissions"
+msgstr "Chaîne d'audit et permissions"
+
+#. module: alter3d_workspace_ui
+msgid "Backup RPO Status"
+msgstr "État RPO des sauvegardes"
+
+#. module: alter3d_workspace_ui
+msgid "Queues & Channel Health"
+msgstr "Files et santé des canaux"
+
+#. module: alter3d_workspace_ui
+msgid "Database & Media Backups"
+msgstr "Sauvegardes de la base et des médias"
+
+#. module: alter3d_workspace_ui
+msgid "Backup Run"
+msgstr "Exécution de la sauvegarde"
+
+#. module: alter3d_workspace_ui
+msgid "Backup Tier & Targets"
+msgstr "Niveau et objectifs de sauvegarde"
+
+#. module: alter3d_workspace_ui
+msgid "Post-Restore Quarantine"
+msgstr "Quarantaine après restauration"
+
+#. module: alter3d_workspace_ui
+msgid "Job Queue"
+msgstr "File des tâches"
+
+#. module: alter3d_workspace_ui
+msgid "Retry Booking"
+msgstr "Relancer la réservation"
+
+#. module: alter3d_workspace_ui
+msgid "Manual Tracking"
+msgstr "Suivi manuel"
+
+#. module: alter3d_workspace_ui
+msgid "Reconcile COD"
+msgstr "Rapprocher le COD"
+
+#. module: alter3d_workspace_ui
+msgid "COD Settlement"
+msgstr "Règlement COD"
+
+#. module: alter3d_workspace_ui
+msgid "Bordereau & Tracking"
+msgstr "Bordereau et suivi"
+
+#. module: alter3d_workspace_ui
+msgid "Pending Retry"
+msgstr "En attente de nouvel essai"
+
+#. module: alter3d_workspace_ui
+msgid "Manual Tracking Entry"
+msgstr "Saisie manuelle du suivi"
+
+#. module: alter3d_workspace_ui
+msgid "Channel & Policy"
+msgstr "Canal et règles"
+
+#. module: alter3d_workspace_ui
+msgid "PDF & Voice Notes"
+msgstr "PDF et notes vocales"
+
+#. module: alter3d_workspace_ui
+msgid "Template Family"
+msgstr "Famille de modèle"
+
+#. module: alter3d_workspace_ui
+msgid "Cadence & Media"
+msgstr "Cadence et médias"
+
+#. module: alter3d_workspace_ui
+msgid "Owner Alerts"
+msgstr "Alertes du propriétaire"
+
+#. module: alter3d_workspace_ui
+msgid "Owner Alert"
+msgstr "Alerte du propriétaire"
+
+#. module: alter3d_workspace_ui
+msgid "Owner Notifications"
+msgstr "Notifications du propriétaire"
+
+#. module: alter3d_workspace_ui
+msgid "WhatsApp & Consent"
+msgstr "WhatsApp"
+
+#. module: alter3d_workspace_ui
+msgid "Notify Owners"
+msgstr "Notifier les propriétaires"
+
+#. module: alter3d_workspace_ui
+msgid "Message Templates"
+msgstr "Modèles de messages"
+
+#. module: alter3d_workspace_ui
+msgid "Team Memo & Voice"
+msgstr "Note d'équipe et voix"
+
+#. module: alter3d_workspace_ui
+msgid "Focus card"
+msgstr "Agrandir la carte"
+
+#. module: alter3d_workspace_ui
+msgid "Auto H"
+msgstr "Hauteur auto"
+
+#. module: alter3d_workspace_ui
+msgid "Show more"
+msgstr "Afficher plus"
+
+#. module: alter3d_workspace_ui
+msgid "Show less"
+msgstr "Réduire"
+
+#. module: alter3d_workspace_ui
+msgid "Photo"
+msgstr "Photo"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "All lines"
+msgstr "Toutes les lignes"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Lines & QR"
+msgstr "Lignes et QR"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "WhatsApp Parameters"
+msgstr "Paramètres WhatsApp"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Pair WhatsApp Line"
+msgstr "Connecter une ligne WhatsApp"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Open WhatsApp -> Linked Devices -> Link a Device and scan:"
+msgstr "Ouvrez WhatsApp > Appareils connectés > Connecter un appareil, puis scannez :"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Refresh Status"
+msgstr "Actualiser le statut"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "This WhatsApp line is connected and syncing live."
+msgstr "Cette ligne WhatsApp est connectée et synchronisée en direct."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Ready update"
+msgstr "Commande prête"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Chats"
+msgstr "Discussions"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Message Log"
+msgstr "Journal des messages"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Scan QR"
+msgstr "Scanner le QR"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Type a message"
+msgstr "Écrire un message"
+
+#. module: alter3d_workspace_ui
+msgid "Tap mic or pick a quick instruction to notify the team."
+msgstr "Appuyez sur le micro ou choisissez une consigne rapide pour prévenir l'équipe."
+
+#. module: alter3d_workspace_ui
+msgid "Team & Access"
+msgstr "Équipe et accès"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_lateral_rail.esm.js:1
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "Expand sidebar"
+msgstr "Déplier le menu"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_lateral_rail.esm.js:1
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "Collapse sidebar"
+msgstr "Réduire le menu"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_top_shell.esm.js:1
+msgid "Toggle navigation"
+msgstr "Afficher le menu"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_lateral_rail.esm.js:1
+msgid "Close navigation"
+msgstr "Fermer le menu"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_lateral_rail.esm.js:1
+msgid "Workspace routes"
+msgstr "Navigation de l'espace"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/shell/alter_lateral_rail.esm.js:1
+msgid "App sections"
+msgstr "Sections de l’application"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Auto Col"
+msgstr "Col auto"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Quran & Dhikr"
+msgstr "Coran et dhikr"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "1 Complete Ayah"
+msgstr "1 Aya complète"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "1 Complete Dhikr"
+msgstr "1 Dhikr complet"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Random 1 by 1"
+msgstr "Aléatoire 1 par 1"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/workspace_dashboard/workspace_dashboard.esm.js:1
+msgid "Interval"
+msgstr "Intervalle"
+
+#. module: alter3d_workspace_ui
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:1
+msgid "Custom Grid Column Start (1-12)"
+msgstr "Colonne de départ de la grille (1 à 12)"
+
+#. module: alter3d_workspace_ui
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:1
+msgid "Spiritual Display Mode"
+msgstr "Mode d’affichage spirituel"
+
+#. module: alter3d_workspace_ui
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:1
+msgid "Spiritual Rotation Interval (min)"
+msgstr "Intervalle de rotation spirituelle (min)"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Log out"
+msgstr "Se déconnecter"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Link this number to a customer first to send quotes."
+msgstr "Liez d'abord ce numéro à un client pour pouvoir envoyer des devis."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "[Inbound Media/Event]"
+msgstr "[Média / Événement entrant]"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Inbound Media/Event"
+msgstr "Média / Événement entrant"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "lines"
+msgstr "lignes"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Status & updates"
+msgstr "Statuts et envois"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Starred"
+msgstr "Importants"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Archived"
+msgstr "Archivés"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Parameters"
+msgstr "Paramètres"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Lines 1 & 2, Evolution sync, alerts & cleanup"
+msgstr "Lignes 1 et 2, synchro Evolution, alertes et nettoyage"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Business lines"
+msgstr "Lignes WhatsApp"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Not paired yet"
+msgstr "Non jumelée"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Connect QR"
+msgstr "Connecter par QR"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Sync now"
+msgstr "Synchroniser"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Restart"
+msgstr "Redémarrer"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Live instance settings"
+msgstr "Réglages d’instance en direct"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Read receipts"
+msgstr "Confirmations de lecture"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Mark incoming customer messages as read on WhatsApp"
+msgstr "Marquer les messages reçus comme lus sur WhatsApp"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Always online"
+msgstr "Toujours en ligne"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Keep active WhatsApp session online during workshop hours"
+msgstr "Garder la session WhatsApp en ligne pendant les heures d'atelier"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Reject voice/video calls"
+msgstr "Refuser les appels vocaux et vidéo"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Decline incoming WhatsApp calls automatically"
+msgstr "Refuser automatiquement les appels WhatsApp entrants"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Notifications"
+msgstr "Notifications"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Notification sound"
+msgstr "Son de notification"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Play a short tone on new messages"
+msgstr "Jouer un court signal à chaque nouveau message"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Desktop alerts"
+msgstr "Alertes bureau"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Show browser banner for unread chats"
+msgstr "Afficher une bannière dans le navigateur pour les discussions non lues"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Clean test threads"
+msgstr "Nettoyer les discussions de test"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Deletes non-live demo and simulation messages in the active company only. Real customer chats stay untouched."
+msgstr "Supprime uniquement les messages de démonstration et de simulation de la société active. Les vraies conversations clients sont conservées."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Purge demo messages / Clean test threads"
+msgstr "Purger les messages de démonstration / nettoyer les discussions de test"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "No recent dispatch updates."
+msgstr "Aucun envoi récent."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "No starred conversations."
+msgstr "Aucune conversation importante."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "No archived conversations."
+msgstr "Aucune conversation archivée."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Loading QR…"
+msgstr "Chargement du QR…"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Advanced sessions"
+msgstr "Sessions avancées"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Pairing code"
+msgstr "Code d'appairage"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "WhatsApp QR code"
+msgstr "QR code WhatsApp"
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Unable to load WhatsApp inbox."
+msgstr "Impossible de charger WhatsApp."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Message send failed."
+msgstr "Échec d'envoi du message."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Quote PDF send failed."
+msgstr "Échec d'envoi du devis PDF."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Unable to load QR."
+msgstr "Impossible de charger le QR."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Settings update failed."
+msgstr "Échec de mise à jour des réglages."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Action failed."
+msgstr "Échec de l'action."
+
+#. module: alter3d_workspace_ui
+#. odoo-javascript
+#: code:addons/alter3d_workspace_ui/static/src/components/whatsapp_web/whatsapp_web_app.esm.js:1
+msgid "Purge failed."
+msgstr "Échec de la purge."
+
+#. module: alter3d_workspace_ui
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:5880
+msgid "Invalid WhatsApp message identifier."
+msgstr "Identifiant de message WhatsApp invalide."
+
+#. module: alter3d_workspace_ui
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:5892
+msgid "WhatsApp message not found."
+msgstr "Message WhatsApp introuvable."
+
+#. module: alter3d_workspace_ui
+#. odoo-python
+#: code:addons/alter3d_workspace_ui/models/user_dashboard.py:5896
+msgid "Cross-company WhatsApp media download is forbidden."
+msgstr "Téléchargement de média WhatsApp inter-sociétés interdit."

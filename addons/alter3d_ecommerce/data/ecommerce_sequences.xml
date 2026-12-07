@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="seq_alter3d_abandoned_cart" model="ir.sequence">
+            <field name="name">ALTER3D Abandoned Cart</field>
+            <field name="code">alter3d.abandoned.cart</field>
+            <field name="prefix">CART/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_alter3d_product_review" model="ir.sequence">
+            <field name="name">ALTER3D Product Review</field>
+            <field name="code">alter3d.product.review</field>
+            <field name="prefix">REV/%(year)s/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+    </data>
+</odoo>

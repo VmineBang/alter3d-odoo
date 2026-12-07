@@ -1,0 +1,33 @@
+# Alter 3D Print — Production Odoo 19.0 Configuration Template (SEC-06)
+# Render into runtime/config/odoo.prod.conf via scripts/render-prod-config.ps1.
+# Bind behind a local TLS 1.3 reverse proxy (Caddy / Nginx) on 127.0.0.1 that:
+#   - strips any client-supplied X-Forwarded-* headers at the edge
+#   - sets X-Forwarded-For, X-Forwarded-Proto: https, and X-Forwarded-Host
+#   - proxies HTTP traffic -> 127.0.0.1:${ODOO_PROD_HTTP_PORT:-28069}
+#   - proxies /websocket  -> 127.0.0.1:${ODOO_PROD_GEVENT_PORT:-28072}
+# Inside compose.prod.yaml bridge networking, http_interface renders to 0.0.0.0 inside
+# the container while Docker host port bindings stay locked to 127.0.0.1.
+
+[options]
+addons_path = /usr/lib/python3/dist-packages/odoo/addons,/mnt/oca-addons,/mnt/extra-addons
+data_dir = /var/lib/odoo
+admin_passwd = __ODOO_ADMIN_PASSWD__
+db_host = postgres
+db_port = 5432
+db_user = __ODOO_DB_USER__
+db_password = __ODOO_DB_PASSWORD__
+db_name = __ODOO_PROD_DB__
+dbfilter = ^__ODOO_PROD_DB__$
+http_interface = __ODOO_HTTP_INTERFACE__
+http_port = 8069
+gevent_port = 8072
+proxy_mode = True
+list_db = False
+without_demo = True
+workers = 4
+max_cron_threads = 2
+limit_time_cpu = 120
+limit_time_real = 240
+limit_memory_soft = 2147483648
+limit_memory_hard = 2684354560
+log_level = info

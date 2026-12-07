@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Default Security Policy Settings (Primary Security Admin bound explicitly out-of-band) -->
+        <record id="alter3d_security_settings_default" model="alter3d.security.settings">
+            <field name="name">ALTER3D Security Policy</field>
+            <field name="bootstrap_admin_login">admin</field>
+        </record>
+
+        <!-- Sequences for Ownership Events and Partner Operations -->
+        <record id="seq_alter3d_ownership_event" model="ir.sequence">
+            <field name="name">ALTER3D Ownership Event</field>
+            <field name="code">alter3d.ownership.event</field>
+            <field name="prefix">OWN/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_alter3d_partner_operation" model="ir.sequence">
+            <field name="name">ALTER3D Partner Operation</field>
+            <field name="code">alter3d.partner.operation</field>
+            <field name="prefix">POP/</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <function model="alter3d.company.shareholding" name="ensure_default_50_50_founder_shareholding"/>
+    </data>
+</odoo>

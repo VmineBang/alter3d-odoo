@@ -1,0 +1,1922 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_print_engine
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_nozzle_mm__0_2
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_nozzle_mm__0_2
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__nozzle_mm__0_2
+msgid "0.2 mm"
+msgstr "0.2 mm"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_nozzle_mm__0_4
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_nozzle_mm__0_4
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__nozzle_mm__0_4
+msgid "0.4 mm"
+msgstr "0.4 mm"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_nozzle_mm__0_6
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_nozzle_mm__0_6
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__nozzle_mm__0_6
+msgid "0.6 mm"
+msgstr "0.6 mm"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_nozzle_mm__0_8
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_nozzle_mm__0_8
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__nozzle_mm__0_8
+msgid "0.8 mm"
+msgstr "0.8 mm"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_order_form_inherit_alter3d_print_engine
+msgid "3D Print Calculator & Jobs"
+msgstr "Calculateur et travaux d'impression 3D"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_cost_profile_form
+msgid "3D Print Costing Profile"
+msgstr "Profil de coût d'impression 3D"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "3D Print Job"
+msgstr "Travail d'impression 3D"
+
+#. module: alter3d_print_engine
+#: model:ir.actions.act_window,name:alter3d_print_engine.action_alter3d_print_job
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order__alter3d_print_job_ids
+#: model:ir.ui.menu,name:alter3d_print_engine.menu_alter3d_print_jobs
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_list
+msgid "3D Print Jobs"
+msgstr "Travaux 3D"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_is_print_line
+msgid "3D Print Line"
+msgstr "Ligne d'impression 3D"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1370
+msgid "A written reason is mandatory for unpaid hold disposition."
+msgstr "Un motif écrit est obligatoire pour décider du sort d'un travail en attente de paiement."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__ABS
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__abs
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__ABS
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__abs
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__ABS
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__abs
+msgid "ABS"
+msgstr "ABS"
+
+#. module: alter3d_print_engine
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_print_cost_profile
+msgid "ALTER3D 3D Print Costing Profile"
+msgstr "Profil de coût d'impression 3D ALTER3D"
+
+#. module: alter3d_print_engine
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_print_job
+msgid "ALTER3D 3D Print Job"
+msgstr "Travail d'impression 3D ALTER3D"
+
+#. module: alter3d_print_engine
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_print_attempt
+msgid "ALTER3D Physical Print Attempt"
+msgstr "Tentative d'impression physique ALTER3D"
+
+#. module: alter3d_print_engine
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_workshop_company_guard_mixin
+msgid "ALTER3D Pre-Mutation Company Access Guard Mixin"
+msgstr "Contrôle d'accès société avant modification ALTER3D (mixin)"
+
+#. module: alter3d_print_engine
+#: model:ir.ui.menu,name:alter3d_print_engine.menu_alter3d_print_engine_root
+msgid "ALTER3D Print Engine"
+msgstr "Moteur d'impression ALTER3D"
+
+#. module: alter3d_print_engine
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_print_handover_line
+msgid "ALTER3D Print Handover Line"
+msgstr "Ligne de remise d'impression ALTER3D"
+
+#. module: alter3d_print_engine
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_print_job_part
+msgid "ALTER3D Print Job Assembly Part"
+msgstr "Pièce d'assemblage d'un travail d'impression ALTER3D"
+
+#. module: alter3d_print_engine
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_print_handover
+msgid "ALTER3D Print Pickup & Handover Record"
+msgstr "Fiche de retrait et remise d'impression ALTER3D"
+
+#. module: alter3d_print_engine
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_print_postproc
+msgid "ALTER3D Print Post-Processing Operation"
+msgstr "Opération de post-traitement d'impression ALTER3D"
+
+#. module: alter3d_print_engine
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_print_quality_check
+msgid "ALTER3D Print Quality Check"
+msgstr "Contrôle qualité d'impression ALTER3D"
+
+#. module: alter3d_print_engine
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_cost_privacy_mixin
+msgid "ALTER3D Server-Side Cost and Margin Privacy Mixin"
+msgstr "Confidentialité des coûts et marges côté serveur ALTER3D (mixin)"
+
+#. module: alter3d_print_engine
+#: model:ir.model,name:alter3d_print_engine.model_alter3d_print_unpaid_disposition
+msgid "ALTER3D Unpaid Printed Work Disposition"
+msgstr "Sort d'un travail imprimé non payé ALTER3D"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_purge_grams
+msgid "AMS / Purge / Support (g)"
+msgstr "AMS / purge / supports (g)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__ASA
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__asa
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__ASA
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__asa
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__ASA
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__asa
+msgid "ASA"
+msgstr "ASA"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:172
+msgid "Access denied: aggregating internal cost/margin fields is forbidden."
+msgstr "Accès refusé : il est interdit de totaliser les champs de coût de revient ou de marge."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:178
+msgid "Access denied: filtering aggregates on internal cost/margin fields is forbidden."
+msgstr "Accès refusé : il est interdit de filtrer les totaux sur les champs de coût de revient ou de marge."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:104
+msgid "Access denied: filtering or searching by internal cost/margin fields is forbidden."
+msgstr "Accès refusé : il est interdit de filtrer ou de rechercher sur les champs de coût de revient ou de marge."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:167
+msgid "Access denied: grouping by internal cost/margin fields is forbidden."
+msgstr "Accès refusé : il est interdit de regrouper par champs de coût de revient ou de marge."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:130
+msgid "Access denied: internal cost and margin fields are restricted for your role."
+msgstr "Accès refusé : les coûts de revient et les marges sont réservés à certains rôles."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:148
+msgid "Access denied: ordering by internal cost/margin fields is forbidden."
+msgstr "Accès refusé : il est interdit de trier par champs de coût de revient ou de marge."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:571
+msgid "Active authenticated user required."
+msgstr "Un utilisateur connecté et actif est nécessaire."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__actual_consumed_grams
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__actual_consumed_grams
+msgid "Actual Consumed (g)"
+msgstr "Consommé réel (g)"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_list
+msgid "Actual Cost"
+msgstr "Coût réel"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__actual_grams
+msgid "Actual Filament (g)"
+msgstr "Filament réel (g)"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Actual Fulfillment & Margin"
+msgstr "Exécution réelle et marge"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__actual_margin_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__actual_margin_dzd
+msgid "Actual Fulfillment Margin (DA)"
+msgstr "Marge réelle (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__actual_hours
+msgid "Actual Hours"
+msgstr "Heures réelles"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__actual_labor_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__actual_labor_cost_dzd
+msgid "Actual Labor Cost (DA)"
+msgstr "Main-d'œuvre réelle (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__actual_machine_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__actual_machine_cost_dzd
+msgid "Actual Machine Cost (DA)"
+msgstr "Coût machine réel (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__actual_material_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__actual_material_cost_dzd
+msgid "Actual Material Cost (DA)"
+msgstr "Coût matière réel (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__actual_postproc_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__actual_postproc_cost_dzd
+msgid "Actual Post-Proc Cost (DA)"
+msgstr "Coût post-traitement réel (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__actual_print_hours
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__actual_print_hours
+msgid "Actual Print Hours (All Attempts)"
+msgstr "Heures d'impression réelles (toutes tentatives)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__actual_total_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__actual_total_cost_dzd
+msgid "Actual Total Internal Cost (DA)"
+msgstr "Coût de revient réel total (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__failure_tag__adhesion
+msgid "Adhesion"
+msgstr "Adhérence"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1509
+msgid "All jobs in a handover must belong to the same Customer."
+msgstr "Tous les travaux d'une remise doivent appartenir au même client."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:730
+msgid "All post-processing steps on %s must be completed before Ready."
+msgstr "Toutes les étapes de post-traitement de %s doivent être terminées avant de passer à Prêt."
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Approve Design & Lock Parts"
+msgstr "Valider la conception et verrouiller les pièces"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__approved_design_hash
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__approved_design_hash
+msgid "Approved Assembly SHA-256"
+msgstr "SHA-256 de l'assemblage validé"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:936
+msgid "Approved assembly parts are locked and cannot be overwritten (§17.3)."
+msgstr "Les pièces d'un assemblage validé sont verrouillées et ne peuvent pas être remplacées (§17.3)."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:942
+msgid "Approved assembly parts cannot be deleted."
+msgstr "Les pièces d'un assemblage validé ne peuvent pas être supprimées."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__part_ids
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__part_ids
+msgid "Assembly Parts"
+msgstr "Pièces d'assemblage"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Assembly Parts & Slicer Files"
+msgstr "Pièces d'assemblage et fichiers de découpe"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__assigned_operator_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__assigned_operator_id
+msgid "Assigned Operator"
+msgstr "Opérateur affecté"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:677
+msgid "Assigned operator must belong to the Print Job owning company."
+msgstr "L'opérateur affecté doit appartenir à la société du travail d'impression."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__attempt_no
+msgid "Attempt #"
+msgstr "N° de tentative"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__name
+msgid "Attempt Ref"
+msgstr "Réf. tentative"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__state
+msgid "Attempt State"
+msgstr "État de la tentative"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__attempt_count
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__attempt_count
+msgid "Attempts"
+msgstr "Tentatives"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover_line__remaining_qty_after
+msgid "Authoritative Remaining Qty"
+msgstr "Quantité restante (référence)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__machine_power_kw
+msgid "Average Machine Power (kW)"
+msgstr "Puissance moyenne de la machine (kW)"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_handover__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:925
+msgid "Cannot add assembly parts after Print Job design approval."
+msgstr "Impossible d'ajouter des pièces d'assemblage une fois la conception du travail validée."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:643
+msgid "Cannot approve a Print Job referencing a trashed design file."
+msgstr "Impossible de valider un travail d'impression dont le fichier de conception est à la corbeille."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:717
+msgid "Cannot complete post-processing without a succeeded print attempt."
+msgstr "Impossible de terminer le post-traitement sans une tentative d'impression réussie."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:758
+msgid "Cannot repeat Print Job: linked file asset %s is in Trash."
+msgstr "Impossible de répéter le travail d'impression : le fichier lié %s est à la corbeille."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_quality_check__checked_at
+msgid "Checked At"
+msgstr "Contrôlé le"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__color_name
+msgid "Color"
+msgstr "Couleur"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__commercial_design_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__commercial_design_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_design_fee_dzd
+msgid "Commercial Design Fee (DA)"
+msgstr "Frais de conception facturés (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__commercial_setup_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__commercial_setup_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_setup_fee_dzd
+msgid "Commercial Setup Fee (DA)"
+msgstr "Frais de préparation facturés (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__company_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__company_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover__company_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover_line__company_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__company_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__company_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_postproc__company_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_quality_check__company_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_unpaid_disposition__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__is_default
+msgid "Company Default Profile"
+msgstr "Profil par défaut de la société"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Complete Post-Processing"
+msgstr "Terminer le post-traitement"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_postproc__completed_at
+msgid "Completed At"
+msgstr "Terminé le"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_postproc__operator_id
+msgid "Completed By"
+msgstr "Terminé par"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_handover_form
+msgid "Confirm Handover"
+msgstr "Confirmer la remise"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__cost_profile_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__cost_profile_id
+msgid "Cost Profile"
+msgstr "Profil de coût"
+
+#. module: alter3d_print_engine
+#: model:ir.ui.menu,name:alter3d_print_engine.menu_alter3d_print_cost_profiles
+msgid "Costing Profiles"
+msgstr "Profils de coût"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_cost_profile.py:152
+msgid "Costing profile rates and percentages cannot be negative (%s)."
+msgstr "Les taux et pourcentages du profil de coût ne peuvent pas être négatifs (%s)."
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_order_form_inherit_alter3d_print_engine
+msgid "Create 3D Print Jobs"
+msgstr "Créer les travaux d'impression 3D"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_attempt_form
+msgid "Create Reprint Attempt"
+msgstr "Créer une tentative de réimpression"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:33
+msgid "Cross-company company_id reassignment is forbidden."
+msgstr "Il est interdit de rattacher un enregistrement à une autre société."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1507
+msgid "Cross-company handover is strictly forbidden."
+msgstr "La remise entre sociétés est strictement interdite."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:26
+msgid "Cross-company record creation is forbidden."
+msgstr "Il est interdit de créer un enregistrement pour une autre société."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:54
+msgid "Cross-company record deletion is forbidden."
+msgstr "Il est interdit de supprimer un enregistrement d'une autre société."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:44
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:46
+msgid "Cross-company record duplication is forbidden."
+msgstr "Il est interdit de dupliquer un enregistrement d'une autre société."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:36
+msgid "Cross-company record modification is forbidden."
+msgstr "Il est interdit de modifier un enregistrement d'une autre société."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__currency_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__currency_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__currency_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__currency_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_unpaid_disposition__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__partner_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover__partner_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__partner_id
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__job_type__customer
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__job_type__customer
+msgid "Customer"
+msgstr "Client"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:552
+msgid "Customer Print Jobs require a Customer record."
+msgstr "Un travail d'impression pour client doit avoir un client renseigné."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__selling_price_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__selling_price_dzd
+msgid "Customer Selling Total (DA)"
+msgstr "Total de vente client (DA)"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:619
+msgid "Customer account has an active credit hold; Print Job cannot be queued or started."
+msgstr "Le compte du client est bloqué pour impayés : le travail d'impression ne peut ni être mis en file ni démarré."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__manual_scan_override
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover__manual_scan_override
+msgid "Damaged Sticker Override (R-06)"
+msgstr "Dérogation étiquette abîmée"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_unpaid_disposition__actor_user_id
+msgid "Decided By (Owner)"
+msgstr "Décidé par (propriétaire)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__default_commercial_setup_fee_dzd
+msgid "Default Commercial Setup Fee (DA)"
+msgstr "Frais de préparation par défaut (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__default_filament_cost_per_g
+msgid "Default Filament Cost (DA/g)"
+msgstr "Coût du filament par défaut (DA/g)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,help:alter3d_print_engine.field_alter3d_print_cost_profile__kwh_rate_dzd
+msgid "Defaults to 0.0 per Master §16.4 (excluded initially, configurable when enabled)."
+msgstr "Vaut 0,0 par défaut selon le Master §16.4 (exclu au départ, réglable une fois activé)."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__design_asset_id
+msgid "Design / Slice File Asset"
+msgstr "Fichier de conception / découpe"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_design_asset_id
+msgid "Design / Slicer Asset"
+msgstr "Fichier de conception / découpe"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__state__design_approved
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__state__design_approved
+msgid "Design Approved"
+msgstr "Conception validée"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__approved_at
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__approved_at
+msgid "Design Approved At"
+msgstr "Conception validée le"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__approved_by
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__approved_by
+msgid "Design Approved By"
+msgstr "Conception validée par"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_quality_check__dimensional_ok
+msgid "Dimensions OK"
+msgstr "Dimensions conformes"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1462
+msgid "Direct assignment of handover confirmation metadata is forbidden (RC-2)."
+msgstr "Il est interdit de modifier directement les données de confirmation de remise (RC-2)."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1071
+msgid "Direct modification of physical attempt state, timestamps, waste, or cost snapshots is forbidden; use authorized workshop attempt actions."
+msgstr "Il est interdit de modifier directement l'état, les dates, les rebuts ou les coûts figés d'une tentative physique. Utilisez les actions de tentative de l'atelier."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_postproc__state__done
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Done"
+msgstr "Terminé"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__state__draft
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_handover__state__draft
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_postproc__duration_hours
+msgid "Duration (hrs)"
+msgstr "Durée (h)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__kwh_rate_dzd
+msgid "Electricity Rate (DA/kWh)"
+msgstr "Tarif électricité (DA/kWh)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__estimated_filament_grams
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__estimated_filament_grams
+msgid "Est. Model Filament (g)"
+msgstr "Filament du modèle estimé (g)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__estimated_labor_hours
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__estimated_labor_hours
+msgid "Est. Operator Hours"
+msgstr "Heures opérateur estimées"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__estimated_postproc_hours
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__estimated_postproc_hours
+msgid "Est. Post-Proc Hours"
+msgstr "Heures post-traitement estimées"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__estimated_print_hours
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__estimated_print_hours
+msgid "Est. Print Hours"
+msgstr "Heures d'impression estimées"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__estimated_purge_grams
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__estimated_purge_grams
+msgid "Est. Purge/Support (g)"
+msgstr "Purge / supports estimés (g)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__estimated_total_grams
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__estimated_total_grams
+msgid "Est. Total Filament (g)"
+msgstr "Filament total estimé (g)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__estimated_grams
+msgid "Estimated Filament (g)"
+msgstr "Filament estimé (g)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__estimated_hours
+msgid "Estimated Hours"
+msgstr "Heures estimées"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_list
+msgid "Expected Cost"
+msgstr "Coût prévu"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Expected Cost Breakdown"
+msgstr "Détail du coût prévu"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__expected_energy_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__expected_energy_cost_dzd
+msgid "Expected Energy Cost (DA)"
+msgstr "Coût énergie prévu (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__expected_internal_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__expected_internal_cost_dzd
+msgid "Expected Internal Cost (DA)"
+msgstr "Coût de revient prévu (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__expected_labor_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__expected_labor_cost_dzd
+msgid "Expected Labor Cost (DA)"
+msgstr "Main-d'œuvre prévue (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_expected_margin_dzd
+msgid "Expected Line Margin (DA)"
+msgstr "Marge prévue de la ligne (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__expected_machine_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__expected_machine_cost_dzd
+msgid "Expected Machine Cost (DA)"
+msgstr "Coût machine prévu (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_expected_margin_pct
+msgid "Expected Margin (%)"
+msgstr "Marge prévue (%)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__expected_margin_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__expected_margin_dzd
+msgid "Expected Margin (DA)"
+msgstr "Marge prévue (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__expected_material_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__expected_material_cost_dzd
+msgid "Expected Material Cost (DA)"
+msgstr "Coût matière prévu (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__expected_postproc_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__expected_postproc_cost_dzd
+msgid "Expected Post-Proc Cost (DA)"
+msgstr "Coût post-traitement prévu (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__expected_risk_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__expected_risk_cost_dzd
+msgid "Expected Risk Buffer (DA)"
+msgstr "Provision pour échecs prévue (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_internal_cost_dzd
+msgid "Expected Unit Internal Cost (DA)"
+msgstr "Coût de revient unitaire prévu (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__expected_wear_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__expected_wear_cost_dzd
+msgid "Expected Wear Cost (DA)"
+msgstr "Coût d'usure prévu (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_quality_check__result__fail
+msgid "Fail"
+msgstr "Non conforme"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_attempt_form
+msgid "Fail: Adhesion"
+msgstr "Non conforme : adhérence"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_attempt_form
+msgid "Fail: Nozzle"
+msgstr "Non conforme : buse"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_attempt_form
+msgid "Fail: Power"
+msgstr "Non conforme : alimentation"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__state__failed
+msgid "Failed"
+msgstr "Échoué"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__actual_waste_grams
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__actual_waste_grams
+msgid "Failed / Waste (g)"
+msgstr "Ratés / rebuts (g)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__failed_attempt_count
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__failed_attempt_count
+msgid "Failed Attempts"
+msgstr "Tentatives échouées"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__waste_material_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__waste_material_cost_dzd
+msgid "Failed/Waste Material Cost (DA)"
+msgstr "Coût matière des ratés / rebuts (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__failure_notes
+msgid "Failure Notes"
+msgstr "Notes sur l'échec"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__failure_risk_pct
+msgid "Failure Risk Buffer (%)"
+msgstr "Provision pour échecs (%)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__failure_tag
+msgid "Failure Tag"
+msgstr "Étiquette d'échec"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__failure_tag__filament_jam
+msgid "Filament / AMS"
+msgstr "Filament / AMS"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover_line__lot_id
+msgid "Filament / Batch Trace"
+msgstr "Traçabilité filament / lot"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__sha256_snapshot
+msgid "File SHA-256 Snapshot"
+msgstr "SHA-256 du fichier (figé)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__finished_at
+msgid "Finished At"
+msgstr "Terminé le"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__is_food_contact
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__is_food_contact
+msgid "Food-Contact Requirement (Alimentaire)"
+msgstr "Exigence contact alimentaire"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_order_form_inherit_alter3d_print_engine
+msgid "Generated Print Jobs"
+msgstr "Travaux d'impression générés"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__state__confirmed
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__state__delivered
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_handover__state__confirmed
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__state__delivered
+msgid "Handed Over"
+msgstr "Remis"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover_line__qty_handed_over
+msgid "Handed Over Qty"
+msgstr "Quantité remise"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__handed_over_qty
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__handed_over_qty
+msgid "Handed Over Units"
+msgstr "Unités remises"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover_line__handover_id
+msgid "Handover"
+msgstr "Remise"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1482
+msgid "Handover %s must contain at least one line."
+msgstr "La remise %s doit contenir au moins une ligne."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__line_ids
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover__line_ids
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_handover_form
+msgid "Handover Lines"
+msgstr "Lignes de remise"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__name
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover__name
+msgid "Handover Ref"
+msgstr "Réf. remise"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__confirmed_at
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover__confirmed_at
+msgid "Handover Timestamp"
+msgstr "Date et heure de remise"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1513
+msgid "Handover quantity must be strictly positive on %s."
+msgstr "La quantité remise doit être supérieure à 0 sur %s."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_postproc__operation_type__heat_insert_assembly
+msgid "Heat-Insert & Multi-Part Assembly"
+msgstr "Inserts à chaud et assemblage multi-pièces"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__priority__1
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__priority__1
+msgid "High"
+msgstr "Élevé"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Hours"
+msgstr "Heures"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_quality_check__attempt_id
+msgid "Inspected Attempt"
+msgstr "Tentative contrôlée"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_quality_check__notes
+msgid "Inspection Notes"
+msgstr "Notes de contrôle"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_quality_check__inspector_id
+msgid "Inspector"
+msgstr "Contrôleur"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_postproc__description
+msgid "Instructions"
+msgstr "Instructions"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__job_type__internal
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__job_type__internal
+msgid "Internal"
+msgstr "Interne"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_cost_profile_form
+msgid "Internal Cost Rates (Owner / Finance / Manager)"
+msgstr "Taux de coût de revient (propriétaire / finance / responsable)"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Internal Costing & Profitability"
+msgstr "Coût de revient et rentabilité"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_energy_cost_dzd
+msgid "Internal Energy Cost (DA)"
+msgstr "Coût énergie interne (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_risk_cost_dzd
+msgid "Internal Failure Risk Buffer (DA)"
+msgstr "Provision pour échecs interne (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_labor_cost_dzd
+msgid "Internal Labor Cost (DA)"
+msgstr "Main-d'œuvre interne (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_machine_cost_dzd
+msgid "Internal Machine Cost (DA)"
+msgstr "Coût machine interne (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_material_cost_dzd
+msgid "Internal Material Cost (DA)"
+msgstr "Coût matière interne (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_wear_cost_dzd
+msgid "Internal Nozzle/Plate Wear (DA)"
+msgstr "Usure buse / plateau interne (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_postproc_cost_dzd
+msgid "Internal Post-Proc Cost (DA)"
+msgstr "Coût post-traitement interne (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__internal_setup_cost_dzd
+msgid "Internal Setup Cost (DA)"
+msgstr "Coût de préparation interne (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__name
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__name
+msgid "Job Reference"
+msgstr "Réf. travail"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__job_type
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__job_type
+msgid "Job Type"
+msgstr "Type de travail"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_unpaid_disposition__decision__release_handover
+msgid "Libérer la remise (Release Hold)"
+msgstr "Libérer la remise"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__design_version_id
+msgid "Locked File Version"
+msgstr "Version du fichier verrouillée"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__machine_depreciation_per_hr
+msgid "Machine Depreciation (DA/hr)"
+msgstr "Amortissement machine (DA/h)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_unpaid_disposition__decision__maintain_hold
+msgid "Maintenir la retenue (Keep Hold)"
+msgstr "Maintenir la retenue"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:733
+msgid "Mandatory Quality Control Pass is required before marking Print Job %s Ready."
+msgstr "Le contrôle qualité doit être réussi avant de passer le travail d'impression %s à Prêt."
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Mark Ready (QC Verified)"
+msgstr "Marquer prêt (QC validé)"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_attempt_form
+msgid "Mark Succeeded"
+msgstr "Marquer réussi"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__material_type
+msgid "Material"
+msgstr "Matière"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__material_cost_snapshot_dzd
+msgid "Material Cost Snapshot (DA)"
+msgstr "Coût matière figé (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__failure_tag__model_slice
+msgid "Model / Slice"
+msgstr "Modèle / découpage"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__estimated_grams
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_filament_grams
+msgid "Model Filament (g)"
+msgstr "Filament du modèle (g)"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Model g"
+msgstr "Modèle (g)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__job_type__mold_master
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__job_type__mold_master
+msgid "Mold Master"
+msgstr "Moule maître"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__priority__0
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__priority__0
+msgid "Normal"
+msgstr "Normal"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__nozzle_mm
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__failure_tag__nozzle
+msgid "Nozzle"
+msgstr "Buse"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__nozzle_plate_wear_per_hr
+msgid "Nozzle & Build-Plate Wear (DA/hr)"
+msgstr "Usure buse et plateau (DA/h)"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:634
+msgid "Only Draft Print Jobs can be design-approved."
+msgstr "Seul un travail d'impression en brouillon peut avoir sa conception validée."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1480
+msgid "Only Draft handovers can be confirmed."
+msgstr "Seule une remise en brouillon peut être confirmée."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1099
+msgid "Only Printing attempts can be marked Succeeded."
+msgstr "Seule une tentative en impression peut être marquée réussie."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1081
+msgid "Only Queued attempts can be started."
+msgstr "Seule une tentative en file peut être démarrée."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:753
+msgid "Only a previously approved Print Job can be repeated with 1-click Repeat Print."
+msgstr "Seul un travail d'impression déjà validé peut être relancé avec Répéter l'impression."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1122
+msgid "Only active or queued attempts can be marked Failed."
+msgstr "Seule une tentative active ou en file peut être marquée échouée."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1493
+msgid "Only an Operational Owner or Manager may authorize a damaged-sticker override (R-06)."
+msgstr "Seul le propriétaire opérationnel ou un responsable peut autoriser une dérogation pour autocollant abîmé (R-06)."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_postproc__operation_type
+msgid "Operation"
+msgstr "Opération"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__operator_id
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__failure_tag__operator
+msgid "Operator"
+msgstr "Opérateur"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__labor_rate_per_hr
+msgid "Operator / Setup Labor Rate (DA/hr)"
+msgstr "Taux horaire opérateur / préparation (DA/h)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_labor_hours
+msgid "Operator Setup (hrs)"
+msgstr "Préparation opérateur (h)"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_attempt_form
+msgid "Optional troubleshooting or layer failure details..."
+msgstr "Détails du problème ou de la couche en échec (facultatif)..."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:623
+msgid "Order %s has unpaid completed print work under hold; no new attempt may be queued or started until settled or released by an Operational Owner."
+msgstr "La commande %s a des impressions terminées non payées et retenues. Aucune nouvelle tentative ne peut être mise en file ou démarrée tant que le solde n'est pas réglé ou que le propriétaire opérationnel ne les a pas libérées."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__order_ref_code
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__order_ref_code
+msgid "Order / Internal Ref"
+msgstr "Commande / réf. interne"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__OTHER
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__other
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__failure_tag__other
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__OTHER
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__other
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__OTHER
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__other
+msgid "Other"
+msgstr "Autre"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_postproc__operation_type__other
+msgid "Other Finishing"
+msgstr "Autre finition"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_unpaid_disposition__outstanding_snapshot_dzd
+msgid "Outstanding Balance Snapshot (DA)"
+msgstr "Solde restant figé (DA)"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1516
+msgid "Over-delivery / duplicate pickup refused on %(job)s: requested %(qty)s exceeds remaining %(rem)s."
+msgstr "Retrait refusé sur %(job)s (surplus ou doublon) : %(qty)s demandés pour %(rem)s restants."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__override_reason
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover__override_reason
+msgid "Override Note"
+msgstr "Note de dérogation"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_unpaid_disposition__decision
+msgid "Owner Decision"
+msgstr "Décision du propriétaire"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__PA_CF
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__pa_cf
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__PA_CF
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__pa_cf
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__PA_CF
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__pa_cf
+msgid "PA-CF"
+msgstr "PA-CF"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__PETG
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__petg
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__PETG
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__petg
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__PETG
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__petg
+msgid "PETG"
+msgstr "PETG"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__PLA
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__pla
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__PLA
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__pla
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__PLA
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__pla
+msgid "PLA"
+msgstr "PLA"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__PLA+
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__pla+
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__PLA+
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__pla+
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__PLA+
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__pla+
+msgid "PLA+"
+msgstr "PLA+"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__PVA
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__pva
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__PVA
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__pva
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__PVA
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__pva
+msgid "PVA / Support"
+msgstr "PVA / support"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__name
+msgid "Part Name"
+msgstr "Nom de la pièce"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_quality_check__result__pass
+msgid "Pass"
+msgstr "Conforme"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_postproc__state__pending
+msgid "Pending"
+msgstr "En attente"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Physical Attempts & Reprints"
+msgstr "Tentatives physiques et réimpressions"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_attempt_form
+msgid "Physical Print Attempt"
+msgstr "Tentative d'impression physique"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1054
+msgid "Physical Print Attempts are permanent production records and cannot be deleted (§19)."
+msgstr "Les tentatives d'impression physiques sont des enregistrements de production permanents et ne peuvent pas être supprimées (§19)."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1524
+msgid "Pickup refused: Order %s has unpaid balance under hold without Owner release."
+msgstr "Retrait refusé : la commande %s a un solde impayé retenu, sans libération du propriétaire."
+
+#. module: alter3d_print_engine
+#: model:ir.actions.act_window,name:alter3d_print_engine.action_alter3d_print_handover
+#: model:ir.ui.menu,name:alter3d_print_engine.menu_alter3d_print_handovers
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_handover_list
+msgid "Pickups & Handovers"
+msgstr "Retraits et remises"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__state__post_processing
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__state__post_processing
+msgid "Post-Processing"
+msgstr "Post-traitement"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Post-Processing & QC"
+msgstr "Post-traitement et QC"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_postproc_hours
+msgid "Post-Processing (hrs)"
+msgstr "Post-traitement (h)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__postproc_rate_per_hr
+msgid "Post-Processing Rate (DA/hr)"
+msgstr "Taux post-traitement (DA/h)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__postproc_ids
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__postproc_ids
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Post-Processing Steps"
+msgstr "Étapes de post-traitement"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__failure_tag__power
+msgid "Power"
+msgstr "Coupure de courant"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__required_material
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__required_material
+msgid "Primary Material"
+msgstr "Matière principale"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_postproc__operation_type__priming_painting
+msgid "Priming / Painting"
+msgstr "Apprêt / peinture"
+
+#. module: alter3d_print_engine
+#: model:ir.actions.act_window,name:alter3d_print_engine.action_alter3d_print_attempt
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__attempt_ids
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__attempt_ids
+#: model:ir.ui.menu,name:alter3d_print_engine.menu_alter3d_print_attempts
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_attempt_list
+msgid "Print Attempts"
+msgstr "Tentatives d'impression"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_cost_profile_id
+msgid "Print Cost Profile"
+msgstr "Profil de coût d'impression"
+
+#. module: alter3d_print_engine
+#: model:ir.actions.act_window,name:alter3d_print_engine.action_alter3d_print_cost_profile
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_cost_profile_list
+msgid "Print Cost Profiles"
+msgstr "Profils de coût d'impression"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__estimated_hours
+msgid "Print Hours"
+msgstr "Heures d'impression"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__job_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover_line__job_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__job_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_postproc__job_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_quality_check__job_id
+msgid "Print Job"
+msgstr "Travail d'impression"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:728
+msgid "Print Job %s cannot be marked Ready without a succeeded physical attempt."
+msgstr "Le travail d'impression %s ne peut pas passer à Prêt sans une tentative physique réussie."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:715
+msgid "Print Job %s is not in Post-Processing state."
+msgstr "Le travail d'impression %s n'est pas en post-traitement."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:687
+msgid "Print Job %s must be Design Approved before queueing."
+msgstr "La conception du travail d'impression %s doit être validée avant la mise en file."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1511
+msgid "Print Job %s must be in Ready state before pickup."
+msgstr "Le travail d'impression %s doit être à l'état Prêt avant le retrait."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:636
+msgid "Print Job %s requires at least one assembly part before approval."
+msgstr "Le travail d'impression %s doit avoir au moins une pièce d'assemblage avant validation."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order__alter3d_print_job_count
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_print_job_ids
+msgid "Print Jobs"
+msgstr "Travaux d'impression"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_handover_form
+msgid "Print Pickup & Handover"
+msgstr "Retrait et remise d'impression"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_print_hours
+msgid "Print Time (hrs)"
+msgstr "Durée d'impression (h)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__state__printing
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__state__printing
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__state__printing
+msgid "Printing"
+msgstr "En impression"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__priority
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__priority
+msgid "Priority"
+msgstr "Priorité"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__name
+msgid "Profile Name"
+msgstr "Nom du profil"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__job_type__prototype
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__job_type__prototype
+msgid "Prototype"
+msgstr "Prototype"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__estimated_purge_grams
+msgid "Purge / Support (g)"
+msgstr "Purge / supports (g)"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Purge g"
+msgstr "Purge (g)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__state__qc_pending
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__state__qc_pending
+msgid "QC Pending"
+msgstr "QC en attente"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_quality_check__result
+msgid "QC Result"
+msgstr "Résultat QC"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__quantity
+msgid "Qty per Set"
+msgstr "Qté par lot"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__qc_check_ids
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__qc_check_ids
+msgid "Quality Checks"
+msgstr "Contrôles qualité"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Quality Control Checks (Mandatory Pass before Ready)"
+msgstr "Contrôles qualité (réussite obligatoire avant Prêt)"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1294
+msgid "Quality Control records are auditable and cannot be deleted."
+msgstr "Les contrôles qualité sont conservés pour audit et ne peuvent pas être supprimés."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__state__queued
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__state__queued
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__state__queued
+msgid "Queued"
+msgstr "En file"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__state__ready
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__state__ready
+msgid "Ready for Pickup"
+msgstr "Prêt pour retrait"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:818
+msgid "Ready or Handed-Over Print Jobs cannot be cancelled."
+msgstr "Un travail d'impression prêt ou déjà remis ne peut pas être annulé."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__recipient_name
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover__recipient_name
+msgid "Recipient Full Name"
+msgstr "Nom complet du destinataire"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_unpaid_disposition__name
+msgid "Reference"
+msgstr "Référence"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Release to Queue"
+msgstr "Mettre en file"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__remaining_handover_qty
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__remaining_handover_qty
+msgid "Remaining to Hand Over"
+msgstr "Reste à remettre"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Repeat Approved Print"
+msgstr "Répéter l'impression validée"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__is_repeat_order
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__is_repeat_order
+msgid "Repeat Order"
+msgstr "Répéter la commande"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__source_repeat_job_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__source_repeat_job_id
+msgid "Repeated From Job"
+msgstr "Répété depuis le travail"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__parent_attempt_id
+msgid "Reprint Of Attempt"
+msgstr "Réimpression de la tentative"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1171
+msgid "Reprint can only be spawned from a Failed attempt."
+msgstr "Une réimpression ne peut être créée qu'à partir d'une tentative échouée."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__requested_qty
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__requested_qty
+msgid "Requested Units"
+msgstr "Unités demandées"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:550
+msgid "Requested quantity must be strictly positive."
+msgstr "La quantité demandée doit être supérieure à 0."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__required_color
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__required_color
+msgid "Required Color"
+msgstr "Couleur requise"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__required_nozzle_mm
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__required_nozzle_mm
+msgid "Required Nozzle"
+msgstr "Buse requise"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,help:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__order_ref_code
+#: model:ir.model.fields,help:alter3d_print_engine.field_alter3d_print_job__order_ref_code
+msgid "Safe non-PII reference visible to Printer Operators (BD-10b)."
+msgstr "Référence sans donnée personnelle, visible par les opérateurs d'imprimante (BD-10b)."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__sale_order_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__sale_order_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_unpaid_disposition__sale_order_id
+msgid "Sales Order"
+msgstr "Commande de vente"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/sale_order_print.py:374
+msgid "Sales Order %s must be confirmed before generating Print Jobs."
+msgstr "La commande de vente %s doit être confirmée avant de générer les travaux d'impression."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__sale_line_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__sale_line_id
+msgid "Sales Order Line"
+msgstr "Ligne de commande de vente"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_postproc__operation_type__sanding
+msgid "Sanding & Surface Finish"
+msgstr "Ponçage et finition de surface"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1486
+msgid "Scan barcode identity is required at pickup, or use Owner/Manager 1-click override (R-06)."
+msgstr "Le scan du code-barres est obligatoire au retrait, sinon le propriétaire ou un responsable doit utiliser la dérogation (R-06)."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__scanned_barcode
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover__scanned_barcode
+msgid "Scanned Order / Job Barcode"
+msgstr "Code-barres scanné (commande / travail)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__sequence
+msgid "Sequence"
+msgstr "Ordre"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_unpaid_disposition__decided_at
+msgid "Server Timestamp"
+msgstr "Horodatage serveur"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__confirmed_by
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover__confirmed_by
+msgid "Staff Member"
+msgstr "Employé"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_attempt_form
+msgid "Start Printing"
+msgstr "Lancer l'impression"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__started_at
+msgid "Started At"
+msgstr "Démarré le"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__state
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__state
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__state
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_handover__state
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_postproc__state
+msgid "Status"
+msgstr "Statut"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:820
+msgid "Stop or fail the active printing attempt before cancelling the Print Job."
+msgstr "Arrêtez la tentative d'impression en cours ou marquez-la échouée avant d'annuler le travail d'impression."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_attempt__state__succeeded
+msgid "Succeeded"
+msgstr "Réussi"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_suggested_price_dzd
+msgid "Suggested Unit Price / Floor (DA)"
+msgstr "Prix unitaire conseillé / plancher (DA)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_postproc__operation_type__support_removal
+msgid "Support Removal"
+msgstr "Retrait des supports"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_quality_check__surface_ok
+msgid "Surface & Layer Adhesion OK"
+msgstr "Surface et adhérence des couches conformes"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__TPU
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__required_material__tpu
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__TPU
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__required_material__tpu
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__TPU
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job_part__material_type__tpu
+msgid "TPU"
+msgstr "TPU"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_cost_profile__target_margin_pct
+msgid "Target Markup (%)"
+msgstr "Marge cible (%)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__state__failed
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__state__failed
+msgid "Terminal Failed"
+msgstr "Échec définitif"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_list
+msgid "Total Est. g"
+msgstr "Total estimé (g)"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_list
+msgid "Total Est. hrs"
+msgstr "Total estimé (h)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order_line__alter3d_pe_total_grams
+msgid "Total Estimated (g)"
+msgstr "Total estimé (g)"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/sale_order_print.py:248
+#: code:addons/alter3d_print_engine/models/sale_order_print.py:270
+msgid "Unit price (%(unit).2f DA) cannot be set below the calculated 3D print floor (%(floor).2f DA) without Operational Owner or Manager approval."
+msgstr "Le prix unitaire (%(unit).2f DA) ne peut pas descendre sous le plancher calculé pour l'impression 3D (%(floor).2f DA) sans la validation du propriétaire opérationnel ou d'un responsable."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_sale_order__alter3d_unpaid_disposition_ids
+msgid "Unpaid Hold Dispositions"
+msgstr "Décisions sur retenues impayées"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1410
+msgid "Unpaid hold disposition records are append-only and cannot be deleted."
+msgstr "Les décisions sur retenues impayées sont en ajout seul et ne peuvent pas être supprimées."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1407
+msgid "Unpaid hold disposition records are append-only and cannot be modified."
+msgstr "Les décisions sur retenues impayées sont en ajout seul et ne peuvent pas être modifiées."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_guarded_workflow_mixin__priority__2
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_job__priority__2
+msgid "Urgent"
+msgstr "Urgent"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:574
+msgid "User is not granted access to the Print Job owning company."
+msgstr "Vous n'avez pas accès à la société propriétaire de ce travail d'impression."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1476
+msgid "User is not granted access to the handover owning company."
+msgstr "Vous n'avez pas accès à la société propriétaire de cette remise."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1365
+msgid "Valid Sales Order is required for Unpaid Disposition."
+msgstr "Une commande de vente valide est nécessaire pour décider du sort d'une retenue impayée."
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields.selection,name:alter3d_print_engine.selection__alter3d_print_postproc__operation_type__cleaning_curing
+msgid "Washing / Post-Curing"
+msgstr "Lavage / post-cuisson"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_attempt__waste_grams
+msgid "Waste Filament (g)"
+msgstr "Filament perdu (g)"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__notes
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__notes
+msgid "Workshop Notes"
+msgstr "Notes d'atelier"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_unpaid_disposition__reason
+msgid "Written Reason"
+msgstr "Motif écrit"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:1478
+msgid "Your role is not authorized to confirm customer pickups."
+msgstr "Votre rôle ne permet pas de confirmer les retraits clients."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/print_job.py:579
+msgid "Your role is not authorized to perform this Print Job action."
+msgstr "Votre rôle ne permet pas cette action sur le travail d'impression."
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:1
+msgid "Search 3D Print Jobs"
+msgstr "Rechercher un travail d'impression 3D"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:1
+msgid "Draft / Approved"
+msgstr "Brouillon / validé"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:1
+msgid "Production"
+msgstr "Production"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:1
+msgid "Workshop"
+msgstr "Atelier"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:1
+msgid "Food-Contact (Alimentaire)"
+msgstr "Contact alimentaire"
+
+#. module: alter3d_print_engine
+#. odoo-python
+#: code:addons/alter3d_print_engine/models/cost_privacy_mixin.py:1
+msgid "Ready"
+msgstr "Prêt"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Extract 3MF Previews"
+msgstr "Extraire aperçus 3MF"
+
+#. module: alter3d_print_engine
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_form
+msgid "Preview"
+msgstr "Aperçu"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__image_1920
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__image_1920
+#: model_terms:ir.ui.view,arch_db:alter3d_print_engine.view_alter3d_print_job_list
+msgid "Photo"
+msgstr "Photo"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__image_128
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__image_128
+msgid "Thumbnail"
+msgstr "Miniature"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__image_1920
+msgid "Piece Preview"
+msgstr "Aperçu de la pièce"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job_part__image_128
+msgid "Piece Thumbnail"
+msgstr "Miniature de la pièce"
+
+#. module: alter3d_print_engine
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_guarded_workflow_mixin__bambu_task_id
+#: model:ir.model.fields,field_description:alter3d_print_engine.field_alter3d_print_job__bambu_task_id
+msgid "Bambu Cloud Task ID"
+msgstr "ID tâche Bambu Cloud"

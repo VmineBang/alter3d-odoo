@@ -1,0 +1,91 @@
+// AnimatedList — OWL 2 port of React Bits AnimatedList (Dark / Light / Mix, C libsass-safe)
+
+.alter-animated-list {
+    --al-bg: var(--surface, #1a1720);
+    --al-item-bg: var(--surface-raised, #211d29);
+    --al-edge: var(--edge, #342e3d);
+    --al-ink: var(--ink, #f4f2f7);
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+.alter-animated-list__scroll {
+    max-height: 100%;
+    overflow-y: auto;
+    overflow-x: visible;
+}
+
+.alter-animated-list.is-scrollbar-hidden .alter-animated-list__scroll {
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+.alter-animated-list.is-scrollbar-visible .alter-animated-list__scroll {
+    scrollbar-width: thin;
+    scrollbar-color: var(--edge, #342e3d) transparent;
+
+    &::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: var(--edge, #342e3d);
+        border-radius: 999px;
+    }
+}
+
+.alter-animated-list__items {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.alter-animated-list__item {
+    border-radius: 10px;
+    color: var(--al-ink);
+    transition: background-color 140ms ease, border-color 140ms ease, transform 160ms ease;
+    cursor: pointer;
+
+    &.is-selected {
+        background: var(--al-item-bg);
+    }
+}
+
+.alter-animated-list__gradient {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 32px;
+    pointer-events: none;
+    transition: opacity 200ms ease;
+    z-index: 2;
+}
+
+.alter-animated-list__gradient--top {
+    top: 0;
+    background: linear-gradient(to bottom, var(--al-bg) 0%, transparent 100%);
+}
+
+.alter-animated-list__gradient--bottom {
+    bottom: 0;
+    background: linear-gradient(to top, var(--al-bg) 0%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .alter-animated-list__item,
+    .alter-animated-list__gradient {
+        transition: none;
+    }
+}
+
+:root[data-alter-motion="none"] {
+    .alter-animated-list__item,
+    .alter-animated-list__gradient {
+        transition: none;
+    }
+}

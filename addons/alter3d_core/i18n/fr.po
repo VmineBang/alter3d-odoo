@@ -1,0 +1,324 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_core
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_core
+#: model:ir.module.category,name:alter3d_core.module_category_alter3d
+msgid "ALTER3D ERP"
+msgstr "ERP ALTER3D"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_res_company__alter3d_fiscal_mode
+msgid "ALTER3D Fiscal Mode"
+msgstr "Régime fiscal ALTER3D"
+
+#. module: alter3d_core
+#: model:ir.model,name:alter3d_core.model_alter3d_job_queue
+msgid "ALTER3D Non-Superuser Job Queue"
+msgstr "File des tâches ALTER3D (sans superutilisateur)"
+
+#. module: alter3d_core
+#: model:ir.model,name:alter3d_core.model_alter3d_phase_probe
+msgid "ALTER3D Phase 0 Multi-Company Audit Probe"
+msgstr "Sonde d'audit multi-sociétés ALTER3D (phase 0)"
+
+#. module: alter3d_core
+#: model:ir.model,name:alter3d_core.model_alter3d_company_validator_mixin
+msgid "ALTER3D Strict Company Consistency Validator Mixin"
+msgstr "Contrôle strict de cohérence des sociétés ALTER3D"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_job_queue__acting_user_id
+msgid "Acting User"
+msgstr "Utilisateur exécutant"
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/alter3d_job_runner.py:134
+msgid "Acting user is not granted access to the job owning company."
+msgstr "L'utilisateur exécutant n'a pas accès à la société propriétaire de la tâche."
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/alter3d_job_runner.py:127
+msgid "Acting user must exist and be active."
+msgstr "L'utilisateur exécutant doit exister et être actif."
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_phase_probe__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/alter3d_job_runner.py:209
+msgid "Actor company context mismatch; execution refused."
+msgstr "La société du contexte ne correspond pas à celle de l'utilisateur exécutant. Exécution refusée."
+
+#. module: alter3d_core
+#: model_terms:ir.ui.view,arch_db:alter3d_core.view_company_form_inherit_alter3d_core
+msgid "Alter 3D Print Brand Identity & Contacts"
+msgstr "Identité de marque et contacts Alter 3D Print"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_job_queue__attempts
+msgid "Attempts"
+msgstr "Tentatives"
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/alter3d_job_runner.py:132
+msgid "Bootstrap recovery admin cannot be assigned as acting_user_id."
+msgstr "L'administrateur de récupération ne peut pas être utilisé comme acting_user_id."
+
+#. module: alter3d_core
+#: model_terms:ir.ui.view,arch_db:alter3d_core.view_company_form_inherit_alter3d_core
+msgid "Brand & Founders"
+msgstr "Marque et fondateurs"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_res_company__alter3d_brand_slogan
+msgid "Brand Slogan (EN)"
+msgstr "Slogan de la marque (EN)"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_res_company__alter3d_brand_slogan_fr
+msgid "Brand Slogan (FR)"
+msgstr "Slogan de la marque (FR)"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_res_company__alter3d_brand_tagline_fr
+msgid "Brand Tagline (FR)"
+msgstr "Slogan de la marque (FR)"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_res_company__alter3d_cofounder_1_name
+msgid "Co-Founder 1"
+msgstr "Cofondateur 1"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_res_company__alter3d_cofounder_2_name
+msgid "Co-Founder 2"
+msgstr "Cofondateur 2"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_job_queue__company_id
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_phase_probe__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/company_validator_mixin.py:104
+#: code:addons/alter3d_core/models/company_validator_mixin.py:95
+msgid "Company consistency error on %(model)s field '%(field)s': child record company must match owning company."
+msgstr "Incohérence de société sur %(model)s, champ « %(field)s » : la société de l'enregistrement lié doit être celle du propriétaire."
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/company_validator_mixin.py:58
+msgid "Company consistency error on %(model)s field '%(field)s': cross-company link is forbidden."
+msgstr "Incohérence de société sur %(model)s, champ « %(field)s » : un lien entre sociétés différentes est interdit."
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/company_validator_mixin.py:65
+msgid "Company consistency error on %(model)s field '%(field)s': linked record is not granted the owning company."
+msgstr "Incohérence de société sur %(model)s, champ « %(field)s » : l'enregistrement lié n'est pas autorisé pour la société propriétaire."
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/company_validator_mixin.py:53
+msgid "Company consistency error on %(model)s field '%(field)s': linked record must belong to a non-null owning company."
+msgstr "Incohérence de société sur %(model)s, champ « %(field)s » : l'enregistrement lié doit appartenir à une société propriétaire renseignée."
+
+#. module: alter3d_core
+#: model:res.groups,name:alter3d_core.group_alter3d_core_manager
+msgid "Core Administrator"
+msgstr "Administrateur du socle"
+
+#. module: alter3d_core
+#: model:res.groups,name:alter3d_core.group_alter3d_core_user
+msgid "Core User"
+msgstr "Utilisateur du socle"
+
+#. module: alter3d_core
+#: model_terms:ir.ui.view,arch_db:alter3d_core.view_company_form_inherit_alter3d_core
+msgid "Document Header Contacts"
+msgstr "Contacts de l'en-tête des documents"
+
+#. module: alter3d_core
+#: model:ir.model.fields.selection,name:alter3d_core.selection__alter3d_job_queue__state__done
+msgid "Done"
+msgstr "Terminé"
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/alter3d_job_runner.py:152
+msgid "Explicit non-superuser acting_user_id is required for alter3d.job.queue."
+msgstr "Un acting_user_id explicite, différent du superutilisateur, est requis pour alter3d.job.queue."
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/alter3d_job_runner.py:124
+msgid "Explicit non-superuser acting_user_id is required."
+msgstr "Un acting_user_id explicite, différent du superutilisateur, est requis."
+
+#. module: alter3d_core
+#: model:ir.model.fields,help:alter3d_core.field_res_company__alter3d_fiscal_mode
+msgid "FIN-02: Defaults to Standard / Off-Books (Bon Simplifié, 0% TVA default, zero mandatory RC/NIF/NIS fiscal blockers). Switch to Official IFU or Régime Réel when ready for statutory fiscal output."
+msgstr "FIN-02 : par défaut, Standard / Hors comptabilité (bon simplifié, TVA à 0 %, aucun blocage fiscal sur RC/NIF/NIS). Passez à Officiel IFU ou Régime réel quand vous devez produire des documents fiscaux officiels."
+
+#. module: alter3d_core
+#: model:ir.model.fields.selection,name:alter3d_core.selection__alter3d_job_queue__state__failed
+msgid "Failed"
+msgstr "Échoué"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_job_queue__last_error
+msgid "Last Error"
+msgstr "Dernière erreur"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_job_queue__executed_company_id
+msgid "Last Executed Company"
+msgstr "Dernière société d'exécution"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_job_queue__executed_uid
+msgid "Last Executed User ID"
+msgstr "ID du dernier utilisateur exécutant"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_job_queue__name
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_phase_probe__name
+msgid "Name"
+msgstr "Nom"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_phase_probe__notes
+msgid "Notes"
+msgstr "Notes"
+
+#. module: alter3d_core
+#: model:ir.model.fields.selection,name:alter3d_core.selection__res_company__alter3d_fiscal_mode__official_ifu
+msgid "Official — IFU / Auto-Entrepreneur"
+msgstr "Officiel — IFU / Auto-entrepreneur"
+
+#. module: alter3d_core
+#: model:ir.model.fields.selection,name:alter3d_core.selection__res_company__alter3d_fiscal_mode__official_reel
+msgid "Official — Régime Réel (TVA)"
+msgstr "Officiel — Régime réel (TVA)"
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/company_validator_mixin.py:163
+msgid "Owning company cannot be cleared on %s records."
+msgstr "La société propriétaire ne peut pas être vidée sur les enregistrements %s."
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/company_validator_mixin.py:123
+#: code:addons/alter3d_core/models/company_validator_mixin.py:139
+#: code:addons/alter3d_core/models/company_validator_mixin.py:149
+#: code:addons/alter3d_core/models/company_validator_mixin.py:170
+msgid "Owning company is mandatory for %s records."
+msgstr "La société propriétaire est obligatoire pour les enregistrements %s."
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/alter3d_job_runner.py:144
+msgid "Owning company is mandatory for alter3d.job.queue."
+msgstr "La société propriétaire est obligatoire pour alter3d.job.queue."
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_phase_probe__parent_id
+msgid "Parent Probe"
+msgstr "Sonde parente"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_job_queue__payload_json
+msgid "Payload JSON"
+msgstr "Données JSON (payload)"
+
+#. module: alter3d_core
+#: model:ir.model.fields.selection,name:alter3d_core.selection__alter3d_job_queue__state__pending
+msgid "Pending"
+msgstr "En attente"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_res_company__alter3d_contact_email_1
+msgid "Primary Contact Email"
+msgstr "E-mail du contact principal"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_res_company__alter3d_contact_phone_1
+msgid "Primary Contact Phone"
+msgstr "Téléphone du contact principal"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_phase_probe__probe_code
+msgid "Probe Code"
+msgstr "Code de la sonde"
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/alter3d_job_runner.py:191
+msgid "Queued job record no longer exists."
+msgstr "La tâche en file d'attente n'existe plus."
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_phase_probe__partner_id
+msgid "Related Partner"
+msgstr "Partenaire lié"
+
+#. module: alter3d_core
+#: model:ir.model.fields.selection,name:alter3d_core.selection__alter3d_job_queue__state__running
+msgid "Running"
+msgstr "En cours"
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/alter3d_job_runner.py:129
+msgid "SUPERUSER_ID and 'admin' cannot be assigned as acting_user_id."
+msgstr "SUPERUSER_ID et « admin » ne peuvent pas être utilisés comme acting_user_id."
+
+#. module: alter3d_core
+#: model:ir.model.fields.selection,name:alter3d_core.selection__res_company__alter3d_fiscal_mode__standard_private
+msgid "Standard / Off-Books (Bon Simplifié)"
+msgstr "Standard / Hors comptabilité (bon simplifié)"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_alter3d_job_queue__state
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_res_company__alter3d_contact_email_2
+msgid "Workshop / Secondary Email"
+msgstr "E-mail de l'atelier / secondaire"
+
+#. module: alter3d_core
+#: model:ir.model.fields,field_description:alter3d_core.field_res_company__alter3d_contact_phone_2
+msgid "Workshop / Secondary Phone"
+msgstr "Téléphone de l'atelier / secondaire"
+
+#. module: alter3d_core
+#. odoo-python
+#: code:addons/alter3d_core/models/alter3d_job_runner.py:165
+msgid "acting_user_id cannot be cleared on alter3d.job.queue."
+msgstr "acting_user_id ne peut pas être vidé sur alter3d.job.queue."

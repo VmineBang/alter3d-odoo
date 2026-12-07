@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Strict global company isolation rules (never allow company_id = False) -->
+        <record id="alter3d_courier_account_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Courier Account: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_courier_account"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_courier_tariff_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Courier Tariff: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_courier_tariff"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_shipment_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Shipment: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_shipment"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_shipment_event_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Shipment Event: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_shipment_event"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+    </data>
+</odoo>

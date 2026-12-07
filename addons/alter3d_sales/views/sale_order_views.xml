@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_order_form_inherit_alter3d_sales" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.alter3d.sales</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_set_quote_proforma" type="object" string="Passer en Facture Proforma"
+                        class="btn-secondary"
+                        invisible="state not in ('draft', 'sent') or alter3d_quote_stage == 'proforma'"/>
+                <button name="action_set_quote_devis" type="object" string="Passer en Devis"
+                        class="btn-secondary"
+                        invisible="state not in ('draft', 'sent') or alter3d_quote_stage == 'devis'"/>
+                <button name="action_open_create_client_piece" type="object" string="Client Piece" class="btn-secondary" icon="fa-cube"/>
+                <button name="action_download_brand_pdf" type="object" string="⬇ Télécharger PDF" class="btn-secondary"/>
+                <button name="action_open_email_draft_wizard" type="object" string="✉ Brouillon Email" class="btn-secondary"/>
+                <button name="action_queue_whatsapp_pdf_approval" type="object" string="💬 Approbation WhatsApp" class="btn-secondary"/>
+                <button name="action_alter3d_quick_cancel" type="object" string="Cancel Quote (1-click)"
+                        invisible="state not in ('draft', 'sent', 'sale') or not alter3d_cancel_reason"
+                        confirm="Cancel this unpaid / unprinted quotation with the selected reason?"/>
+                <button name="action_alter3d_release_credit_hold" type="object" string="Release Hold (Owner)"
+                        groups="alter3d_security.group_alter3d_owner"
+                        invisible="state != 'sale' or alter3d_credit_released_by"/>
+            </xpath>
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_view_bons_livraison" type="object" class="oe_stat_button" icon="fa-truck" invisible="alter3d_bl_count == 0">
+                    <field name="alter3d_bl_count" widget="statinfo" string="BL"/>
+                </button>
+            </xpath>
+            <xpath expr="//field[@name='validity_date']" position="attributes">
+                <attribute name="string">Expiration</attribute>
+                <attribute name="invisible">0</attribute>
+            </xpath>
+            <xpath expr="//field[@name='payment_term_id']" position="attributes">
+                <attribute name="string">Payment terms</attribute>
+                <attribute name="invisible">0</attribute>
+            </xpath>
+            <xpath expr="//page[@name='order_lines']" position="attributes">
+                <attribute name="string">Order lines</attribute>
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page string="Details" name="alter3d_sales">
+                    <group>
+                        <group string="Document &amp; Channel">
+                            <field name="alter3d_quote_stage" widget="radio"/>
+                            <field name="alter3d_doc_mode" widget="radio"/>
+                            <field name="alter3d_order_channel"/>
+                            <field name="alter3d_version_label"/>
+                            <field name="alter3d_cancel_reason" readonly="state == 'cancel'"/>
+                        </group>
+                        <group string="Payment &amp; Release">
+                            <field name="alter3d_payment_status_badge" widget="badge" decoration-danger="alter3d_payment_status_badge == 'unpaid'" decoration-warning="alter3d_payment_status_badge == 'partial'" decoration-success="alter3d_payment_status_badge == 'paid'"/>
+                            <field name="alter3d_paid_amount"/>
+                            <field name="alter3d_balance_due"/>
+                            <field name="alter3d_work_started"/>
+                            <field name="alter3d_credit_released_by"/>
+                            <field name="alter3d_credit_released_at"/>
+                        </group>
+                        <group string="Restricted (Owner / Manager / Finance)"
+                               groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance">
+                            <field name="alter3d_quote_floor"/>
+                            <field name="alter3d_margin_dzd"/>
+                        </group>
+                        <group string="Dual Margin Preview"
+                               groups="alter3d_inventory.group_alter3d_cost_viewer">
+                            <field name="alter3d_margin_preview_offbooks"/>
+                            <field name="alter3d_margin_preview_official_tva"/>
+                        </group>
+                    </group>
+                    <field name="alter3d_payment_ids">
+                        <list>
+                            <field name="name"/>
+                            <field name="date"/>
+                            <field name="kind"/>
+                            <field name="method"/>
+                            <field name="amount"/>
+                            <field name="courier_collected_dzd" optional="show"/>
+                            <field name="reference"/>
+                            <field name="currency_id" column_invisible="1"/>
+                            <field name="state"/>
+                            <button name="action_owner_verify" type="object" string="Verify" icon="fa-check"
+                                    groups="alter3d_security.group_alter3d_owner" invisible="state != 'draft'"/>
+                        </list>
+                    </field>
+                    <field name="alter3d_version_ids">
+                        <list>
+                            <field name="version_label"/>
+                            <field name="event"/>
+                            <field name="amount_total"/>
+                            <field name="currency_id" column_invisible="1"/>
+                            <field name="created_by"/>
+                            <field name="created_at"/>
+                        </list>
+                    </field>
+                </page>
+                <page string="Documents" name="alter3d_pdf_text_overrides">
+                    <group string="PDF Text Overrides">
+                        <group string="Title &amp; Payment Overrides">
+                            <field name="doc_custom_title" placeholder="e.g. DEVIS, BON DE LIVRAISON..."/>
+                            <field name="doc_custom_subtitle" placeholder="e.g. DOCUMENT COMMERCIAL..."/>
+                            <field name="doc_custom_payment_note" placeholder="e.g. 50% Acompte · 50% à la livraison"/>
+                            <field name="doc_custom_bank_line" placeholder="e.g. CCP / BaridiMob / Virement BEA"/>
+                        </group>
+                        <group string="Observations &amp; Signatures">
+                            <field name="doc_custom_obs_1" placeholder="Custom observation line 1..."/>
+                            <field name="doc_custom_obs_2" placeholder="Custom observation line 2..."/>
+                            <field name="doc_custom_left_sig" placeholder="e.g. BON POUR ACCORD · CLIENT"/>
+                            <field name="doc_custom_right_sig" placeholder="e.g. VALIDATION · ALTER 3D PRINT"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_sales_order_filter_inherit_alter3d_sales" model="ir.ui.view">
+        <field name="name">sale.order.search.inherit.alter3d.sales</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_sales_order_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <separator/>
+                <filter name="alter3d_filter_quotes" string="Quotes" domain="[('state', 'in', ('draft', 'sent'))]"/>
+                <filter name="alter3d_filter_orders" string="Orders" domain="[('state', '=', 'sale')]"/>
+                <filter name="alter3d_filter_to_invoice" string="To invoice" domain="[('invoice_status', '=', 'to invoice')]"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_quotation_tree_inherit_alter3d_sales" model="ir.ui.view">
+        <field name="name">sale.order.quotation.list.inherit.alter3d.sales</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_quotation_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="attributes">
+                <attribute name="string">Quote No.</attribute>
+            </xpath>
+            <xpath expr="//field[@name='create_date']" position="attributes">
+                <attribute name="string">Date</attribute>
+                <attribute name="optional">show</attribute>
+            </xpath>
+            <xpath expr="//field[@name='partner_id']" position="attributes">
+                <attribute name="string">Customer</attribute>
+            </xpath>
+            <xpath expr="//field[@name='user_id']" position="attributes">
+                <attribute name="string">Salesperson</attribute>
+                <attribute name="optional">hide</attribute>
+            </xpath>
+            <xpath expr="//field[@name='activity_ids']" position="attributes">
+                <attribute name="string">Follow-up</attribute>
+                <attribute name="optional">hide</attribute>
+            </xpath>
+            <xpath expr="//field[@name='company_id'][@groups='base.group_multi_company']" position="attributes">
+                <attribute name="string">Company</attribute>
+                <attribute name="optional">hide</attribute>
+            </xpath>
+            <xpath expr="//field[@name='amount_total']" position="attributes">
+                <attribute name="string">Total</attribute>
+                <attribute name="optional"/>
+            </xpath>
+            <xpath expr="//field[@name='state']" position="before">
+                <field name="alter3d_quote_stage" string="Stage" widget="badge" optional="hide"/>
+                <field name="alter3d_doc_mode" string="Format" optional="show"/>
+                <field name="alter3d_order_channel" string="Channel" optional="show"/>
+                <field name="alter3d_paid_amount" string="Paid" sum="Paid" optional="show"/>
+                <field name="alter3d_balance_due" string="Balance Due" sum="Balance Due"/>
+                <field name="alter3d_payment_status_badge" string="Payment" widget="badge" decoration-danger="alter3d_payment_status_badge == 'unpaid'" decoration-warning="alter3d_payment_status_badge == 'partial'" decoration-success="alter3d_payment_status_badge == 'paid'"/>
+            </xpath>
+            <xpath expr="//field[@name='state']" position="attributes">
+                <attribute name="string">Status</attribute>
+                <attribute name="optional"/>
+            </xpath>
+            <xpath expr="//field[@name='invoice_status']" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_order_tree_inherit_alter3d_sales" model="ir.ui.view">
+        <field name="name">sale.order.list.inherit.alter3d.sales</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="attributes">
+                <attribute name="string">Order No.</attribute>
+            </xpath>
+            <xpath expr="//field[@name='date_order']" position="attributes">
+                <attribute name="string">Date</attribute>
+                <attribute name="optional">show</attribute>
+            </xpath>
+            <xpath expr="//field[@name='partner_id']" position="attributes">
+                <attribute name="string">Customer</attribute>
+            </xpath>
+            <xpath expr="//field[@name='user_id']" position="attributes">
+                <attribute name="string">Salesperson</attribute>
+                <attribute name="optional">hide</attribute>
+            </xpath>
+            <xpath expr="//field[@name='activity_ids']" position="attributes">
+                <attribute name="string">Follow-up</attribute>
+                <attribute name="optional">hide</attribute>
+            </xpath>
+            <xpath expr="//field[@name='company_id'][@groups='base.group_multi_company']" position="attributes">
+                <attribute name="string">Company</attribute>
+                <attribute name="optional">hide</attribute>
+            </xpath>
+            <xpath expr="//field[@name='amount_total']" position="attributes">
+                <attribute name="string">Total</attribute>
+                <attribute name="optional"/>
+            </xpath>
+            <xpath expr="//field[@name='state']" position="before">
+                <field name="alter3d_quote_stage" string="Stage" widget="badge" optional="hide"/>
+                <field name="alter3d_doc_mode" string="Format" optional="show"/>
+                <field name="alter3d_order_channel" string="Channel" optional="show"/>
+                <field name="alter3d_paid_amount" string="Paid" sum="Paid" optional="show"/>
+                <field name="alter3d_balance_due" string="Balance Due" sum="Balance Due"/>
+                <field name="alter3d_payment_status_badge" string="Payment" widget="badge" decoration-danger="alter3d_payment_status_badge == 'unpaid'" decoration-warning="alter3d_payment_status_badge == 'partial'" decoration-success="alter3d_payment_status_badge == 'paid'"/>
+            </xpath>
+            <xpath expr="//field[@name='state']" position="attributes">
+                <attribute name="string">Status</attribute>
+                <attribute name="optional"/>
+            </xpath>
+            <xpath expr="//field[@name='invoice_status']" position="attributes">
+                <attribute name="optional">hide</attribute>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Option 4A Outbound Buttons + Payment Badge on Facture (account.move) -->
+    <record id="view_move_form_inherit_alter3d_sales_outbound" model="ir.ui.view">
+        <field name="name">account.move.form.inherit.alter3d.sales.outbound</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_download_brand_pdf" type="object" string="⬇ Télécharger PDF" class="btn-secondary" invisible="move_type not in ('out_invoice', 'out_refund')"/>
+                <button name="action_open_email_draft_wizard" type="object" string="✉ Brouillon Email" class="btn-secondary" invisible="move_type not in ('out_invoice', 'out_refund')"/>
+                <button name="action_queue_whatsapp_pdf_approval" type="object" string="💬 Approbation WhatsApp" class="btn-secondary" invisible="move_type not in ('out_invoice', 'out_refund')"/>
+            </xpath>
+            <xpath expr="//sheet" position="inside">
+                <group invisible="move_type not in ('out_invoice', 'out_refund')">
+                    <field name="alter3d_payment_status_badge" widget="badge" decoration-danger="alter3d_payment_status_badge == 'unpaid'" decoration-warning="alter3d_payment_status_badge == 'partial'" decoration-success="alter3d_payment_status_badge == 'paid'"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Ensure account/sale Customers action also defaults to Grid (kanban) -->
+    <record id="account.res_partner_action_customer" model="ir.actions.act_window">
+        <field name="view_mode">kanban,list,form</field>
+    </record>
+</odoo>

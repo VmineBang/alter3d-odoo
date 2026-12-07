@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="alter3d_bambu_credential_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Bambu Credential: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_bambu_credential"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_bambu_capability_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Bambu Capability: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_bambu_capability"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_bambu_telemetry_sync_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Bambu Telemetry Sync: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_bambu_telemetry_sync"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_bambu_command_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Bambu Command: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_bambu_command"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_bambu_media_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Bambu Media: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_bambu_media"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_bambu_studio_import_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Bambu Studio Import: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_bambu_studio_import"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+    </data>
+</odoo>

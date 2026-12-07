@@ -1,0 +1,27 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ai_provider_owner,alter3d.ai.provider owner,model_alter3d_ai_provider,alter3d_security.group_alter3d_owner,1,1,1,1
+access_ai_provider_manager_read,alter3d.ai.provider manager read,model_alter3d_ai_provider,alter3d_security.group_alter3d_manager,1,0,0,0
+access_ai_provider_core_read,alter3d.ai.provider core read,model_alter3d_ai_provider,alter3d_core.group_alter3d_core_user,1,0,0,0
+access_ai_usage_log_owner,alter3d.ai.usage.log owner,model_alter3d_ai_usage_log,alter3d_security.group_alter3d_owner,1,0,0,0
+access_ai_usage_log_manager,alter3d.ai.usage.log manager,model_alter3d_ai_usage_log,alter3d_security.group_alter3d_manager,1,0,0,0
+access_ai_usage_log_finance,alter3d.ai.usage.log finance,model_alter3d_ai_usage_log,alter3d_security.group_alter3d_finance,1,0,0,0
+access_ai_usage_log_reporting,alter3d.ai.usage.log reporting,model_alter3d_ai_usage_log,alter3d_security.group_alter3d_reporting,1,0,0,0
+access_ai_voice_engine_owner,alter3d.ai.voice.engine owner,model_alter3d_ai_voice_engine,alter3d_security.group_alter3d_owner,1,1,1,1
+access_ai_voice_engine_manager_read,alter3d.ai.voice.engine manager read,model_alter3d_ai_voice_engine,alter3d_security.group_alter3d_manager,1,0,0,0
+access_ai_voice_engine_sales_read,alter3d.ai.voice.engine sales read,model_alter3d_ai_voice_engine,alter3d_security.group_alter3d_sales,1,0,0,0
+access_ai_public_closer_owner,alter3d.ai.public.closer owner,model_alter3d_ai_public_closer,alter3d_security.group_alter3d_owner,1,1,1,1
+access_ai_public_closer_manager,alter3d.ai.public.closer manager,model_alter3d_ai_public_closer,alter3d_security.group_alter3d_manager,1,1,1,0
+access_ai_public_closer_sales,alter3d.ai.public.closer sales,model_alter3d_ai_public_closer,alter3d_security.group_alter3d_sales,1,1,1,0
+access_ai_public_closer_shipping_read,alter3d.ai.public.closer shipping read,model_alter3d_ai_public_closer,alter3d_security.group_alter3d_shipping,1,0,0,0
+access_ai_public_closer_reporting_read,alter3d.ai.public.closer reporting read,model_alter3d_ai_public_closer,alter3d_security.group_alter3d_reporting,1,0,0,0
+access_ai_thread_core,alter3d.ai.thread core user,model_alter3d_ai_thread,alter3d_core.group_alter3d_core_user,1,1,1,0
+access_ai_thread_owner,alter3d.ai.thread owner,model_alter3d_ai_thread,alter3d_security.group_alter3d_owner,1,1,1,1
+access_ai_message_core_read,alter3d.ai.message core read,model_alter3d_ai_message,alter3d_core.group_alter3d_core_user,1,0,0,0
+access_ai_message_owner_read,alter3d.ai.message owner read,model_alter3d_ai_message,alter3d_security.group_alter3d_owner,1,0,0,0
+access_ai_proposal_owner,alter3d.ai.proposal owner,model_alter3d_ai_proposal,alter3d_security.group_alter3d_owner,1,1,1,1
+access_ai_proposal_manager,alter3d.ai.proposal manager,model_alter3d_ai_proposal,alter3d_security.group_alter3d_manager,1,1,1,0
+access_ai_proposal_core,alter3d.ai.proposal core,model_alter3d_ai_proposal,alter3d_core.group_alter3d_core_user,1,1,1,0
+access_ai_briefing_owner,alter3d.ai.briefing owner,model_alter3d_ai_briefing,alter3d_security.group_alter3d_owner,1,1,1,1
+access_ai_briefing_manager,alter3d.ai.briefing manager,model_alter3d_ai_briefing,alter3d_security.group_alter3d_manager,1,1,1,0
+access_ai_briefing_finance,alter3d.ai.briefing finance,model_alter3d_ai_briefing,alter3d_security.group_alter3d_finance,1,1,1,0
+access_ai_briefing_reporting_read,alter3d.ai.briefing reporting read,model_alter3d_ai_briefing,alter3d_security.group_alter3d_reporting,1,0,0,0

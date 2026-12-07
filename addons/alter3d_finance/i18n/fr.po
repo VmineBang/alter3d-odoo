@@ -1,0 +1,965 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_finance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract_line__sequence
+msgid "#"
+msgstr "#"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:81
+msgid "A Murabaha has no separate ownership transfer price."
+msgstr "Une Mourabaha n'a pas de prix de transfert de propriété distinct."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_account_journal__alter3d_custody_type
+msgid "ALTER3D Custody Type"
+msgstr "Type de trésorerie ALTER3D"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_move_form_inherit_alter3d_finance
+msgid "ALTER3D Document Mode"
+msgstr "Mode de document ALTER3D"
+
+#. module: alter3d_finance
+#: model:ir.ui.menu,name:alter3d_finance.menu_alter3d_finance_root
+msgid "ALTER3D Finance"
+msgstr "Finance et comptabilité ALTER3D"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_company_form_inherit_alter3d_finance
+msgid "ALTER3D Finance Policy"
+msgstr "Politique financière ALTER3D"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_company_form_inherit_alter3d_finance
+msgid "ALTER3D Fiscal Identity (official documents)"
+msgstr "Identité fiscale ALTER3D (documents officiels)"
+
+#. module: alter3d_finance
+#: model:ir.model,name:alter3d_finance.model_alter3d_halal_contract_line
+msgid "ALTER3D Halal Contract Schedule Line"
+msgstr "Ligne d'échéancier de contrat halal ALTER3D"
+
+#. module: alter3d_finance
+#: model:ir.model,name:alter3d_finance.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_finance.model_alter3d_halal_contract
+msgid "ALTER3D Halal Financing Contract"
+msgstr "Contrat de financement halal ALTER3D"
+
+#. module: alter3d_finance
+#: model:ir.model,name:alter3d_finance.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_finance.model_alter3d_intercompany_entry
+msgid "ALTER3D Inter-Company Entry"
+msgstr "Écriture inter-sociétés ALTER3D"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_purchase_order_form_inherit_alter3d_finance
+msgid "ALTER3D Owner Gate"
+msgstr "Contrôle propriétaire ALTER3D"
+
+#. module: alter3d_finance
+#: model:ir.model,name:alter3d_finance.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_finance.model_alter3d_petty_cash_expense
+msgid "ALTER3D Petty Cash Expense"
+msgstr "Dépense de petite caisse ALTER3D"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_halal_contract_form
+msgid "Activate (Owner)"
+msgstr "Activer (propriétaire)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__approved_at
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__approved_at
+msgid "Activated At"
+msgstr "Activé le"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__approved_by
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__approved_by
+msgid "Activated By"
+msgstr "Activé par"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__state__active
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_halal_contract__state__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,help:alter3d_finance.field_alter3d_guarded_workflow_mixin__riba_rate
+#: model:ir.model.fields,help:alter3d_finance.field_alter3d_halal_contract__riba_rate
+msgid "Always 0. Interest (Riba) is forbidden by LEGAL-01."
+msgstr "Toujours 0. Tout intérêt (Riba) est interdit."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__amount
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract_line__amount
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__amount
+msgid "Amount"
+msgstr "Montant"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__amount
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__amount
+msgid "Amount (TTC)"
+msgstr "Montant (TTC)"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_company_form_inherit_alter3d_finance
+msgid "Apply SCF Fix-ups (411 / 4191 / 401)"
+msgstr "Appliquer les correctifs SCF (411 / 4191 / 401)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_res_company__alter3d_tap_enabled
+msgid "Apply TAP"
+msgstr "Appliquer la TAP"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_res_company__alter3d_company_ai
+msgid "Article d'Imposition (AI)"
+msgstr "Article d'imposition (AI)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__asset_description
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__asset_description
+msgid "Asset"
+msgstr "Bien"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_intercompany_form
+msgid "Auto-Generate Matching Bill/Invoice"
+msgstr "Générer automatiquement la facture fournisseur / client correspondante"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__account_journal__alter3d_custody_type__bank
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__settlement_method__bank
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_intercompany_entry__settlement_method__bank
+msgid "Bank"
+msgstr "Banque"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__account_journal__alter3d_custody_type__baridimob
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__settlement_method__baridimob
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_intercompany_entry__settlement_method__baridimob
+msgid "BaridiMob"
+msgstr "BaridiMob"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__account_move__alter3d_doc_mode__bon_simplifie
+msgid "Bon Simplifié / Privé"
+msgstr "Bon Simplifié / Privé"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__counterparty_company_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__counterparty_company_id
+msgid "Borrower / Buyer Company"
+msgstr "Société emprunteuse / acheteuse"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__counter_move_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__counter_move_id
+msgid "Borrower / Buyer Entry"
+msgstr "Écriture emprunteur / acheteur"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/intercompany.py:112
+msgid "Both companies must use the same currency."
+msgstr "Les deux sociétés doivent utiliser la même devise."
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__account_journal__alter3d_custody_type__ccp
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__settlement_method__ccp
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_intercompany_entry__settlement_method__ccp
+msgid "CCP"
+msgstr "CCP"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_halal_contract_form
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_intercompany_form
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_petty_cash_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_halal_contract__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_intercompany_entry__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_petty_cash_expense__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/purchase_order.py:88
+msgid "Cannot approve an order with a zero total."
+msgstr "Impossible d'approuver une commande dont le total est nul."
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__settlement_method__cash_main
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_intercompany_entry__settlement_method__cash_main
+msgid "Cash"
+msgstr "Espèces"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/intercompany.py:118
+msgid "Chart account %(xmlid)s is missing for %(company)s."
+msgstr "Le compte du plan comptable %(xmlid)s est absent pour %(company)s."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__kind
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__kind
+msgid "Classification"
+msgstr "Classification"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__state__closed
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_halal_contract__state__closed
+msgid "Closed"
+msgstr "Clôturé"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__company_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract_line__company_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:256
+#: code:addons/alter3d_finance/models/petty_cash.py:89
+#: code:addons/alter3d_finance/models/res_company.py:215
+msgid "Company is outside your active companies."
+msgstr "La société ne fait pas partie de vos sociétés actives."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_res_company__alter3d_timbre_enabled
+msgid "Compute Droit de Timbre on Cash Invoices"
+msgstr "Calculer le droit de timbre sur les factures en espèces"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract_line__contract_id
+msgid "Contract"
+msgstr "Contrat"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__contract_type
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__contract_type
+msgid "Contract Type"
+msgstr "Type de contrat"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__currency_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__currency_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract_line__currency_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__currency_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/res_company.py:262
+msgid "Custody journal %(type)s is not configured with a liquidity account."
+msgstr "Le journal de trésorerie %(type)s n'a pas de compte de liquidités."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__date
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__date
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__date
+msgid "Date"
+msgstr "Date"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__description
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__description
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__description
+msgid "Description"
+msgstr "Description"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__vendor_cost
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__vendor_cost
+msgid "Disclosed Vendor Cost"
+msgstr "Coût fournisseur déclaré"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_account_move__alter3d_doc_mode
+msgid "Document Mode"
+msgstr "Mode de document"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__state__draft
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_halal_contract__state__draft
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_intercompany_entry__state__draft
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_petty_cash_expense__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_account_move__alter3d_timbre_due
+msgid "Droit de Timbre (info)"
+msgstr "Droit de timbre (info)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_halal_contract_line__state__due
+msgid "Due"
+msgstr "Échu"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract_line__due_date
+msgid "Due Date"
+msgstr "Date d'échéance"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__expense_account_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__expense_account_id
+msgid "Expense Account"
+msgstr "Compte de charge"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__account_move__alter3d_doc_mode__facture_officielle
+msgid "Facture Officielle"
+msgstr "Facture Officielle"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/account_move.py:55
+msgid "Facture Officielle requires an official fiscal mode and the company RC, NIF, NIS and AI."
+msgstr "Une facture officielle exige un mode fiscal officiel et les RC, NIF, NIS et AI de la société."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__first_due_date
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__first_due_date
+msgid "First Due Date"
+msgstr "Date de première échéance"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/account_move.py:69
+msgid "Fiscal mode %(mode)s forbids charging TVA at %(rate)s%% on customer invoices."
+msgstr "Le mode fiscal %(mode)s interdit de facturer la TVA à %(rate)s%% sur les factures clients."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__markup_amount
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__markup_amount
+msgid "Fixed Markup / Margin"
+msgstr "Marge commerciale fixe"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,help:alter3d_finance.field_alter3d_guarded_workflow_mixin__markup_amount
+#: model:ir.model.fields,help:alter3d_finance.field_alter3d_halal_contract__markup_amount
+msgid "Fixed at signing and disclosed; it never changes with time or delay."
+msgstr "Fixée à la signature et déclarée ; elle ne change jamais avec le temps ou les retards."
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_halal_contract_form
+msgid "Generate Schedule"
+msgstr "Générer l'échéancier"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:135
+msgid "Generate the schedule before activating the contract."
+msgstr "Générez l'échéancier avant d'activer le contrat."
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__kind__goods
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_intercompany_entry__kind__goods
+msgid "Goods"
+msgstr "Marchandises"
+
+#. module: alter3d_finance
+#: model:ir.actions.act_window,name:alter3d_finance.action_alter3d_halal_contract
+#: model:ir.ui.menu,name:alter3d_finance.menu_alter3d_halal_contracts
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_halal_contract_list
+msgid "Halal Contracts"
+msgstr "Contrats halal"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_halal_contract_form
+msgid "Halal Financing Contract"
+msgstr "Contrat de financement halal"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__contract_type__ijara
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_halal_contract__contract_type__ijara
+msgid "Ijara Mountahiya Bittamlik (lease-to-own)"
+msgstr "Ijara Mountahiya Bittamlik (location avec option d'achat)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,help:alter3d_finance.field_res_company__alter3d_timbre_enabled
+msgid "Informational only, official fiscal modes, pending accountant sign-off (FIN-01)."
+msgstr "À titre informatif pour les documents officiels, en attente de validation du comptable."
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_halal_contract_line__kind__installment
+msgid "Installment / Rental"
+msgstr "Échéance / loyer"
+
+#. module: alter3d_finance
+#: model:ir.actions.act_window,name:alter3d_finance.action_alter3d_intercompany
+#: model:ir.ui.menu,name:alter3d_finance.menu_alter3d_intercompany
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_intercompany_list
+msgid "Inter-Company"
+msgstr "Inter-sociétés"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_intercompany_form
+msgid "Inter-Company Entry"
+msgstr "Écriture inter-sociétés"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/intercompany.py:86
+msgid "Inter-company parties must be two different companies."
+msgstr "Les deux parties d'une opération inter-sociétés doivent être deux sociétés différentes."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__move_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__move_id
+msgid "Journal Entry"
+msgstr "Écriture comptable"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract_line__kind
+msgid "Kind"
+msgstr "Type"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract_line__paid_date
+msgid "Last Payment Date"
+msgstr "Date du dernier paiement"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__company_id
+msgid "Lender / Seller Company"
+msgstr "Société prêteuse / vendeuse"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__move_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__move_id
+msgid "Lender / Seller Entry"
+msgstr "Écriture prêteur / vendeur"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/intercompany.py:83
+#: code:addons/alter3d_finance/models/intercompany.py:91
+msgid "Linked entries are set only by the inter-company buttons."
+msgstr "Les écritures liées ne sont renseignées que par les boutons inter-sociétés."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/res_company.py:189
+msgid "Load the Algerian chart of accounts (l10n_dz) on %s before applying SCF fix-ups."
+msgstr "Chargez le plan comptable algérien (l10n_dz) sur %s avant d'appliquer les correctifs SCF."
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__kind__loan
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_intercompany_entry__kind__loan
+msgid "Loan"
+msgstr "Prêt"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__account_journal__alter3d_custody_type__cash_main
+msgid "Main Cash (Caisse)"
+msgstr "Caisse principale"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__contract_type__murabaha
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_halal_contract__contract_type__murabaha
+msgid "Murabaha (cost + fixed disclosed markup)"
+msgstr "Mourabaha (coût + marge fixe déclarée)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_res_company__alter3d_company_nif
+msgid "NIF"
+msgstr "NIF"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_res_company__alter3d_company_nis
+msgid "NIS"
+msgstr "NIS"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__requires_owner
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__requires_owner
+msgid "Needs Owner"
+msgstr "Validation propriétaire requise"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__installment_count
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__installment_count
+msgid "Number of Installments"
+msgstr "Nombre d'échéances"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/res_company.py:212
+msgid "Only Owner or Finance can apply SCF fix-ups."
+msgstr "Seuls le propriétaire ou la finance peuvent appliquer les correctifs SCF."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:252
+msgid "Only Owner or Finance can record Halal contract payments."
+msgstr "Seuls le propriétaire ou la finance peuvent enregistrer les paiements des contrats halal."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/petty_cash.py:94
+msgid "Only Owner, Finance or Manager can post petty cash expenses."
+msgstr "Seuls le propriétaire, la finance ou un responsable peuvent comptabiliser les dépenses de petite caisse."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/res_company.py:87
+msgid "Only an Operational Owner may change fiscal mode, thresholds, TAP or Timbre policy."
+msgstr "Seul un propriétaire opérationnel peut modifier le mode fiscal, les seuils, la TAP ou la politique de timbre."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:145
+msgid "Only draft contracts can be activated."
+msgstr "Seuls les contrats en brouillon peuvent être activés."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:173
+msgid "Only draft or unpaid active contracts can be cancelled."
+msgstr "Seuls les contrats en brouillon ou actifs sans paiement peuvent être annulés."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/petty_cash.py:100
+msgid "Only draft petty cash expenses can be posted."
+msgstr "Seules les dépenses de petite caisse en brouillon peuvent être comptabilisées."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/purchase_order.py:86
+msgid "Only open purchase orders can be approved."
+msgstr "Seules les commandes d'achat ouvertes peuvent être approuvées."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,help:alter3d_finance.field_purchase_order__alter3d_owner_approved_amount
+msgid "Order total (company currency) covered by the Owner approval; increasing the order needs a new approval."
+msgstr "Total de la commande (devise de la société) couvert par la validation du propriétaire ; une hausse de la commande exige une nouvelle validation."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_res_company__alter3d_po_owner_threshold
+msgid "Owner Approval Threshold (TTC)"
+msgstr "Seuil de validation propriétaire (TTC)"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_purchase_order_form_inherit_alter3d_finance
+msgid "Owner Approve"
+msgstr "Approuver (propriétaire)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_purchase_order__alter3d_owner_approved_at
+msgid "Owner Approved At"
+msgstr "Approuvé par le propriétaire le"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_purchase_order__alter3d_owner_approved_by
+msgid "Owner Approved By"
+msgstr "Approuvé par (propriétaire)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_purchase_order__alter3d_owner_approved_amount
+msgid "Owner Approved Total"
+msgstr "Total approuvé par le propriétaire"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/purchase_order.py:66
+#: code:addons/alter3d_finance/models/purchase_order.py:71
+msgid "Owner approval metadata can only be set through the approval button."
+msgstr "Les métadonnées de validation du propriétaire ne se renseignent que via le bouton d'approbation."
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_halal_contract_line__kind__transfer
+msgid "Ownership Transfer"
+msgstr "Transfert de propriété"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__transfer_price
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__transfer_price
+msgid "Ownership Transfer Price (Ijara)"
+msgstr "Prix de transfert de propriété (Ijara)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__paid_total
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__paid_total
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract_line__paid_amount
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_halal_contract_line__state__paid
+msgid "Paid"
+msgstr "Payé"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_halal_contract_line__state__partial
+msgid "Partially Paid"
+msgstr "Partiellement payé"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__partner_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__partner_id
+msgid "Payee"
+msgstr "Bénéficiaire"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:258
+msgid "Payments are accepted only on active contracts."
+msgstr "Les paiements ne sont acceptés que sur les contrats actifs."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:229
+#: code:addons/alter3d_finance/models/halal_contract.py:237
+msgid "Payments are recorded only with the payment button."
+msgstr "Les paiements ne s'enregistrent qu'avec le bouton de paiement."
+
+#. module: alter3d_finance
+#: model:ir.actions.act_window,name:alter3d_finance.action_alter3d_petty_cash
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__account_journal__alter3d_custody_type__petty_cash
+#: model:ir.ui.menu,name:alter3d_finance.menu_alter3d_petty_cash
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_petty_cash_list
+msgid "Petty Cash"
+msgstr "Petite caisse"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_petty_cash_form
+msgid "Petty Cash Expense"
+msgstr "Dépense de petite caisse"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__journal_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__journal_id
+msgid "Petty Cash Journal"
+msgstr "Journal de petite caisse"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_res_company__alter3d_petty_cash_limit
+msgid "Petty Cash Limit"
+msgstr "Plafond de petite caisse"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/petty_cash.py:103
+msgid "Petty cash expenses must use the Petty Cash custody journal."
+msgstr "Les dépenses de petite caisse doivent utiliser le journal de trésorerie « Petite caisse »."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/res_company.py:67
+msgid "Petty cash limit and Owner approval threshold must be positive."
+msgstr "Le plafond de petite caisse et le seuil de validation propriétaire doivent être positifs."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/res_company.py:69
+msgid "Petty cash limit cannot exceed the Owner approval threshold."
+msgstr "Le plafond de petite caisse ne peut pas dépasser le seuil de validation propriétaire."
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_petty_cash_form
+msgid "Post"
+msgstr "Comptabiliser"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__state__posted
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_intercompany_entry__state__posted
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_petty_cash_expense__state__posted
+msgid "Posted"
+msgstr "Comptabilisé"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__approved_at
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__approved_at
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__approved_at
+msgid "Posted At"
+msgstr "Comptabilisé le"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__approved_by
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__approved_by
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__approved_by
+msgid "Posted By"
+msgstr "Comptabilisé par"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/account_move.py:100
+msgid "Posted entries are immutable and cannot be reset or cancelled; reverse them instead."
+msgstr "Une écriture comptabilisée n'est pas modifiable et ne peut être ni remise en brouillon ni annulée. Passez une écriture d'extourne."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/account_move.py:95
+msgid "Posted entries are immutable: create a reversal (credit note or reversing entry) instead."
+msgstr "Une écriture comptabilisée n'est pas modifiable. Créez un avoir ou une écriture d'extourne."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/account_move.py:105
+msgid "Posted entries can never be deleted; reverse them instead."
+msgstr "Une écriture comptabilisée ne peut jamais être supprimée. Passez une écriture d'extourne."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/intercompany.py:250
+msgid "Posted inter-company entries are reversed in accounting, never cancelled."
+msgstr "Les écritures inter-sociétés comptabilisées s'annulent par extourne en comptabilité, jamais par annulation."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/petty_cash.py:155
+msgid "Posted petty cash expenses are reversed in accounting, never cancelled here."
+msgstr "Les dépenses de petite caisse comptabilisées s'annulent par extourne en comptabilité, jamais ici."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/purchase_order.py:53
+msgid "Purchase orders at or above %(threshold)s (tax included) need an Operational Owner approval covering the current total before they can be confirmed."
+msgstr "Les commandes d'achat de %(threshold)s (TTC) ou plus exigent l'approbation d'un propriétaire opérationnel couvrant le total actuel avant leur confirmation."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,help:alter3d_finance.field_res_company__alter3d_po_owner_threshold
+msgid "R-11 / D-5: purchase orders and supplier payouts at or above this amount need an Operational Owner."
+msgstr "Les achats et paiements fournisseurs à partir de ce montant exigent l'accord d'un propriétaire."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,help:alter3d_finance.field_res_company__alter3d_petty_cash_limit
+msgid "R-11: expenses strictly below this amount post in one step from Petty Cash."
+msgstr "Les dépenses inférieures à ce montant sont validées en une étape depuis la petite caisse."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,help:alter3d_finance.field_account_move__alter3d_doc_mode
+msgid "R-22: 1-click toggle between a private simplified slip and an official invoice."
+msgstr "Bascule en 1 clic entre bon simplifié et facture officielle."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_res_company__alter3d_company_rc
+msgid "RC (Registre du Commerce)"
+msgstr "RC (Registre du Commerce)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__receipt_ref
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__receipt_ref
+msgid "Receipt / Ticket Ref"
+msgstr "Réf. reçu / ticket"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_intercompany_form
+msgid "Record Inter-Company Loan"
+msgstr "Enregistrer le prêt inter-sociétés"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_halal_contract_form
+msgid "Record Payment"
+msgstr "Enregistrer le paiement"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__name
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__name
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__name
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__name
+msgid "Reference"
+msgstr "Référence"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_purchase_order__alter3d_requires_owner_approval
+msgid "Requires Owner Approval"
+msgstr "Approbation du propriétaire requise"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:90
+#: code:addons/alter3d_finance/models/halal_contract.py:97
+msgid "Riba (interest) is forbidden: the rate must be 0."
+msgstr "Le Riba (intérêt) est interdit : le taux doit être 0."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__riba_rate
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__riba_rate
+msgid "Riba / Interest Rate (%)"
+msgstr "Taux d'intérêt / Riba (%)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_res_company__alter3d_scf_fixups_applied
+msgid "SCF Fix-ups Applied"
+msgstr "Correctifs SCF appliqués"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__line_ids
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__line_ids
+msgid "Schedule"
+msgstr "Échéancier"
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_halal_contract_form
+msgid "Schedule (0% Riba)"
+msgstr "Échéancier (0 % Riba)"
+
+#. module: alter3d_finance
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_guarded_workflow_mixin__kind__service
+#: model:ir.model.fields.selection,name:alter3d_finance.selection__alter3d_intercompany_entry__kind__service
+msgid "Service"
+msgstr "Service"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_account_move__alter3d_cash_settled
+msgid "Settled in Cash"
+msgstr "Réglé en espèces"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__settlement_method
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__settlement_method
+msgid "Settlement Journal"
+msgstr "Journal de règlement"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__state
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__state
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_intercompany_entry__state
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_petty_cash_expense__state
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract_line__state
+msgid "Status"
+msgstr "Statut"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_res_company__alter3d_tap_rate
+msgid "TAP Rate (%)"
+msgstr "Taux de TAP (%)"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/res_company.py:71
+msgid "TAP rate must be between 0 and 100 percent."
+msgstr "Le taux de TAP doit être compris entre 0 et 100 %."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,help:alter3d_finance.field_res_company__alter3d_tap_rate
+msgid "Taxe sur l'Activité Professionnelle. No statutory rate is assumed; the accountant sets it."
+msgstr "Taxe sur l'activité professionnelle. Aucun taux légal n'est supposé : c'est le comptable qui le fixe."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/petty_cash.py:65
+#: code:addons/alter3d_finance/models/petty_cash.py:70
+msgid "The journal entry is set only when posting."
+msgstr "L'écriture comptable n'est renseignée qu'à la comptabilisation."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:262
+msgid "The payment must be positive and not exceed the remaining amount."
+msgstr "Le paiement doit être positif et ne pas dépasser le reste à payer."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/petty_cash.py:106
+msgid "The petty cash journal has no liquidity account."
+msgstr "Le journal de petite caisse n'a pas de compte de liquidités."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:106
+msgid "The schedule can only be generated on a draft contract."
+msgstr "L'échéancier ne peut être généré que sur un contrat en brouillon."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:138
+msgid "The schedule must add up exactly to the total payable (no interest, no extras)."
+msgstr "L'échéancier doit totaliser exactement le montant à payer (sans intérêt ni frais supplémentaires)."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:227
+#: code:addons/alter3d_finance/models/halal_contract.py:235
+#: code:addons/alter3d_finance/models/halal_contract.py:242
+msgid "The schedule of an activated contract is immutable."
+msgstr "L'échéancier d'un contrat activé n'est pas modifiable."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/halal_contract.py:83
+msgid "The transfer price cannot exceed the total payable."
+msgstr "Le prix de transfert ne peut pas dépasser le total à payer."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/intercompany.py:106
+msgid "This inter-company entry has already been processed."
+msgstr "Cette écriture inter-sociétés a déjà été traitée."
+
+#. module: alter3d_finance
+#: model_terms:ir.ui.view,arch_db:alter3d_finance.view_alter3d_petty_cash_list
+msgid "Total"
+msgstr "Total"
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__total_payable
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__total_payable
+msgid "Total Payable"
+msgstr "Total à payer"
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/res_company.py:77
+msgid "Unknown fiscal mode."
+msgstr "Mode fiscal inconnu."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/intercompany.py:212
+msgid "Use the loan button for inter-company loans."
+msgstr "Utilisez le bouton de prêt pour les prêts inter-sociétés."
+
+#. module: alter3d_finance
+#. odoo-python
+#: code:addons/alter3d_finance/models/intercompany.py:162
+msgid "Use the matching bill/invoice button for services and goods."
+msgstr "Utilisez le bouton de facture correspondante pour les services et les marchandises."
+
+#. module: alter3d_finance
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_guarded_workflow_mixin__vendor_id
+#: model:ir.model.fields,field_description:alter3d_finance.field_alter3d_halal_contract__vendor_id
+msgid "Vendor / Financier"
+msgstr "Fournisseur / financeur"
+
+#. module: alter3d_finance
+#: model:ir.actions.act_window,name:alter3d_finance.action_alter3d_petty_cash
+#: model:ir.ui.menu,name:alter3d_finance.menu_alter3d_petty_cash
+msgid "Petite Caisse (Petty Cash)"
+msgstr "Petite caisse"

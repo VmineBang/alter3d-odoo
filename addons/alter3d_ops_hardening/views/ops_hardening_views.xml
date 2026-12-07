@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- System Health Check Views (P17-01, P17-06) -->
+    <record id="view_alter3d_system_health_check_list" model="ir.ui.view">
+        <field name="name">alter3d.system.health.check.list</field>
+        <field name="model">alter3d.system.health.check</field>
+        <field name="arch" type="xml">
+            <list string="System Health Checks" decoration-success="overall_status == 'healthy'" decoration-warning="overall_status == 'warning'" decoration-danger="overall_status == 'critical'">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="checked_at"/>
+                <field name="checked_by" optional="show"/>
+                <field name="audit_chain_ok" optional="show"/>
+                <field name="audit_entries_verified" optional="hide"/>
+                <field name="acl_scan_ok" optional="show"/>
+                <field name="models_scanned_count" optional="hide"/>
+                <field name="backup_rpo_status" widget="badge" optional="show" decoration-success="backup_rpo_status == 'healthy'" decoration-warning="backup_rpo_status == 'warning_missing_recent'" decoration-danger="backup_rpo_status == 'breach'"/>
+                <field name="queue_health_ok" optional="hide"/>
+                <field name="overall_status" widget="badge" decoration-info="overall_status == 'pending'" decoration-success="overall_status == 'healthy'" decoration-warning="overall_status == 'warning'" decoration-danger="overall_status == 'critical'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_system_health_check_form" model="ir.ui.view">
+        <field name="name">alter3d.system.health.check.form</field>
+        <field name="model">alter3d.system.health.check</field>
+        <field name="arch" type="xml">
+            <form string="System Health &amp; Security Check">
+                <header>
+                    <button name="action_run_health_scan" string="Run Full Health Scan" type="object" class="btn-primary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                    <field name="overall_status" widget="statusbar" statusbar_visible="pending,healthy,warning,critical"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Scan Context &amp; RPO Targets">
+                            <field name="company_id" readonly="state == 'completed'" options="{'no_create': True}"/>
+                            <field name="rpo_db_target_hours" readonly="state == 'completed'"/>
+                            <field name="rpo_media_target_hours" readonly="state == 'completed'"/>
+                            <field name="checked_at" readonly="1"/>
+                            <field name="checked_by" readonly="1"/>
+                        </group>
+                        <group string="Audit Chain &amp; Permissions">
+                            <field name="audit_chain_ok" readonly="1"/>
+                            <field name="audit_entries_verified" readonly="1"/>
+                            <field name="companies_verified_count" readonly="1"/>
+                            <field name="acl_scan_ok" readonly="1"/>
+                            <field name="models_scanned_count" readonly="1"/>
+                            <field name="acl_rules_verified_count" readonly="1"/>
+                            <field name="company_rules_verified_count" readonly="1"/>
+                            <field name="unguarded_models_count" readonly="1"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Backup RPO Status">
+                            <field name="backup_rpo_status" widget="badge" decoration-success="backup_rpo_status == 'healthy'" decoration-warning="backup_rpo_status == 'warning_missing_recent'" decoration-danger="backup_rpo_status == 'breach'"/>
+                            <field name="latest_db_backup_id" readonly="1"/>
+                            <field name="latest_db_backup_age_hours" readonly="1"/>
+                            <field name="latest_media_backup_id" readonly="1"/>
+                            <field name="latest_media_backup_age_hours" readonly="1"/>
+                        </group>
+                        <group string="Queues &amp; Channel Health">
+                            <field name="queue_health_ok" readonly="1"/>
+                            <field name="pending_jobs_count" readonly="1"/>
+                            <field name="failed_jobs_count" readonly="1"/>
+                            <field name="wa_quarantined_sessions_count" readonly="1"/>
+                            <field name="wa_failed_messages_count" readonly="1"/>
+                            <field name="shipping_unknown_count" readonly="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Diagnostic Findings" name="findings">
+                            <field name="finding_ids" readonly="1">
+                                <list create="0" edit="0" delete="0" decoration-success="severity == 'info'" decoration-warning="severity == 'warning'" decoration-danger="severity == 'critical'">
+                                    <field name="severity" widget="badge" decoration-success="severity == 'info'" decoration-warning="severity == 'warning'" decoration-danger="severity == 'critical'"/>
+                                    <field name="category"/>
+                                    <field name="code"/>
+                                    <field name="target_name"/>
+                                    <field name="message"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Summary &amp; Notes" name="summary">
+                            <group>
+                                <field name="summary_report" readonly="1"/>
+                                <field name="notes" placeholder="Optional operational review notes..."/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_system_health_check" model="ir.actions.act_window">
+        <field name="name">System Health Checks</field>
+        <field name="res_model">alter3d.system.health.check</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Split Backup Run Views (R-24, P17-02) -->
+    <record id="view_alter3d_backup_run_list" model="ir.ui.view">
+        <field name="name">alter3d.backup.run.list</field>
+        <field name="model">alter3d.backup.run</field>
+        <field name="arch" type="xml">
+            <list string="Database &amp; Media Backups" decoration-success="state in ('completed', 'verified_restored')" decoration-danger="state == 'failed'">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="backup_tier"/>
+                <field name="completed_at"/>
+                <field name="duration_sec" optional="show"/>
+                <field name="artifact_filename" optional="show"/>
+                <field name="artifact_size_bytes" optional="hide"/>
+                <field name="http_probes_200" optional="hide"/>
+                <field name="http_probes_total" optional="hide"/>
+                <field name="zero_downtime_verified" optional="hide"/>
+                <field name="offsite_status" widget="badge" optional="show" decoration-success="offsite_status == 'uploaded_verified'" decoration-muted="offsite_status == 'local_only'" decoration-danger="offsite_status == 'failed'"/>
+                <field name="offsite_encrypted" optional="hide"/>
+                <field name="post_restore_quarantine_applied" optional="hide"/>
+                <field name="state" widget="badge" decoration-info="state in ('draft', 'running')" decoration-success="state in ('completed', 'verified_restored')" decoration-danger="state == 'failed'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_backup_run_form" model="ir.ui.view">
+        <field name="name">alter3d.backup.run.form</field>
+        <field name="model">alter3d.backup.run</field>
+        <field name="arch" type="xml">
+            <form string="Backup Run">
+                <header>
+                    <button name="action_apply_post_restore_quarantine" string="Apply Post-Restore Quarantine" type="object" class="btn-warning" groups="alter3d_security.group_alter3d_owner"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,completed,verified_restored,failed"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Backup Tier &amp; Targets">
+                            <field name="company_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="backup_tier" readonly="state != 'draft'"/>
+                            <field name="rpo_target_minutes" readonly="state != 'draft'"/>
+                            <field name="rto_target_minutes" readonly="state != 'draft'"/>
+                            <field name="executed_by" readonly="1"/>
+                        </group>
+                        <group string="Artifact &amp; Zero-Downtime Verification">
+                            <field name="started_at" readonly="1"/>
+                            <field name="completed_at" readonly="1"/>
+                            <field name="duration_sec" readonly="1"/>
+                            <field name="rto_measured_sec" readonly="1"/>
+                            <field name="artifact_filename" readonly="1"/>
+                            <field name="artifact_size_bytes" readonly="1"/>
+                            <field name="sha256_checksum" readonly="1"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Continuous HTTP 200 Login Availability">
+                            <field name="http_probes_total" readonly="1"/>
+                            <field name="http_probes_200" readonly="1"/>
+                            <field name="zero_downtime_verified" readonly="1"/>
+                        </group>
+                        <group string="Post-Restore Quarantine">
+                            <field name="post_restore_quarantine_applied" readonly="1"/>
+                            <field name="quarantine_applied_by" readonly="1"/>
+                            <field name="quarantine_applied_at" readonly="1"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Google Drive Encrypted Offsite Backup">
+                            <field name="offsite_status" widget="badge" readonly="1" decoration-success="offsite_status == 'uploaded_verified'" decoration-muted="offsite_status == 'local_only'" decoration-danger="offsite_status == 'failed'"/>
+                            <field name="offsite_encrypted" readonly="1"/>
+                            <field name="offsite_sha256" readonly="1"/>
+                            <field name="offsite_verified_at" readonly="1"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="notes" readonly="state != 'draft'" placeholder="Sanitized backup / restore verification notes..."/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_backup_run" model="ir.actions.act_window">
+        <field name="name">Backups</field>
+        <field name="res_model">alter3d.backup.run</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Durable Non-Superuser Job Queue Monitor View -->
+    <record id="view_alter3d_job_queue_list_ops" model="ir.ui.view">
+        <field name="name">alter3d.job.queue.list.ops</field>
+        <field name="model">alter3d.job.queue</field>
+        <field name="arch" type="xml">
+            <list string="Job Queue" create="0" delete="0" decoration-success="state == 'done'" decoration-danger="state == 'failed'">
+                <field name="id"/>
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="acting_user_id"/>
+                <field name="attempts"/>
+                <field name="executed_uid"/>
+                <field name="last_error"/>
+                <field name="state" widget="badge" decoration-info="state in ('pending', 'running')" decoration-success="state == 'done'" decoration-danger="state == 'failed'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_alter3d_job_queue_ops" model="ir.actions.act_window">
+        <field name="name">Job Queue Monitor</field>
+        <field name="res_model">alter3d.job.queue</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Root App Menu: System Health & Backups -->
+    <menuitem
+        id="menu_alter3d_ops_hardening_root"
+        name="System Health &amp; Backups"
+        sequence="95"
+        web_icon="alter3d_ops_hardening,static/description/icon.svg"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_reporting"
+    />
+    <record id="menu_alter3d_ops_hardening_root" model="ir.ui.menu">
+        <field name="action" eval="False"/>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_system_health_checks"
+        name="System Health Checks"
+        parent="menu_alter3d_ops_hardening_root"
+        action="action_alter3d_system_health_check"
+        sequence="10"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_reporting"
+    />
+
+    <menuitem
+        id="menu_alter3d_backup_runs"
+        name="Backups"
+        parent="menu_alter3d_ops_hardening_root"
+        action="action_alter3d_backup_run"
+        sequence="20"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_reporting"
+    />
+
+    <menuitem
+        id="menu_alter3d_job_queue_monitor"
+        name="Job Queue Monitor"
+        parent="menu_alter3d_ops_hardening_root"
+        action="action_alter3d_job_queue_ops"
+        sequence="30"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"
+    />
+</odoo>

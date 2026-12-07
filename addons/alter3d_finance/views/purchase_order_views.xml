@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_purchase_order_form_inherit_alter3d_finance" model="ir.ui.view">
+        <field name="name">purchase.order.form.inherit.alter3d.finance</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_alter3d_owner_approve" type="object" string="Owner Approve"
+                        class="btn-primary"
+                        groups="alter3d_security.group_alter3d_owner"
+                        invisible="not alter3d_requires_owner_approval or state == 'cancel'"/>
+                <button name="action_view_bon_reception" type="object" string="Bon de Réception"
+                        class="btn-secondary"
+                        invisible="alter3d_reception_count == 0"/>
+                <button name="action_download_po_pdf" type="object" string="⬇ Bon de Commande"
+                        class="btn-secondary"
+                        invisible="state == 'cancel'"/>
+            </xpath>
+            <xpath expr="//sheet" position="inside">
+                <field name="alter3d_reception_count" invisible="1"/>
+                <group string="ALTER3D Owner Gate" invisible="not alter3d_requires_owner_approval">
+                    <field name="alter3d_requires_owner_approval" invisible="1"/>
+                    <field name="alter3d_owner_approved_by"/>
+                    <field name="alter3d_owner_approved_at"/>
+                    <field name="alter3d_owner_approved_amount"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

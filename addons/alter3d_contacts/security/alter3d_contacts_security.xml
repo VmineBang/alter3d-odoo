@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Global ResPartner isolation: closes native company_id=False & parent_of commercial leaks -->
+        <record id="alter3d_res_partner_global_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Partner: Strict Owning Company</field>
+            <field name="model_id" ref="base.model_res_partner"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">['|', '&amp;', ('alter3d_partner_role', '=', 'internal'), '|', ('partner_share', '=', False), ('id', 'in', user.company_ids.partner_id.ids), ('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <!-- Baseline group rule for all internal ALTER3D users: internal system partners (read-only) -->
+        <record id="alter3d_res_partner_core_internal_rule" model="ir.rule">
+            <field name="name">ALTER3D Partner: Core Internal Read</field>
+            <field name="model_id" ref="base.model_res_partner"/>
+            <field name="groups" eval="[Command.link(ref('alter3d_core.group_alter3d_core_user'))]"/>
+            <field name="domain_force">[('alter3d_partner_role', '=', 'internal')]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_unlink" eval="False"/>
+        </record>
+
+        <!-- Self-service write on user's own partner record (e.g. tz/lang) -->
+        <record id="alter3d_res_partner_self_profile_rule" model="ir.rule">
+            <field name="name">ALTER3D Partner: Own User Profile Write</field>
+            <field name="model_id" ref="base.model_res_partner"/>
+            <field name="groups" eval="[Command.link(ref('alter3d_core.group_alter3d_core_user'))]"/>
+            <field name="domain_force">[('id', '=', user.partner_id.id)]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_unlink" eval="False"/>
+        </record>
+
+        <!-- System Administrator setup/recovery rule -->
+        <record id="alter3d_res_partner_system_rule" model="ir.rule">
+            <field name="name">ALTER3D Partner: System Setup Access</field>
+            <field name="model_id" ref="base.model_res_partner"/>
+            <field name="groups" eval="[Command.link(ref('base.group_system'))]"/>
+            <field name="domain_force">[(1, '=', 1)]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+        </record>
+
+        <!-- Owner & Manager: Customers, Suppliers, and Contacts within granted companies -->
+        <record id="alter3d_res_partner_owner_manager_rule" model="ir.rule">
+            <field name="name">ALTER3D Partner: Owner and Manager Full Commercial</field>
+            <field name="model_id" ref="base.model_res_partner"/>
+            <field name="groups" eval="[Command.link(ref('alter3d_security.group_alter3d_owner')), Command.link(ref('alter3d_security.group_alter3d_manager'))]"/>
+            <field name="domain_force">[('commercial_partner_id.alter3d_partner_role', 'in', ('customer', 'supplier'))]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+        </record>
+
+        <!-- OD-02 Sales: Customers & Customer Contacts ONLY (blocked from Suppliers) -->
+        <record id="alter3d_res_partner_sales_customer_rule" model="ir.rule">
+            <field name="name">ALTER3D Partner (OD-02): Sales Customers Only</field>
+            <field name="model_id" ref="base.model_res_partner"/>
+            <field name="groups" eval="[Command.link(ref('alter3d_security.group_alter3d_sales'))]"/>
+            <field name="domain_force">[('commercial_partner_id.alter3d_partner_role', '=', 'customer')]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+        </record>
+
+        <!-- OD-02 Purchasing: Suppliers & Supplier Contacts ONLY (blocked from Customers) -->
+        <record id="alter3d_res_partner_purchasing_supplier_rule" model="ir.rule">
+            <field name="name">ALTER3D Partner (OD-02): Purchasing Suppliers Only</field>
+            <field name="model_id" ref="base.model_res_partner"/>
+            <field name="groups" eval="[Command.link(ref('alter3d_security.group_alter3d_purchasing'))]"/>
+            <field name="domain_force">[('commercial_partner_id.alter3d_partner_role', '=', 'supplier')]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="True"/>
+            <field name="perm_create" eval="True"/>
+            <field name="perm_unlink" eval="True"/>
+        </record>
+
+        <!-- Shipping: Read-only Customers & Customer Addresses -->
+        <record id="alter3d_res_partner_shipping_customer_readonly_rule" model="ir.rule">
+            <field name="name">ALTER3D Partner: Shipping Customer Read-Only</field>
+            <field name="model_id" ref="base.model_res_partner"/>
+            <field name="groups" eval="[Command.link(ref('alter3d_security.group_alter3d_shipping'))]"/>
+            <field name="domain_force">[('commercial_partner_id.alter3d_partner_role', '=', 'customer')]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_unlink" eval="False"/>
+        </record>
+
+        <!-- Warehouse & Partner: Read-only Suppliers (PD-4) -->
+        <record id="alter3d_res_partner_warehouse_partner_supplier_readonly_rule" model="ir.rule">
+            <field name="name">ALTER3D Partner: Warehouse/Partner Supplier Read-Only</field>
+            <field name="model_id" ref="base.model_res_partner"/>
+            <field name="groups" eval="[Command.link(ref('alter3d_security.group_alter3d_warehouse')), Command.link(ref('alter3d_security.group_alter3d_partner'))]"/>
+            <field name="domain_force">[('commercial_partner_id.alter3d_partner_role', '=', 'supplier')]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_unlink" eval="False"/>
+        </record>
+
+        <!-- Finance & Reporting: Read-only Customers & Suppliers -->
+        <record id="alter3d_res_partner_finance_reporting_readonly_rule" model="ir.rule">
+            <field name="name">ALTER3D Partner: Finance/Reporting Commercial Read-Only</field>
+            <field name="model_id" ref="base.model_res_partner"/>
+            <field name="groups" eval="[Command.link(ref('alter3d_security.group_alter3d_finance')), Command.link(ref('alter3d_security.group_alter3d_reporting'))]"/>
+            <field name="domain_force">[('commercial_partner_id.alter3d_partner_role', 'in', ('customer', 'supplier'))]</field>
+            <field name="perm_read" eval="True"/>
+            <field name="perm_write" eval="False"/>
+            <field name="perm_create" eval="False"/>
+            <field name="perm_unlink" eval="False"/>
+        </record>
+
+        <!-- Enable safe multi-company UI toggle for ALTER3D roles -->
+        <record id="alter3d_core.group_alter3d_core_user" model="res.groups">
+            <field name="implied_ids" eval="[Command.link(ref('base.group_multi_company'))]"/>
+        </record>
+    </data>
+</odoo>

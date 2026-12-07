@@ -1,0 +1,1485 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_molds
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,help:alter3d_molds.field_alter3d_mold_tooling__max_cycles
+msgid "0 = unlimited; when > 0, use beyond max_cycles or in retired state is refused."
+msgstr "0 = illimité. Si la valeur est supérieure à 0, l'utilisation au-delà de max_cycles ou à l'état retiré est refusée."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,help:alter3d_molds.field_alter3d_mold_master__vent_holes_count
+msgid "0.3-0.5mm air vents preventing trapped pockets during vacuum forming."
+msgstr "Évents de 0,3 à 0,5 mm qui évitent les poches d'air piégées pendant le thermoformage sous vide."
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__pc_tooling_alloy__7075_t6_aluminum
+msgid "7075-T6 Aluminum CNC Mold"
+msgstr "Moule CNC en aluminium 7075-T6"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:774
+msgid "A written reason is required for Owner deposit override."
+msgstr "Indiquez un motif écrit pour la dérogation d'acompte du propriétaire."
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__thermo_sheet_polymer__abs
+msgid "ABS"
+msgstr "ABS"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__ip_ownership__alter3d_catalog
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__ip_ownership__alter3d_catalog
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_tooling__ip_ownership__alter3d_catalog
+msgid "ALTER3D Catalog IP (Reusable House Asset)"
+msgstr "Propriété intellectuelle ALTER3D (catalogue, réutilisable en interne)"
+
+#. module: alter3d_molds
+#: model:ir.model,name:alter3d_molds.model_alter3d_mold_job
+msgid "ALTER3D Mold Engineering & Casting Job"
+msgstr "Travail d'ingénierie et de coulée de moule ALTER3D"
+
+#. module: alter3d_molds
+#: model:ir.model,name:alter3d_molds.model_alter3d_mold_consumption
+msgid "ALTER3D Mold Material Consumption & Waste Event"
+msgstr "Consommation de matière et rebut de moule ALTER3D"
+
+#. module: alter3d_molds
+#: model:ir.model,name:alter3d_molds.model_alter3d_mold_master
+msgid "ALTER3D Mold Positive Master Buck"
+msgstr "Modèle maître"
+
+#. module: alter3d_molds
+#: model:ir.ui.menu,name:alter3d_molds.menu_alter3d_molds_root
+msgid "ALTER3D Molds"
+msgstr "Moules et silicone ALTER3D"
+
+#. module: alter3d_molds
+#: model:ir.model,name:alter3d_molds.model_alter3d_mold_tooling
+msgid "ALTER3D Reusable Mold Tooling Unit"
+msgstr "Outillage de moule réutilisable ALTER3D"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:734
+#: code:addons/alter3d_molds/models/mold_master.py:282
+#: code:addons/alter3d_molds/models/mold_master.py:494
+msgid "Active user required."
+msgstr "Utilisateur actif requis."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__actual_secondary_grams
+msgid "Actual FRP Shell (g)"
+msgstr "Coque FRP réelle (g)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__actual_primary_grams
+msgid "Actual Good Consumed (g)"
+msgstr "Conforme consommé réel (g)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__actual_pulls_count
+msgid "Actual Pulls Recorded"
+msgstr "Tirages réels enregistrés"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:621
+msgid "Amortization mold count N must be at least 1."
+msgstr "Le nombre N de moules pour l'amortissement doit être au moins égal à 1."
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__master_cost_policy__amortized_n
+msgid "Amortize Master Over N Molds (R-17)"
+msgstr "Amortir le modèle maître sur N moules"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__amortize_over_molds
+msgid "Amortize Over N Molds"
+msgstr "Amortir sur N moules"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__amortized_cost_per_pull_dzd
+msgid "Amortized Cost / Pull (DA)"
+msgstr "Coût amorti par tirage (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__approved_at
+msgid "Approved At"
+msgstr "Approuvé le"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__approved_by
+msgid "Approved By"
+msgstr "Approuvé par"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__design_asset_id
+msgid "CAD / STL Master File"
+msgstr "Fichier CAD / STL du maître-modèle"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__manual_tooling_cost_dzd
+msgid "CNC / Resin / Sealing Cost (DA)"
+msgstr "CNC / résine / étanchéité (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__master_method__cnc_aluminum
+msgid "CNC Aluminum (7075-T6 / P20)"
+msgstr "Aluminium CNC (7075-T6 / P20)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__master_method__cnc_mdf_wax
+msgid "CNC MDF / Melamine / Machinable Wax"
+msgstr "MDF CNC / mélaminé / cire usinable"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:524
+msgid "Cannot restore tooling that reached its maximum cycle limit (%s)."
+msgstr "Impossible de remettre en service un outillage qui a atteint sa limite de cycles (%s)."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__labor_hours
+msgid "Casting / Forming Labor (hrs)"
+msgstr "Main-d'œuvre coulée / thermoformage (h)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__product_id
+msgid "Catalog Mold / Target Item"
+msgstr "Moule du catalogue / article visé"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__cavity_count
+msgid "Cavity Count"
+msgstr "Nombre d'empreintes"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__cavity_spacing_mm
+msgid "Cavity Spacing (mm)"
+msgstr "Espacement des empreintes (mm)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__master_cost_policy__upfront
+msgid "Charge Master Upfront (100% on This Job)"
+msgstr "Facturer le maître-modèle en totalité (100 % sur ce travail)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__clamshell_halves
+msgid "Clamshell Halves"
+msgstr "Moitiés de coquille"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__thermo_sheet_polymer__apet
+msgid "Clear APET"
+msgstr "APET transparent"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__thermo_sheet_polymer__petg
+msgid "Clear PETG"
+msgstr "PETG transparent"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__ip_ownership__client_exclusive
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__ip_ownership__client_exclusive
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_tooling__ip_ownership__client_exclusive
+msgid "Client Exclusive IP (Locked to Customer)"
+msgstr "Propriété exclusive du client (réservée à ce client)"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Commercial & PRO-03 Deposit"
+msgstr "Client et acompte"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__is_commercial
+msgid "Commercial Customer Job"
+msgstr "Travail pour un client"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__company_id
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__company_id
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__company_id
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Complete & Receive Stock"
+msgstr "Terminer et réceptionner le stock"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__state__completed
+msgid "Completed"
+msgstr "Terminé"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__completed_at
+msgid "Completed At"
+msgstr "Terminé le"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:1025
+msgid "Completed mold jobs cannot be cancelled."
+msgstr "Un travail de moule terminé ne peut pas être annulé."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:716
+#: code:addons/alter3d_molds/models/mold_job.py:726
+msgid "Completed or cancelled mold jobs are immutable."
+msgstr "Un travail de moule terminé ou annulé n'est plus modifiable."
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_tooling_form
+msgid "Compliance, IP & Cycle Counter"
+msgstr "Conformité, propriété intellectuelle et compteur de cycles"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,help:alter3d_molds.field_alter3d_mold_job__silicone_shore_hardness_a
+msgid "Composite Lave-Main sink liner requires 30-40 Shore A."
+msgstr "Un revêtement de lavabo composite (Lave-Main) exige 30 à 40 Shore A."
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__mold_family__composite_mother_mold
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__mold_family__composite_mother_mold
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_tooling__mold_family__composite_mother_mold
+msgid "Composite Sink Lave-Main (30-40 Shore A Silicone + FRP Shell)"
+msgstr "Lavabo composite Lave-Main (silicone 30-40 Shore A + coque FRP)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__consumption_ids
+msgid "Consumption & Scrap Log"
+msgstr "Journal consommation et rebut"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Consumption & Waste Log (R-17)"
+msgstr "Journal matière et rebuts"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Consumption Events"
+msgstr "Consommations"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Cost Breakdown (DA)"
+msgstr "Détail des coûts (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__cost_snapshot_dzd
+msgid "Cost Snapshot (DA)"
+msgstr "Coût figé (DA)"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_master_form
+msgid "Create Master Print Job"
+msgstr "Créer le travail d'impression du maître-modèle"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__tooling_id
+msgid "Created Tooling Unit"
+msgstr "Outillage créé"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:736
+msgid "Cross-company mold job access is forbidden."
+msgstr "L'accès aux travaux de moule d'une autre société est interdit."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:284
+msgid "Cross-company mold master operation is forbidden."
+msgstr "Les opérations sur les maîtres-modèles d'une autre société sont interdites."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:496
+msgid "Cross-company mold tooling access refused."
+msgstr "Accès à l'outillage de moule d'une autre société refusé."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:444
+msgid "Cross-company mold tooling cycle update is forbidden."
+msgstr "La mise à jour des cycles d'un outillage d'une autre société est interdite."
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__state__curing
+msgid "Curing / Cooling"
+msgstr "Séchage / refroidissement"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__currency_id
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__currency_id
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__partner_id
+msgid "Customer"
+msgstr "Client"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__selling_price_dzd
+msgid "Customer Selling Price (DA)"
+msgstr "Prix de vente client (DA)"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Demold & QC"
+msgstr "Démouler et contrôler"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__state__qc_pending
+msgid "Demolded & QC"
+msgstr "Démoulé, contrôle en attente"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__deposit_override_at
+msgid "Deposit Override At"
+msgstr "Dérogation d'acompte le"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__deposit_override_by
+msgid "Deposit Override Owner"
+msgstr "Propriétaire ayant accordé la dérogation"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__deposit_override_reason
+msgid "Deposit Override Reason"
+msgstr "Motif de la dérogation d'acompte"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__design_sha256
+msgid "Design SHA-256"
+msgstr "SHA-256 de la conception"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__state__draft
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__draft_angle_deg
+msgid "Draft Angle (deg)"
+msgstr "Angle de dépouille (°)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__name
+msgid "Event Ref"
+msgstr "Réf. événement"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__exclusive_partner_id
+msgid "Exclusive Customer"
+msgstr "Client exclusif"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__exclusive_partner_id
+msgid "Exclusive IP Customer"
+msgstr "Client propriétaire exclusif"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__master_method__fdm_smoothed
+msgid "FDM Print + Epoxy / PU Seal"
+msgstr "Impression FDM + scellement époxy / PU"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__frp_shell_cost_dzd
+msgid "FRP Shell Cost (DA)"
+msgstr "Coût de la coque FRP (DA)"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Family Specifications (MOLDS-01)"
+msgstr "Spécifications du moule"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__frp_shell_layers
+msgid "Fiberglass (FRP) Shell Plies"
+msgstr "Plis de la coque en fibre de verre (FRP)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__finished_mold_product_id
+msgid "Finished Mold Product"
+msgstr "Produit moule fini"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_consumption__material_role__finished_receipt
+msgid "Finished Mold Stock Receipt"
+msgstr "Réception du moule fini en stock"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__is_food_contact
+msgid "Food-Contact (Alimentaire)"
+msgstr "Contact alimentaire"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__is_food_contact
+msgid "Food-Contact Approved Master"
+msgstr "Maître-modèle approuvé contact alimentaire"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__is_food_contact
+msgid "Food-Contact Certified"
+msgstr "Certifié contact alimentaire"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__food_grade_cert_ref
+msgid "Food-Grade Cert Ref"
+msgstr "Réf. certificat qualité alimentaire"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__molds_produced_qty
+msgid "Good Molds Produced"
+msgstr "Moules conformes produits"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__material_cost_dzd
+msgid "Good Polymer Cost (DA)"
+msgstr "Coût du polymère conforme (DA)"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:960
+msgid "Good produced mold count must be positive and scrapped count non-negative."
+msgstr "Le nombre de moules conformes doit être positif et le nombre de rebuts ne peut pas être négatif."
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__thermo_sheet_polymer__hips
+msgid "HIPS"
+msgstr "HIPS"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__pc_tooling_alloy__h13_steel
+msgid "Hardened H13 Steel Mirror Mold"
+msgstr "Moule miroir en acier trempé H13"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__master_method__subcontracted_steel
+msgid "Hardened Steel (H13 SPI-A1 Mirror)"
+msgstr "Acier trempé (miroir H13 SPI-A1)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__thermo_temp_c
+msgid "Heater Temp (C)"
+msgstr "Temp. chauffage (°C)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__ip_ownership
+msgid "IP Ownership"
+msgstr "Usage du moule"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__ip_ownership
+msgid "IP Ownership (PRO-06)"
+msgstr "Usage du moule"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_tooling__state__in_use
+msgid "In Use"
+msgstr "En utilisation"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__internal_purpose
+msgid "Internal / Catalog Purpose"
+msgstr "Usage interne / catalogue"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_master_form
+msgid "LEGAL-01 & PRO-06 IP Ownership"
+msgstr "Conformité et usage du moule"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:272
+msgid "LEGAL-01 / PRO-06: Verified or retired master buck engineering/compliance/IP fields are locked (%s)."
+msgstr "LEGAL-01 / PRO-06 : les champs d'ingénierie, de conformité et de propriété intellectuelle d'un maître-modèle vérifié ou retiré sont verrouillés (%s)."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:636
+msgid "LEGAL-01 HARD REFUSAL: Fiberglass/FRP composite mother molds are not permitted for Food-Contact jobs."
+msgstr "LEGAL-01, REFUS STRICT : les moules mères composites en fibre de verre / FRP sont interdits pour les travaux au contact alimentaire."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:631
+msgid "LEGAL-01 HARD REFUSAL: Food-Contact (Alimentaire) molds CANNOT use Tin-Cure Silicone (organotin toxicity). Use Platinum-Cure RTV-2 Silicone or certified PETG/APET."
+msgstr "LEGAL-01, REFUS STRICT : un moule au contact alimentaire (Alimentaire) ne peut PAS utiliser de silicone à catalyse étain (toxicité de l'organo-étain). Utilisez un silicone RTV-2 à catalyse platine, ou du PETG/APET certifié."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:653
+msgid "LEGAL-01 HARD REFUSAL: Food-Contact material/sheet '%s' lacks a valid Certificat d'Alimentarite / CACQE reference."
+msgstr "LEGAL-01, REFUS STRICT : la matière ou la feuille « %s » destinée au contact alimentaire n'a pas de référence valide de certificat d'alimentarité / CACQE."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:645
+msgid "LEGAL-01 HARD REFUSAL: Material \"%s\" is not marked Food-Contact (Alimentaire)."
+msgstr "LEGAL-01, REFUS STRICT : la matière « %s » n'est pas marquée contact alimentaire (Alimentaire)."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:657
+msgid "LEGAL-01 HARD REFUSAL: Selected lot %s is not Food-Contact certified."
+msgstr "LEGAL-01, REFUS STRICT : le lot %s n'est pas certifié contact alimentaire."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:659
+msgid "LEGAL-01: Food-Contact mold job requires a Food-Contact approved Master Buck (%s)."
+msgstr "LEGAL-01 : un travail de moule au contact alimentaire exige un maître-modèle approuvé contact alimentaire (%s)."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:233
+msgid "LEGAL-01: Food-contact master tooling cannot be assigned to Tin-Cure Silicone."
+msgstr "LEGAL-01 : un outillage maître au contact alimentaire ne peut pas être affecté à un silicone à catalyse étain."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:409
+msgid "LEGAL-01: Food-contact tooling cannot use Tin-Cure Silicone."
+msgstr "LEGAL-01 : un outillage au contact alimentaire ne peut pas utiliser de silicone à catalyse étain."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:642
+msgid "LEGAL-01: Select a certified Food-Contact primary material before fabrication."
+msgstr "LEGAL-01 : choisissez une matière principale certifiée contact alimentaire avant la fabrication."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__labor_cost_dzd
+msgid "Labor Cost (DA)"
+msgstr "Coût de la main-d'œuvre (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__labor_rate_per_hr
+msgid "Labor Rate (DA/hr)"
+msgstr "Taux horaire main-d'œuvre (DA/h)"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Lock Master & Deposit Gate"
+msgstr "Verrouiller le maître-modèle et valider l'acompte"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__design_version_id
+msgid "Locked Design Version"
+msgstr "Version de conception verrouillée"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__lot_id
+msgid "Lot / Batch"
+msgstr "Lot"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:802
+msgid "MOLDS-01: Composite Sink (Lave-Main) requires Fiberglass (FRP) shell material."
+msgstr "MOLDS-01 : un lavabo composite (Lave-Main) exige une coque en fibre de verre (FRP)."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:615
+msgid "MOLDS-01: Composite Sink (Lave-Main) silicone liner must be 30-40 Shore A (got %s Shore A)."
+msgstr "MOLDS-01 : le revêtement silicone d'un lavabo composite (Lave-Main) doit être de 30 à 40 Shore A (valeur saisie : %s Shore A)."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:672
+msgid "MOLDS-01: Linked Master Buck draft angle must be >= 2.0 deg."
+msgstr "MOLDS-01 : l'angle de dépouille du maître-modèle lié doit être d'au moins 2,0°."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:221
+msgid "MOLDS-01: Master Positive Buck draft_angle_deg must be >= 2.0 degrees (got %.2f deg)."
+msgstr "MOLDS-01 : l'angle de dépouille (draft_angle_deg) du maître-modèle positif doit être d'au moins 2,0° (valeur saisie : %.2f°)."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:619
+msgid "MOLDS-01: Rigid Polycarbonate pillar candle clamshell requires at least 2 halves."
+msgstr "MOLDS-01 : une coquille de bougie pilier en polycarbonate rigide exige au moins 2 moitiés."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:227
+msgid "MOLDS-01: Thermoformed PETG/APET/HIPS masters require at least 1 vacuum vent hole (0.3-0.5mm)."
+msgstr "MOLDS-01 : les maîtres-modèles thermoformés PETG/APET/HIPS exigent au moins 1 évent de vide (0,3 à 0,5 mm)."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:674
+msgid "MOLDS-01: Thermoforming requires Master Buck vacuum vent holes (>= 1)."
+msgstr "MOLDS-01 : le thermoformage exige des évents de vide sur le maître-modèle (au moins 1)."
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__master_method__sla_resin
+msgid "MSLA / SLA High-Detail Resin"
+msgstr "Résine MSLA / SLA haute précision"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_tooling__state__maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_tooling_form
+msgid "Maintenance"
+msgstr "Maintenance"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__state__master_ready
+msgid "Master & Deposit Ready"
+msgstr "Maître-modèle et acompte prêts"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__print_job_id
+msgid "Master 3D Print Job"
+msgstr "Travail d'impression 3D du maître-modèle"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__name
+msgid "Master Buck Name"
+msgstr "Nom du maître-modèle"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__food_grade_cert_ref
+msgid "Master Coating / Resin Cert Ref"
+msgstr "Réf. certificat revêtement / résine du maître-modèle"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__code
+msgid "Master Code"
+msgstr "Code du maître-modèle"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__master_cost_absorbed_dzd
+msgid "Master Cost Absorbed (DA)"
+msgstr "Coût du maître-modèle absorbé (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__master_cost_policy
+msgid "Master Cost Allocation (R-17)"
+msgstr "Répartition coût modèle maître"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__master_method
+msgid "Master Fabrication Method"
+msgstr "Méthode de fabrication du maître-modèle"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__ip_ownership
+msgid "Master IP Ownership (PRO-06)"
+msgstr "Usage du modèle"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__master_id
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_master_form
+msgid "Master Positive Buck"
+msgstr "Maître-modèle positif"
+
+#. module: alter3d_molds
+#: model:ir.actions.act_window,name:alter3d_molds.action_alter3d_mold_master
+#: model:ir.ui.menu,name:alter3d_molds.menu_alter3d_mold_masters
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_master_list
+msgid "Master Positive Bucks"
+msgstr "Modèles maîtres"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__print_job_id
+msgid "Master Print Job"
+msgstr "Travail d'impression du maître-modèle"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_master_form
+msgid "Master Tooling Costing"
+msgstr "Coût de revient de l'outillage maître"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:269
+msgid "Master buck company cannot be changed once created."
+msgstr "La société d'un maître-modèle ne peut plus être modifiée après sa création."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:231
+msgid "Master cavity count must be at least 1."
+msgstr "Le nombre d'empreintes du maître-modèle doit être au moins égal à 1."
+
+#. module: alter3d_molds
+#: model:ir.ui.menu,name:alter3d_molds.menu_alter3d_mold_consumption
+msgid "Material & Waste Log"
+msgstr "Journal matières et rebuts"
+
+#. module: alter3d_molds
+#: model:ir.actions.act_window,name:alter3d_molds.action_alter3d_mold_consumption
+msgid "Material & Waste Scrap Log"
+msgstr "Journal matières et rebuts"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__product_id
+msgid "Material / Mold Item"
+msgstr "Matière / moule"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:822
+msgid "Material consumption quantity must be strictly positive."
+msgstr "La quantité de matière consommée doit être strictement positive."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:824
+msgid "Material product is required for stock deduction."
+msgstr "Le produit matière est requis pour la sortie de stock."
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Materials & Output"
+msgstr "Matières et production"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__max_cycles
+msgid "Max Rated Cycles"
+msgstr "Cycles max nominaux"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__vent_holes_count
+msgid "Micro Vent Holes Count"
+msgstr "Nombre de micro-évents"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,help:alter3d_molds.field_alter3d_mold_master__draft_angle_deg
+msgid "Minimum 2.0 deg taper required for clean mold release."
+msgstr "Dépouille minimale de 2,0° requise pour un démoulage propre."
+
+#. module: alter3d_molds
+#: model:ir.ui.menu,name:alter3d_molds.menu_alter3d_mold_jobs
+msgid "Mold Casting & Forming"
+msgstr "Coulée de moules et thermoformage"
+
+#. module: alter3d_molds
+#: model:ir.actions.act_window,name:alter3d_molds.action_alter3d_mold_job
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_list
+msgid "Mold Casting & Thermoforming Jobs"
+msgstr "Travaux de moulage et thermoformage"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_consumption_list
+msgid "Mold Consumption & Scrap Events"
+msgstr "Consommations et rebuts de moule"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Mold Costing & Margin"
+msgstr "Coût de revient et marge du moule"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Mold Engineering & Casting Job"
+msgstr "Travail d'ingénierie et de coulée de moule"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_master_form
+msgid "Mold Engineering (Golden Rules)"
+msgstr "Ingénierie du moule (règles d'or)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__mold_family
+msgid "Mold Family"
+msgstr "Famille de moule"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Mold Family & Master"
+msgstr "Famille de moule et maître-modèle"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__mold_family
+msgid "Mold Family (MOLDS-01)"
+msgstr "Type de moule"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__margin_dzd
+msgid "Mold Gross Margin (DA)"
+msgstr "Marge brute du moule (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__mold_job_id
+msgid "Mold Job"
+msgstr "Travail de moule"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__name
+msgid "Mold Job Ref"
+msgstr "N° Moule"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__margin_pct
+msgid "Mold Margin (%)"
+msgstr "Marge du moule (%)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__name
+msgid "Mold Tooling Name"
+msgstr "Nom de l'outillage de moule"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_consumption.py:113
+msgid "Mold consumption and waste ledger entries are strictly immutable."
+msgstr "Les lignes du journal de consommation et de rebut des moules sont strictement non modifiables."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_consumption.py:116
+msgid "Mold consumption and waste ledger entries cannot be deleted."
+msgstr "Les lignes du journal de consommation et de rebut des moules ne peuvent pas être supprimées."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_consumption.py:105
+msgid "Mold consumption ledger rows can only be created via authorized mold job actions."
+msgstr "Les lignes du journal de consommation des moules ne peuvent être créées que par les actions autorisées d'un travail de moule."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:956
+msgid "Mold job %s must be in Demolded & QC before completion."
+msgstr "Le travail de moule %s doit être à l'étape « Démoulé, contrôle en attente » avant d'être terminé."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:870
+msgid "Mold job %s must be in Master & Deposit Ready state before pouring/forming."
+msgstr "Le travail de moule %s doit être à l'état « Maître-modèle et acompte prêts » avant la coulée ou le thermoformage."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:712
+msgid "Mold job company cannot be changed once created."
+msgstr "La société d'un travail de moule ne peut plus être modifiée après sa création."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:464
+msgid "Mold tooling %(mold)s exceeds max rated cycles (%(cur)d + %(add)d > %(max)d); retire or replace mold."
+msgstr "L'outillage %(mold)s dépasse son nombre de cycles nominal (%(cur)d + %(add)d > %(max)d). Retirez-le du service ou remplacez le moule."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:459
+msgid "Mold tooling %(mold)s is %(state)s and cannot be used for production."
+msgstr "L'outillage %(mold)s est à l'état %(state)s et ne peut pas servir à la production."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:456
+msgid "Mold tooling record not found."
+msgstr "Outillage de moule introuvable."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__stock_picking_id
+msgid "Native Stock Move"
+msgstr "Mouvement de stock natif"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:798
+msgid "Only Draft mold jobs can be locked to Master Ready."
+msgstr "Seul un travail de moule en brouillon peut être verrouillé à l'état « Maître-modèle prêt »."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:938
+msgid "Only Pouring/Forming jobs can enter Curing."
+msgstr "Seul un travail en coulée / thermoformage peut passer en séchage."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:946
+msgid "Only active or curing mold jobs can move to Demolded & QC."
+msgstr "Seul un travail de moule actif ou en séchage peut passer à « Démoulé, contrôle en attente »."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__pc_tooling_alloy
+msgid "PC Clamshell Tooling"
+msgstr "Outillage coquille PC"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:721
+msgid "PRO-03 / LEGAL-01: Mold recipe, material, master, food-contact, and commercial/pricing fields are locked after Draft (%s): %s."
+msgstr "PRO-03 / LEGAL-01 : la recette du moule, la matière, le maître-modèle, le contact alimentaire et les champs commerciaux / tarifs sont verrouillés après le brouillon (%s) : %s."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__deposit_gate_satisfied
+msgid "PRO-03 50% Deposit Satisfied"
+msgstr "Acompte 50 % validé"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:757
+msgid "PRO-03 HARD GATE: Commercial mold job %(job)s requires >= %(req).0f%% verified deposit on %(so)s (currently verified: %(pct).1f%%) or an Operational Owner deposit waiver."
+msgstr "PRO-03, BLOCAGE : le travail de moule commercial %(job)s exige au moins %(req).0f%% d'acompte vérifié sur %(so)s (actuellement vérifié : %(pct).1f%%), ou une dérogation d'acompte du propriétaire."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:754
+msgid "PRO-03: Commercial mold jobs require a linked Sales Order."
+msgstr "PRO-03 : un travail de moule commercial doit être lié à une commande client."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:677
+msgid "PRO-06 IP REFUSAL: Master Buck \"%s\" is Client-Exclusive IP locked to another customer."
+msgstr "PRO-06, REFUS PI : le maître-modèle « %s » est une propriété exclusive réservée à un autre client."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:238
+msgid "PRO-06: Client-Exclusive IP master requires selecting the Exclusive Customer."
+msgstr "PRO-06 : un maître-modèle à propriété exclusive du client exige de choisir le client exclusif."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:411
+msgid "PRO-06: Client-Exclusive tooling requires Exclusive Customer."
+msgstr "PRO-06 : un outillage à propriété exclusive du client exige un client exclusif."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:240
+msgid "PRO-06: Exclusive customer must belong to the same owning company."
+msgstr "PRO-06 : le client exclusif doit appartenir à la même société propriétaire."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__packaging_cost_dzd
+msgid "Packaging Cost (DA)"
+msgstr "Coût d'emballage (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__planned_secondary_grams
+msgid "Planned FRP Shell (g)"
+msgstr "Coque FRP prévue (g)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__molds_planned_qty
+msgid "Planned Molds Qty"
+msgstr "Quantité de moules prévue"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__planned_primary_grams
+msgid "Planned Primary Qty (g/sheets)"
+msgstr "Quantité principale prévue (g / feuilles)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__mold_family__platinum_silicone
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__mold_family__platinum_silicone
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_tooling__mold_family__platinum_silicone
+msgid "Platinum-Cure RTV-2 Silicone"
+msgstr "Silicone RTV-2 à catalyse platine"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__cycle_count
+msgid "Pour / Pull Cycles"
+msgstr "Cycles de coulée / tirage"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Pour Silicone / Thermoform"
+msgstr "Couler le silicone / thermoformer"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__state__in_production
+msgid "Pouring / Forming"
+msgstr "Coulée / thermoformage"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__primary_material_lot_id
+msgid "Primary Batch / Lot"
+msgstr "Lot principal"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__primary_material_product_id
+msgid "Primary Polymer / Sheet"
+msgstr "Polymère / feuille principal"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Primary Silicone / Sheet"
+msgstr "Silicone / feuille principal"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_consumption__material_role__primary_polymer
+msgid "Primary Silicone / Sheet / Resin"
+msgstr "Silicone / feuille / résine principal"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:912
+msgid "Provide a waste/scrap reason."
+msgstr "Indiquez le motif du rebut."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__quantity_grams
+msgid "Quantity (g or units)"
+msgstr "Quantité (g ou unités)"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:249
+msgid "RC-2: Direct assignment of master pull count is forbidden."
+msgstr "RC-2 : l'affectation directe du nombre de tirages du maître-modèle est interdite."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:689
+msgid "RC-2: Direct assignment of mold job workflow/consumption metadata is forbidden."
+msgstr "RC-2 : l'affectation directe des données de workflow ou de consommation d'un travail de moule est interdite."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:421
+msgid "RC-2: Direct assignment of mold tooling cycle count is forbidden."
+msgstr "RC-2 : l'affectation directe du nombre de cycles d'un outillage de moule est interdite."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:266
+msgid "RC-2: Direct modification of master state or pull count is forbidden."
+msgstr "RC-2 : la modification directe de l'état ou du nombre de tirages d'un maître-modèle est interdite."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:706
+msgid "RC-2: Direct modification of mold job state, approvals, or quantities is forbidden; use workflow buttons."
+msgstr "RC-2 : la modification directe de l'état, des approbations ou des quantités d'un travail de moule est interdite. Utilisez les boutons du workflow."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:434
+msgid "RC-2: Direct modification of mold tooling state or cycle_count is forbidden."
+msgstr "RC-2 : la modification directe de l'état ou de cycle_count d'un outillage de moule est interdite."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:247
+msgid "RC-2: Master bucks must be created in Draft state."
+msgstr "RC-2 : un maître-modèle doit être créé en brouillon."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:687
+msgid "RC-2: Mold jobs must be created in Draft state."
+msgstr "RC-2 : un travail de moule doit être créé en brouillon."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:419
+msgid "RC-2: Mold tooling must be created in Ready state."
+msgstr "RC-2 : un outillage de moule doit être créé à l'état prêt."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:261
+msgid "RC-2: Unauthorized master buck state transition refused."
+msgstr "RC-2 : changement d'état de maître-modèle non autorisé, refusé."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:701
+msgid "RC-2: Unauthorized mold job workflow transition refused."
+msgstr "RC-2 : changement d'étape de travail de moule non autorisé, refusé."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:429
+msgid "RC-2: Unauthorized mold tooling state/cycle mutation refused."
+msgstr "RC-2 : changement d'état ou de cycles d'outillage de moule non autorisé, refusé."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__estimated_life_pulls
+msgid "Rated Life Pulls"
+msgstr "Durée de vie nominale (tirages)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_tooling__state__ready
+msgid "Ready"
+msgstr "Prêt"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__state__ready
+msgid "Ready / Verified"
+msgstr "Prêt / vérifié"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_consumption__material_role__waste_scrap
+msgid "Real-Time Spilled / Failed Waste Scrap (R-17)"
+msgstr "Rebut matière (renversée ou ratée)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__waste_scrap_grams
+msgid "Real-Time Waste Scrap (g)"
+msgstr "Rebut en temps réel (g)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__reason
+msgid "Reason / Note"
+msgstr "Motif / note"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:909
+msgid "Record waste scrap only on active or completed mold production runs."
+msgstr "Le rebut ne peut être enregistré que sur une production de moule active ou terminée."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__recorded_at
+msgid "Recorded At"
+msgstr "Enregistré le"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__recorded_by
+msgid "Recorded By"
+msgstr "Enregistré par"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:447
+msgid "Recorded pour cycles must be strictly positive."
+msgstr "Le nombre de cycles enregistrés doit être strictement positif."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__create_reusable_tooling
+msgid "Register as Reusable Tooling Unit"
+msgstr "Enregistrer comme outillage réutilisable"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__other_costs_dzd
+msgid "Release Agent / Frame / Other (DA)"
+msgstr "Démoulant / cadre / autres (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__deposit_required_pct
+msgid "Required Deposit (%)"
+msgstr "Acompte requis (%)"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_tooling_form
+msgid "Restore Ready"
+msgstr "Remettre en service"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_master_form
+msgid "Retire Master"
+msgstr "Retirer le maître-modèle"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_tooling_form
+msgid "Retire Tooling"
+msgstr "Retirer l'outillage"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__state__retired
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_tooling__state__retired
+msgid "Retired"
+msgstr "Retiré du service"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:516
+msgid "Retired mold tooling cannot be placed into maintenance."
+msgstr "Un outillage de moule retiré du service ne peut pas être mis en maintenance."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__is_reusable
+msgid "Reusable Master"
+msgstr "Maître-modèle réutilisable"
+
+#. module: alter3d_molds
+#: model:ir.actions.act_window,name:alter3d_molds.action_alter3d_mold_tooling
+#: model:ir.ui.menu,name:alter3d_molds.menu_alter3d_mold_tooling
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_tooling_list
+msgid "Reusable Mold Tooling"
+msgstr "Outillages de moules réutilisables"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_tooling_form
+msgid "Reusable Mold Tooling Unit"
+msgstr "Outillage de moule réutilisable"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__mold_family__rigid_clamshell_pc
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__mold_family__rigid_clamshell_pc
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_tooling__mold_family__rigid_clamshell_pc
+msgid "Rigid 2-Piece Polycarbonate (PC) Candle Clamshell"
+msgstr "Coquille de bougie en polycarbonate (PC) rigide, 2 pièces"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__material_role
+msgid "Role"
+msgstr "Rôle"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__sale_order_id
+msgid "Sales Order"
+msgstr "Commande client"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__sale_line_id
+msgid "Sales Order Line"
+msgstr "Ligne de commande client"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__molds_scrapped_qty
+msgid "Scrapped Molds"
+msgstr "Moules rebutés"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__secondary_material_lot_id
+msgid "Secondary Batch / Lot"
+msgstr "Lot secondaire"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Secondary FRP & Finished Mold"
+msgstr "FRP secondaire et moule fini"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__secondary_material_product_id
+msgid "Secondary FRP Resin / Shell Material"
+msgstr "Résine FRP / matière de coque secondaire"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_consumption__material_role__secondary_frp
+msgid "Secondary Fiberglass (FRP) Shell"
+msgstr "Coque secondaire en fibre de verre (FRP)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__thermo_sheet_thickness_mm
+msgid "Sheet Thickness (mm)"
+msgstr "Épaisseur de feuille (mm)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__shore_hardness_a
+msgid "Shore A Hardness"
+msgstr "Dureté Shore A"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__shrinkage_pct
+msgid "Shrinkage Allowance (%)"
+msgstr "Tolérance de retrait (%)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__silicone_shore_hardness_a
+msgid "Silicone Shore A Hardness"
+msgstr "Dureté Shore A du silicone"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__master_id
+msgid "Source Master Buck"
+msgstr "Maître-modèle source"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__source_mold_job_id
+msgid "Source Mold Job"
+msgstr "Travail de moule source"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Start Curing"
+msgstr "Lancer le séchage"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__state
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__state
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__state
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__mold_family
+msgid "Target Mold Family"
+msgstr "Type de moule"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__thermo_sheet_polymer
+msgid "Thermoform Sheet Polymer"
+msgstr "Polymère de la feuille thermoformée"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__pc_tooling_alloy__thermo_pc_bootstrap
+msgid "Thermoformed / PC Clamshell Bootstrap"
+msgstr "Thermoformé / coquille PC (démarrage)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__mold_family__thermoformed_plastic
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__mold_family__thermoformed_plastic
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_tooling__mold_family__thermoformed_plastic
+msgid "Thermoformed Clear Plastic (PETG / APET / HIPS)"
+msgstr "Plastique transparent thermoformé (PETG / APET / HIPS)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_job__mold_family__tin_silicone
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_master__mold_family__tin_silicone
+#: model:ir.model.fields.selection,name:alter3d_molds.selection__alter3d_mold_tooling__mold_family__tin_silicone
+msgid "Tin-Cure RTV-2 Silicone (Non-Food Only)"
+msgstr "Silicone RTV-2 à catalyse étain (hors contact alimentaire)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_tooling__code
+msgid "Tooling Code"
+msgstr "Code d'outillage"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_tooling_form
+msgid "Tooling Specification"
+msgstr "Caractéristiques de l'outillage"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_form
+msgid "Total & Margin"
+msgstr "Total et marge"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__master_creation_cost_dzd
+msgid "Total Master Cost (DA)"
+msgstr "Coût total du maître-modèle (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__total_production_cost_dzd
+msgid "Total Mold Production Cost (DA)"
+msgstr "Coût total de production du moule (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__postproc_cost_dzd
+msgid "Trimming / Post-Proc Cost (DA)"
+msgstr "Ébavurage / finitions (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__unit_cost_per_g_snapshot
+msgid "Unit Cost Snapshot (DA)"
+msgstr "Coût unitaire figé (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__incremental_unit_cost_dzd
+msgid "Unit Cost per Good Mold (DA)"
+msgstr "Coût unitaire par moule conforme (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_master__vent_diameter_mm
+msgid "Vent Diameter (mm)"
+msgstr "Diamètre d'évent (mm)"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:225
+msgid "Vent holes count cannot be negative."
+msgstr "Le nombre d'évents ne peut pas être négatif."
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__deposit_pct_paid
+msgid "Verified Deposit (%)"
+msgstr "Acompte vérifié (%)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__verified_deposit_amount_dzd
+msgid "Verified Deposit Paid (DA)"
+msgstr "Acompte vérifié payé (DA)"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_master_form
+msgid "Verify & Mark Ready"
+msgstr "Vérifier et marquer prêt"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__warehouse_id
+msgid "Warehouse"
+msgstr "Entrepôt"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_consumption__is_waste
+msgid "Waste / Scrap (R-17)"
+msgstr "Rebut"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__waste_scrap_cost_dzd
+msgid "Waste Scrap Cost (DA)"
+msgstr "Coût du rebut (DA)"
+
+#. module: alter3d_molds
+#: model:ir.model.fields,field_description:alter3d_molds.field_alter3d_mold_job__notes
+msgid "Workshop Notes"
+msgstr "Notes d'atelier"
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:504
+msgid "Your role is not authorized to change mold tooling status."
+msgstr "Votre rôle n'est pas autorisé à modifier le statut des outillages de moule."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_master.py:293
+msgid "Your role is not authorized to operate mold masters."
+msgstr "Votre rôle n'est pas autorisé à gérer les maîtres-modèles."
+
+#. module: alter3d_molds
+#. odoo-python
+#: code:addons/alter3d_molds/models/mold_job.py:744
+msgid "Your role is not authorized to operate mold production jobs."
+msgstr "Votre rôle n'est pas autorisé à gérer les travaux de production de moules."
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_list
+msgid "Mold No."
+msgstr "N° Moule"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_master_list
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_tooling_list
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_list
+msgid "Mold Type"
+msgstr "Type de moule"
+
+#. module: alter3d_molds
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_master_list
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_tooling_list
+#: model_terms:ir.ui.view,arch_db:alter3d_molds.view_alter3d_mold_job_list
+msgid "Mold Usage"
+msgstr "Usage du moule"

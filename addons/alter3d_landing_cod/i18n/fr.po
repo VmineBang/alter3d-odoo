@@ -1,0 +1,1046 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_landing_cod
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "1-Page Algerian COD Funnel"
+msgstr "Tunnel COD algérien sur 1 page"
+
+#. module: alter3d_landing_cod
+#: model:ir.actions.act_window,name:alter3d_landing_cod.action_alter3d_cod_funnel
+#: model:ir.ui.menu,name:alter3d_landing_cod.menu_alter3d_cod_funnels
+msgid "1-Page COD Funnels"
+msgstr "Tunnels COD (1 page)"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_submission_form
+msgid "1-Step COD Submission"
+msgstr "Soumission COD en 1 étape"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:20
+msgid "A valid Algerian mobile number (05 / 06 / 07 + 8 digits) is required."
+msgstr "Un numéro mobile algérien valide (05 / 06 / 07 + 8 chiffres) est requis."
+
+#. module: alter3d_landing_cod
+#: model:ir.model,name:alter3d_landing_cod.model_alter3d_cod_funnel
+msgid "ALTER3D 1-Page Algerian COD Funnel"
+msgstr "Tunnel COD algérien sur 1 page ALTER3D"
+
+#. module: alter3d_landing_cod
+#: model:ir.model,name:alter3d_landing_cod.model_alter3d_cod_submission
+msgid "ALTER3D 1-Step COD Funnel Order Submission"
+msgstr "Soumission de commande COD en 1 étape ALTER3D"
+
+#. module: alter3d_landing_cod
+#: model:ir.ui.menu,name:alter3d_landing_cod.menu_alter3d_landing_cod_root
+msgid "ALTER3D COD Funnels"
+msgstr "Tunnels COD ALTER3D"
+
+#. module: alter3d_landing_cod
+#: model:ir.model,name:alter3d_landing_cod.model_alter3d_pixel_event_outbox
+msgid "ALTER3D Server-Side Pixel Event Outbox (Meta CAPI / TikTok)"
+msgstr "File d'événements pixel côté serveur ALTER3D (Meta CAPI / TikTok)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__platform
+msgid "Ad Platform"
+msgstr "Plateforme publicitaire"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_list
+msgid "Algerian 1-Page COD Funnels"
+msgstr "Tunnels COD algériens sur 1 page"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__customer_phone
+msgid "Algerian Phone (05/06/07...)"
+msgstr "Téléphone algérien (05/06/07...)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__track_lead_event
+msgid "Also Queue Lead Event on Standard COD"
+msgstr "Mettre aussi en file l'événement Lead pour un COD standard"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "Bilingual Copy (FR & AR/Darja)"
+msgstr "Textes bilingues (FR et AR/Darja)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__funnel_id
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__funnel_id
+msgid "COD Funnel"
+msgstr "Tunnel COD"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_submission_list
+msgid "COD Funnel Submissions"
+msgstr "Soumissions des tunnels COD"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__submission_id
+msgid "COD Submission"
+msgstr "Soumission COD"
+
+#. module: alter3d_landing_cod
+#: model:ir.actions.act_window,name:alter3d_landing_cod.action_alter3d_cod_submission
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__submission_ids
+#: model:ir.ui.menu,name:alter3d_landing_cod.menu_alter3d_cod_submissions
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "COD Submissions"
+msgstr "Commandes issues des tunnels COD"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:516
+msgid "COD funnel slug must use lowercase letters, digits, and hyphens only."
+msgstr "Le slug du tunnel COD doit contenir uniquement des minuscules, des chiffres et des tirets."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:255
+msgid "COD submission quantity must be strictly positive."
+msgstr "La quantité d'une soumission COD doit être strictement positive."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:630
+msgid "Cannot delete COD funnel \"%s\" with recorded submissions; archive it instead."
+msgstr "Impossible de supprimer le tunnel COD « %s » : il a des soumissions enregistrées. Archivez-le à la place."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__whatsapp_click_to_chat_phone
+msgid "Click-to-Chat Phone Override"
+msgstr "Numéro de téléphone Click-to-Chat personnalisé"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__commune_id
+msgid "Commune / Stop-Desk Hub"
+msgstr "Commune / bureau Stop-Desk"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__company_id
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__company_id
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "Conversion Funnel KPIs"
+msgstr "Indicateurs de conversion du tunnel COD"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__conversion_rate_pct
+msgid "Conversion Rate (%)"
+msgstr "Taux de conversion (%)"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:550
+msgid "Cross-company COD funnel modification is forbidden."
+msgstr "La modification d'un tunnel COD d'une autre société est interdite."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:235
+msgid "Cross-company COD submission access is forbidden."
+msgstr "L'accès aux soumissions COD d'une autre société est interdit."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:642
+msgid "Cross-company funnel view update is forbidden."
+msgstr "La mise à jour des vues d'un tunnel d'une autre société est interdite."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:203
+msgid "Cross-company pixel event outbox access is forbidden."
+msgstr "L'accès à la file d'événements pixel d'une autre société est interdit."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__currency_id
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__currency_id
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_funnel__whatsapp_click_to_chat_line__custom
+msgid "Custom Store WhatsApp Line"
+msgstr "Ligne WhatsApp personnalisée de la boutique"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_submission_form
+msgid "Customer & 58-Wilaya Delivery"
+msgstr "Client et livraison dans les 58 wilayas"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__customer_name
+msgid "Customer Full Name"
+msgstr "Nom complet du client"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__partner_id
+msgid "Customer Record"
+msgstr "Fiche client"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,help:alter3d_landing_cod.field_alter3d_cod_funnel__pixel_transport_mode
+msgid "Defaults strictly to Simulation so zero outbound HTTP calls run unless Owner-authorized."
+msgstr "Par défaut en simulation : aucun appel HTTP sortant n'est exécuté sans autorisation du propriétaire."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__street_address
+msgid "Delivery Address"
+msgstr "Adresse de livraison"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__delivery_type
+msgid "Delivery Mode"
+msgstr "Mode de livraison"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__wilaya_id
+msgid "Destination Wilaya (01-58)"
+msgstr "Wilaya de destination (01-58)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__event_id
+msgid "Deterministic Event ID (Dedup)"
+msgstr "ID d'événement déterministe (anti-doublon)"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:254
+msgid "Direct internal pixel outbox enqueue refused."
+msgstr "Mise en file directe dans la file d'événements pixel refusée."
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_pixel_event_outbox_form
+msgid "Dispatch Event (Simulation Safe)"
+msgstr "Envoyer l'événement (simulation sans risque)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__state
+msgid "Dispatch State"
+msgstr "État de l'envoi"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__state__sent_live
+msgid "Dispatched (Live API)"
+msgstr "Envoyé (API réelle)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__state__sent_sim
+msgid "Dispatched (Simulation — Zero HTTP)"
+msgstr "Envoyé (simulation — aucun appel HTTP)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__sent_at
+msgid "Dispatched At"
+msgstr "Envoyé le"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:383
+msgid "Dispatched pixel outbox events are immutable audit records."
+msgstr "Les événements pixel envoyés sont des traces d'audit non modifiables."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_submission__state__order_created
+msgid "Draft COD Order Created"
+msgstr "Commande COD en brouillon créée"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__sale_order_id
+msgid "Draft Sales Order"
+msgstr "Commande client en brouillon"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_funnel__pixel_transport_mode__simulation
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__transport_mode__simulation
+msgid "Dry-Run / Simulation (Zero Outbound HTTP)"
+msgstr "Simulation (aucun appel HTTP sortant)"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:455
+msgid "Each quantity offer must have a unique non-empty code."
+msgstr "Chaque offre de quantité doit avoir un code unique et non vide."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__customer_email
+msgid "Email (Optional)"
+msgstr "E-mail (facultatif)"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_pixel_event_outbox_form
+msgid "Event Metadata"
+msgstr "Métadonnées de l'événement"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__event_time
+msgid "Event Unix Timestamp"
+msgstr "Horodatage Unix de l'événement"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__event_value_dzd
+msgid "Event Value (DA)"
+msgstr "Valeur de l'événement (DA)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__state__failed
+msgid "Failed"
+msgstr "Échec"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "Français"
+msgstr "Français"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__name
+msgid "Funnel Name"
+msgstr "Nom du tunnel COD"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__wa_consent_granted
+msgid "Granted Transactional WhatsApp Updates (R-21)"
+msgstr "Suivi WhatsApp accordé"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__em_sha256
+msgid "Hashed Email (SHA-256)"
+msgstr "E-mail haché (SHA-256)"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_pixel_event_outbox_form
+msgid "Hashed PII & Dispatch Status (RC-4)"
+msgstr "Données personnelles hachées et statut d'envoi (RC-4)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__ph_sha256
+msgid "Hashed Phone (SHA-256)"
+msgstr "Téléphone haché (SHA-256)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__headline_ar_darja
+msgid "Headline (AR / Darja)"
+msgstr "Titre principal (AR / Darja)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__headline_fr
+msgid "Headline (FR)"
+msgstr "Titre principal (FR)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__hero_product_id
+msgid "Hero Product Variant"
+msgstr "Produit principal"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_submission__cod_risk_level__high_deposit_required
+msgid "High Risk — Deposit Required (PRO-08)"
+msgstr "Risque élevé — acompte requis"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_submission__state__high_risk_hold
+msgid "High-Risk COD Hold (PRO-08)"
+msgstr "COD à risque bloqué"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_submission__delivery_type__home
+msgid "Home Delivery (À Domicile)"
+msgstr "Livraison à domicile"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__event_name__InitiateCheckout
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__event_name__initiatecheckout
+msgid "InitiateCheckout"
+msgstr "InitiateCheckout"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:0
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:29
+msgid "Invalid Algerian mobile phone number. Expected 05, 06, or 07 followed by 8 digits."
+msgstr "Numéro mobile algérien invalide. Format attendu : 05, 06 ou 07 suivi de 8 chiffres."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,help:alter3d_landing_cod.field_alter3d_cod_funnel__quantity_offers_json
+msgid "JSON array of quantity-break offers: [{\"code\": \"qty_1\", \"label\": \"...\", \"qty\": 1, \"discount_pct\": 0.0}, ...]"
+msgstr "Tableau JSON des offres par palier de quantité : [{\"code\": \"qty_1\", \"label\": \"...\", \"qty\": 1, \"discount_pct\": 0.0}, ...]"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "Landing Page & Offer"
+msgstr "Page de vente et offre"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__slug
+msgid "Landing Page Slug"
+msgstr "Slug de la page de vente"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__source_url
+msgid "Landing Page URL"
+msgstr "URL de la page de vente"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__views_count
+msgid "Landing Page Views"
+msgstr "Vues de la page"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:518
+msgid "Landing page views count cannot be negative."
+msgstr "Le nombre de vues de la page ne peut pas être négatif."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__last_error_redacted
+msgid "Last Error (Redacted)"
+msgstr "Dernière erreur (masquée)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__event_name__Lead
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__event_name__lead
+msgid "Lead"
+msgstr "Lead"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_funnel__whatsapp_click_to_chat_line__line_1_owner
+msgid "Line 1 — Co-Founder 1 (Primary)"
+msgstr "Ligne 1 — Cofondateur 1 (principal)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_funnel__whatsapp_click_to_chat_line__line_2_partner
+msgid "Line 2 — Co-Founder 2 (Partner)"
+msgstr "Ligne 2 — Cofondateur 2 (partenaire)"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:411
+msgid "Live HTTP pixel transport must run via the approved production gateway; switch to Simulation locally."
+msgstr "Le transport HTTP réel du pixel doit passer par la passerelle de production approuvée ; repassez en simulation en local."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_funnel__pixel_transport_mode__live
+msgid "Live Meta CAPI / TikTok Events API"
+msgstr "Meta CAPI / TikTok Events API en réel"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__transport_mode__live
+msgid "Live Server-Side API"
+msgstr "API côté serveur en réel"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:409
+msgid "Live pixel dispatch requires Operational Owner authorization and configured token."
+msgstr "L'envoi réel du pixel exige l'autorisation d'un propriétaire opérationnel et un jeton configuré."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:536
+msgid "Live pixel transport requires Operational Owner authorization and at least one configured Pixel ID + Token."
+msgstr "Le transport réel du pixel exige l'autorisation d'un propriétaire opérationnel et au moins un ID de pixel et un jeton configurés."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_submission__cod_risk_level__low
+msgid "Low Risk"
+msgstr "Risque faible"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_submission__cod_risk_level__medium
+msgid "Medium Risk (Confirm Call First)"
+msgstr "Risque moyen (confirmer d'abord par téléphone)"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "Meta CAPI & TikTok Server-Side Pixels"
+msgstr "Pixels côté serveur Meta CAPI et TikTok"
+
+#. module: alter3d_landing_cod
+#: model:ir.ui.menu,name:alter3d_landing_cod.menu_alter3d_pixel_outbox
+msgid "Meta CAPI / TikTok Outbox"
+msgstr "File d'envoi Meta CAPI / TikTok"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__meta_capi_token_secret
+msgid "Meta CAPI Access Token"
+msgstr "Jeton d'accès Meta CAPI"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__has_meta_capi_token
+msgid "Meta CAPI Token Configured"
+msgstr "Jeton Meta CAPI configuré"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__meta_capi_token_masked
+msgid "Meta CAPI Token Status"
+msgstr "Statut du jeton Meta CAPI"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__platform__meta_capi
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "Meta Conversions API (CAPI)"
+msgstr "Meta Conversions API (CAPI)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__meta_pixel_id
+msgid "Meta Pixel ID"
+msgstr "ID du pixel Meta"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__fbc_cookie
+msgid "Meta _fbc"
+msgstr "Meta _fbc"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__fbp_cookie
+msgid "Meta _fbp"
+msgstr "Meta _fbp"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__customer_phone_normalized
+msgid "Normalized Phone"
+msgstr "Téléphone normalisé"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:497
+msgid "Offer \"%(offer)s\" discounted unit price (%(net).2f DA) is below product floor price (%(floor).2f DA)."
+msgstr "Le prix unitaire remisé de l'offre « %(offer)s » (%(net).2f DA) est inférieur au prix plancher du produit (%(floor).2f DA)."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:555
+msgid "Only Operational Owners or Managers may create or modify COD landing funnels."
+msgstr "Seuls les propriétaires opérationnels ou les responsables peuvent créer ou modifier des tunnels COD."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:241
+msgid "Only Owner, Manager, or Sales may create or process COD funnel submissions."
+msgstr "Seuls le propriétaire, un responsable ou un commercial peuvent créer ou traiter des soumissions de tunnels COD."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:209
+msgid "Only Owner, Manager, or Sales may manage server-side pixel events."
+msgstr "Seuls le propriétaire, un responsable ou un commercial peuvent gérer les événements pixel côté serveur."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__name
+msgid "Outbox Ref"
+msgstr "Réf. file d'envoi"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__live_pixel_authorized
+msgid "Owner Authorized Live Pixel Dispatch"
+msgstr "Envoi réel du pixel autorisé par le propriétaire"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__deposit_required_dzd
+msgid "PRO-08 Deposit Amount (DA)"
+msgstr "Montant de l'acompte (DA)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__deposit_required
+msgid "PRO-08 Deposit Required"
+msgstr "Acompte requis"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__cod_risk_level
+msgid "PRO-08 Fake-COD Risk"
+msgstr "Risque COD"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_submission_form
+msgid "COD Risk & Linked Order"
+msgstr "Risque COD et commande liée"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__cod_risk_reason
+msgid "PRO-08 Risk Rationale"
+msgstr "Motif du risque COD"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__storefront_id
+msgid "Parent Storefront"
+msgstr "Boutique parente"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__payload_sha256
+msgid "Payload SHA-256"
+msgstr "SHA-256 de la charge utile"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__customer_phone_masked
+msgid "Phone (Masked)"
+msgstr "Téléphone (masqué)"
+
+#. module: alter3d_landing_cod
+#: model:ir.actions.act_window,name:alter3d_landing_cod.action_alter3d_pixel_event_outbox
+msgid "Pixel Event Outbox"
+msgstr "File d'envoi des événements pixel"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__pixel_transport_mode
+msgid "Pixel Transport Mode"
+msgstr "Mode de transport du pixel"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__provider_trace_id
+msgid "Platform Trace ID"
+msgstr "ID de trace de la plateforme"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_submission_form
+msgid "Process COD Order & Queue Pixels"
+msgstr "Traiter la commande COD et mettre les pixels en file"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__processed_at
+msgid "Processed At"
+msgstr "Traité le"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:296
+msgid "Processed COD submissions are immutable commercial records."
+msgstr "Les soumissions COD traitées sont des enregistrements commerciaux non modifiables."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:306
+msgid "Processed COD submissions linked to orders cannot be deleted."
+msgstr "Les soumissions COD traitées et liées à des commandes ne peuvent pas être supprimées."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__product_subtotal_dzd
+msgid "Product Subtotal (DA)"
+msgstr "Sous-total produits (DA)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__coupon_code
+msgid "Promo Coupon Code"
+msgstr "Code promo"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:528
+msgid "Promo coupon \"%s\" does not exist for this company."
+msgstr "Le code promo « %s » n'existe pas pour cette société."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__is_published
+msgid "Published"
+msgstr "Publié"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__event_name__Purchase
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__event_name__purchase
+msgid "Purchase"
+msgstr "Purchase"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__quantity
+msgid "Quantity"
+msgstr "Quantité"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__quantity_offer_code
+msgid "Quantity Offer Code"
+msgstr "Code de l'offre de quantité"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__quantity_offers_json
+msgid "Quantity Offers (JSON)"
+msgstr "Offres de quantité (JSON)"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:528
+msgid "Quantity offer \"%(code)s\" on funnel \"%(funnel)s\" violates product floor price %(floor).2f DA."
+msgstr "L'offre de quantité « %(code)s » du tunnel « %(funnel)s » est inférieure au prix plancher du produit (%(floor).2f DA)."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:459
+msgid "Quantity offer \"%s\" discount_pct must be between 0 and 90."
+msgstr "Le discount_pct de l'offre de quantité « %s » doit être compris entre 0 et 90."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:457
+msgid "Quantity offer \"%s\" qty must be strictly positive."
+msgstr "La qty de l'offre de quantité « %s » doit être strictement positive."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:449
+msgid "Quantity offer #%s must be a JSON object."
+msgstr "L'offre de quantité n° %s doit être un objet JSON."
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "Quantity-Break Offers (JSON)"
+msgstr "Offres par palier de quantité (JSON)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__state__queued
+msgid "Queued (Outbox)"
+msgstr "En file d'envoi"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__pixel_event_ids
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_submission_form
+msgid "Queued Pixel Events"
+msgstr "Événements pixel en file d'attente"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:273
+msgid "RC-2: COD submissions must start in Received state without forged risk/order values."
+msgstr "RC-2 : une soumission COD doit démarrer à l'état Reçue, sans valeur de risque ou de commande forcée."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:294
+msgid "RC-2: Direct modification of COD submission outcome or risk fields is forbidden."
+msgstr "RC-2 : la modification directe du résultat ou des champs de risque d'une soumission COD est interdite."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:381
+msgid "RC-2: Direct modification of pixel outbox dispatch state is forbidden."
+msgstr "RC-2 : la modification directe de l'état d'envoi de la file d'événements pixel est interdite."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:247
+msgid "RC-2: Direct mutation of COD submission state or risk results is forbidden."
+msgstr "RC-2 : la modification directe de l'état ou du risque d'une soumission COD est interdite."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:215
+msgid "RC-2: Direct mutation of pixel event outbox delivery state is forbidden."
+msgstr "RC-2 : la modification directe de l'état de livraison de la file d'événements pixel est interdite."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:369
+msgid "RC-2: Pixel outbox events must be created in Queued state."
+msgstr "RC-2 : les événements de la file pixel doivent être créés à l'état En file d'attente."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:313
+msgid "RC-4: Exporting pixel API secret tokens is forbidden."
+msgstr "RC-4 : l'export des jetons secrets de l'API pixel est interdit."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:380
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:385
+msgid "RC-4: Filtering aggregates on pixel secret token fields is forbidden."
+msgstr "RC-4 : le filtrage des agrégats sur les champs de jetons secrets du pixel est interdit."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:375
+msgid "RC-4: Grouping or aggregating pixel secret token fields is forbidden."
+msgstr "RC-4 : le regroupement ou l'agrégation des champs de jetons secrets du pixel est interdit."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:0
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:283
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:294
+msgid "RC-4: Meta CAPI and TikTok pixel tokens are restricted strictly to Operational Owners."
+msgstr "RC-4 : les jetons pixel Meta CAPI et TikTok sont réservés aux propriétaires opérationnels."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:355
+msgid "RC-4: Ordering by pixel secret token fields is forbidden."
+msgstr "RC-4 : le tri sur les champs de jetons secrets du pixel est interdit."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:224
+msgid "RC-4: Plaintext phone or email detected in pixel payload; SHA-256 hashing is mandatory."
+msgstr "RC-4 : téléphone ou e-mail en clair détecté dans la charge utile du pixel ; le hachage SHA-256 est obligatoire."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:228
+msgid "RC-4: Raw customer PII or secret leaked into pixel outbox payload; refused."
+msgstr "RC-4 : données personnelles brutes ou secret détectés dans la charge utile de la file pixel ; refusé."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:331
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:339
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:343
+msgid "RC-4: Searching or filtering on pixel secret token fields is forbidden."
+msgstr "RC-4 : la recherche ou le filtrage sur les champs de jetons secrets du pixel est interdit."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_submission__state__received
+msgid "Received"
+msgstr "Reçue"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_submission__state__rejected
+msgid "Rejected"
+msgstr "Rejeté"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__retry_count
+msgid "Retries"
+msgstr "Tentatives"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:405
+msgid "Safety block: Live Meta CAPI / TikTok HTTP calls are disabled during automated tests."
+msgstr "Blocage de sécurité : les appels HTTP réels vers Meta CAPI / TikTok sont désactivés pendant les tests automatisés."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__sale_order_id
+msgid "Sales Order"
+msgstr "Commande client"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__payload_json
+msgid "Sanitized Event Payload (Zero PII)"
+msgstr "Charge utile de l'événement nettoyée (sans données personnelles)"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_pixel_event_outbox_form
+msgid "Sanitized Server-Side Payload (Zero Plaintext PII)"
+msgstr "Charge utile côté serveur nettoyée (aucune donnée personnelle en clair)"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:257
+msgid "Selected Commune must belong to the selected destination Wilaya."
+msgstr "La commune choisie doit appartenir à la wilaya de destination choisie."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__event_name
+msgid "Server-Side Event"
+msgstr "Événement côté serveur"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_pixel_event_outbox_form
+msgid "Server-Side Pixel Event"
+msgstr "Événement pixel côté serveur"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_pixel_event_outbox_list
+msgid "Server-Side Pixel Event Outbox"
+msgstr "File d'envoi des événements pixel côté serveur"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__pixel_event_ids
+msgid "Server-Side Pixel Events"
+msgstr "Événements pixel côté serveur"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "Server-Side Pixel Outbox"
+msgstr "File d'envoi des pixels côté serveur"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/pixel_event_outbox.py:392
+msgid "Server-side pixel outbox events are permanent audit records and cannot be deleted."
+msgstr "Les événements de la file pixel côté serveur sont des traces d'audit permanentes et ne peuvent pas être supprimés."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__shipping_fee_dzd
+msgid "Shipping Fee (DA)"
+msgstr "Frais de livraison (DA)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_cod_submission__delivery_type__stop_desk
+msgid "Stop-Desk Pickup (Bureau Courier)"
+msgstr "Retrait en point relais Stop-Desk (bureau transporteur)"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:259
+msgid "Stop-Desk delivery is not available for Wilaya %s."
+msgstr "La livraison Stop-Desk n'est pas disponible pour la wilaya %s."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_submission.py:431
+msgid "Stop-Desk pickup is not supported for Wilaya %s."
+msgstr "Le retrait Stop-Desk n'est pas pris en charge pour la wilaya %s."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__subheadline_ar_darja
+msgid "Subheadline / Benefits (AR / Darja)"
+msgstr "Sous-titre / avantages (AR / Darja)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__subheadline_fr
+msgid "Subheadline / Benefits (FR)"
+msgstr "Sous-titre / avantages (FR)"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__idempotency_key
+msgid "Submission Idempotency Key"
+msgstr "Clé d'idempotence de la soumission"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__name
+msgid "Submission Ref"
+msgstr "Réf. soumission COD"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__state
+msgid "Submission State"
+msgstr "État de la soumission COD"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__orders_count
+msgid "Submitted COD Orders"
+msgstr "Commandes COD soumises"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__pixel_id
+msgid "Target Pixel ID"
+msgstr "ID du pixel cible"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__platform__tiktok_events
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "TikTok Events API"
+msgstr "TikTok Events API"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__tiktok_events_token_secret
+msgid "TikTok Events API Token"
+msgstr "Jeton TikTok Events API"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__tiktok_pixel_id
+msgid "TikTok Pixel ID"
+msgstr "ID du pixel TikTok"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__has_tiktok_token
+msgid "TikTok Token Configured"
+msgstr "Jeton TikTok configuré"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__tiktok_events_token_masked
+msgid "TikTok Token Status"
+msgstr "Statut du jeton TikTok"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__ttclid
+msgid "TikTok ttclid"
+msgstr "TikTok ttclid"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_submission_list
+msgid "Total COD"
+msgstr "Total COD"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_submission__total_cod_dzd
+msgid "Total COD (DA)"
+msgstr "Total COD (DA)"
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "Transport & Tracking"
+msgstr "Transport et suivi"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_pixel_event_outbox__transport_mode
+msgid "Transport Mode"
+msgstr "Mode de transport"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:422
+msgid "Unauthorized pixel secret token access refused."
+msgstr "Accès refusé : jeton secret du pixel non autorisé."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:637
+msgid "View count increment must be strictly positive."
+msgstr "L'incrément du nombre de vues doit être strictement positif."
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__event_name__ViewContent
+#: model:ir.model.fields.selection,name:alter3d_landing_cod.selection__alter3d_pixel_event_outbox__event_name__viewcontent
+msgid "ViewContent"
+msgstr "ViewContent"
+
+#. module: alter3d_landing_cod
+#: model:ir.model.fields,field_description:alter3d_landing_cod.field_alter3d_cod_funnel__whatsapp_click_to_chat_line
+msgid "WhatsApp Click-to-Chat Line"
+msgstr "Ligne WhatsApp Click-to-Chat"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:648
+msgid "Your role cannot update COD funnel analytics counters."
+msgstr "Votre rôle ne peut pas modifier les compteurs d'analyse des tunnels COD."
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "e.g. Moule Pâtisserie Ramadan — COD Landing"
+msgstr "ex. Moule pâtisserie Ramadan — page COD"
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:442
+msgid "quantity_offers_json must be a valid JSON list of quantity offers."
+msgstr "quantity_offers_json doit être une liste JSON valide d'offres de quantité."
+
+#. module: alter3d_landing_cod
+#. odoo-python
+#: code:addons/alter3d_landing_cod/models/cod_funnel.py:444
+msgid "quantity_offers_json must define at least one quantity offer."
+msgstr "quantity_offers_json doit définir au moins une offre de quantité."
+
+#. module: alter3d_landing_cod
+#: model_terms:ir.ui.view,arch_db:alter3d_landing_cod.view_alter3d_cod_funnel_form
+msgid "العربية / الدارجة"
+msgstr "العربية / الدارجة"

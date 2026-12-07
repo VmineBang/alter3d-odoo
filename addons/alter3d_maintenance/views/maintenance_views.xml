@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Equipment: machine class, hours, PM rules -->
+    <record id="view_alter3d_equipment_form_inherit" model="ir.ui.view">
+        <field name="name">alter3d.maintenance.equipment.form</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="before">
+                <div class="alert alert-warning" role="alert" invisible="alter3d_pm_due_count == 0">
+                    Preventive maintenance is due on this machine (see ALTER3D PM &amp; Hours tab).
+                </div>
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page string="ALTER3D PM &amp; Hours" name="alter3d_pm">
+                    <group>
+                        <group string="Machine">
+                            <field name="alter3d_machine_class"/>
+                            <field name="alter3d_manual_run_hours" readonly="1"/>
+                            <field name="alter3d_run_hours"/>
+                            <field name="alter3d_pm_due_count"/>
+                        </group>
+                    </group>
+                    <button name="action_alter3d_apply_default_pm_rules" type="object" string="Apply Default PM Rules for this Machine Class" class="btn-secondary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician"/>
+                    <field name="alter3d_pm_rule_ids" readonly="1">
+                        <list decoration-danger="is_due">
+                            <field name="task_type"/>
+                            <field name="interval_hours"/>
+                            <field name="interval_days"/>
+                            <field name="hours_since_done"/>
+                            <field name="days_since_done"/>
+                            <field name="is_due"/>
+                            <field name="due_reason"/>
+                        </list>
+                    </field>
+                    <field name="alter3d_hour_log_ids" readonly="1">
+                        <list>
+                            <field name="logged_at"/>
+                            <field name="logged_by"/>
+                            <field name="hours"/>
+                            <field name="counter_after"/>
+                            <field name="note"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Maintenance request: parts, completion, cost -->
+    <record id="view_alter3d_maintenance_request_form_inherit" model="ir.ui.view">
+        <field name="name">alter3d.maintenance.request.form</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_alter3d_issue_parts" type="object" string="Issue Spare Parts" class="btn-secondary" invisible="done or not alter3d_part_line_ids" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician"/>
+                <button name="action_alter3d_complete" type="object" string="Complete Maintenance" class="btn-primary" invisible="done" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician"/>
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page string="ALTER3D Parts &amp; Cost" name="alter3d_parts" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting">
+                    <group>
+                        <group>
+                            <field name="alter3d_pm_rule_id"/>
+                            <field name="alter3d_labor_hours"/>
+                            <field name="alter3d_completion_note"/>
+                            <field name="alter3d_completed_by"/>
+                            <field name="alter3d_completed_at"/>
+                        </group>
+                        <group string="Internal Cost (Owner / Manager / Finance)" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance">
+                            <field name="alter3d_labor_rate_dzd"/>
+                            <field name="alter3d_part_cost_dzd"/>
+                            <field name="alter3d_labor_cost_dzd"/>
+                            <field name="alter3d_total_cost_dzd"/>
+                        </group>
+                    </group>
+                    <field name="alter3d_part_line_ids">
+                        <list editable="bottom">
+                            <field name="product_id"/>
+                            <field name="lot_id"/>
+                            <field name="qty"/>
+                            <field name="state"/>
+                            <field name="unit_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance"/>
+                            <field name="line_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Hour log -->
+    <record id="view_alter3d_hour_log_list" model="ir.ui.view">
+        <field name="name">alter3d.equipment.hour.log.list</field>
+        <field name="model">alter3d.equipment.hour.log</field>
+        <field name="arch" type="xml">
+            <list string="Run-Hour Log">
+                <field name="logged_at"/>
+                <field name="equipment_id"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="hours"/>
+                <field name="counter_after"/>
+                <field name="logged_by"/>
+                <field name="note"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_hour_log_form" model="ir.ui.view">
+        <field name="name">alter3d.equipment.hour.log.form</field>
+        <field name="model">alter3d.equipment.hour.log</field>
+        <field name="arch" type="xml">
+            <form string="Run-Hour Entry">
+                <sheet>
+                    <group>
+                        <field name="equipment_id" options="{'no_create': True}"/>
+                        <field name="hours"/>
+                        <field name="note"/>
+                        <field name="counter_after" readonly="1"/>
+                        <field name="logged_by" readonly="1"/>
+                        <field name="logged_at" readonly="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- PM rules -->
+    <record id="view_alter3d_pm_rule_list" model="ir.ui.view">
+        <field name="name">alter3d.equipment.pm.rule.list</field>
+        <field name="model">alter3d.equipment.pm.rule</field>
+        <field name="arch" type="xml">
+            <list string="Preventive Maintenance Rules" decoration-danger="is_due">
+                <field name="equipment_id"/>
+                <field name="machine_class"/>
+                <field name="task_type"/>
+                <field name="interval_hours"/>
+                <field name="interval_days"/>
+                <field name="hours_since_done"/>
+                <field name="days_since_done"/>
+                <field name="is_due"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_pm_rule_form" model="ir.ui.view">
+        <field name="name">alter3d.equipment.pm.rule.form</field>
+        <field name="model">alter3d.equipment.pm.rule</field>
+        <field name="arch" type="xml">
+            <form string="Preventive Maintenance Rule">
+                <header>
+                    <button name="action_generate_request" type="object" string="Generate Maintenance Request" class="btn-primary" invisible="not is_due" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="equipment_id" options="{'no_create': True}"/>
+                            <field name="task_type"/>
+                            <field name="interval_hours"/>
+                            <field name="interval_days"/>
+                            <field name="active"/>
+                        </group>
+                        <group>
+                            <field name="last_done_hours"/>
+                            <field name="last_done_date"/>
+                            <field name="hours_since_done"/>
+                            <field name="days_since_done"/>
+                            <field name="is_due"/>
+                            <field name="due_reason"/>
+                            <field name="open_request_id"/>
+                        </group>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- Customer repair tickets -->
+    <record id="view_alter3d_repair_ticket_list" model="ir.ui.view">
+        <field name="name">alter3d.repair.ticket.list</field>
+        <field name="model">alter3d.repair.ticket</field>
+        <field name="arch" type="xml">
+            <list string="Customer Printer Repairs" decoration-muted="state in ('cancelled','rejected')" decoration-success="state == 'ready'">
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="customer_device"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="quote_total_dzd"/>
+                <field name="requires_owner_approval"/>
+                <field name="state" widget="badge"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_repair_ticket_form" model="ir.ui.view">
+        <field name="name">alter3d.repair.ticket.form</field>
+        <field name="model">alter3d.repair.ticket</field>
+        <field name="arch" type="xml">
+            <form string="Customer Printer Repair">
+                <header>
+                    <button name="action_diagnose" type="object" string="Record Diagnosis" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_send_quote" type="object" string="Issue Quote" class="btn-primary" invisible="state != 'diagnosed'"/>
+                    <button name="action_revise_quote" type="object" string="Revise Quote" invisible="state != 'quoted'"/>
+                    <button name="action_customer_approve" type="object" string="Customer Approved" class="btn-primary" invisible="state != 'quoted' or customer_approved"/>
+                    <button name="action_owner_approve" type="object" string="Owner Approve" class="btn-primary" invisible="state != 'quoted' or not requires_owner_approval or owner_approved_by" groups="alter3d_security.group_alter3d_owner"/>
+                    <button name="action_customer_reject" type="object" string="Customer Declined" invisible="state != 'quoted'"/>
+                    <button name="action_start_repair" type="object" string="Start Repair" class="btn-primary" invisible="state != 'approved'"/>
+                    <button name="action_issue_parts" type="object" string="Issue Parts" class="btn-secondary" invisible="state != 'in_repair'"/>
+                    <button name="action_submit_qc" type="object" string="Submit to QC" class="btn-primary" invisible="state != 'in_repair'"/>
+                    <button name="action_qc_pass" type="object" string="QC Pass" class="btn-primary" invisible="state != 'qc'"/>
+                    <button name="action_qc_fail" type="object" string="QC Fail" class="btn-secondary" invisible="state != 'qc'"/>
+                    <button name="action_deliver" type="object" string="Hand Over to Customer" class="btn-primary" invisible="state != 'ready'"/>
+                    <button name="action_cancel" type="object" string="Cancel" invisible="state not in ('draft','diagnosed','quoted','approved')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,diagnosed,quoted,approved,in_repair,qc,ready,delivered"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name" readonly="1"/></h1></div>
+                    <group>
+                        <group string="Intake">
+                            <field name="company_id" options="{'no_create': True}"/>
+                            <field name="partner_id"/>
+                            <field name="customer_device"/>
+                            <field name="serial_no"/>
+                            <field name="technician_id"/>
+                            <field name="received_at"/>
+                        </group>
+                        <group string="Approval">
+                            <field name="requires_owner_approval"/>
+                            <field name="customer_approved"/>
+                            <field name="customer_approval_ref"/>
+                            <field name="owner_approved_by"/>
+                            <field name="approval_input"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="intake_notes"/>
+                        <field name="diagnosis"/>
+                    </group>
+                    <notebook>
+                        <page string="Quote &amp; Parts" name="quote">
+                            <group>
+                                <group>
+                                    <field name="diagnostic_fee_dzd"/>
+                                    <field name="labor_hours"/>
+                                    <field name="labor_price_per_hour_dzd"/>
+                                    <field name="quote_total_dzd"/>
+                                    <field name="billable_total_dzd"/>
+                                </group>
+                                <group string="Internal Cost (Owner / Manager / Finance)" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance">
+                                    <field name="labor_cost_per_hour_dzd"/>
+                                    <field name="parts_cost_dzd"/>
+                                    <field name="labor_cost_dzd"/>
+                                    <field name="internal_cost_dzd"/>
+                                    <field name="margin_dzd"/>
+                                </group>
+                            </group>
+                            <field name="part_line_ids">
+                                <list editable="bottom">
+                                    <field name="part_class"/>
+                                    <field name="product_id"/>
+                                    <field name="lot_id"/>
+                                    <field name="qty"/>
+                                    <field name="unit_price_dzd"/>
+                                    <field name="subtotal_dzd"/>
+                                    <field name="state"/>
+                                    <field name="unit_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="QC &amp; Handover" name="qc">
+                            <group>
+                                <field name="repaired_by"/>
+                                <field name="qc_by"/>
+                                <field name="qc_at"/>
+                                <field name="qc_note"/>
+                                <field name="delivered_by"/>
+                                <field name="delivered_at"/>
+                                <field name="rejection_reason"/>
+                                <field name="cancel_reason"/>
+                                <field name="internal_note"/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_repair_ticket" model="ir.actions.act_window">
+        <field name="name">Customer Printer Repairs</field>
+        <field name="res_model">alter3d.repair.ticket</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_pm_rule" model="ir.actions.act_window">
+        <field name="name">PM Rules</field>
+        <field name="res_model">alter3d.equipment.pm.rule</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_hour_log" model="ir.actions.act_window">
+        <field name="name">Run-Hour Log</field>
+        <field name="res_model">alter3d.equipment.hour.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_machine_equipment" model="ir.actions.act_window">
+        <field name="name">Machine Fleet</field>
+        <field name="res_model">maintenance.equipment</field>
+        <field name="view_mode">kanban,list,form</field>
+    </record>
+
+    <record id="action_alter3d_machine_requests" model="ir.actions.act_window">
+        <field name="name">Maintenance Requests</field>
+        <field name="res_model">maintenance.request</field>
+        <field name="view_mode">kanban,list,form</field>
+    </record>
+
+    <record id="view_alter3d_company_maintenance_form" model="ir.ui.view">
+        <field name="name">alter3d.maintenance.company.form</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="Customer Printer Repair Policy" groups="alter3d_security.group_alter3d_owner">
+                    <field name="alter3d_repair_owner_threshold"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_maintenance_root"
+        name="ALTER3D Maintenance"
+        sequence="58"
+        web_icon="alter3d_maintenance,static/description/icon.svg"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"/>
+    <menuitem id="menu_alter3d_machine_requests" name="Maintenance Requests" parent="menu_alter3d_maintenance_root" action="action_alter3d_machine_requests" sequence="10" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"/>
+    <menuitem id="menu_alter3d_machine_fleet" name="Machine Fleet" parent="menu_alter3d_maintenance_root" action="action_alter3d_machine_equipment" sequence="20" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"/>
+    <menuitem id="menu_alter3d_pm_rules" name="PM Rules" parent="menu_alter3d_maintenance_root" action="action_alter3d_pm_rule" sequence="30" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"/>
+    <menuitem id="menu_alter3d_hour_log" name="Run-Hour Log" parent="menu_alter3d_maintenance_root" action="action_alter3d_hour_log" sequence="40" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"/>
+    <menuitem id="menu_alter3d_repair_tickets" name="Customer Printer Repairs" parent="menu_alter3d_maintenance_root" action="action_alter3d_repair_ticket" sequence="50" active="False" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"/>
+</odoo>

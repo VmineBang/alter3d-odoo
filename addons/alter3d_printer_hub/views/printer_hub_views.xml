@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Printer Fleet (P7-01, P7-04, P7-05 & INT-02) -->
+    <record id="view_alter3d_printer_kanban" model="ir.ui.view">
+        <field name="name">alter3d.printer.kanban</field>
+        <field name="model">alter3d.printer</field>
+        <field name="arch" type="xml">
+            <kanban>
+                <field name="code"/>
+                <field name="name"/>
+                <field name="printer_model"/>
+                <field name="operational_state"/>
+                <field name="telemetry_state"/>
+                <field name="active_job_filename"/>
+                <field name="printer_photo_128"/>
+                <field name="last_progress_pct"/>
+                <field name="remaining_minutes"/>
+                <field name="last_nozzle_temp_c"/>
+                <field name="last_bed_temp_c"/>
+                <field name="maintenance_due"/>
+                <templates>
+                    <t t-name="card">
+                        <div class="d-flex gap-3 align-items-start">
+                            <div class="flex-shrink-0 o_alter_printer_photo_box">
+                                <field name="printer_photo_128" widget="image" options="{'size': [88, 88]}" class="rounded border o_alter_printer_machine_photo"/>
+                            </div>
+                            <div class="flex-grow-1 min-w-0">
+                                <div class="d-flex justify-content-between align-items-center gap-1 mb-1">
+                                    <strong class="text-truncate"><field name="code"/> · <field name="name"/></strong>
+                                    <field name="operational_state" widget="badge" decoration-success="operational_state == 'idle'" decoration-info="operational_state == 'printing'" decoration-warning="operational_state == 'paused'" decoration-danger="operational_state in ('maintenance_hold', 'error')"/>
+                                </div>
+                                <div class="text-muted small mb-1">
+                                    <field name="printer_model"/> · <field name="telemetry_state" widget="badge" decoration-success="telemetry_state == 'fresh'" decoration-warning="telemetry_state == 'stale'" decoration-muted="telemetry_state == 'unknown'"/>
+                                </div>
+                                <div class="small text-truncate mb-1" t-if="record.active_job_filename.raw_value">
+                                    <field name="active_job_filename"/>
+                                </div>
+                                <div class="d-flex flex-wrap gap-2 small text-muted">
+                                    <span>Progress: <strong><field name="last_progress_pct"/>%</strong></span>
+                                    <span>Left: <strong><field name="remaining_minutes"/>m</strong></span>
+                                    <span>Nozzle: <field name="last_nozzle_temp_c"/>°C</span>
+                                    <span>Bed: <field name="last_bed_temp_c"/>°C</span>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="view_alter3d_printer_list" model="ir.ui.view">
+        <field name="name">alter3d.printer.list</field>
+        <field name="model">alter3d.printer</field>
+        <field name="arch" type="xml">
+            <list string="3D Printer Fleet" decoration-success="operational_state == 'idle' and not maintenance_due" decoration-warning="maintenance_due or telemetry_state == 'stale'" decoration-danger="operational_state in ('maintenance_hold', 'error')">
+                <field name="printer_photo_128" string="Photo" widget="alter_hover_preview"/>
+                <field name="code"/>
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="ownership_type" optional="hide"/>
+                <field name="printer_model"/>
+                <field name="active_job_filename" optional="show"/>
+                <field name="ams_slot_count" optional="hide"/>
+                <field name="installed_nozzle_mm" optional="show"/>
+                <field name="build_plate_type" optional="hide"/>
+                <field name="build_plate_clean" optional="hide"/>
+                <field name="cumulative_print_hours" sum="Total Hours" optional="show"/>
+                <field name="maintenance_due" optional="show"/>
+                <field name="telemetry_state" widget="badge" optional="show" decoration-success="telemetry_state == 'fresh'" decoration-warning="telemetry_state == 'stale'" decoration-muted="telemetry_state == 'unknown'"/>
+                <field name="operational_state" widget="badge" decoration-success="operational_state == 'idle'" decoration-info="operational_state == 'printing'" decoration-warning="operational_state == 'paused'" decoration-danger="operational_state in ('maintenance_hold', 'error')"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_printer_form" model="ir.ui.view">
+        <field name="name">alter3d.printer.form</field>
+        <field name="model">alter3d.printer</field>
+        <field name="arch" type="xml">
+            <form string="3D Printer">
+                <header>
+                    <button name="action_mark_plate_cleaned" string="Mark Build Plate Cleaned" type="object" class="btn-secondary"/>
+                    <button name="action_record_simulated_telemetry" string="Record Simulated Heartbeat" type="object" class="btn-secondary"/>
+                    <button name="action_place_maintenance_hold" string="Place Maintenance Hold" type="object" class="btn-warning" invisible="maintenance_hold" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician"/>
+                    <button name="action_release_maintenance_hold" string="Release Maintenance Hold" type="object" class="btn-primary" invisible="not maintenance_hold" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician"/>
+                    <field name="operational_state" widget="statusbar" statusbar_visible="idle,printing,paused,maintenance_hold"/>
+                </header>
+                <sheet>
+                    <field name="image_1920" widget="image" class="oe_avatar" options="{'preview_image': 'printer_photo_128'}" invisible="not image_1920"/>
+                    <field name="printer_photo_128" widget="image" class="oe_avatar" readonly="1" invisible="image_1920"/>
+                    <div class="alert alert-warning" role="alert" invisible="not maintenance_due">
+                        <field name="maintenance_banner" readonly="1"/>
+                    </div>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="code" readonly="1" class="me-2"/>
+                            <field name="name"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group string="Fleet Identity &amp; Hardware">
+                            <field name="company_id" options="{'no_create': True}"/>
+                            <field name="ownership_type"/>
+                            <field name="printer_model"/>
+                            <field name="equipment_id" readonly="1"/>
+                            <field name="lot_id"/>
+                            <field name="serial_number_display"/>
+                            <field name="ams_slot_count"/>
+                            <field name="installed_nozzle_mm"/>
+                            <field name="nozzle_material"/>
+                            <field name="build_plate_type"/>
+                            <field name="build_plate_clean"/>
+                            <field name="build_plate_cycles" readonly="1"/>
+                            <field name="image_1920" string="Custom Photo Override" widget="image" options="{'size': [64, 64]}"/>
+                        </group>
+                        <group string="Connectivity, Telemetry &amp; Maintenance">
+                            <field name="access_mode"/>
+                            <field name="firmware_version"/>
+                            <field name="ams_firmware_version"/>
+                            <field name="telemetry_state" widget="badge"/>
+                            <field name="last_telemetry_at" readonly="1"/>
+                            <field name="stale_after_seconds"/>
+                            <field name="last_nozzle_temp_c" readonly="1"/>
+                            <field name="target_nozzle_temp_c"/>
+                            <field name="last_bed_temp_c" readonly="1"/>
+                            <field name="target_bed_temp_c"/>
+                            <field name="last_progress_pct" readonly="1"/>
+                            <field name="current_layer"/>
+                            <field name="total_layers"/>
+                            <field name="remaining_minutes"/>
+                            <field name="active_job_filename"/>
+                            <field name="cumulative_print_hours" readonly="1"/>
+                            <field name="hours_since_maintenance"/>
+                            <field name="maintenance_threshold_hours"/>
+                            <field name="maintenance_hold" readonly="1"/>
+                            <field name="maintenance_banner" readonly="1"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="AMS Filament Slots" name="ams_slots">
+                            <field name="ams_slot_ids">
+                                <list editable="bottom">
+                                    <field name="slot_number" readonly="1"/>
+                                    <field name="slot_label"/>
+                                    <field name="spool_id"/>
+                                    <field name="loaded_material" readonly="1"/>
+                                    <field name="loaded_color" readonly="1"/>
+                                    <field name="remaining_grams" readonly="1"/>
+                                    <field name="is_food_contact" readonly="1"/>
+                                </list>
+                            </field>
+                        </page>
+
+                        <page string="Scheduled Print Queue" name="queue">
+                            <field name="queue_slot_ids" readonly="1">
+                                <list decoration-info="state == 'active'" decoration-success="state == 'completed'">
+                                    <field name="name"/>
+                                    <field name="job_id"/>
+                                    <field name="attempt_id"/>
+                                    <field name="ams_slot_id"/>
+                                    <field name="operator_id"/>
+                                    <field name="scheduled_start"/>
+                                    <field name="scheduled_end"/>
+                                    <field name="required_material"/>
+                                    <field name="required_nozzle_mm"/>
+                                    <field name="preflight_passed"/>
+                                    <field name="state" widget="badge"/>
+                                </list>
+                            </field>
+                        </page>
+
+                        <page string="Telemetry Observations" name="telemetry">
+                            <field name="telemetry_ids" readonly="1">
+                                <list>
+                                    <field name="observed_at"/>
+                                    <field name="source_mode"/>
+                                    <field name="printer_status"/>
+                                    <field name="progress_pct"/>
+                                    <field name="remaining_minutes"/>
+                                    <field name="nozzle_temp_c"/>
+                                    <field name="bed_temp_c"/>
+                                    <field name="ams_humidity_index"/>
+                                    <field name="error_code"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_printer" model="ir.actions.act_window">
+        <field name="name">Printer Fleet</field>
+        <field name="res_model">alter3d.printer</field>
+        <field name="view_mode">kanban,list,form</field>
+    </record>
+
+    <!-- Operator Print Queue Board (P7-02 & P7-03) -->
+    <record id="view_alter3d_printer_queue_slot_list" model="ir.ui.view">
+        <field name="name">alter3d.printer.queue.slot.list</field>
+        <field name="model">alter3d.printer.queue.slot</field>
+        <field name="arch" type="xml">
+            <list string="Operator Print Queue Board" decoration-info="state == 'active'" decoration-success="state == 'completed'" decoration-muted="state == 'cancelled'">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="printer_id"/>
+                <field name="job_id"/>
+                <field name="attempt_id" optional="hide"/>
+                <field name="ams_slot_id" optional="hide"/>
+                <field name="operator_id" optional="show"/>
+                <field name="scheduled_start" optional="show"/>
+                <field name="scheduled_end" optional="hide"/>
+                <field name="required_material" optional="show"/>
+                <field name="required_nozzle_mm" optional="hide"/>
+                <field name="preflight_passed" optional="show"/>
+                <field name="state" widget="badge" decoration-warning="state == 'scheduled'" decoration-info="state == 'active'" decoration-success="state == 'completed'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_printer_queue_slot_form" model="ir.ui.view">
+        <field name="name">alter3d.printer.queue.slot.form</field>
+        <field name="model">alter3d.printer.queue.slot</field>
+        <field name="arch" type="xml">
+            <form string="Printer Queue Slot">
+                <header>
+                    <button name="action_run_preflight_check" string="Run Pre-Flight Check" type="object" class="btn-secondary" invisible="state in ('completed', 'cancelled')"/>
+                    <button name="action_start_slot" string="Start Printing Slot" type="object" class="btn-primary" invisible="state != 'scheduled'"/>
+                    <button name="action_complete_slot" string="Complete Print Slot" type="object" class="btn-primary" invisible="state != 'active'"/>
+                    <button name="action_cancel_slot" string="Cancel Slot" type="object" class="btn-secondary" invisible="state in ('completed', 'cancelled')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="scheduled,active,completed"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="company_id" readonly="state != 'scheduled'" options="{'no_create': True}"/>
+                            <field name="printer_id" readonly="state != 'scheduled'"/>
+                            <field name="job_id" readonly="state != 'scheduled'"/>
+                            <field name="attempt_id" readonly="1"/>
+                            <field name="ams_slot_id" readonly="state != 'scheduled'"/>
+                            <field name="operator_id"/>
+                        </group>
+                        <group>
+                            <field name="scheduled_start" readonly="state != 'scheduled'"/>
+                            <field name="scheduled_end" readonly="state != 'scheduled'"/>
+                            <field name="required_material" readonly="state != 'scheduled'"/>
+                            <field name="required_nozzle_mm" readonly="state != 'scheduled'"/>
+                            <field name="preflight_passed" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Pre-Flight Check Summary">
+                        <field name="preflight_summary" nolabel="1" readonly="1"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_printer_queue_slot" model="ir.actions.act_window">
+        <field name="name">Operator Queue Board</field>
+        <field name="res_model">alter3d.printer.queue.slot</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Telemetry Log View -->
+    <record id="view_alter3d_printer_telemetry_list" model="ir.ui.view">
+        <field name="name">alter3d.printer.telemetry.list</field>
+        <field name="model">alter3d.printer.telemetry</field>
+        <field name="arch" type="xml">
+            <list string="Printer Telemetry Log" create="0" edit="0" delete="0">
+                <field name="observed_at"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="printer_id"/>
+                <field name="source_mode" optional="hide"/>
+                <field name="printer_status"/>
+                <field name="progress_pct"/>
+                <field name="remaining_minutes" optional="show"/>
+                <field name="nozzle_temp_c" optional="show"/>
+                <field name="bed_temp_c" optional="show"/>
+                <field name="ams_humidity_index" optional="hide"/>
+                <field name="error_code" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_alter3d_printer_telemetry" model="ir.actions.act_window">
+        <field name="name">Telemetry Observations</field>
+        <field name="res_model">alter3d.printer.telemetry</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <!-- ALTER3D Printers App Menu -->
+    <menuitem
+        id="menu_alter3d_printers_root"
+        name="ALTER3D Printers"
+        sequence="57"
+        web_icon="alter3d_printer_hub,static/description/icon.svg"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_technician,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"
+    />
+    <record id="menu_alter3d_printers_root" model="ir.ui.menu">
+        <field name="action" eval="False"/>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_printer_fleet"
+        name="Printer Fleet"
+        parent="menu_alter3d_printers_root"
+        action="action_alter3d_printer"
+        sequence="10"
+    />
+
+    <menuitem
+        id="menu_alter3d_printer_queue_board"
+        name="Operator Queue Board"
+        parent="menu_alter3d_printers_root"
+        action="action_alter3d_printer_queue_slot"
+        sequence="20"
+    />
+
+    <menuitem
+        id="menu_alter3d_printer_telemetry_log"
+        name="Telemetry Log"
+        parent="menu_alter3d_printers_root"
+        action="action_alter3d_printer_telemetry"
+        sequence="30"
+    />
+</odoo>

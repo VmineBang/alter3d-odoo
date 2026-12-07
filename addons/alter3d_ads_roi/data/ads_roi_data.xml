@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="seq_alter3d_ad_campaign" model="ir.sequence">
+            <field name="name">ALTER3D Paid Ad Campaign</field>
+            <field name="code">alter3d.ad.campaign</field>
+            <field name="prefix">ADS-</field>
+            <field name="padding">4</field>
+            <field name="company_id" eval="False"/>
+        </record>
+    </data>
+</odoo>

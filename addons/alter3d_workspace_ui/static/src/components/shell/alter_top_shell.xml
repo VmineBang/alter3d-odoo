@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-inherit="web.NavBar" t-inherit-mode="extension">
+        <xpath expr="//nav[hasclass('o_main_navbar')]" position="inside">
+            <AlterTopShell navBar="this"/>
+        </xpath>
+        <xpath expr="//nav[hasclass('o_main_navbar')]" position="after">
+            <AlterLateralRail navBar="this"/>
+        </xpath>
+    </t>
+
+    <t t-name="alter3d_workspace_ui.AlterAppSubNav">
+        <div
+            t-if="showSubNav"
+            class="alter-app-subnav"
+            role="navigation"
+            t-att-aria-label="currentApp ? currentApp.name : 'Sections'"
+            data-testid="alter-app-subnav"
+        >
+            <div class="alter-app-subnav-scroll">
+                <span t-if="currentApp" class="alter-subnav-app-label" t-esc="currentApp.name"/>
+                <t t-foreach="appSections" t-as="sec" t-key="sec.id">
+                    <button
+                        type="button"
+                        class="alter-subnav-pill"
+                        t-att-data-menu-xmlid="sec.xmlid"
+                        t-att-aria-expanded="sec.hasChildren ? (state.openSectionId === sec.id ? 'true' : 'false') : undefined"
+                        t-att-aria-haspopup="sec.hasChildren ? 'menu' : undefined"
+                        t-on-click="(ev) => this.onSectionClick(sec, ev)"
+                    >
+                        <span t-esc="sec.name"/>
+                        <span t-if="sec.hasChildren" class="fa fa-caret-down alter-subnav-caret" aria-hidden="true"/>
+                    </button>
+                </t>
+            </div>
+
+            <div
+                t-if="openSection"
+                class="alter-subnav-dropdown"
+                role="menu"
+                t-att-style="state.dropdownStyle"
+                data-testid="alter-subnav-dropdown"
+            >
+                <t t-foreach="openSection.items" t-as="entry" t-key="entry.id">
+                    <div
+                        t-if="entry.isGroupHeader"
+                        class="alter-subnav-group-hdr"
+                        t-att-data-menu-xmlid="entry.xmlid"
+                        t-esc="entry.name"
+                    />
+                    <button
+                        t-else=""
+                        type="button"
+                        role="menuitem"
+                        class="alter-subnav-menu-item"
+                        t-att-data-menu-xmlid="entry.xmlid"
+                        t-on-click="() => this.onSelectLeaf(entry)"
+                        t-esc="entry.name"
+                    />
+                </t>
+            </div>
+        </div>
+    </t>
+
+    <t t-name="alter3d_workspace_ui.AlterTopShell">
+        <div class="alter-top-shell" data-testid="alter-top-shell">
+            <div
+                t-if="sharedState.erpUnreachable"
+                class="alter-erp-unreachable-bar"
+                role="alert"
+                data-testid="alter-erp-unreachable-banner"
+            >
+                <span class="fa fa-exclamation-triangle alter-erp-unreachable-icon" aria-hidden="true"/>
+                <FuzzyText
+                    text="labels.erpUnreachableTitle"
+                    fontSize="13"
+                    fontWeight="700"
+                    color="shellTone === 'light' ? '#991b1b' : '#fca5a5'"
+                    baseIntensity="0.22"
+                    hoverIntensity="0.52"
+                    fuzzRange="12"
+                    disableAnimations="isReducedMotion"
+                    className="'alter-erp-unreachable-fuzzy'"
+                />
+                <button
+                    type="button"
+                    class="alter-shell-pill alter-erp-retry-btn"
+                    data-testid="alter-erp-retry-btn"
+                    t-on-click="onRetryConnection"
+                    t-esc="labels.retry"
+                />
+            </div>
+
+            <a class="alter-skip-link" href="#main" t-on-click="onSkipToContent" t-esc="labels.skip"/>
+
+            <div class="alter-global-nav">
+                <button
+                    type="button"
+                    class="alter-shell-pill alter-mobile-rail-toggle"
+                    data-testid="shell-mobile-rail-toggle"
+                    t-att-aria-expanded="isMobileRailOpen ? 'true' : 'false'"
+                    t-att-aria-label="labels.toggleNav"
+                    t-on-click="onToggleMobileRail"
+                >
+                    <span class="fa fa-bars" aria-hidden="true"/>
+                </button>
+
+                <div
+                    class="o_alter_home_cluster"
+                    t-att-data-active="isOverviewActive ? '' : undefined"
+                    t-att-data-theme="shellTone"
+                >
+                    <button
+                        type="button"
+                        class="o_alter_home_logo_btn"
+                        data-testid="shell-home-logo-btn"
+                        t-att-aria-label="labels.overview"
+                        t-att-aria-current="isOverviewActive ? 'page' : undefined"
+                        t-on-pointerenter="onLogoPointerEnter"
+                        t-on-click="onLogoClick"
+                    >
+                        <span t-ref="logoMark" class="o_alter_home_logo_mark">
+                            <img t-att-src="logoSrc" alt="Alter 3D Print" draggable="false"/>
+                        </span>
+                        <span class="o_alter_logo_overview_pop" aria-hidden="true" t-esc="labels.overview"/>
+                    </button>
+                </div>
+
+                <button
+                    type="button"
+                    t-att-class="canGoBack ? 'alter-shell-pill alter-back-pill' : 'alter-shell-pill alter-back-pill is-muted'"
+                    data-testid="shell-back-btn"
+                    t-att-aria-label="labels.back"
+                    t-att-aria-disabled="canGoBack ? undefined : 'true'"
+                    t-att-disabled="canGoBack ? undefined : 'disabled'"
+                    t-att-title="labels.back"
+                    t-on-click="onBackClick"
+                >
+                    <span class="alter-back-arrow" aria-hidden="true">←</span>
+                    <span class="alter-back-label" t-esc="labels.back"/>
+                </button>
+            </div>
+
+            <!-- Right Toolbar Ordered: [Mode] [FR/EN] [Messages] [Notifications] [User Profile Pill] -->
+            <div class="alter-shell-tools" data-testid="alter-shell-tools">
+                <button
+                    t-if="showWaRestorePill"
+                    type="button"
+                    class="alter-shell-pill alter-wa-restore-pill"
+                    data-testid="shell-wa-restore-pill"
+                    t-on-click="onRestoreWhatsApp"
+                >
+                    <span class="alter-wa-dot" aria-hidden="true"/>
+                    <span>WhatsApp</span>
+                    <span t-if="waUnreadCount > 0" class="alter-wa-badge" t-esc="waUnreadCount"/>
+                    <span class="alter-wa-restore-lbl" t-esc="labels.restore"/>
+                </button>
+
+                <!-- 1. Mode Switcher -->
+                <div class="alter-shell-dropdown alter-mode-switcher" data-testid="shell-mode-switcher">
+                    <button
+                        type="button"
+                        class="alter-shell-pill alter-shell-dropdown-trigger"
+                        data-testid="shell-mode-trigger"
+                        aria-haspopup="menu"
+                        t-att-aria-expanded="state.openMenu === 'mode' ? 'true' : 'false'"
+                        t-att-aria-label="labels.displayMode"
+                        t-on-click="() => this.toggleShellMenu('mode')"
+                    >
+                        <span t-esc="activeModeLabel"/>
+                        <span class="fa fa-caret-down alter-shell-caret" aria-hidden="true"/>
+                    </button>
+
+                    <div
+                        t-if="state.openMenu === 'mode'"
+                        class="alter-shell-popover alter-shell-dropdown-menu"
+                        role="menu"
+                        t-att-aria-label="labels.displayMode"
+                        data-testid="shell-mode-menu"
+                    >
+                        <AnimatedList
+                            className="'alter-shell-menu-list'"
+                            showGradients="false"
+                            enableArrowNavigation="true"
+                            disableAnimations="isReducedMotion"
+                        >
+                            <div class="alter-shell-menu-items">
+                                <button
+                                    t-foreach="otherModeItems"
+                                    t-as="modeOpt"
+                                    t-key="modeOpt.value"
+                                    type="button"
+                                    role="menuitem"
+                                    class="alter-shell-menu-item"
+                                    t-att-data-mode-option="modeOpt.value"
+                                    t-on-click="() => this.onSelectMode(modeOpt)"
+                                    t-esc="modeOpt.label"
+                                />
+                            </div>
+                        </AnimatedList>
+                    </div>
+                </div>
+
+                <!-- 2. Language Switcher -->
+                <div class="alter-shell-dropdown alter-lang-switcher" data-testid="shell-lang-switcher">
+                    <button
+                        type="button"
+                        class="alter-shell-pill alter-shell-dropdown-trigger alter-lang-trigger"
+                        data-testid="shell-lang-trigger"
+                        aria-haspopup="menu"
+                        t-att-aria-expanded="state.openMenu === 'lang' ? 'true' : 'false'"
+                        t-att-disabled="sharedState.switchingLang ? 'disabled' : undefined"
+                        aria-label="Language"
+                        t-on-click="() => this.toggleShellMenu('lang')"
+                    >
+                        <span t-esc="activeLangCode"/>
+                        <span class="fa fa-caret-down alter-shell-caret" aria-hidden="true"/>
+                    </button>
+
+                    <div
+                        t-if="state.openMenu === 'lang'"
+                        class="alter-shell-popover alter-shell-dropdown-menu"
+                        role="menu"
+                        aria-label="Language"
+                        data-testid="shell-lang-menu"
+                    >
+                        <AnimatedList
+                            className="'alter-shell-menu-list'"
+                            showGradients="false"
+                            enableArrowNavigation="true"
+                            disableAnimations="isReducedMotion"
+                        >
+                            <div class="alter-shell-menu-items">
+                                <button
+                                    t-foreach="otherLangItems"
+                                    t-as="langOpt"
+                                    t-key="langOpt.code"
+                                    type="button"
+                                    role="menuitem"
+                                    class="alter-shell-menu-item"
+                                    t-att-data-testid="langOpt.testid"
+                                    t-on-click="() => this.onSwitchLang(langOpt.code)"
+                                    t-esc="langOpt.label"
+                                />
+                            </div>
+                        </AnimatedList>
+                    </div>
+                </div>
+
+                <!-- 3. Messages Popover -->
+                <div class="alter-messages-wrap">
+                    <button
+                        type="button"
+                        class="alter-shell-pill alter-messages-pill"
+                        data-testid="shell-messages-btn"
+                        aria-haspopup="dialog"
+                        t-att-aria-expanded="state.openMenu === 'messages' ? 'true' : 'false'"
+                        t-att-aria-label="labels.messages"
+                        t-att-title="labels.messages"
+                        t-on-click="onToggleMessagesMenu"
+                    >
+                        <span class="fa fa-comments-o alter-msg-icon" aria-hidden="true"/>
+                        <span
+                            t-if="totalUnreadMessages > 0"
+                            class="alter-msg-badge"
+                            data-testid="shell-messages-badge"
+                            t-esc="totalUnreadMessages"
+                        />
+                    </button>
+
+                    <div
+                        t-if="state.openMenu === 'messages'"
+                        class="alter-shell-popover alter-messages-popover"
+                        role="dialog"
+                        t-att-aria-label="labels.messages"
+                        data-testid="shell-messages-popover"
+                    >
+                        <div class="alter-messages-popover__head">
+                            <span class="alter-messages-popover__title" t-esc="labels.messages"/>
+                            <div class="alter-messages-tabs" role="tablist">
+                                <button
+                                    type="button"
+                                    role="tab"
+                                    class="alter-messages-tab"
+                                    t-att-aria-selected="state.msgTab === 'all' ? 'true' : 'false'"
+                                    t-on-click="() => this.onSelectMsgTab('all')"
+                                    t-esc="labels.all"
+                                />
+                                <button
+                                    t-if="sharedState.canViewWhatsapp"
+                                    type="button"
+                                    role="tab"
+                                    class="alter-messages-tab"
+                                    t-att-aria-selected="state.msgTab === 'whatsapp' ? 'true' : 'false'"
+                                    t-on-click="() => this.onSelectMsgTab('whatsapp')"
+                                >
+                                    WhatsApp
+                                    <span t-if="waUnreadCount > 0" class="alter-msg-tab-count" t-esc="waUnreadCount"/>
+                                </button>
+                                <button
+                                    type="button"
+                                    role="tab"
+                                    class="alter-messages-tab"
+                                    t-att-aria-selected="state.msgTab === 'internal' ? 'true' : 'false'"
+                                    t-on-click="() => this.onSelectMsgTab('internal')"
+                                >
+                                    <t t-esc="labels.internal"/>
+                                    <span t-if="internalUnreadCount > 0" class="alter-msg-tab-count" t-esc="internalUnreadCount"/>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="alter-messages-popover__body">
+                            <AnimatedList
+                                t-if="visibleShellMessages.length"
+                                className="'alter-messages-animated-list'"
+                                showGradients="true"
+                                enableArrowNavigation="true"
+                                disableAnimations="isReducedMotion"
+                                replayKey="state.msgTab"
+                            >
+                                <div class="alter-messages-items">
+                                    <t t-foreach="visibleShellMessages" t-as="msg" t-key="msg.uid">
+                                        <SwipeRow
+                                            t-if="msg.source === 'whatsapp'"
+                                            actions="waSwipeActions"
+                                            item="msg"
+                                            disableAnimations="isReducedMotion"
+                                            onAction.bind="onSwipeMessageAction"
+                                            onRowClick.bind="onClickShellMessage"
+                                            className="'alter-shell-msg-swipe'"
+                                        >
+                                            <div
+                                                class="alter-shell-msg-row"
+                                                role="button"
+                                                tabindex="0"
+                                                t-att-data-source="msg.source"
+                                                t-att-data-unread="msg.unread_count > 0 ? '' : undefined"
+                                            >
+                                                <span class="alter-shell-msg-dot" aria-hidden="true"/>
+                                                <span class="alter-shell-msg-main">
+                                                    <span class="alter-shell-msg-top">
+                                                        <span class="alter-shell-msg-title" t-esc="msg.title"/>
+                                                        <span t-if="msg.time_label" class="alter-shell-msg-time" t-esc="msg.time_label"/>
+                                                    </span>
+                                                    <span t-if="msg.preview" class="alter-shell-msg-preview" t-esc="msg.preview"/>
+                                                    <span t-if="msg.line_label" class="alter-shell-msg-meta" t-esc="msg.line_label"/>
+                                                </span>
+                                                <span t-if="msg.unread_count > 0" class="alter-shell-msg-unread" t-esc="msg.unread_count"/>
+                                            </div>
+                                        </SwipeRow>
+                                        <button
+                                            t-else=""
+                                            type="button"
+                                            class="alter-shell-msg-row"
+                                            t-att-data-source="msg.source"
+                                            t-att-data-unread="msg.unread_count > 0 ? '' : undefined"
+                                            t-on-click="() => this.onClickShellMessage(msg)"
+                                        >
+                                            <span class="alter-shell-msg-dot" aria-hidden="true"/>
+                                            <span class="alter-shell-msg-main">
+                                                <span class="alter-shell-msg-top">
+                                                    <span class="alter-shell-msg-title" t-esc="msg.title"/>
+                                                    <span t-if="msg.time_label" class="alter-shell-msg-time" t-esc="msg.time_label"/>
+                                                </span>
+                                                <span t-if="msg.preview" class="alter-shell-msg-preview" t-esc="msg.preview"/>
+                                                <span t-if="msg.line_label" class="alter-shell-msg-meta" t-esc="msg.line_label"/>
+                                            </span>
+                                            <span t-if="msg.unread_count > 0" class="alter-shell-msg-unread" t-esc="msg.unread_count"/>
+                                        </button>
+                                    </t>
+                                </div>
+                            </AnimatedList>
+                            <p t-else="" class="alter-messages-empty" t-esc="labels.noMessages"/>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Notifications / Activities Bell -->
+                <div class="alter-notifications-wrap">
+                    <button
+                        type="button"
+                        class="alter-shell-pill alter-notifications-pill"
+                        data-testid="shell-notifications-btn"
+                        aria-haspopup="dialog"
+                        t-att-aria-expanded="state.openMenu === 'notifications' ? 'true' : 'false'"
+                        t-att-aria-label="labels.notifications"
+                        t-att-title="labels.notifications"
+                        t-on-click="onToggleNotificationsMenu"
+                    >
+                        <span class="fa fa-bell-o alter-notif-icon" aria-hidden="true"/>
+                        <span
+                            t-if="unreadNotificationsCount > 0"
+                            class="alter-notif-badge"
+                            data-testid="shell-notifications-badge"
+                            t-esc="unreadNotificationsCount"
+                        />
+                    </button>
+
+                    <div
+                        t-if="state.openMenu === 'notifications'"
+                        class="alter-shell-popover alter-notifications-popover"
+                        role="dialog"
+                        t-att-aria-label="labels.notifications"
+                        data-testid="shell-notifications-popover"
+                    >
+                        <div class="alter-notifications-popover__head">
+                            <span class="alter-messages-popover__title" t-esc="labels.notifications"/>
+                            <div class="alter-notifications-head-actions">
+                                <button
+                                    t-if="unreadNotificationsCount > 0"
+                                    type="button"
+                                    class="alter-notif-link-btn"
+                                    data-testid="shell-notifications-mark-read"
+                                    t-on-click="onMarkAllNotificationsRead"
+                                    t-esc="labels.markAllRead"
+                                />
+                                <button
+                                    type="button"
+                                    class="alter-notif-link-btn"
+                                    data-testid="shell-notifications-all-activities"
+                                    t-on-click="onOpenMyActivities"
+                                    t-esc="labels.myActivities"
+                                />
+                            </div>
+                        </div>
+
+                        <div class="alter-notifications-popover__body">
+                            <div t-if="notificationItems.length" class="alter-messages-items">
+                                <button
+                                    t-foreach="notificationItems"
+                                    t-as="nf"
+                                    t-key="nf.uid"
+                                    type="button"
+                                    class="alter-shell-msg-row alter-notif-row"
+                                    t-att-data-tone="nf.tone || 'neutral'"
+                                    t-on-click="() => this.onClickNotification(nf)"
+                                >
+                                    <span class="alter-shell-msg-dot alter-notif-dot" t-att-data-tone="nf.tone || 'neutral'" aria-hidden="true"/>
+                                    <span class="alter-shell-msg-main">
+                                        <span class="alter-shell-msg-top">
+                                            <span class="alter-shell-msg-title" t-esc="nf.title"/>
+                                            <span t-if="nf.time_label" class="alter-shell-msg-time" t-esc="nf.time_label"/>
+                                        </span>
+                                        <span t-if="nf.summary" class="alter-shell-msg-preview" t-esc="nf.summary"/>
+                                    </span>
+                                </button>
+                            </div>
+                            <p t-else="" class="alter-messages-empty" t-esc="labels.noNotifications"/>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. User Profile Pill (Square-Rounded Avatar + Real User Name + Uploader Popover) -->
+                <div class="alter-user-profile-wrap o_user_menu" data-testid="shell-user-profile-wrap">
+                    <button
+                        type="button"
+                        class="alter-shell-pill alter-user-profile-pill"
+                        data-testid="shell-user-profile-btn"
+                        aria-haspopup="dialog"
+                        t-att-aria-expanded="state.openMenu === 'profile' ? 'true' : 'false'"
+                        t-att-aria-label="profileDisplayName"
+                        t-on-click="onToggleProfileMenu"
+                    >
+                        <img
+                            t-if="showProfileAvatarImage"
+                            class="o_avatar o_user_avatar alter-user-avatar"
+                            t-att-src="profileAvatarUrl"
+                            t-att-alt="profileDisplayName"
+                            t-on-error="onAvatarError"
+                        />
+                        <span
+                            t-else=""
+                            class="o_avatar o_user_avatar alter-user-avatar alter-user-avatar-initials"
+                            aria-hidden="true"
+                            t-esc="profileInitials"
+                        />
+                        <span class="oe_topbar_name alter-user-name" data-testid="shell-user-name" t-esc="profileDisplayName"/>
+                        <span class="fa fa-caret-down alter-shell-caret" aria-hidden="true"/>
+                    </button>
+
+                    <div
+                        t-if="state.openMenu === 'profile'"
+                        class="alter-shell-popover alter-profile-popover"
+                        role="dialog"
+                        t-att-aria-label="labels.myProfile"
+                        data-testid="shell-user-profile-popover"
+                    >
+                        <div class="alter-profile-card">
+                            <div class="alter-profile-avatar-box">
+                                <img
+                                    t-if="showProfileAvatarImage"
+                                    class="alter-profile-avatar-lg"
+                                    t-att-src="profileAvatarUrl"
+                                    t-att-alt="profileDisplayName"
+                                    t-on-error="onAvatarError"
+                                />
+                                <span
+                                    t-else=""
+                                    class="alter-profile-avatar-lg alter-user-avatar-initials"
+                                    aria-hidden="true"
+                                    t-esc="profileInitials"
+                                />
+                                <div class="alter-profile-avatar-actions">
+                                    <input
+                                        t-ref="photoInput"
+                                        type="file"
+                                        accept="image/png,image/jpeg,image/webp"
+                                        class="d-none"
+                                        data-testid="profile-photo-file-input"
+                                        t-on-change="onPhotoFileSelected"
+                                    />
+                                    <button
+                                        type="button"
+                                        class="alter-profile-btn alter-profile-btn--primary"
+                                        data-testid="profile-upload-photo-btn"
+                                        t-att-disabled="state.profileSaving ? 'disabled' : undefined"
+                                        t-on-click="onTriggerPhotoInput"
+                                        t-esc="labels.uploadPhoto"
+                                    />
+                                    <button
+                                        t-if="hasCustomPhoto"
+                                        type="button"
+                                        class="alter-profile-btn alter-profile-btn--ghost"
+                                        data-testid="profile-remove-photo-btn"
+                                        t-att-disabled="state.profileSaving ? 'disabled' : undefined"
+                                        t-on-click="onRemoveProfilePhoto"
+                                        t-esc="labels.removePhoto"
+                                    />
+                                </div>
+                            </div>
+
+                            <form class="alter-profile-name-form" t-on-submit.prevent="onSaveProfileName">
+                                <label class="alter-profile-field-label" t-esc="labels.displayName"/>
+                                <div class="alter-profile-name-row">
+                                    <input
+                                        type="text"
+                                        maxlength="80"
+                                        class="alter-profile-name-input"
+                                        data-testid="profile-display-name-input"
+                                        t-att-value="state.profileNameDraft"
+                                        t-on-input="onProfileNameInput"
+                                        t-att-disabled="state.profileSaving ? 'disabled' : undefined"
+                                    />
+                                    <button
+                                        type="submit"
+                                        class="alter-profile-btn alter-profile-btn--save"
+                                        data-testid="profile-save-name-btn"
+                                        t-att-disabled="state.profileSaving ? 'disabled' : undefined"
+                                        t-esc="labels.save"
+                                    />
+                                </div>
+                                <small t-if="state.profileError" class="alter-profile-error" t-esc="state.profileError"/>
+                            </form>
+                        </div>
+
+                        <div t-if="allowedCompanies.length" class="alter-profile-section" data-testid="profile-company-list">
+                            <span class="alter-profile-section-lbl" t-esc="labels.company"/>
+                            <div class="alter-profile-company-items">
+                                <button
+                                    t-foreach="allowedCompanies"
+                                    t-as="co"
+                                    t-key="co.id"
+                                    type="button"
+                                    class="alter-shell-menu-item alter-profile-company-btn"
+                                    t-att-data-active="co.id === activeCompanyId ? '' : undefined"
+                                    t-att-data-testid="'profile-company-' + co.id"
+                                    t-on-click="() => this.onSwitchCompany(co.id)"
+                                >
+                                    <span class="alter-profile-company-dot" aria-hidden="true"/>
+                                    <span class="alter-profile-company-name" t-esc="co.name"/>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="alter-profile-divider" role="separator"/>
+
+                        <div class="alter-shell-menu-items">
+                            <button
+                                type="button"
+                                class="alter-shell-menu-item"
+                                data-testid="profile-preferences-btn"
+                                t-on-click="onOpenPreferences"
+                            >
+                                <span class="fa fa-sliders alter-profile-item-icon" aria-hidden="true"/>
+                                <span t-esc="labels.preferences"/>
+                            </button>
+                            <button
+                                type="button"
+                                class="alter-shell-menu-item alter-profile-logout-item"
+                                data-testid="profile-logout-btn"
+                                t-on-click="onLogout"
+                            >
+                                <span class="fa fa-sign-out alter-profile-item-icon" aria-hidden="true"/>
+                                <span t-esc="labels.logout"/>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                t-if="dirtyPrompt"
+                class="alter-dirty-modal-backdrop"
+                role="presentation"
+                data-testid="alter-dirty-leave-modal"
+            >
+                <div class="alter-dirty-modal" role="dialog" aria-modal="true" t-att-aria-label="labels.unsavedTitle">
+                    <h3 class="alter-dirty-modal__title" t-esc="labels.unsavedTitle"/>
+                    <p class="alter-dirty-modal__body" t-esc="labels.unsavedBody"/>
+                    <div class="alter-dirty-modal__actions">
+                        <button
+                            type="button"
+                            class="alter-shell-pill alter-dirty-btn alter-dirty-btn--cancel"
+                            data-testid="dirty-leave-cancel"
+                            t-att-disabled="dirtyPrompt.resolving ? 'disabled' : undefined"
+                            t-on-click="onCancelDirtyLeave"
+                            t-esc="labels.cancel"
+                        />
+                        <button
+                            type="button"
+                            class="alter-shell-pill alter-dirty-btn alter-dirty-btn--discard"
+                            data-testid="dirty-leave-discard"
+                            t-att-disabled="dirtyPrompt.resolving ? 'disabled' : undefined"
+                            t-on-click="onDiscardDirtyLeave"
+                            t-esc="labels.discard"
+                        />
+                        <button
+                            type="button"
+                            class="alter-shell-pill alter-dirty-btn alter-dirty-btn--save"
+                            data-testid="dirty-leave-save"
+                            t-att-disabled="dirtyPrompt.resolving ? 'disabled' : undefined"
+                            t-on-click="onSaveDirtyLeave"
+                            t-esc="labels.save"
+                        />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,1128 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_social_hub
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_comment_form
+msgid "1-Tap Approve & Send Reply"
+msgstr "Approuver et répondre en 1 clic"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_post__content_format__story
+msgid "24h Story"
+msgstr "Story 24 h"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__subscribers_growth_30d
+msgid "30-Day Subscriber Growth"
+msgstr "Croissance des abonnés (30 jours)"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_metric_snapshot__views_count
+msgid "30-Day Views"
+msgstr "Vues cumulées (30 jours)"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__total_views_30d
+msgid "30-Day Views / Reach"
+msgstr "Vues / portée (30 j)"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_kanban
+msgid "30d Growth"
+msgstr "Croissance 30j"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_kanban
+msgid "30d Views"
+msgstr "Vues 30j"
+
+#. module: alter3d_social_hub
+#: model:ir.model,name:alter3d_social_hub.model_alter3d_social_account
+msgid "ALTER3D Connected Social Media Account"
+msgstr "Compte de réseau social connecté ALTER3D"
+
+#. module: alter3d_social_hub
+#: model:ir.model,name:alter3d_social_hub.model_alter3d_social_post
+msgid "ALTER3D Hybrid Social Post & Reel"
+msgstr "Publication et Reel hybrides ALTER3D"
+
+#. module: alter3d_social_hub
+#: model:ir.model,name:alter3d_social_hub.model_alter3d_social_metric_snapshot
+msgid "ALTER3D Social Account Metric Snapshot"
+msgstr "Relevé des indicateurs du compte social ALTER3D"
+
+#. module: alter3d_social_hub
+#: model:ir.model,name:alter3d_social_hub.model_alter3d_social_comment
+msgid "ALTER3D Social Comment & DM Triage"
+msgstr "Tri hybride des commentaires et messages privés ALTER3D"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_form
+msgid "API Transport & Credentials"
+msgstr "Transport API et identifiants"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__name
+msgid "Account Label"
+msgstr "Nom du compte"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_comment.py:151
+msgid "Active user required for social comment triage."
+msgstr "Un utilisateur actif est requis pour trier les commentaires des réseaux sociaux."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:157
+msgid "Active user required to approve or publish social posts."
+msgstr "Un utilisateur actif est requis pour approuver ou publier des publications sur les réseaux sociaux."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:281
+msgid "Already published posts cannot be cancelled locally."
+msgstr "Une publication déjà publiée ne peut pas être annulée localement."
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_post_form
+msgid "Approval & Product Link"
+msgstr "Validation et produit lié"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_post__publish_mode__manual_approve_now
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_post_form
+msgid "Approve & Publish Immediately"
+msgstr "Approuver et publier immédiatement"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_post_form
+msgid "Approve Calendar Auto-Publish"
+msgstr "Approuver le créneau de publication automatique"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_comment__state__human_approved_sent
+msgid "Approved & Replied"
+msgstr "Approuvé et répondu"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__approved_at
+msgid "Approved At"
+msgstr "Approuvé le"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__approved_by
+msgid "Approved By"
+msgstr "Approuvé par"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_post__publish_mode__approved_calendar_auto
+msgid "Approved Calendar Auto-Publish"
+msgstr "Publication automatique du calendrier approuvée"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_post__state__scheduled_approved
+msgid "Approved for Auto-Publish"
+msgstr "Approuvé pour la publication automatique"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__product_media_ids
+msgid "Attached Product Gallery Media"
+msgstr "Médias de la galerie produit associés"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__author_handle
+msgid "Author @Handle"
+msgstr "@Pseudo de l'auteur"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_comment__state__auto_replied
+msgid "Auto-Replied + DM Sent (FAQ)"
+msgstr "Réponse automatique et message privé envoyés (FAQ)"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__is_calendar_approved
+msgid "Calendar Slot Approved"
+msgstr "Créneau du calendrier approuvé"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_post_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_post__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:201
+msgid "Cancelled social posts cannot be published."
+msgstr "Une publication annulée ne peut pas être publiée."
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_post_form
+msgid "Caption & Hashtags"
+msgstr "Légende et hashtags"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__caption_body
+msgid "Caption (FR / Darja / EN)"
+msgstr "Légende (FR / Darja / EN)"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_metric_snapshot__captured_at
+msgid "Captured At"
+msgstr "Capturé le"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_post_form
+msgid "Channel & Publishing Mode"
+msgstr "Canal et mode de publication"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__name
+msgid "Comment Ref"
+msgstr "Réf. du commentaire"
+
+#. module: alter3d_social_hub
+#: model:ir.actions.act_window,name:alter3d_social_hub.action_alter3d_social_comment
+msgid "Comments & 1-Tap Approval Queue"
+msgstr "Commentaires et file de validation en 1 clic"
+
+#. module: alter3d_social_hub
+#: model:ir.ui.menu,name:alter3d_social_hub.menu_alter3d_social_comments
+msgid "Comments & 1-Tap Queue"
+msgstr "Commentaires et file en 1 clic"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_comment_list
+msgid "Comments & DM Triage Queue"
+msgstr "Commentaires et file de tri des messages privés"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__comment_ids
+msgid "Comments & DMs"
+msgstr "Commentaires et messages privés"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__company_id
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__company_id
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_metric_snapshot__company_id
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_form
+msgid "Connected Social Media Account"
+msgstr "Compte de réseau social connecté"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_list
+msgid "Connected Social Media Accounts"
+msgstr "Comptes de réseaux sociaux connectés"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__content_format
+msgid "Content Format"
+msgstr "Format du contenu"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_comment.py:153
+msgid "Cross-company social comment moderation is forbidden."
+msgstr "La modération de commentaires d'une autre société est interdite."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:434
+msgid "Cross-company social metric sync is forbidden."
+msgstr "La synchronisation des indicateurs d'une autre société est interdite."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:159
+msgid "Cross-company social post approval is forbidden."
+msgstr "L'approbation de publications d'une autre société est interdite."
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_comment__classification__custom_or_sensitive
+msgid "Custom Quote, Complaint or Sensitive (-> 1-Tap Human Approval)"
+msgstr "Devis sur mesure, réclamation ou sujet sensible (→ validation humaine en 1 clic)"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_comment_form
+msgid "Customer Message & Replies"
+msgstr "Message du client et réponses"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__dm_followup_sent
+msgid "DM Follow-Up Sent"
+msgstr "Message privé de relance envoyé"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,help:alter3d_social_hub.field_alter3d_social_account__transport_mode
+msgid "Defaults strictly to Dry-Run / Simulation so zero external HTTP calls execute during tests."
+msgstr "Par défaut en simulation, afin qu'aucun appel HTTP externe ne soit exécuté pendant les tests."
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_comment__interaction_channel__direct_message
+msgid "Direct Message (DM)"
+msgstr "Message privé (DM)"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_post__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_account__transport_mode__simulation
+msgid "Dry-Run / Simulation (Offline Safe)"
+msgstr "Simulation locale (hors ligne, sans risque)"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_kanban
+msgid "Engagement"
+msgstr "Engagement"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__engagement_rate_pct
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_metric_snapshot__engagement_rate_pct
+msgid "Engagement Rate (%)"
+msgstr "Taux d'engagement (%)"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:345
+msgid "Engagement rate percentage must be between 0% and 100%."
+msgstr "Le taux d'engagement doit être compris entre 0 % et 100 %."
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_account__platform__facebook
+msgid "Facebook"
+msgstr "Facebook"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__product_tmpl_id
+msgid "Featured Product"
+msgstr "Produit mis en avant"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__handle
+msgid "Handle / @Username"
+msgstr "Identifiant / @pseudo"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__hashtags
+msgid "Hashtags"
+msgstr "Hashtags"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_form
+msgid "Historical Metric Snapshots"
+msgstr "Historique des indicateurs"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__snapshot_ids
+msgid "Historical Subscriber Snapshots"
+msgstr "Historique des abonnés"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_comment_form
+msgid "Hybrid Comment & DM Triage"
+msgstr "Tri hybride des commentaires et messages privés"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_post_list
+msgid "Hybrid Posts, Reels & Calendar"
+msgstr "Publications, Reels et calendrier hybrides"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_post_form
+msgid "Hybrid Social Post / Reel"
+msgstr "Publication / Reel hybride"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_comment_form
+msgid "Ignore"
+msgstr "Ignorer"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_comment__state__ignored
+msgid "Ignored"
+msgstr "Ignoré"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_comment_form
+msgid "Inbound Comment / DM"
+msgstr "Commentaire / message privé entrant"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__comment_text
+msgid "Inbound Comment / Message"
+msgstr "Commentaire / message reçu"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_account__platform__instagram
+msgid "Instagram"
+msgstr "Instagram"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__interaction_channel
+msgid "Interaction Type"
+msgstr "Type d'interaction"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__last_synced_at
+msgid "Last Synced At"
+msgstr "Dernière synchronisation"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_account__platform__linkedin
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_account__transport_mode__live
+msgid "Live Platform Graph API"
+msgstr "API Graph en réel"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_form
+msgid "Live Subscribers, Reach & Engagement"
+msgstr "Abonnés, portée et engagement en direct"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_post_form
+msgid "Load Product Gallery Media"
+msgstr "Charger les médias de la galerie produit"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__moderated_at
+msgid "Moderated At"
+msgstr "Modéré le"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__moderated_by
+msgid "Moderated By"
+msgstr "Modéré par"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_post__content_format__carousel
+msgid "Multi-Photo Carousel"
+msgstr "Carrousel multi-photos"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_comment__state__new
+msgid "New Inbound"
+msgstr "Nouveau message reçu"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__access_token_secret
+msgid "OAuth / Graph Access Token"
+msgstr "Jeton d'accès OAuth / Graph"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:238
+msgid "Only Draft posts can be approved for scheduled auto-publishing."
+msgstr "Seules les publications en brouillon peuvent être approuvées pour la publication automatique planifiée."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_comment.py:249
+msgid "Only New or Pending Human Approval comments can be approved and sent."
+msgstr "Seuls les commentaires nouveaux ou en attente de validation humaine peuvent être approuvés et envoyés."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:369
+msgid "Only Operational Owners or Managers may create or edit connected social accounts."
+msgstr "Seuls les propriétaires opérationnels ou les responsables peuvent créer ou modifier des comptes de réseaux sociaux connectés."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:440
+msgid "Only Owner, Manager, or Sales may sync social account metrics."
+msgstr "Seuls le propriétaire, un responsable ou un commercial peuvent synchroniser les indicateurs des comptes sociaux."
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__sequence
+msgid "Order"
+msgstr "Commande"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__live_authorized
+msgid "Owner Authorized Live API"
+msgstr "API réelle autorisée par le propriétaire"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_form
+msgid "Owner-Only Graph OAuth Secrets"
+msgstr "Secrets OAuth Graph (propriétaire uniquement)"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_comment__state__pending_human_approval
+msgid "Pending 1-Tap Human Approval"
+msgstr "En attente de validation humaine en 1 clic"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__platform
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_metric_snapshot__platform
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__platform
+msgid "Platform"
+msgstr "Plateforme"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_form
+msgid "Platform Identity"
+msgstr "Identité de la plateforme"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__external_post_ref
+msgid "Platform Post ID"
+msgstr "ID de la publication sur la plateforme"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__name
+msgid "Post Title / Hook"
+msgstr "Titre / accroche de la publication"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_kanban
+msgid "Posts"
+msgstr "Publications"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__post_ids
+msgid "Posts & Reels"
+msgstr "Publications et Reels"
+
+#. module: alter3d_social_hub
+#: model:ir.actions.act_window,name:alter3d_social_hub.action_alter3d_social_post
+#: model:ir.ui.menu,name:alter3d_social_hub.menu_alter3d_social_posts
+msgid "Posts, Reels & Calendar"
+msgstr "Publications, Reels et calendrier"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__suggested_dm_followup
+msgid "Private DM Draft / Sent"
+msgstr "Message privé : brouillon / envoyé"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_post_form
+msgid "Product Gallery Media"
+msgstr "Galerie produit"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_comment.py:251
+msgid "Provide a Public Reply or Private DM message before approving."
+msgstr "Rédigez une réponse publique ou un message privé avant d'approuver."
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_comment__interaction_channel__public_comment
+msgid "Public Comment"
+msgstr "Commentaire public"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__profile_url
+msgid "Public Profile URL"
+msgstr "Lien du profil public"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__suggested_public_reply
+msgid "Public Reply Draft / Sent"
+msgstr "Réponse publique : brouillon / envoyée"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__public_reply_sent
+msgid "Public Reply Sent"
+msgstr "Réponse publique envoyée"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_post__state__published
+msgid "Published"
+msgstr "Publié"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__published_at
+msgid "Published At"
+msgstr "Publié le"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__published_by
+msgid "Published By"
+msgstr "Publié par"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:180
+msgid "Published social posts are locked and cannot be overwritten."
+msgstr "Une publication déjà publiée est verrouillée et ne peut pas être écrasée."
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__publish_mode
+msgid "Publishing Mode (SOCIAL-01)"
+msgstr "Mode de publication"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__state
+msgid "Publishing State"
+msgstr "État de publication"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:147
+msgid "RC-2: Direct modification of social post approval/publish state is forbidden."
+msgstr "RC-2 : la modification directe de l'état d'approbation ou de publication d'une publication sociale est interdite."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_comment.py:141
+msgid "RC-2: Direct mutation of social comment moderation state is forbidden."
+msgstr "RC-2 : la modification directe de l'état de modération d'un commentaire social est interdite."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_comment.py:179
+msgid "RC-2: Inbound social comments cannot forge moderation/sent flags on create."
+msgstr "RC-2 : les commentaires sociaux entrants ne peuvent pas forcer les indicateurs de modération ou d'envoi à la création."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:172
+msgid "RC-2: Social posts must start in Draft without forged approval flags."
+msgstr "RC-2 : les publications sociales doivent démarrer en brouillon, sans indicateur d'approbation forcé."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_comment.py:195
+msgid "RC-2: Use Triage / 1-Tap Approve actions instead of direct state writes."
+msgstr "RC-2 : utilisez les actions de tri ou d'approbation en 1 clic plutôt que d'écrire directement l'état."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:178
+msgid "RC-2: Use the SOCIAL-01 approval/publish actions instead of direct state writes."
+msgstr "RC-2 : utilisez les actions d'approbation et de publication SOCIAL-01 plutôt que d'écrire directement l'état."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:219
+msgid "RC-4: Exporting social OAuth token fields is forbidden."
+msgstr "RC-4 : l'export des champs de jeton OAuth social est interdit."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:270
+#: code:addons/alter3d_social_hub/models/social_account.py:275
+msgid "RC-4: Filtering aggregates on social OAuth secret fields is forbidden."
+msgstr "RC-4 : le filtrage des agrégats sur les champs secrets OAuth social est interdit."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:265
+msgid "RC-4: Grouping or aggregating social OAuth secret fields is forbidden."
+msgstr "RC-4 : le regroupement ou l'agrégation des champs secrets OAuth social est interdit."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:254
+msgid "RC-4: Ordering by social OAuth secret fields is forbidden."
+msgstr "RC-4 : le tri sur les champs secrets OAuth social est interdit."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:230
+#: code:addons/alter3d_social_hub/models/social_account.py:238
+#: code:addons/alter3d_social_hub/models/social_account.py:242
+msgid "RC-4: Searching or filtering on social OAuth secret fields is forbidden."
+msgstr "RC-4 : la recherche ou le filtrage sur les champs secrets OAuth social est interdit."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:183
+#: code:addons/alter3d_social_hub/models/social_account.py:194
+msgid "RC-4: Social OAuth credentials are restricted strictly to Operational Owners."
+msgstr "RC-4 : les identifiants OAuth social sont réservés aux propriétaires opérationnels."
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__received_at
+msgid "Received At"
+msgstr "Reçu le"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_post__content_format__reel_short
+msgid "Reel / TikTok / Short Video"
+msgstr "Reel / TikTok / vidéo courte"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__post_id
+msgid "Related Post / Reel"
+msgstr "Publication / Reel associé"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_post_form
+msgid "Run Due Auto-Publish"
+msgstr "Lancer les publications automatiques échues"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_comment_form
+msgid "Run Hybrid Triage (FAQ Auto-Reply vs Queue)"
+msgstr "Lancer le tri hybride (réponse auto FAQ ou file)"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__classification
+msgid "SOCIAL-01 Classification"
+msgstr "Classification"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:256
+msgid "SOCIAL-01 Guardrail: Auto-publishing is strictly blocked unless publish_mode is approved_calendar_auto and is_calendar_approved is True."
+msgstr "Garde-fou SOCIAL-01 : la publication automatique est bloquée sauf si publish_mode vaut approved_calendar_auto et si is_calendar_approved est vrai."
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_comment_form
+msgid "Triage & Dispatch"
+msgstr "Tri et envoi"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_comment.py:159
+msgid "SOCIAL-01: Only Owner, Manager, or Sales may triage or reply to social comments."
+msgstr "SOCIAL-01 : seuls le propriétaire, un responsable ou un commercial peuvent trier les commentaires sociaux ou y répondre."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:164
+msgid "SOCIAL-01: Only an Operational Owner or Manager may approve or publish social posts."
+msgstr "SOCIAL-01 : seul un propriétaire opérationnel ou un responsable peut approuver ou publier des publications sociales."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:349
+msgid "SOCIAL-01: Switching social account transport to Live requires Operational Owner authorization and a configured OAuth / Graph Access Token."
+msgstr "SOCIAL-01 : passer le transport du compte social en réel exige l'autorisation d'un propriétaire opérationnel et un jeton d'accès OAuth / Graph configuré."
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__scheduled_at
+msgid "Scheduled Publish Time"
+msgstr "Date et heure de publication planifiée"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:261
+msgid "Scheduled Publish Time has not been reached yet."
+msgstr "La date et l'heure de publication planifiée ne sont pas encore atteintes."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:236
+msgid "Scheduled Publish Time is mandatory for calendar auto-publishing."
+msgstr "La date et l'heure de publication planifiée sont obligatoires pour la publication automatique du calendrier."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:187
+msgid "Select a Featured Product first to pull gallery media."
+msgstr "Sélectionnez d'abord un produit mis en avant pour récupérer les médias de la galerie."
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_post__content_format__single_image
+msgid "Single Studio Photo"
+msgstr "Photo studio unique"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__account_id
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_metric_snapshot__account_id
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_post__account_id
+msgid "Social Account"
+msgstr "Compte social"
+
+#. module: alter3d_social_hub
+#: model:ir.actions.act_window,name:alter3d_social_hub.action_alter3d_social_account
+#: model:ir.ui.menu,name:alter3d_social_hub.menu_alter3d_social_accounts
+msgid "Social Accounts & Subscribers"
+msgstr "Comptes sociaux et abonnés"
+
+#. module: alter3d_social_hub
+#: model:ir.ui.menu,name:alter3d_social_hub.menu_alter3d_social_hub_root
+msgid "Social Hub & Subscribers"
+msgstr "Réseaux sociaux et abonnés"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__platform
+msgid "Social Platform"
+msgstr "Plateforme sociale"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_comment__classification__faq_price_wilaya
+msgid "Standard FAQ (Price / Wilaya / Delivery -> Auto-Reply + DM)"
+msgstr "FAQ standard (prix / wilaya / livraison → réponse auto + message privé)"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:343
+msgid "Subscriber, post, view, and unread message counts cannot be negative."
+msgstr "Les nombres d'abonnés, de publications, de vues et de messages non lus ne peuvent pas être négatifs."
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_kanban
+msgid "Subscribers"
+msgstr "Abonnés"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__subscribers_count
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_metric_snapshot__subscribers_count
+msgid "Subscribers / Followers"
+msgstr "Abonnés"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_post.py:234
+msgid "Switch publish_mode to Approved Calendar Auto-Publish before approving a slot."
+msgstr "Passez publish_mode sur « Publication automatique du calendrier approuvée » avant d'approuver un créneau."
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_form
+msgid "Sync Subscribers & Metrics"
+msgstr "Synchroniser abonnés et statistiques"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_account__platform__tiktok
+msgid "TikTok"
+msgstr "TikTok"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__has_live_credentials
+msgid "Token Configured"
+msgstr "Jeton configuré"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__access_token_masked
+msgid "Token Status"
+msgstr "Statut du jeton"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__posts_count
+msgid "Total Posts / Reels"
+msgstr "Publications / Reels au total"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__transport_mode
+msgid "Transport Mode"
+msgstr "Mode de connexion API"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_form
+msgid "Transport Safety"
+msgstr "Sécurité du transport"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_comment__state
+msgid "Triage State"
+msgstr "État du tri"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:320
+msgid "Unauthorized social credential access refused."
+msgstr "Accès refusé : identifiants sociaux non autorisés."
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__messages_unread_count
+msgid "Unread Comments & DMs"
+msgstr "Commentaires et messages privés non lus"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:364
+msgid "User is not granted access to the social account owning company."
+msgstr "Cet utilisateur n'a pas accès à la société propriétaire du compte social."
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__webhook_verify_secret
+msgid "Webhook Signing / Verify Secret"
+msgstr "Secret de signature / vérification du webhook"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_account__platform__x_twitter
+msgid "X / Twitter"
+msgstr "X / Twitter"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_account__platform__youtube
+msgid "YouTube"
+msgstr "YouTube"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Meta Page / Instagram ID"
+msgstr "ID Page Meta / Instagram"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Connection Detail / Error"
+msgstr "Détail / erreur de connexion"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_form
+msgid "Owner-Only Meta Graph Secrets"
+msgstr "Secrets Meta Graph (propriétaire)"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:572
+msgid "Meta Graph connection error on configured Page/Instagram ID."
+msgstr "Erreur de connexion Meta Graph sur l'ID Page/Instagram configuré."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Telegram Chat / Channel ID"
+msgstr "ID de discussion / canal Telegram"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Meta (Facebook / Instagram / Messenger)"
+msgstr "Meta (Facebook / Instagram / Messenger)"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Not connected"
+msgstr "Non connecté"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Search Social Accounts"
+msgstr "Rechercher un compte social"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Configure Meta App ID and Page / Instagram ID."
+msgstr "Configurez l'ID d'application Meta et l'ID Page / Instagram."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Connected"
+msgstr "Connecté"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "SOCIAL-01: Switching social account transport to Live requires Operational Owner authorization and a configured OAuth / Bot Access Token."
+msgstr "SOCIAL-01 : passer le transport du compte social en réel exige l'autorisation d'un propriétaire opérationnel et un jeton d'accès OAuth / bot configuré."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Telegram"
+msgstr "Telegram"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Configure Telegram Bot Username and Chat / Channel ID."
+msgstr "Configurez le nom d'utilisateur du bot Telegram et l'ID de discussion / canal."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:550
+msgid "Cross-company social connection check is forbidden."
+msgstr "La vérification de connexion sociale d'une autre société est interdite."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Telegram Configuration"
+msgstr "Configuration Telegram"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Messenger"
+msgstr "Messenger"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:556
+msgid "Only Owner, Manager, or Sales may verify social account connections."
+msgstr "Seuls le propriétaire, un responsable ou un commercial peuvent vérifier les connexions des comptes sociaux."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Telegram Token Status"
+msgstr "Statut du jeton Telegram"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Telegram Token Configured"
+msgstr "Jeton Telegram configuré"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Check Connection"
+msgstr "Vérifier la connexion"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Telegram Bot & Channel"
+msgstr "Bot et canal Telegram"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Error"
+msgstr "Erreur"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_form
+msgid "Owner-Only Telegram Bot Secrets"
+msgstr "Secrets du bot Telegram (propriétaire)"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Telegram Bot Token"
+msgstr "Jeton du bot Telegram"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:600
+msgid "Channel connection verification failed."
+msgstr "La vérification de la connexion du canal a échoué."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Meta Graph Identity"
+msgstr "Identité Meta Graph"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Meta Configuration (FB / IG / Messenger)"
+msgstr "Configuration Meta (FB / IG / Messenger)"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Meta App ID"
+msgstr "ID d'application Meta"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Telegram Bot Username"
+msgstr "Nom d'utilisateur du bot Telegram"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "Connection State"
+msgstr "État de la connexion"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:589
+msgid "Telegram Bot connection error on configured Chat / Channel ID."
+msgstr "Erreur de connexion du bot Telegram sur l'ID de discussion / canal configuré."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:1
+msgid "YouTube (Legacy Archived)"
+msgstr "YouTube (ancien, archivé)"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:405
+msgid "YouTube is retired from the product UI and cannot be created or activated."
+msgstr "YouTube est retiré de l'interface produit et ne peut être ni créé ni activé."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:578
+msgid "Configure Meta App ID, Page / Instagram ID, and OAuth Access Token."
+msgstr "Configurez l'ID d'application Meta, l'ID Page / Instagram et le jeton d'accès OAuth."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:595
+msgid "Configure Telegram Bot Username, Chat / Channel ID, and Bot Token."
+msgstr "Configurez le nom d'utilisateur du bot Telegram, l'ID de discussion / canal et le jeton du bot."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:606
+msgid "Configure account handle and OAuth Access Token."
+msgstr "Configurez l'identifiant du compte et le jeton d'accès OAuth."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:575
+msgid "Verified (Simulated probe)"
+msgstr "Vérifié (sonde simulée)"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields.selection,name:alter3d_social_hub.selection__alter3d_social_account__connection_state__on_hold
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_search
+msgid "On hold (En pause)"
+msgstr "En pause"
+
+#. module: alter3d_social_hub
+#: model:ir.model.fields,field_description:alter3d_social_hub.field_alter3d_social_account__is_on_hold
+msgid "On Hold (En pause)"
+msgstr "En pause"
+
+#. module: alter3d_social_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_social_hub.view_alter3d_social_account_form
+msgid "Put On Hold (En pause)"
+msgstr "Mettre en pause"
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:555
+msgid "On hold — awaiting social account access."
+msgstr "En pause — en attente de l'accès au compte social."
+
+#. module: alter3d_social_hub
+#. odoo-python
+#: code:addons/alter3d_social_hub/models/social_account.py:550
+msgid "Switch transport back to simulation before placing a live social channel on hold."
+msgstr "Repassez le transport en simulation avant de mettre en pause un canal social réel."

@@ -1,0 +1,21 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cod_funnel_owner,alter3d.cod.funnel owner,model_alter3d_cod_funnel,alter3d_security.group_alter3d_owner,1,1,1,1
+access_cod_funnel_manager,alter3d.cod.funnel manager,model_alter3d_cod_funnel,alter3d_security.group_alter3d_manager,1,1,1,0
+access_cod_funnel_sales_read,alter3d.cod.funnel sales read,model_alter3d_cod_funnel,alter3d_security.group_alter3d_sales,1,0,0,0
+access_cod_funnel_finance_read,alter3d.cod.funnel finance read,model_alter3d_cod_funnel,alter3d_security.group_alter3d_finance,1,0,0,0
+access_cod_funnel_shipping_read,alter3d.cod.funnel shipping read,model_alter3d_cod_funnel,alter3d_security.group_alter3d_shipping,1,0,0,0
+access_cod_funnel_reporting_read,alter3d.cod.funnel reporting read,model_alter3d_cod_funnel,alter3d_security.group_alter3d_reporting,1,0,0,0
+access_cod_funnel_partner_read,alter3d.cod.funnel partner read,model_alter3d_cod_funnel,alter3d_security.group_alter3d_partner,1,0,0,0
+access_cod_submission_owner,alter3d.cod.submission owner,model_alter3d_cod_submission,alter3d_security.group_alter3d_owner,1,1,1,1
+access_cod_submission_manager,alter3d.cod.submission manager,model_alter3d_cod_submission,alter3d_security.group_alter3d_manager,1,1,1,1
+access_cod_submission_sales,alter3d.cod.submission sales,model_alter3d_cod_submission,alter3d_security.group_alter3d_sales,1,1,1,0
+access_cod_submission_shipping_read,alter3d.cod.submission shipping read,model_alter3d_cod_submission,alter3d_security.group_alter3d_shipping,1,0,0,0
+access_cod_submission_finance_read,alter3d.cod.submission finance read,model_alter3d_cod_submission,alter3d_security.group_alter3d_finance,1,0,0,0
+access_cod_submission_reporting_read,alter3d.cod.submission reporting read,model_alter3d_cod_submission,alter3d_security.group_alter3d_reporting,1,0,0,0
+access_cod_submission_partner_read,alter3d.cod.submission partner read,model_alter3d_cod_submission,alter3d_security.group_alter3d_partner,1,0,0,0
+access_pixel_outbox_owner,alter3d.pixel.event.outbox owner,model_alter3d_pixel_event_outbox,alter3d_security.group_alter3d_owner,1,1,1,0
+access_pixel_outbox_manager,alter3d.pixel.event.outbox manager,model_alter3d_pixel_event_outbox,alter3d_security.group_alter3d_manager,1,1,1,0
+access_pixel_outbox_sales,alter3d.pixel.event.outbox sales,model_alter3d_pixel_event_outbox,alter3d_security.group_alter3d_sales,1,1,1,0
+access_pixel_outbox_finance_read,alter3d.pixel.event.outbox finance read,model_alter3d_pixel_event_outbox,alter3d_security.group_alter3d_finance,1,0,0,0
+access_pixel_outbox_reporting_read,alter3d.pixel.event.outbox reporting read,model_alter3d_pixel_event_outbox,alter3d_security.group_alter3d_reporting,1,0,0,0
+access_pixel_outbox_partner_read,alter3d.pixel.event.outbox partner read,model_alter3d_pixel_event_outbox,alter3d_security.group_alter3d_partner,1,0,0,0

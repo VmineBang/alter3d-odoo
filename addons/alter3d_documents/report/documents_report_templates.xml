@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="alter3d_brand_svg_styles">
+        <style>
+            @page { margin: 0mm; }
+            html, body, #wrapwrap, main, body.container, .container, .container-fluid {
+                margin: 0 !important;
+                padding: 0 !important;
+                min-width: 0 !important;
+                max-width: none !important;
+                width: 100% !important;
+                background: #FFFFFF;
+                font-family: 'Geist', 'Montserrat', Arial, sans-serif;
+            }
+            .alter3d-brand-svg-article { margin: 0 !important; padding: 0 !important; width: 100% !important; font-family: 'Geist', 'Montserrat', Arial, sans-serif; }
+            .alter3d-brand-svg-page { margin: 0 !important; padding: 0 !important; box-sizing: border-box; overflow: hidden; font-family: 'Geist', 'Montserrat', Arial, sans-serif; }
+            .alter3d-brand-svg-page svg { display: block; width: 100%; height: 100%; margin: 0; padding: 0; font-family: 'Geist', 'Montserrat', Arial, sans-serif; }
+        </style>
+    </template>
+
+    <template id="alter3d_brand_svg_doc_loop">
+        <t t-call="web.html_container">
+            <meta name="barcode-spec" content="Code128"/>
+            <t t-call="alter3d_documents.alter3d_brand_svg_styles"/>
+            <t t-foreach="docs" t-as="doc">
+                <div class="article alter3d-brand-svg-article" t-att-data-oe-model="doc._name" t-att-data-oe-id="doc.id"
+                     t-att-style="'page-break-after: always;' if not doc_last else 'page-break-after: auto;'">
+                    <t t-out="svg_html_by_doc.get(doc.id)"/>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <!-- Client Piece Bon de Reception (A4 & A6 Brand SVG) -->
+    <template id="report_client_piece_reception_a4">
+        <t t-call="alter3d_documents.alter3d_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_client_piece_reception_a6">
+        <t t-call="alter3d_documents.alter3d_brand_svg_doc_loop"/>
+    </template>
+
+    <!-- Client Piece Etat de Sortie (A4 & A6 Brand SVG) -->
+    <template id="report_client_piece_exit_a4">
+        <t t-call="alter3d_documents.alter3d_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_client_piece_exit_a6">
+        <t t-call="alter3d_documents.alter3d_brand_svg_doc_loop"/>
+    </template>
+
+    <!-- Stock Picking Etat de Sortie & Bon de Reception (A4 Brand SVG) -->
+    <template id="report_stock_picking_etat_sortie_a4">
+        <t t-call="alter3d_documents.alter3d_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_stock_picking_bon_reception_a4">
+        <t t-call="alter3d_documents.alter3d_brand_svg_doc_loop"/>
+    </template>
+
+    <!-- Print Job & Mold Job Fabrication Sheets + Part Label (Shop-Floor Blindfolded Brand SVG) -->
+    <template id="report_print_job_fabrication_sheet_a4">
+        <t t-call="web.html_container">
+            <t t-call="alter3d_documents.alter3d_brand_svg_styles"/>
+            <t t-foreach="docs" t-as="doc">
+                <div class="article alter3d-brand-svg-article" t-att-data-oe-model="doc._name" t-att-data-oe-id="doc.id"
+                     t-att-style="'page-break-after: always;' if not doc_last else 'page-break-after: auto;'">
+                    <t t-out="svg_html_by_doc.get(doc.id)"/>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <template id="report_print_job_part_label_90x50">
+        <t t-call="web.html_container">
+            <t t-call="alter3d_documents.alter3d_brand_svg_styles"/>
+            <t t-foreach="docs" t-as="doc">
+                <div class="article alter3d-brand-svg-article" t-att-data-oe-model="doc._name" t-att-data-oe-id="doc.id"
+                     t-att-style="'page-break-after: always;' if not doc_last else 'page-break-after: auto;'">
+                    <t t-out="svg_html_by_doc.get(doc.id)"/>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <template id="report_mold_job_fabrication_sheet_a4">
+        <t t-call="web.html_container">
+            <t t-call="alter3d_documents.alter3d_brand_svg_styles"/>
+            <t t-foreach="docs" t-as="doc">
+                <div class="article alter3d-brand-svg-article" t-att-data-oe-model="doc._name" t-att-data-oe-id="doc.id"
+                     t-att-style="'page-break-after: always;' if not doc_last else 'page-break-after: auto;'">
+                    <t t-out="svg_html_by_doc.get(doc.id)"/>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <!-- Co-Founders Business Cards (90x51.43mm Brand SVG) -->
+    <template id="report_company_business_cards_55x85">
+        <t t-call="web.html_container">
+            <t t-call="alter3d_documents.alter3d_brand_svg_styles"/>
+            <t t-foreach="docs" t-as="doc">
+                <div class="article alter3d-brand-svg-article" t-att-data-oe-model="doc._name" t-att-data-oe-id="doc.id"
+                     t-att-style="'page-break-after: always;' if not doc_last else 'page-break-after: auto;'">
+                    <t t-out="svg_html_by_doc.get(doc.id)"/>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <!-- PRO-11 Food-Grade QR Certificate Label & PRO-10 Mold Tooling Label (Brand SVG) -->
+    <template id="report_food_grade_qr_label">
+        <t t-call="web.html_container">
+            <t t-call="alter3d_documents.alter3d_brand_svg_styles"/>
+            <t t-foreach="docs" t-as="doc">
+                <div class="article alter3d-brand-svg-article" t-att-data-oe-model="doc._name" t-att-data-oe-id="doc.id"
+                     t-att-style="'page-break-after: always;' if not doc_last else 'page-break-after: auto;'">
+                    <t t-out="svg_html_by_doc.get(doc.id)"/>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <template id="report_mold_tooling_label">
+        <t t-call="web.html_container">
+            <t t-call="alter3d_documents.alter3d_brand_svg_styles"/>
+            <t t-foreach="docs" t-as="doc">
+                <div class="article alter3d-brand-svg-article" t-att-data-oe-model="doc._name" t-att-data-oe-id="doc.id"
+                     t-att-style="'page-break-after: always;' if not doc_last else 'page-break-after: auto;'">
+                    <t t-out="svg_html_by_doc.get(doc.id)"/>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <!-- Override Native Odoo Stock & Purchase QWeb Reports to Render Official Brand SVGs -->
+    <template id="report_deliveryslip_brand_override" inherit_id="stock.report_deliveryslip">
+        <xpath expr="//t[@t-foreach='docs']" position="replace">
+            <t t-call="alter3d_documents.alter3d_brand_svg_doc_loop"/>
+        </xpath>
+    </template>
+
+    <template id="report_picking_brand_override" inherit_id="stock.report_picking">
+        <xpath expr="//t[@t-call='web.report_layout']" position="replace">
+            <t t-call="alter3d_documents.alter3d_brand_svg_doc_loop"/>
+        </xpath>
+    </template>
+
+    <template id="report_return_document_brand_override" inherit_id="stock.report_return_document">
+        <xpath expr="//t[@t-foreach='docs']" position="replace">
+            <t t-call="alter3d_documents.alter3d_brand_svg_doc_loop"/>
+        </xpath>
+    </template>
+
+    <template id="report_purchaseorder_brand_override" inherit_id="purchase.report_purchaseorder">
+        <xpath expr="//t[@t-call='web.html_container']" position="replace">
+            <t t-call="alter3d_documents.alter3d_brand_svg_doc_loop"/>
+        </xpath>
+    </template>
+
+    <template id="report_purchasequotation_brand_override" inherit_id="purchase.report_purchasequotation">
+        <xpath expr="//t[@t-call='web.html_container']" position="replace">
+            <t t-call="alter3d_documents.alter3d_brand_svg_doc_loop"/>
+        </xpath>
+    </template>
+</odoo>

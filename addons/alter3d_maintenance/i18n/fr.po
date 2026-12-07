@@ -1,0 +1,1412 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_maintenance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:310
+msgid "%(d)s / %(i)s days"
+msgstr "%(d)s / %(i)s jours"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:308
+msgid "%(h).1f / %(i).1f run hours"
+msgstr "%(h).1f / %(i).1f heures de marche"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__maintenance_equipment__alter3d_machine_class__printer_3d
+msgid "3D Printer"
+msgstr "Imprimante 3D"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:370
+msgid "A PM rule with an open request cannot change equipment or task."
+msgstr "Une règle de maintenance préventive qui a une demande ouverte ne peut pas changer d'équipement ni de tâche."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:412
+msgid "A QC failure reason is required."
+msgstr "Indiquez le motif de l'échec du contrôle qualité."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:443
+msgid "A cancellation reason is required."
+msgstr "Indiquez le motif de l'annulation."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:186
+msgid "A completion note is required."
+msgstr "Saisissez une note de clôture."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:356
+msgid "A decline reason is required."
+msgstr "Indiquez le motif du refus."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:306
+msgid "A maintenance request is required."
+msgstr "Une demande de maintenance est requise."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maint_stock_mixin.py:26
+msgid "A named staff account is required for %s."
+msgstr "Un compte employé nominatif est requis pour %s."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:559
+msgid "A repair ticket is required."
+msgstr "Un ticket de réparation est requis."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:279
+msgid "A technician diagnosis is required."
+msgstr "Le diagnostic du technicien est requis."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:445
+msgid "A ticket with issued parts cannot be cancelled."
+msgstr "Un ticket dont des pièces ont été sorties ne peut pas être annulé."
+
+#. module: alter3d_maintenance
+#: model:ir.model,name:alter3d_maintenance.model_alter3d_maint_stock_mixin
+#: model:ir.model,name:alter3d_maintenance.model_alter3d_repair_ticket
+msgid "ALTER3D Customer Printer Repair Ticket"
+msgstr "Ticket de réparation d'imprimante client ALTER3D"
+
+#. module: alter3d_maintenance
+#: model:ir.model,name:alter3d_maintenance.model_alter3d_equipment_pm_rule
+msgid "ALTER3D Equipment Preventive Maintenance Rule"
+msgstr "Règle de maintenance préventive d'équipement ALTER3D"
+
+#. module: alter3d_maintenance
+#: model:ir.model,name:alter3d_maintenance.model_alter3d_equipment_hour_log
+msgid "ALTER3D Equipment Run-Hour Log Entry"
+msgstr "Entrée du journal des heures de marche ALTER3D"
+
+#. module: alter3d_maintenance
+#: model:ir.ui.menu,name:alter3d_maintenance.menu_alter3d_maintenance_root
+msgid "ALTER3D Maintenance"
+msgstr "Maintenance ALTER3D"
+
+#. module: alter3d_maintenance
+#: model:ir.model,name:alter3d_maintenance.model_alter3d_maint_stock_mixin
+msgid "ALTER3D Maintenance & Repair Stock Issue Helper"
+msgstr "Assistant de sortie de stock maintenance et réparation ALTER3D"
+
+#. module: alter3d_maintenance
+#: model:ir.model,name:alter3d_maintenance.model_alter3d_maint_stock_mixin
+#: model:ir.model,name:alter3d_maintenance.model_alter3d_maintenance_part_line
+msgid "ALTER3D Maintenance Spare-Part Line"
+msgstr "Ligne de pièce de rechange maintenance ALTER3D"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_equipment_form_inherit
+msgid "ALTER3D PM & Hours"
+msgstr "Maintenance préventive et heures ALTER3D"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_maintenance_request_form_inherit
+msgid "ALTER3D Parts & Cost"
+msgstr "Pièces et coût ALTER3D"
+
+#. module: alter3d_maintenance
+#: model:ir.model,name:alter3d_maintenance.model_alter3d_maint_stock_mixin
+#: model:ir.model,name:alter3d_maintenance.model_alter3d_repair_part_line
+msgid "ALTER3D Repair Part Line"
+msgstr "Ligne de pièce de réparation ALTER3D"
+
+#. module: alter3d_maintenance
+#: model:ir.cron,name:alter3d_maintenance.cron_alter3d_generate_pm_requests
+msgid "ALTER3D: Generate Due Preventive Maintenance Requests"
+msgstr "ALTER3D : générer les demandes de maintenance préventive à échéance"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:303
+msgid "An approved quote cannot be revised."
+msgstr "Un devis approuvé ne peut pas être révisé."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:225
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:338
+msgid "An equipment record is required."
+msgstr "Un équipement est requis."
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_equipment_form_inherit
+msgid "Apply Default PM Rules for this Machine Class"
+msgstr "Appliquer les règles de maintenance préventive par défaut pour cette classe de machine"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Approval"
+msgstr "Validation"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__approval_input
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__approval_input
+msgid "Approval / Decline Note (channel, date)"
+msgstr "Note de validation / refus (canal, date)"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__approved
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_ticket__state__approved
+msgid "Approved"
+msgstr "Approuvé"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__technician_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__technician_id
+msgid "Assigned Technician"
+msgstr "Technicien affecté"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_equipment_pm_rule__task_type__belt_tension
+msgid "Belt Tension Check"
+msgstr "Contrôle de la tension des courroies"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__billable_total_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__billable_total_dzd
+msgid "Billable Total"
+msgstr "Total facturable"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__subtotal_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__subtotal_dzd
+msgid "Billed Subtotal"
+msgstr "Sous-total facturé"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__maintenance_equipment__alter3d_machine_class__cnc_router
+msgid "CNC Router"
+msgstr "Fraiseuse CNC"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__cancel_reason
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__cancel_reason
+msgid "Cancel Reason"
+msgstr "Motif d'annulation"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_ticket__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:309
+msgid "Cannot add parts to a completed or cancelled maintenance request."
+msgstr "Impossible d'ajouter des pièces à une demande de maintenance terminée ou annulée."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:183
+msgid "Cannot complete a cancelled maintenance request."
+msgstr "Impossible de terminer une demande de maintenance annulée."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:159
+msgid "Cannot issue parts on a completed maintenance request."
+msgstr "Impossible de sortir des pièces sur une demande de maintenance terminée."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_equipment_pm_rule__task_type__seal_inspection
+msgid "Chamber Seal Inspection"
+msgstr "Inspection du joint de chambre"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:362
+msgid "Close or complete the open PM request before deleting this PM rule."
+msgstr "Fermez ou terminez la demande de maintenance préventive ouverte avant de supprimer cette règle."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:224
+msgid "Closed repair ticket %s is immutable."
+msgstr "Le ticket de réparation clôturé %s n'est plus modifiable."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_hour_log__company_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__company_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__company_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__company_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_maintenance_request_form_inherit
+msgid "Complete Maintenance"
+msgstr "Terminer la maintenance"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__alter3d_completed_at
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_request__alter3d_completed_at
+msgid "Completed At"
+msgstr "Terminée le"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__alter3d_completed_by
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_request__alter3d_completed_by
+msgid "Completed By"
+msgstr "Terminée par"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:124
+msgid "Completed or cancelled maintenance history is immutable."
+msgstr "L'historique des maintenances terminées ou annulées n'est pas modifiable."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:145
+msgid "Completed, PM-linked, or spare-part maintenance requests cannot be deleted."
+msgstr "Une demande de maintenance terminée, liée à une maintenance préventive ou avec des pièces de rechange ne peut pas être supprimée."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__alter3d_completion_note
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_request__alter3d_completion_note
+msgid "Completion Note"
+msgstr "Note de clôture"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_hour_log__counter_after
+msgid "Counter After Entry"
+msgstr "Compteur après saisie"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__alter3d_currency_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__currency_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__currency_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__currency_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__currency_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_request__alter3d_currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__partner_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__partner_id
+msgid "Customer"
+msgstr "Client"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__customer_approval_ref
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__customer_approval_ref
+msgid "Customer Approval Reference"
+msgstr "Référence de l'approbation client"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__customer_approved
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__customer_approved
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Customer Approved"
+msgstr "Approuvé par le client"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__customer_approved_at
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__customer_approved_at
+msgid "Customer Approved At"
+msgstr "Approuvé par le client le"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Customer Declined"
+msgstr "Refusé par le client"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__customer_device
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__customer_device
+msgid "Customer Printer (brand / model)"
+msgstr "Imprimante du client (marque / modèle)"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Customer Printer Repair"
+msgstr "Réparation d'imprimante client"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_company_maintenance_form
+msgid "Customer Printer Repair Policy"
+msgstr "Politique de réparation des imprimantes clients"
+
+#. module: alter3d_maintenance
+#: model:ir.actions.act_window,name:alter3d_maintenance.action_alter3d_repair_ticket
+#: model:ir.ui.menu,name:alter3d_maintenance.menu_alter3d_repair_tickets
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_list
+msgid "Customer Printer Repairs"
+msgstr "Réparations d'imprimantes clients"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,help:alter3d_maintenance.field_res_company__alter3d_repair_owner_threshold
+msgid "Customer printer repair quotes at or above this amount need an Operational Owner approval."
+msgstr "Un devis de réparation d'imprimante client égal ou supérieur à ce montant doit être approuvé par le propriétaire opérationnel."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__days_since_done
+msgid "Days Since Service"
+msgstr "Jours depuis l'entretien"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__rejection_reason
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__rejection_reason
+msgid "Decline Reason"
+msgstr "Motif du refus"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__rejected
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_ticket__state__rejected
+msgid "Declined by Customer"
+msgstr "Refusé par le client"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__delivered
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_ticket__state__delivered
+msgid "Delivered"
+msgstr "Livré"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__diagnosed
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_ticket__state__diagnosed
+msgid "Diagnosed"
+msgstr "Diagnostiqué"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__diagnosed_at
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__diagnosed_at
+msgid "Diagnosed At"
+msgstr "Diagnostiqué le"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__diagnosed_by
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__diagnosed_by
+msgid "Diagnosed By"
+msgstr "Diagnostiqué par"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__diagnostic_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__diagnostic_fee_dzd
+msgid "Diagnostic Fee"
+msgstr "Frais de diagnostic"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__due_reason
+msgid "Due Reason"
+msgstr "Motif de l'échéance"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_hour_log__equipment_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__equipment_id
+msgid "Equipment"
+msgstr "Équipement"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__interval_days
+msgid "Every (days)"
+msgstr "Tous les (jours)"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__interval_hours
+msgid "Every (run hours)"
+msgstr "Tous les (heures de marche)"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__maintenance_equipment__alter3d_machine_class__extruder
+msgid "Filament / Pellet Extruder"
+msgstr "Extrudeur filament / granulés"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_pm_rule_form
+msgid "Generate Maintenance Request"
+msgstr "Générer la demande de maintenance"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Hand Over to Customer"
+msgstr "Remettre au client"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__delivered_at
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__delivered_at
+msgid "Handed Over At"
+msgstr "Remis le"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__delivered_by
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__delivered_by
+msgid "Handed Over By"
+msgstr "Remis par"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_equipment_pm_rule__task_type__heater_check
+msgid "Heater Check"
+msgstr "Contrôle du corps de chauffe"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_equipment__alter3d_hour_log_ids
+msgid "Hour Log"
+msgstr "Journal des heures"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,help:alter3d_maintenance.field_maintenance_equipment__alter3d_manual_run_hours
+msgid "Hour-meter entries logged through Hour Log lines. Printers also add Phase 7 print hours."
+msgstr "Entrées de l'horamètre saisies via les lignes du journal des heures. Pour les imprimantes, les heures d'impression de la phase 7 s'ajoutent aussi."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_hour_log__hours
+msgid "Hours Added"
+msgstr "Heures ajoutées"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__last_done_hours
+msgid "Hours At Last Service"
+msgstr "Heures au dernier entretien"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__hours_since_done
+msgid "Hours Since Service"
+msgstr "Heures depuis l'entretien"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:229
+msgid "Hours per entry must be between 0 and %s."
+msgstr "Les heures par saisie doivent être comprises entre 0 et %s."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__in_repair
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_ticket__state__in_repair
+msgid "In Repair"
+msgstr "En réparation"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__draft
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_ticket__state__draft
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Intake"
+msgstr "Prise en charge"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__part_class__internal_consumable
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_part_line__part_class__internal_consumable
+msgid "Internal Consumable (not billed)"
+msgstr "Consommable interne (non facturé)"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__internal_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__internal_cost_dzd
+msgid "Internal Cost"
+msgstr "Coût interne"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_maintenance_request_form_inherit
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Internal Cost (Owner / Manager / Finance)"
+msgstr "Coût interne (propriétaire / responsable / finance)"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__labor_cost_per_hour_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__labor_cost_per_hour_dzd
+msgid "Internal Labor Cost / hour"
+msgstr "Coût horaire interne de main-d'œuvre"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__alter3d_labor_rate_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_request__alter3d_labor_rate_dzd
+msgid "Internal Labor Rate / hour"
+msgstr "Taux horaire interne de main-d'œuvre"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__internal_note
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__internal_note
+msgid "Internal Note"
+msgstr "Note interne"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:528
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:568
+msgid "Internal consumables are never billed to the customer."
+msgstr "Les consommables internes ne sont jamais facturés au client."
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Issue Parts"
+msgstr "Sortir les pièces"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Issue Quote"
+msgstr "Émettre le devis"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_maintenance_request_form_inherit
+msgid "Issue Spare Parts"
+msgstr "Sortir les pièces de rechange"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:188
+msgid "Issue or remove draft spare-part lines before completing."
+msgstr "Sortez ou supprimez les lignes de pièces de rechange en brouillon avant de terminer."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:387
+msgid "Issue or remove every draft part line before QC."
+msgstr "Sortez ou supprimez toutes les lignes de pièces en brouillon avant le contrôle qualité."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__issued
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maintenance_part_line__state__issued
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_part_line__state__issued
+msgid "Issued"
+msgstr "Sortie"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__issued_at
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__issued_at
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__issued_at
+msgid "Issued At"
+msgstr "Sortie le"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__issued_by
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__issued_by
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__issued_by
+msgid "Issued By"
+msgstr "Sortie par"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:576
+msgid "Issued repair part lines are immutable."
+msgstr "Les lignes de pièces de réparation sorties ne sont plus modifiables."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:585
+msgid "Issued repair part lines cannot be deleted."
+msgstr "Les lignes de pièces de réparation sorties ne peuvent pas être supprimées."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:320
+msgid "Issued spare-part lines are immutable."
+msgstr "Les lignes de pièces de rechange sorties ne sont plus modifiables."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:327
+msgid "Issued spare-part lines cannot be deleted."
+msgstr "Les lignes de pièces de rechange sorties ne peuvent pas être supprimées."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__alter3d_labor_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__labor_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__labor_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_request__alter3d_labor_cost_dzd
+msgid "Labor Cost"
+msgstr "Coût de la main-d'œuvre"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__alter3d_labor_hours
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__labor_hours
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__labor_hours
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_request__alter3d_labor_hours
+msgid "Labor Hours"
+msgstr "Heures de main-d'œuvre"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__labor_price_per_hour_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__labor_price_per_hour_dzd
+msgid "Labor Price / hour"
+msgstr "Prix horaire de main-d'œuvre"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:99
+msgid "Labor hours cannot be negative."
+msgstr "Les heures de main-d'œuvre ne peuvent pas être négatives."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__last_done_date
+msgid "Last Service Date"
+msgstr "Date du dernier entretien"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__line_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__line_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__line_cost_dzd
+msgid "Line Cost"
+msgstr "Coût de la ligne"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_equipment__alter3d_printer_ids
+msgid "Linked Fleet Printers"
+msgstr "Imprimantes du parc liées"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_hour_log__logged_at
+msgid "Logged At"
+msgstr "Saisi le"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_hour_log__logged_by
+msgid "Logged By"
+msgstr "Saisi par"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_equipment__alter3d_manual_run_hours
+msgid "Logged Run Hours"
+msgstr "Heures de marche saisies"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__lot_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__lot_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__lot_id
+msgid "Lot / Serial"
+msgstr "Lot / n° de série"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_equipment_form_inherit
+msgid "Machine"
+msgstr "Machine"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__machine_class
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_equipment__alter3d_machine_class
+msgid "Machine Class"
+msgstr "Classe de machine"
+
+#. module: alter3d_maintenance
+#: model:ir.actions.act_window,name:alter3d_maintenance.action_alter3d_machine_equipment
+#: model:ir.ui.menu,name:alter3d_maintenance.menu_alter3d_machine_fleet
+msgid "Machine Fleet"
+msgstr "Parc de machines"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maint_stock_mixin.py:43
+msgid "Main warehouse not found for company %s."
+msgstr "Entrepôt principal introuvable pour la société %s."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__request_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__request_id
+msgid "Maintenance Request"
+msgstr "Demande de maintenance"
+
+#. module: alter3d_maintenance
+#: model:ir.actions.act_window,name:alter3d_maintenance.action_alter3d_machine_requests
+#: model:ir.ui.menu,name:alter3d_maintenance.menu_alter3d_machine_requests
+msgid "Maintenance Requests"
+msgstr "Demandes de maintenance"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:105
+msgid "Maintenance completion and PM link fields are set by the system only."
+msgstr "La clôture de la maintenance et les liens avec la maintenance préventive sont définis uniquement par le système."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__margin_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__margin_dzd
+msgid "Margin"
+msgstr "Marge"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:193
+msgid "No completed maintenance stage is configured."
+msgstr "Aucune étape « maintenance terminée » n'est configurée."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:376
+msgid "No draft part lines to issue."
+msgstr "Aucune ligne de pièces en brouillon à sortir."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:162
+msgid "No draft spare-part lines to issue."
+msgstr "Aucune ligne de pièces de rechange en brouillon à sortir."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_hour_log__note
+msgid "Note"
+msgstr "Note"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_equipment_pm_rule__task_type__nozzle_swap
+msgid "Nozzle Swap"
+msgstr "Remplacement de la buse"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/res_company.py:27
+msgid "Only an Operational Owner may change the repair approval threshold."
+msgstr "Seul un propriétaire opérationnel peut modifier le seuil d'approbation des réparations."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:238
+msgid "Only empty draft repair tickets can be deleted."
+msgstr "Seuls les tickets de réparation vides en brouillon peuvent être supprimés."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__open_request_id
+msgid "Open PM Request"
+msgstr "Demande de maintenance préventive ouverte"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__maintenance_equipment__alter3d_machine_class__other
+msgid "Other Equipment"
+msgstr "Autre équipement"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__requires_owner_approval
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__requires_owner_approval
+msgid "Owner Approval Required"
+msgstr "Approbation du propriétaire requise"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Owner Approve"
+msgstr "Approuver (propriétaire)"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__owner_approved_at
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__owner_approved_at
+msgid "Owner Approved At"
+msgstr "Approuvé par le propriétaire le"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__owner_approved_by
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__owner_approved_by
+msgid "Owner Approved By"
+msgstr "Approuvé par le propriétaire"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:145
+msgid "Owning company cannot be cleared on equipment records."
+msgstr "La société propriétaire ne peut pas être effacée sur un équipement."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:131
+msgid "Owning company is mandatory for equipment records."
+msgstr "La société propriétaire est obligatoire pour un équipement."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_equipment_pm_rule__task_type__pei_wash
+msgid "PEI Plate Wash"
+msgstr "Lavage du plateau PEI"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__is_due
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_equipment__alter3d_pm_due_count
+msgid "PM Due"
+msgstr "Maintenance préventive à faire"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__alter3d_pm_rule_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_request__alter3d_pm_rule_id
+msgid "PM Rule"
+msgstr "Règle de maintenance préventive"
+
+#. module: alter3d_maintenance
+#: model:ir.actions.act_window,name:alter3d_maintenance.action_alter3d_pm_rule
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_equipment__alter3d_pm_rule_ids
+#: model:ir.ui.menu,name:alter3d_maintenance.menu_alter3d_pm_rules
+msgid "PM Rules"
+msgstr "Règles de maintenance préventive"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__task_type
+msgid "PM Task"
+msgstr "Tâche de maintenance préventive"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:335
+msgid "PM baselines are set by the system only."
+msgstr "Les références de maintenance préventive sont définies uniquement par le système."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:367
+msgid "PM baselines can only change through completed maintenance."
+msgstr "Les références de maintenance préventive ne changent qu'à la clôture d'une maintenance."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:320
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:343
+msgid "PM intervals cannot be negative."
+msgstr "Les intervalles de maintenance préventive ne peuvent pas être négatifs."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:417
+msgid "PM rule \"%s\" is not due yet."
+msgstr "La règle de maintenance préventive « %s » n'est pas encore à échéance."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__product_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__product_id
+msgid "Part"
+msgstr "Pièce"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__part_class
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__part_class
+msgid "Part Class"
+msgstr "Classe de pièce"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:526
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:566
+msgid "Part price cannot be negative."
+msgstr "Le prix d'une pièce ne peut pas être négatif."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:524
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:563
+msgid "Part quantity must be strictly positive."
+msgstr "La quantité de la pièce doit être strictement positive."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:556
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:573
+msgid "Part status, transfer and cost are set by the issue action only."
+msgstr "Le statut, le transfert et le coût d'une pièce sont définis uniquement par l'action de sortie."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__part_line_ids
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__part_line_ids
+msgid "Parts"
+msgstr "Pièces"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__parts_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__parts_cost_dzd
+msgid "Parts Cost"
+msgstr "Coût des pièces"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:550
+msgid "Parts of ticket %s are locked; resale parts must be on the approved quote."
+msgstr "Les pièces du ticket %s sont verrouillées. Les pièces revendues doivent figurer sur le devis approuvé."
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_pm_rule_form
+msgid "Preventive Maintenance Rule"
+msgstr "Règle de maintenance préventive"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_pm_rule_list
+msgid "Preventive Maintenance Rules"
+msgstr "Règles de maintenance préventive"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_equipment_form_inherit
+msgid "Preventive maintenance is due on this machine (see ALTER3D PM & Hours tab)."
+msgstr "Une maintenance préventive est à faire sur cette machine (voir l'onglet « Maintenance préventive et heures ALTER3D »)."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__serial_no
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__serial_no
+msgid "Printer Serial No."
+msgstr "N° de série de l'imprimante"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maint_stock_mixin.py:81
+msgid "Product %s cannot be issued as a spare part."
+msgstr "Le produit %s ne peut pas être sorti comme pièce de rechange."
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "QC & Handover"
+msgstr "Contrôle qualité et remise"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__qc_at
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__qc_at
+msgid "QC At"
+msgstr "Contrôlé (CQ) le"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__qc_by
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__qc_by
+msgid "QC By"
+msgstr "Contrôlé (CQ) par"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "QC Fail"
+msgstr "CQ refusé"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__qc_note
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__qc_note
+msgid "QC Note"
+msgstr "Note de contrôle qualité"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "QC Pass"
+msgstr "CQ validé"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__qc
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_ticket__state__qc
+msgid "QC Pending"
+msgstr "CQ en attente"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:396
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:414
+msgid "QC must be performed by someone other than the repairing technician."
+msgstr "Le contrôle qualité doit être fait par une autre personne que le technicien qui a réparé."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__qty
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__qty
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__qty
+msgid "Quantity"
+msgstr "Quantité"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Quote & Parts"
+msgstr "Devis et pièces"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__quoted
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_ticket__state__quoted
+msgid "Quote Issued"
+msgstr "Devis émis"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__quote_total_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__quote_total_dzd
+msgid "Quote Total"
+msgstr "Total du devis"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_equipment_pm_rule__task_type__lubrication
+msgid "Rail / Screw Lubrication"
+msgstr "Lubrification des rails / vis"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__ready
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_ticket__state__ready
+msgid "Ready for Handover"
+msgstr "Prêt pour la remise"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__received_at
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__received_at
+msgid "Received At"
+msgstr "Reçu le"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Record Diagnosis"
+msgstr "Enregistrer le diagnostic"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:320
+msgid "Record how and when the customer approved the quote."
+msgstr "Notez comment et quand le client a approuvé le devis."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/res_company.py:21
+msgid "Repair Owner approval threshold must be positive."
+msgstr "Le seuil d'approbation du propriétaire pour les réparations doit être positif."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_res_company__alter3d_repair_owner_threshold
+msgid "Repair Quote Owner Approval Threshold"
+msgstr "Seuil d'approbation du propriétaire pour les devis de réparation"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__repaired_by
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__repaired_by
+msgid "Repair Technician"
+msgstr "Technicien de réparation"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__ticket_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__ticket_id
+msgid "Repair Ticket"
+msgstr "Ticket de réparation"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:190
+msgid "Repair fees, hours and rates cannot be negative."
+msgstr "Les frais, les heures et les tarifs de réparation ne peuvent pas être négatifs."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:232
+msgid "Repair ticket %s is locked after the quote is issued."
+msgstr "Le ticket de réparation %s est verrouillé après l'émission du devis."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:206
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:219
+msgid "Repair workflow state, approvals and cost are set by the workflow only."
+msgstr "L'état du workflow, les approbations et le coût d'une réparation sont définis uniquement par le workflow."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__part_class__resale
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_part_line__part_class__resale
+msgid "Resale Part (billed)"
+msgstr "Pièce revendue (facturée)"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Revise Quote"
+msgstr "Réviser le devis"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_equipment_pm_rule__name
+msgid "Rule"
+msgstr "Règle"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:133
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:148
+msgid "Run hours can only be added through Hour Log entries."
+msgstr "Les heures de marche ne peuvent être ajoutées que par les entrées du journal des heures."
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_hour_log_form
+msgid "Run-Hour Entry"
+msgstr "Saisie d'heures de marche"
+
+#. module: alter3d_maintenance
+#: model:ir.actions.act_window,name:alter3d_maintenance.action_alter3d_hour_log
+#: model:ir.ui.menu,name:alter3d_maintenance.menu_alter3d_hour_log
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_hour_log_list
+msgid "Run-Hour Log"
+msgstr "Journal des heures de marche"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:245
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:248
+msgid "Run-hour log entries are append-only."
+msgstr "Le journal des heures de marche est en ajout seul."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:534
+msgid "Selected lot/serial does not belong to the chosen repair part."
+msgstr "Le lot / n° de série choisi n'appartient pas à la pièce de réparation choisie."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:290
+msgid "Selected lot/serial does not belong to the chosen spare part."
+msgstr "Le lot / n° de série choisi n'appartient pas à la pièce de rechange choisie."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maint_stock_mixin.py:85
+msgid "Selected lot/serial does not match the spare part or owning company."
+msgstr "Le lot / n° de série choisi ne correspond pas à la pièce de rechange ni à la société propriétaire."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:322
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:345
+msgid "Set a run-hour interval, a day interval, or both."
+msgstr "Définissez un intervalle en heures de marche, un intervalle en jours, ou les deux."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__product_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__product_id
+msgid "Spare Part"
+msgstr "Pièce de rechange"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__alter3d_part_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_request__alter3d_part_cost_dzd
+msgid "Spare Part Cost"
+msgstr "Coût des pièces de rechange"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__alter3d_part_line_ids
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_request__alter3d_part_line_ids
+msgid "Spare Parts"
+msgstr "Pièces de rechange"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maint_stock_mixin.py:79
+msgid "Spare part %s is not a stocked product."
+msgstr "La pièce de rechange %s n'est pas un produit stocké."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maint_stock_mixin.py:77
+msgid "Spare part must belong to the same owning company."
+msgstr "La pièce de rechange doit appartenir à la même société propriétaire."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maint_stock_mixin.py:74
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:284
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:311
+msgid "Spare part quantity must be strictly positive."
+msgstr "La quantité de la pièce de rechange doit être strictement positive."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:303
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:316
+msgid "Spare-part status, transfer and cost are set by the issue action only."
+msgstr "Le statut, le transfert et le coût d'une pièce de rechange sont définis uniquement par l'action de sortie."
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Start Repair"
+msgstr "Démarrer la réparation"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__state
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__state
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__state
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__state
+msgid "Status"
+msgstr "Statut"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__picking_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__picking_id
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__picking_id
+msgid "Stock Transfer"
+msgstr "Transfert de stock"
+
+#. module: alter3d_maintenance
+#: model_terms:ir.ui.view,arch_db:alter3d_maintenance.view_alter3d_repair_ticket_form
+msgid "Submit to QC"
+msgstr "Envoyer au contrôle qualité"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__intake_notes
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__intake_notes
+msgid "Symptoms Reported at Intake"
+msgstr "Symptômes signalés à la prise en charge"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__diagnosis
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__diagnosis
+msgid "Technician Diagnosis"
+msgstr "Diagnostic du technicien"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:341
+msgid "The Owner approval is already recorded."
+msgstr "L'approbation du propriétaire est déjà enregistrée."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:322
+msgid "The customer approval is already recorded."
+msgstr "L'approbation du client est déjà enregistrée."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:293
+msgid "The quote total must be greater than zero before issuing."
+msgstr "Le total du devis doit être supérieur à zéro avant l'émission."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:181
+msgid "This maintenance request is already completed."
+msgstr "Cette demande de maintenance est déjà terminée."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:339
+msgid "This quote is below the Owner approval threshold."
+msgstr "Ce devis est inférieur au seuil d'approbation du propriétaire."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:596
+msgid "This repair part line was already issued."
+msgstr "Cette ligne de pièce de réparation a déjà été sortie."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:339
+msgid "This spare-part line was already issued."
+msgstr "Cette ligne de pièce de rechange a déjà été sortie."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__name
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_ticket__name
+msgid "Ticket"
+msgstr "Ticket"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:263
+msgid "Ticket %(name)s is in state \"%(state)s\"; this action is not available."
+msgstr "Le ticket %(name)s est à l'état « %(state)s » : cette action n'est pas disponible."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maint_stock_mixin__state__draft
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_maintenance_part_line__state__draft
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_repair_part_line__state__draft
+msgid "To Issue"
+msgstr "À sortir"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__alter3d_total_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_request__alter3d_total_cost_dzd
+msgid "Total Maintenance Cost"
+msgstr "Coût total de maintenance"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_maintenance_equipment__alter3d_run_hours
+msgid "Total Run Hours"
+msgstr "Total des heures de marche"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maint_stock_mixin.py:87
+msgid "Tracked spare part %s requires selecting a lot/serial."
+msgstr "La pièce de rechange suivie %s exige de choisir un lot / n° de série."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_equipment.py:327
+msgid "Unauthorized PM baseline mutation refused."
+msgstr "Modification non autorisée des références de maintenance préventive, refusée."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:198
+msgid "Unauthorized repair workflow mutation refused."
+msgstr "Modification non autorisée du workflow de réparation, refusée."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/repair_ticket.py:539
+msgid "Unauthorized repair-part ledger mutation refused."
+msgstr "Modification non autorisée du journal des pièces de réparation, refusée."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:295
+msgid "Unauthorized spare-part ledger mutation refused."
+msgstr "Modification non autorisée du journal des pièces de rechange, refusée."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__unit_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maintenance_part_line__unit_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__unit_cost_dzd
+msgid "Unit Cost Snapshot"
+msgstr "Coût unitaire figé"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_maint_stock_mixin__unit_price_dzd
+#: model:ir.model.fields,field_description:alter3d_maintenance.field_alter3d_repair_part_line__unit_price_dzd
+msgid "Unit Price"
+msgstr "Prix unitaire"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maintenance_request.py:109
+msgid "Use the Complete Maintenance action (it records the completion note and cost)."
+msgstr "Utilisez l'action « Terminer la maintenance » : elle enregistre la note de clôture et le coût."
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__maintenance_equipment__alter3d_machine_class__degassing_chamber
+msgid "Vacuum Degassing Chamber"
+msgstr "Chambre de dégazage sous vide"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__alter3d_equipment_pm_rule__task_type__pump_oil_change
+msgid "Vacuum Pump Oil Change"
+msgstr "Vidange d'huile de la pompe à vide"
+
+#. module: alter3d_maintenance
+#: model:ir.model.fields.selection,name:alter3d_maintenance.selection__maintenance_equipment__alter3d_machine_class__thermoformer
+msgid "Vacuum Thermoformer"
+msgstr "Thermoformeuse sous vide"
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maint_stock_mixin.py:29
+msgid "You are not granted access to the owning company."
+msgstr "Vous n'avez pas accès à la société propriétaire."
+
+#. module: alter3d_maintenance
+#. odoo-python
+#: code:addons/alter3d_maintenance/models/maint_stock_mixin.py:31
+msgid "Your role is not authorized for %s."
+msgstr "Votre rôle n'est pas autorisé pour %s."

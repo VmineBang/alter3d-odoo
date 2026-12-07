@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.ListRendererFooterSpan" t-inherit="web.ListRenderer" t-inherit-mode="extension">
+        <xpath expr="//tfoot//td[@t-foreach='getAggregateColumns()']" position="after">
+            <td t-if="getGroupPagerCellColspan() &gt; 0" t-att-colspan="getGroupPagerCellColspan()" class="o_alter_list_footer_spacer w-print-0 p-print-0"/>
+        </xpath>
+        <xpath expr="//tfoot//td[@t-if='displayOptionalFields or activeActions.onDelete']" position="attributes">
+            <attribute name="t-if">hasActionsColumn</attribute>
+        </xpath>
+    </t>
+</templates>

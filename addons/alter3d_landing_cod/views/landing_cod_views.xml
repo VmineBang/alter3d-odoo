@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- ================================================================ -->
+        <!-- 1. 1-Page Algerian COD Funnels                                   -->
+        <!-- ================================================================ -->
+        <record id="view_alter3d_cod_funnel_list" model="ir.ui.view">
+            <field name="name">alter3d.cod.funnel.list</field>
+            <field name="model">alter3d.cod.funnel</field>
+            <field name="arch" type="xml">
+                <list string="Algerian 1-Page COD Funnels">
+                    <field name="name"/>
+                    <field name="slug"/>
+                    <field name="hero_product_id"/>
+                    <field name="whatsapp_click_to_chat_line"/>
+                    <field name="pixel_transport_mode" widget="badge" decoration-info="pixel_transport_mode == 'simulation'" decoration-warning="pixel_transport_mode == 'live'"/>
+                    <field name="views_count"/>
+                    <field name="orders_count"/>
+                    <field name="conversion_rate_pct"/>
+                    <field name="is_published"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_cod_funnel_form" model="ir.ui.view">
+            <field name="name">alter3d.cod.funnel.form</field>
+            <field name="model">alter3d.cod.funnel</field>
+            <field name="arch" type="xml">
+                <form string="1-Page Algerian COD Funnel">
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" placeholder="e.g. Moule Pâtisserie Ramadan — COD Landing"/></h1>
+                        </div>
+                        <group>
+                            <group string="Landing Page &amp; Offer">
+                                <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                                <field name="currency_id" invisible="1"/>
+                                <field name="storefront_id"/>
+                                <field name="slug"/>
+                                <field name="hero_product_id"/>
+                                <field name="whatsapp_click_to_chat_line"/>
+                                <field name="whatsapp_click_to_chat_phone" invisible="whatsapp_click_to_chat_line != 'custom'"/>
+                                <field name="is_published"/>
+                                <field name="active"/>
+                            </group>
+                            <group string="Conversion Funnel KPIs">
+                                <field name="views_count"/>
+                                <field name="orders_count" readonly="1"/>
+                                <field name="conversion_rate_pct" readonly="1"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Bilingual Copy (FR &amp; AR/Darja)" name="copy_bilingual">
+                                <group>
+                                    <group string="Français">
+                                        <field name="headline_fr"/>
+                                        <field name="subheadline_fr"/>
+                                    </group>
+                                    <group string="العربية / الدارجة">
+                                        <field name="headline_ar_darja"/>
+                                        <field name="subheadline_ar_darja"/>
+                                    </group>
+                                </group>
+                                <group string="Quantity-Break Offers (JSON)">
+                                    <field name="quantity_offers_json" nolabel="1"/>
+                                </group>
+                            </page>
+
+                            <page string="Meta CAPI &amp; TikTok Server-Side Pixels" name="server_pixels">
+                                <group>
+                                    <group string="Transport &amp; Tracking">
+                                        <field name="pixel_transport_mode"/>
+                                        <field name="live_pixel_authorized" groups="alter3d_security.group_alter3d_owner"/>
+                                        <field name="track_lead_event"/>
+                                    </group>
+                                    <group string="Meta Conversions API (CAPI)">
+                                        <field name="meta_pixel_id"/>
+                                        <field name="meta_capi_token_masked" readonly="1"/>
+                                        <field name="meta_capi_token_secret" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                                    </group>
+                                </group>
+                                <group string="TikTok Events API">
+                                    <field name="tiktok_pixel_id"/>
+                                    <field name="tiktok_events_token_masked" readonly="1"/>
+                                    <field name="tiktok_events_token_secret" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                                </group>
+                            </page>
+
+                            <page string="COD Submissions" name="submissions">
+                                <field name="submission_ids" readonly="1">
+                                    <list>
+                                        <field name="name"/>
+                                        <field name="customer_name"/>
+                                        <field name="customer_phone_masked"/>
+                                        <field name="wilaya_id"/>
+                                        <field name="delivery_type"/>
+                                        <field name="total_cod_dzd"/>
+                                        <field name="cod_risk_level" widget="badge"/>
+                                        <field name="sale_order_id"/>
+                                        <field name="state" widget="badge"/>
+                                        <field name="currency_id" column_invisible="True"/>
+                                    </list>
+                                </field>
+                            </page>
+
+                            <page string="Server-Side Pixel Outbox" name="pixel_outbox">
+                                <field name="pixel_event_ids" readonly="1">
+                                    <list>
+                                        <field name="name"/>
+                                        <field name="platform"/>
+                                        <field name="event_name"/>
+                                        <field name="event_id"/>
+                                        <field name="event_value_dzd"/>
+                                        <field name="state" widget="badge"/>
+                                        <field name="provider_trace_id"/>
+                                        <field name="currency_id" column_invisible="True"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_cod_funnel" model="ir.actions.act_window">
+            <field name="name">1-Page COD Funnels</field>
+            <field name="res_model">alter3d.cod.funnel</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- ================================================================ -->
+        <!-- 2. 1-Step COD Submissions                                        -->
+        <!-- ================================================================ -->
+        <record id="view_alter3d_cod_submission_list" model="ir.ui.view">
+            <field name="name">alter3d.cod.submission.list</field>
+            <field name="model">alter3d.cod.submission</field>
+            <field name="arch" type="xml">
+                <list string="COD Funnel Submissions" decoration-danger="state == 'high_risk_hold'" decoration-success="state == 'order_created'">
+                    <field name="name"/>
+                    <field name="funnel_id"/>
+                    <field name="customer_name"/>
+                    <field name="customer_phone_masked"/>
+                    <field name="wilaya_id"/>
+                    <field name="commune_id"/>
+                    <field name="delivery_type"/>
+                    <field name="quantity"/>
+                    <field name="total_cod_dzd" sum="Total COD"/>
+                    <field name="cod_risk_level" widget="badge" decoration-success="cod_risk_level == 'low'" decoration-warning="cod_risk_level == 'medium'" decoration-danger="cod_risk_level == 'high_deposit_required'"/>
+                    <field name="deposit_required"/>
+                    <field name="sale_order_id"/>
+                    <field name="state" widget="badge" decoration-info="state == 'received'" decoration-success="state == 'order_created'" decoration-danger="state == 'high_risk_hold'"/>
+                    <field name="currency_id" column_invisible="True"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_cod_submission_form" model="ir.ui.view">
+            <field name="name">alter3d.cod.submission.form</field>
+            <field name="model">alter3d.cod.submission</field>
+            <field name="arch" type="xml">
+                <form string="1-Step COD Submission">
+                    <header>
+                        <button name="action_process_submission" string="Process COD Order &amp; Queue Pixels" type="object" class="btn-primary" invisible="state != 'received'"/>
+                        <field name="state" widget="statusbar" statusbar_visible="received,order_created,high_risk_hold"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" readonly="1"/></h1>
+                        </div>
+                        <group>
+                            <group string="Customer &amp; 58-Wilaya Delivery">
+                                <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                                <field name="currency_id" invisible="1"/>
+                                <field name="funnel_id" readonly="state != 'received'"/>
+                                <field name="idempotency_key" readonly="state != 'received'"/>
+                                <field name="customer_name" readonly="state != 'received'"/>
+                                <field name="customer_phone" readonly="state != 'received'"/>
+                                <field name="customer_email" readonly="state != 'received'"/>
+                                <field name="wilaya_id" readonly="state != 'received'"/>
+                                <field name="commune_id" readonly="state != 'received'"/>
+                                <field name="delivery_type" readonly="state != 'received'"/>
+                                <field name="street_address" readonly="state != 'received'"/>
+                                <field name="quantity_offer_code" readonly="state != 'received'"/>
+                                <field name="quantity" readonly="state != 'received'"/>
+                                <field name="coupon_code" readonly="state != 'received'"/>
+                                <field name="wa_consent_granted" readonly="state != 'received'"/>
+                            </group>
+                            <group string="COD Risk &amp; Linked Order">
+                                <field name="partner_id" readonly="1"/>
+                                <field name="sale_order_id" readonly="1"/>
+                                <field name="product_subtotal_dzd" readonly="1"/>
+                                <field name="shipping_fee_dzd" readonly="1"/>
+                                <field name="total_cod_dzd" readonly="1"/>
+                                <field name="cod_risk_level" widget="badge" readonly="1"/>
+                                <field name="cod_risk_reason" readonly="1"/>
+                                <field name="deposit_required" readonly="1"/>
+                                <field name="deposit_required_dzd" readonly="1"/>
+                                <field name="processed_at" readonly="1"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Queued Pixel Events" name="queued_pixels">
+                                <field name="pixel_event_ids" readonly="1">
+                                    <list>
+                                        <field name="name"/>
+                                        <field name="platform"/>
+                                        <field name="event_name"/>
+                                        <field name="event_id"/>
+                                        <field name="ph_sha256"/>
+                                        <field name="state" widget="badge"/>
+                                        <field name="provider_trace_id"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_cod_submission" model="ir.actions.act_window">
+            <field name="name">COD Submissions</field>
+            <field name="res_model">alter3d.cod.submission</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- ================================================================ -->
+        <!-- 3. Server-Side Pixel Event Outbox (Meta CAPI & TikTok)           -->
+        <!-- ================================================================ -->
+        <record id="view_alter3d_pixel_event_outbox_list" model="ir.ui.view">
+            <field name="name">alter3d.pixel.event.outbox.list</field>
+            <field name="model">alter3d.pixel.event.outbox</field>
+            <field name="arch" type="xml">
+                <list string="Server-Side Pixel Event Outbox">
+                    <field name="name"/>
+                    <field name="funnel_id"/>
+                    <field name="platform" widget="badge"/>
+                    <field name="event_name" widget="badge"/>
+                    <field name="event_id"/>
+                    <field name="pixel_id"/>
+                    <field name="event_value_dzd"/>
+                    <field name="transport_mode"/>
+                    <field name="state" widget="badge" decoration-warning="state == 'queued'" decoration-success="state in ('sent_sim', 'sent_live')" decoration-danger="state == 'failed'"/>
+                    <field name="provider_trace_id"/>
+                    <field name="sent_at"/>
+                    <field name="currency_id" column_invisible="True"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_pixel_event_outbox_form" model="ir.ui.view">
+            <field name="name">alter3d.pixel.event.outbox.form</field>
+            <field name="model">alter3d.pixel.event.outbox</field>
+            <field name="arch" type="xml">
+                <form string="Server-Side Pixel Event">
+                    <header>
+                        <button name="action_dispatch_events" string="Dispatch Event (Simulation Safe)" type="object" class="btn-primary" invisible="state != 'queued'"/>
+                        <field name="state" widget="statusbar" statusbar_visible="queued,sent_sim,sent_live"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" readonly="1"/></h1>
+                        </div>
+                        <group>
+                            <group string="Event Metadata">
+                                <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                                <field name="currency_id" invisible="1"/>
+                                <field name="funnel_id"/>
+                                <field name="submission_id"/>
+                                <field name="sale_order_id"/>
+                                <field name="platform"/>
+                                <field name="event_name"/>
+                                <field name="event_id"/>
+                                <field name="pixel_id"/>
+                                <field name="event_time"/>
+                                <field name="event_value_dzd"/>
+                            </group>
+                            <group string="Hashed PII &amp; Dispatch Status (RC-4)">
+                                <field name="transport_mode" readonly="1"/>
+                                <field name="ph_sha256" readonly="1"/>
+                                <field name="em_sha256" readonly="1"/>
+                                <field name="payload_sha256" readonly="1"/>
+                                <field name="provider_trace_id" readonly="1"/>
+                                <field name="sent_at" readonly="1"/>
+                                <field name="retry_count" readonly="1"/>
+                                <field name="last_error_redacted" readonly="1"/>
+                            </group>
+                        </group>
+                        <group string="Sanitized Server-Side Payload (Zero Plaintext PII)">
+                            <field name="payload_json" nolabel="1" readonly="1"/>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_pixel_event_outbox" model="ir.actions.act_window">
+            <field name="name">Pixel Event Outbox</field>
+            <field name="res_model">alter3d.pixel.event.outbox</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- ================================================================ -->
+        <!-- 4. Root App Menu & Submenus                                      -->
+        <!-- ================================================================ -->
+        <menuitem id="menu_alter3d_landing_cod_root"
+                  name="ALTER3D COD Funnels"
+                  sequence="74"
+                  web_icon="alter3d_landing_cod,static/description/icon.svg"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_reporting,alter3d_security.group_alter3d_partner"/>
+
+        <menuitem id="menu_alter3d_cod_funnels"
+                  name="1-Page COD Funnels"
+                  parent="menu_alter3d_landing_cod_root"
+                  action="action_alter3d_cod_funnel"
+                  sequence="10"/>
+
+        <menuitem id="menu_alter3d_cod_submissions"
+                  name="COD Submissions"
+                  parent="menu_alter3d_landing_cod_root"
+                  action="action_alter3d_cod_submission"
+                  sequence="20"/>
+
+        <menuitem id="menu_alter3d_pixel_outbox"
+                  name="Meta CAPI / TikTok Outbox"
+                  parent="menu_alter3d_landing_cod_root"
+                  action="action_alter3d_pixel_event_outbox"
+                  sequence="30"/>
+    </data>
+</odoo>

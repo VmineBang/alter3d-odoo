@@ -1,0 +1,92 @@
+// FuseButton — OWL 2 burning-fuse delayed confirmation CTA (Dark / Light / Mix, C libsass-safe)
+
+.alter-fuse-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 32px;
+    padding: 0 13px;
+    overflow: hidden;
+    border: 1px solid var(--edge, #342e3d);
+    border-radius: 999px;
+    background: var(--surface-raised, #211d29);
+    color: var(--ink, #f4f2f7);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    isolation: isolate;
+    transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease;
+
+    &--primary {
+        border-color: unquote("color-mix(in srgb, #166fff 52%, var(--edge, #342e3d))");
+
+        &:hover:not(:disabled) {
+            border-color: #166fff;
+        }
+    }
+
+    &--danger {
+        border-color: unquote("color-mix(in srgb, var(--danger, #f87171) 52%, var(--edge, #342e3d))");
+        color: var(--danger, #f87171);
+    }
+
+    &.is-burning {
+        border-color: var(--amber, #edc98e);
+        color: var(--ink, #f4f2f7);
+    }
+
+    &.is-done {
+        border-color: var(--green, #8ed9b4);
+        background: unquote("color-mix(in srgb, var(--green, #8ed9b4) 18%, var(--surface-raised, #211d29))");
+        color: var(--green, #8ed9b4);
+    }
+
+    &:disabled {
+        opacity: 0.48;
+        cursor: default;
+    }
+
+    &__track {
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        z-index: 1;
+        background: unquote("linear-gradient(90deg, rgba(22, 111, 255, 0.28) 0%, rgba(237, 201, 142, 0.42) 100%)");
+        pointer-events: none;
+
+        &::after {
+            content: "";
+            position: absolute;
+            right: 0;
+            top: 3px;
+            bottom: 3px;
+            width: 3px;
+            border-radius: 999px;
+            background: #edc98e;
+            box-shadow: 0 0 8px rgba(237, 201, 142, 0.85);
+        }
+    }
+
+    &__label {
+        position: relative;
+        z-index: 2;
+        font-variant-numeric: tabular-nums lining-nums;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .alter-fuse-btn {
+        transition: none !important;
+    }
+}
+
+:root[data-alter-motion="none"] {
+    .alter-fuse-btn {
+        transition: none !important;
+    }
+}

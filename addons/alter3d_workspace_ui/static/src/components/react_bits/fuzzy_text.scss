@@ -1,0 +1,15 @@
+// FuzzyText — OWL 2 offscreen canvas slice-jitter headline (Dark / Light / Mix, C libsass-safe)
+
+.alter-fuzzy-text {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    max-width: 100%;
+
+    &__canvas {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
+}

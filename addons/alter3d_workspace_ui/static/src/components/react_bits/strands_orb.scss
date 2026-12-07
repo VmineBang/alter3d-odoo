@@ -1,0 +1,20 @@
+/* License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). */
+
+.rb-strands-orb {
+    position: relative;
+    flex: 0 0 auto;
+    border-radius: 999px;
+    cursor: pointer;
+    user-select: none;
+    box-shadow:
+        0 0 24px rgba(22, 111, 255, 0.24),
+        inset 0 1px 8px rgba(255, 255, 255, 0.22);
+    background: radial-gradient(circle at 32% 28%, rgba(59, 130, 246, 0.16), rgba(5, 7, 231, 0.08));
+}
+
+.rb-strands-orb__canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 999px;
+}

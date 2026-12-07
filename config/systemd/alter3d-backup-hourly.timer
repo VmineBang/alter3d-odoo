@@ -1,0 +1,9 @@
+[Unit]
+Description=Run the ALTER3D hourly database backup
+
+[Timer]
+OnCalendar=*-*-* 00,01,03..23:05:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

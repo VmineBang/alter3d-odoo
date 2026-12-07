@@ -1,0 +1,29 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_alter3d_security_settings_owner,alter3d.security.settings owner,model_alter3d_security_settings,group_alter3d_owner,1,1,0,0
+access_alter3d_security_settings_system,alter3d.security.settings system,model_alter3d_security_settings,base.group_system,1,1,0,0
+access_alter3d_shareholding_owner,alter3d.company.shareholding owner,model_alter3d_company_shareholding,group_alter3d_owner,1,1,0,0
+access_alter3d_shareholding_partner,alter3d.company.shareholding partner,model_alter3d_company_shareholding,group_alter3d_partner,1,0,0,0
+access_alter3d_shareholding_finance,alter3d.company.shareholding finance,model_alter3d_company_shareholding,group_alter3d_finance,1,0,0,0
+access_alter3d_ownership_event_owner,alter3d.ownership.event owner,model_alter3d_ownership_event,group_alter3d_owner,1,1,1,0
+access_alter3d_ownership_event_partner,alter3d.ownership.event partner,model_alter3d_ownership_event,group_alter3d_partner,1,0,0,0
+access_alter3d_ownership_event_finance,alter3d.ownership.event finance,model_alter3d_ownership_event,group_alter3d_finance,1,0,0,0
+access_alter3d_ownership_event_line_owner,alter3d.ownership.event.line owner,model_alter3d_ownership_event_line,group_alter3d_owner,1,1,1,1
+access_alter3d_ownership_event_line_partner,alter3d.ownership.event.line partner,model_alter3d_ownership_event_line,group_alter3d_partner,1,0,0,0
+access_alter3d_ownership_event_line_finance,alter3d.ownership.event.line finance,model_alter3d_ownership_event_line,group_alter3d_finance,1,0,0,0
+access_alter3d_partner_operation_owner,alter3d.partner.operation owner,model_alter3d_partner_operation,group_alter3d_owner,1,1,1,0
+access_alter3d_partner_operation_finance,alter3d.partner.operation finance,model_alter3d_partner_operation,group_alter3d_finance,1,1,1,0
+access_alter3d_partner_operation_partner,alter3d.partner.operation partner,model_alter3d_partner_operation,group_alter3d_partner,1,0,0,0
+access_alter3d_audit_log_owner,alter3d.audit.log owner,model_alter3d_audit_log,group_alter3d_owner,1,0,0,0
+access_res_company_finance_readonly,res.company finance readonly,base.model_res_company,group_alter3d_finance,1,0,0,0
+access_res_company_owner,res.company owner,base.model_res_company,group_alter3d_owner,1,1,0,0
+access_res_users_owner,res.users owner,base.model_res_users,group_alter3d_owner,1,1,1,0
+access_account_account_finance,account.account finance,account.model_account_account,group_alter3d_finance,1,1,1,0
+access_account_account_owner,account.account owner,account.model_account_account,group_alter3d_owner,1,1,1,0
+access_account_journal_finance,account.journal finance,account.model_account_journal,group_alter3d_finance,1,1,1,0
+access_account_journal_owner,account.journal owner,account.model_account_journal,group_alter3d_owner,1,1,1,0
+access_stock_warehouse_finance_readonly,stock.warehouse finance readonly,stock.model_stock_warehouse,group_alter3d_finance,1,0,0,0
+access_stock_warehouse_warehouse_readonly,stock.warehouse warehouse readonly,stock.model_stock_warehouse,group_alter3d_warehouse,1,0,0,0
+access_stock_warehouse_owner,stock.warehouse owner,stock.model_stock_warehouse,group_alter3d_owner,1,1,1,0
+access_stock_location_finance_readonly,stock.location finance readonly,stock.model_stock_location,group_alter3d_finance,1,0,0,0
+access_stock_location_warehouse_readonly,stock.location warehouse readonly,stock.model_stock_location,group_alter3d_warehouse,1,0,0,0
+access_stock_location_owner,stock.location owner,stock.model_stock_location,group_alter3d_owner,1,1,1,0

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Alter 3D Print Master Relief Plaque">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1526"/>
+      <stop offset="100%" stop-color="#0a0c14"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg4)"/>
+  <rect x="64" y="48" width="192" height="144" rx="22" fill="#141c30" stroke="#3b82f6" stroke-width="1.6"/>
+  <g transform="translate(112 69) scale(0.45)">
+    <path fill="#A2A2A0" d="M91.4 14.2L116 0L143.6 15.93L119 30.13L118.6 30.82L91 14.89Z M62 113.66L92.45 96.08L92.45 131.28Z M142 62.8L173 116.49L142 134.39Z"/>
+    <path fill="#F6F6F4" fill-rule="evenodd" d="M91.4 14.2L119 30.13L119 222.03L90.8 205.75L90.8 165.12L49.2 141.1L30.5 173.49L7.2 160.04Z M92 61.7L62 113.66L92 130.98Z"/>
+    <path fill="#F6F6F4" d="M142 62.8L173 116.49L142 98.6Z M165.6 151.9L185 140.7L204.4 174.3Z"/>
+  </g>
+  <text x="18" y="26" fill="#679AFF" font-family="monospace" font-size="11">PLA+ COBALT · MASTER RELIEF</text>
+</svg>

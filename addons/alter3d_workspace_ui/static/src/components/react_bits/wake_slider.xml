@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.WakeSlider">
+        <div
+            t-att-class="rootClassName"
+            t-att-style="containerStyle"
+            role="progressbar"
+            t-att-aria-label="props.label || 'Progress'"
+            t-att-aria-valuenow="Math.round(clampedValue)"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            data-testid="wake-slider"
+        >
+            <div
+                t-ref="track"
+                class="rb-wake-slider__track"
+                t-on-pointerenter="onPointerEnter"
+                t-on-pointermove="onPointerMove"
+                t-on-pointerdown="onPointerDown"
+                t-on-pointerup="onPointerUp"
+                t-on-pointerleave="onPointerLeave"
+            >
+                <t t-foreach="bars" t-as="bar" t-key="bar.index">
+                    <span
+                        t-att-class="bar.isFrontier ? 'rb-wake-slider__bar is-filled is-frontier' : (bar.isFilled ? 'rb-wake-slider__bar is-filled' : 'rb-wake-slider__bar')"
+                        t-att-data-bar-idx="bar.index"
+                        aria-hidden="true"
+                    />
+                </t>
+            </div>
+            <span
+                t-if="props.showReadout !== false"
+                class="rb-wake-slider__readout"
+                data-testid="wake-slider-readout"
+                t-esc="readoutText"
+            />
+        </div>
+    </t>
+</templates>

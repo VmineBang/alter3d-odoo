@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Print Jobs (P5-01..P5-08 & R-15) -->
+    <record id="view_alter3d_print_job_list" model="ir.ui.view">
+        <field name="name">alter3d.print.job.list</field>
+        <field name="model">alter3d.print.job</field>
+        <field name="arch" type="xml">
+            <list string="3D Print Jobs" decoration-success="state in ('ready', 'delivered')" decoration-danger="state == 'failed'" decoration-muted="state == 'cancelled'">
+                <field name="image_128" string="Photo" widget="alter_hover_preview"/>
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="job_type" optional="hide"/>
+                <field name="order_ref_code" optional="show"/>
+                <field name="partner_id" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_reporting"/>
+                <field name="required_material"/>
+                <field name="required_color" optional="hide"/>
+                <field name="required_nozzle_mm" optional="hide"/>
+                <field name="requested_qty"/>
+                <field name="remaining_handover_qty" optional="hide"/>
+                <field name="estimated_total_grams" sum="Total Est. g" optional="show"/>
+                <field name="estimated_print_hours" sum="Total Est. hrs" optional="show"/>
+                <field name="attempt_count" optional="hide"/>
+                <field name="assigned_operator_id" optional="show"/>
+                <field name="expected_internal_cost_dzd" sum="Expected Cost" optional="hide" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                <field name="actual_total_cost_dzd" sum="Actual Cost" optional="hide" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="state" widget="badge" decoration-info="state in ('draft', 'design_approved', 'queued')" decoration-warning="state in ('printing', 'post_processing', 'qc_pending')" decoration-success="state in ('ready', 'delivered')" decoration-danger="state == 'failed'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_print_job_form" model="ir.ui.view">
+        <field name="name">alter3d.print.job.form</field>
+        <field name="model">alter3d.print.job</field>
+        <field name="arch" type="xml">
+            <form string="3D Print Job">
+                <header>
+                    <button name="action_approve_design" string="Approve Design &amp; Lock Parts" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_queue" string="Release to Queue" type="object" class="btn-primary" invisible="state != 'design_approved'"/>
+                    <button name="action_complete_postproc" string="Complete Post-Processing" type="object" class="btn-primary" invisible="state != 'post_processing'"/>
+                    <button name="action_mark_ready" string="Mark Ready (QC Verified)" type="object" class="btn-primary" invisible="state not in ('qc_pending', 'post_processing')"/>
+                    <button name="action_generate_piece_checklist" string="Générer Checklist Pièces" type="object" class="btn-secondary" invisible="state in ('delivered', 'cancelled')"/>
+                    <button name="action_extract_3mf_piece_previews" string="Extract 3MF Previews" type="object" class="btn-secondary" invisible="job_type == 'mold_master' or state != 'draft'"/>
+                    <button name="action_repeat_approved_print" string="Repeat Approved Print" type="object" class="btn-secondary" invisible="state == 'draft'"/>
+                    <button name="action_cancel" string="Cancel" type="object" class="btn-secondary" invisible="state in ('ready', 'delivered', 'cancelled')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,design_approved,queued,printing,post_processing,qc_pending,ready,delivered"/>
+                </header>
+                <sheet>
+                    <field name="image_1920" widget="image" class="oe_avatar" options="{'preview_image': 'image_1920', 'size': [120, 120]}"/>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="company_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="job_type" readonly="state != 'draft'"/>
+                            <field name="priority" readonly="state != 'draft'"/>
+                            <field name="order_ref_code" readonly="state != 'draft'"/>
+                            <field name="partner_id" readonly="state != 'draft'" invisible="job_type != 'customer'" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_reporting"/>
+                            <field name="sale_order_id" readonly="1" invisible="job_type != 'customer'" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_reporting"/>
+                            <field name="is_repeat_order" readonly="1"/>
+                            <field name="source_repeat_job_id" readonly="1" invisible="not is_repeat_order"/>
+                            <field name="bambu_task_id" readonly="1" invisible="not bambu_task_id"/>
+                            <field name="approved_by" readonly="1"/>
+                            <field name="approved_at" readonly="1"/>
+                            <field name="approved_design_hash" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="required_material" readonly="state != 'draft'"/>
+                            <field name="required_color" readonly="state != 'draft'"/>
+                            <field name="required_nozzle_mm" readonly="state != 'draft'"/>
+                            <field name="is_food_contact" readonly="state != 'draft'"/>
+                            <field name="requested_qty" readonly="state != 'draft'"/>
+                            <field name="handed_over_qty" readonly="1"/>
+                            <field name="remaining_handover_qty" readonly="1"/>
+                            <field name="assigned_operator_id" readonly="state != 'draft'"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="Assembly Parts &amp; Slicer Files" name="parts">
+                            <field name="part_ids" readonly="state != 'draft'">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="image_128" string="Preview" widget="alter_hover_preview" optional="show"/>
+                                    <field name="name"/>
+                                    <field name="design_asset_id" optional="hide"/>
+                                    <field name="design_version_id" readonly="1" optional="hide"/>
+                                    <field name="sha256_snapshot" readonly="1" optional="hide"/>
+                                    <field name="material_type"/>
+                                    <field name="color_name" optional="show"/>
+                                    <field name="nozzle_mm" optional="show"/>
+                                    <field name="quantity"/>
+                                    <field name="estimated_grams" sum="Model g"/>
+                                    <field name="estimated_purge_grams" sum="Purge g" optional="hide"/>
+                                    <field name="estimated_hours" sum="Hours"/>
+                                </list>
+                            </field>
+                        </page>
+
+                        <page string="Physical Attempts &amp; Reprints" name="attempts">
+                            <field name="attempt_ids" readonly="1">
+                                <list decoration-success="state == 'succeeded'" decoration-danger="state == 'failed'">
+                                    <field name="name"/>
+                                    <field name="attempt_no"/>
+                                    <field name="parent_attempt_id"/>
+                                    <field name="operator_id"/>
+                                    <field name="started_at"/>
+                                    <field name="finished_at"/>
+                                    <field name="estimated_grams"/>
+                                    <field name="actual_grams"/>
+                                    <field name="waste_grams"/>
+                                    <field name="actual_hours"/>
+                                    <field name="failure_tag"/>
+                                    <field name="state" widget="badge"/>
+                                </list>
+                            </field>
+                        </page>
+
+                        <page string="Post-Processing &amp; QC" name="postproc_qc">
+                            <group string="Post-Processing Steps">
+                                <field name="postproc_ids" nolabel="1" readonly="state in ('ready', 'delivered', 'cancelled')">
+                                    <list editable="bottom">
+                                        <field name="operation_type"/>
+                                        <field name="description"/>
+                                        <field name="duration_hours"/>
+                                        <field name="operator_id" readonly="1"/>
+                                        <field name="completed_at" readonly="1"/>
+                                        <field name="state" widget="badge"/>
+                                        <button name="action_mark_done" string="Done" type="object" class="btn-link" invisible="state == 'done'"/>
+                                    </list>
+                                </field>
+                            </group>
+                            <group string="Quality Control Checks (Mandatory Pass before Ready)">
+                                <field name="qc_check_ids" nolabel="1" readonly="state in ('ready', 'delivered', 'cancelled')">
+                                    <list editable="bottom">
+                                        <field name="checked_at"/>
+                                        <field name="inspector_id"/>
+                                        <field name="dimensional_ok"/>
+                                        <field name="surface_ok"/>
+                                        <field name="result" widget="badge" decoration-success="result == 'pass'" decoration-danger="result == 'fail'"/>
+                                        <field name="notes"/>
+                                    </list>
+                                </field>
+                            </group>
+                            <group string="Checklist Pièces par Unité (Impression &amp; QC)">
+                                <field name="piece_check_ids" nolabel="1" readonly="state in ('delivered', 'cancelled')">
+                                    <list editable="bottom" decoration-success="is_printed and is_qc_ok">
+                                        <field name="sequence" widget="handle"/>
+                                        <field name="piece_label"/>
+                                        <field name="is_printed"/>
+                                        <field name="is_qc_ok"/>
+                                        <field name="checked_by" readonly="1"/>
+                                        <field name="checked_at" readonly="1"/>
+                                    </list>
+                                </field>
+                            </group>
+                        </page>
+
+                        <page string="Internal Costing &amp; Profitability" name="costing" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager">
+                            <group>
+                                <group string="Expected Cost Breakdown">
+                                    <field name="currency_id" invisible="1"/>
+                                    <field name="cost_profile_id" readonly="state != 'draft'"/>
+                                    <field name="expected_material_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="expected_machine_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="expected_energy_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="expected_labor_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="expected_postproc_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="expected_wear_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="expected_risk_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="expected_internal_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="expected_margin_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                </group>
+                                <group string="Actual Fulfillment &amp; Margin">
+                                    <field name="selling_price_dzd" readonly="state != 'draft'" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_reporting"/>
+                                    <field name="actual_material_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="waste_material_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="actual_machine_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="actual_labor_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="actual_postproc_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="actual_total_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                    <field name="actual_margin_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                </group>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alter3d_print_job_search" model="ir.ui.view">
+        <field name="name">alter3d.print.job.search</field>
+        <field name="model">alter3d.print.job</field>
+        <field name="arch" type="xml">
+            <search string="Search 3D Print Jobs">
+                <field name="name"/>
+                <field name="order_ref_code"/>
+                <field name="required_material"/>
+                <field name="required_color"/>
+                <field name="assigned_operator_id"/>
+                <field name="partner_id" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_reporting"/>
+                <field name="sale_order_id" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_reporting"/>
+                <filter name="filter_queued" string="Queued" domain="[('state', '=', 'queued')]"/>
+                <filter name="filter_printing" string="Printing" domain="[('state', 'in', ('printing', 'post_processing', 'qc_pending'))]"/>
+                <filter name="filter_ready" string="Ready" domain="[('state', '=', 'ready')]"/>
+                <separator/>
+                <filter name="filter_draft_approved" string="Draft / Approved" domain="[('state', 'in', ('draft', 'design_approved'))]"/>
+                <filter name="filter_delivered" string="Handed Over" domain="[('state', '=', 'delivered')]"/>
+                <filter name="filter_failed" string="Failed" domain="[('state', '=', 'failed')]"/>
+                <separator/>
+                <filter name="filter_food_contact" string="Food-Contact (Alimentaire)" domain="[('is_food_contact', '=', True)]"/>
+                <group>
+                    <filter name="group_by_state" string="State" context="{'group_by': 'state'}"/>
+                    <filter name="group_by_material" string="Material" context="{'group_by': 'required_material'}"/>
+                    <filter name="group_by_operator" string="Assigned Operator" context="{'group_by': 'assigned_operator_id'}"/>
+                    <filter name="group_by_job_type" string="Job Type" context="{'group_by': 'job_type'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_alter3d_print_job" model="ir.actions.act_window">
+        <field name="name">3D Print Jobs</field>
+        <field name="res_model">alter3d.print.job</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_alter3d_print_job_search"/>
+    </record>
+
+    <!-- Print Attempts with R-16 1-Click Failure Tags -->
+    <record id="view_alter3d_print_attempt_list" model="ir.ui.view">
+        <field name="name">alter3d.print.attempt.list</field>
+        <field name="model">alter3d.print.attempt</field>
+        <field name="arch" type="xml">
+            <list string="Print Attempts" decoration-success="state == 'succeeded'" decoration-danger="state == 'failed'">
+                <field name="name"/>
+                <field name="job_id"/>
+                <field name="attempt_no"/>
+                <field name="parent_attempt_id" optional="hide"/>
+                <field name="operator_id" optional="show"/>
+                <field name="estimated_grams" optional="hide"/>
+                <field name="actual_grams" optional="show"/>
+                <field name="waste_grams" optional="show"/>
+                <field name="actual_hours" optional="show"/>
+                <field name="failure_tag" optional="show"/>
+                <field name="state" widget="badge"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_print_attempt_form" model="ir.ui.view">
+        <field name="name">alter3d.print.attempt.form</field>
+        <field name="model">alter3d.print.attempt</field>
+        <field name="arch" type="xml">
+            <form string="Physical Print Attempt">
+                <header>
+                    <button name="action_start_printing" string="Start Printing" type="object" class="btn-primary" invisible="state != 'queued'"/>
+                    <button name="action_mark_succeeded" string="Mark Succeeded" type="object" class="btn-primary" invisible="state != 'printing'"/>
+                    <button name="action_fail_adhesion" string="Fail: Adhesion" type="object" class="btn-warning" invisible="state not in ('queued', 'printing')"/>
+                    <button name="action_fail_nozzle" string="Fail: Nozzle" type="object" class="btn-warning" invisible="state not in ('queued', 'printing')"/>
+                    <button name="action_fail_power" string="Fail: Power" type="object" class="btn-warning" invisible="state not in ('queued', 'printing')"/>
+                    <button name="action_create_reprint_attempt" string="Create Reprint Attempt" type="object" class="btn-secondary" invisible="state != 'failed'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="queued,printing,succeeded,failed"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="company_id" readonly="1"/>
+                            <field name="job_id" readonly="1"/>
+                            <field name="attempt_no" readonly="1"/>
+                            <field name="parent_attempt_id" readonly="1"/>
+                            <field name="operator_id" readonly="state in ('succeeded', 'failed', 'cancelled')"/>
+                        </group>
+                        <group>
+                            <field name="started_at" readonly="1"/>
+                            <field name="finished_at" readonly="1"/>
+                            <field name="estimated_hours" readonly="1"/>
+                            <field name="actual_hours" readonly="state in ('succeeded', 'failed', 'cancelled')"/>
+                            <field name="estimated_grams" readonly="1"/>
+                            <field name="actual_grams" readonly="state in ('succeeded', 'failed', 'cancelled')"/>
+                            <field name="waste_grams" readonly="1"/>
+                            <field name="failure_tag" readonly="state in ('succeeded', 'failed', 'cancelled')"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="failure_notes" readonly="state in ('succeeded', 'failed', 'cancelled')" placeholder="Optional troubleshooting or layer failure details..."/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_print_attempt" model="ir.actions.act_window">
+        <field name="name">Print Attempts</field>
+        <field name="res_model">alter3d.print.attempt</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Cost Profiles -->
+    <record id="view_alter3d_print_cost_profile_list" model="ir.ui.view">
+        <field name="name">alter3d.print.cost.profile.list</field>
+        <field name="model">alter3d.print.cost.profile</field>
+        <field name="arch" type="xml">
+            <list string="Print Cost Profiles">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="is_default"/>
+                <field name="default_commercial_setup_fee_dzd"/>
+                <field name="default_filament_cost_per_g" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                <field name="machine_depreciation_per_hr" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                <field name="target_margin_pct" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                <field name="currency_id" column_invisible="True"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_print_cost_profile_form" model="ir.ui.view">
+        <field name="name">alter3d.print.cost.profile.form</field>
+        <field name="model">alter3d.print.cost.profile</field>
+        <field name="arch" type="xml">
+            <form string="3D Print Costing Profile">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="company_id" options="{'no_create': True}"/>
+                            <field name="currency_id" readonly="1"/>
+                            <field name="is_default"/>
+                            <field name="default_commercial_setup_fee_dzd"/>
+                        </group>
+                        <group string="Internal Cost Rates (Owner / Finance / Manager)" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager">
+                            <field name="default_filament_cost_per_g" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                            <field name="machine_depreciation_per_hr" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                            <field name="machine_power_kw" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                            <field name="kwh_rate_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                            <field name="labor_rate_per_hr" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                            <field name="postproc_rate_per_hr" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                            <field name="nozzle_plate_wear_per_hr" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                            <field name="failure_risk_pct" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                            <field name="internal_setup_cost_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                            <field name="target_margin_pct" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                        </group>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_print_cost_profile" model="ir.actions.act_window">
+        <field name="name">Print Cost Profiles</field>
+        <field name="res_model">alter3d.print.cost.profile</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Pickup / Handover Records (PA-04 / D-6) -->
+    <record id="view_alter3d_print_handover_list" model="ir.ui.view">
+        <field name="name">alter3d.print.handover.list</field>
+        <field name="model">alter3d.print.handover</field>
+        <field name="arch" type="xml">
+            <list string="Pickups &amp; Handovers" decoration-success="state == 'confirmed'">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="partner_id"/>
+                <field name="recipient_name" optional="show"/>
+                <field name="scanned_barcode" optional="show"/>
+                <field name="manual_scan_override" optional="hide"/>
+                <field name="confirmed_by" optional="hide"/>
+                <field name="confirmed_at" optional="show"/>
+                <field name="state" widget="badge"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_print_handover_form" model="ir.ui.view">
+        <field name="name">alter3d.print.handover.form</field>
+        <field name="model">alter3d.print.handover</field>
+        <field name="arch" type="xml">
+            <form string="Print Pickup &amp; Handover">
+                <header>
+                    <button name="action_confirm_handover" string="Confirm Handover" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,confirmed,cancelled"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="company_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="partner_id" readonly="state != 'draft'"/>
+                            <field name="recipient_name" readonly="state != 'draft'"/>
+                        </group>
+                        <group>
+                            <field name="scanned_barcode" readonly="state != 'draft'"/>
+                            <field name="manual_scan_override" readonly="state != 'draft'" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                            <field name="override_reason" readonly="state != 'draft'" invisible="not manual_scan_override"/>
+                            <field name="confirmed_by" readonly="1"/>
+                            <field name="confirmed_at" readonly="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Handover Lines" name="lines">
+                            <field name="line_ids" readonly="state != 'draft'">
+                                <list editable="bottom">
+                                    <field name="job_id"/>
+                                    <field name="lot_id"/>
+                                    <field name="qty_handed_over"/>
+                                    <field name="remaining_qty_after" readonly="1"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_print_handover" model="ir.actions.act_window">
+        <field name="name">Pickups &amp; Handovers</field>
+        <field name="res_model">alter3d.print.handover</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Extend sale.order form for 3D Print Quoting & Job Creation -->
+    <record id="view_order_form_inherit_alter3d_print_engine" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.alter3d.print.engine</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_create_print_jobs" string="Create 3D Print Jobs" type="object" class="btn-secondary" invisible="state not in ('sale', 'done')"/>
+            </xpath>
+            <xpath expr="//field[@name='order_line']/list/field[@name='price_unit']" position="before">
+                <field name="alter3d_pe_is_print_line" optional="hide"/>
+                <field name="alter3d_pe_design_asset_id" optional="hide"/>
+                <field name="alter3d_pe_filament_grams" optional="hide"/>
+                <field name="alter3d_pe_purge_grams" optional="hide"/>
+                <field name="alter3d_pe_total_grams" optional="show"/>
+                <field name="alter3d_price_per_gram_dzd" optional="show"/>
+                <field name="alter3d_pe_print_hours" optional="hide"/>
+                <field name="alter3d_plate_count" optional="hide"/>
+                <field name="alter3d_longest_plate_hours" optional="hide"/>
+                <field name="alter3d_assigned_printers_count" optional="hide"/>
+                <field name="alter3d_delay_safety_buffer_pct" optional="hide"/>
+                <field name="alter3d_parallel_print_hours" optional="hide"/>
+                <field name="alter3d_buffered_print_hours" optional="hide"/>
+                <field name="alter3d_estimated_workshop_days" optional="show"/>
+                <button name="action_pe_apply_gram_price" string="Appliquer Prix/g" type="object" icon="fa-calculator" invisible="not alter3d_pe_is_print_line or alter3d_price_per_gram_dzd &lt;= 0"/>
+                <button name="action_pe_apply_suggested_price" string="Prix Plancher" type="object" icon="fa-check-circle" invisible="not alter3d_pe_is_print_line"/>
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page string="Production" name="alter3d_print_engine_tab">
+                    <group string="Délai Atelier &amp; Affichage Devis">
+                        <group>
+                            <field name="alter3d_estimated_delay_label" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="alter3d_show_delay_on_pdf"/>
+                        </group>
+                    </group>
+                    <group string="3D Print Calculator &amp; Jobs">
+                        <field name="alter3d_print_job_ids" nolabel="1" readonly="1"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Workshop / Print Engine Root Menu -->
+    <menuitem
+        id="menu_alter3d_print_engine_root"
+        name="Workshop"
+        sequence="55"
+        web_icon="alter3d_print_engine,static/description/icon.svg"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_reporting"
+    />
+    <record id="menu_alter3d_print_engine_root" model="ir.ui.menu">
+        <field name="action" eval="False"/>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_print_jobs"
+        name="3D Print Jobs"
+        parent="menu_alter3d_print_engine_root"
+        action="action_alter3d_print_job"
+        sequence="10"
+    />
+
+    <menuitem
+        id="menu_alter3d_print_attempts"
+        name="Print Attempts"
+        parent="menu_alter3d_print_engine_root"
+        action="action_alter3d_print_attempt"
+        sequence="20"
+    />
+
+    <menuitem
+        id="menu_alter3d_print_handovers"
+        name="Pickups &amp; Handovers"
+        parent="menu_alter3d_print_engine_root"
+        action="action_alter3d_print_handover"
+        sequence="30"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_finance"
+    />
+
+    <menuitem
+        id="menu_alter3d_print_cost_profiles"
+        name="Costing Profiles"
+        parent="menu_alter3d_print_engine_root"
+        action="action_alter3d_print_cost_profile"
+        sequence="40"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance"
+    />
+</odoo>

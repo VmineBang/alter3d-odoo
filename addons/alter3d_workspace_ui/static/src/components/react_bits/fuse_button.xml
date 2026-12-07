@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.FuseButton">
+        <button
+            type="button"
+            t-att-class="rootClass"
+            t-att-disabled="props.disabled ? 'disabled' : undefined"
+            t-att-data-phase="state.phase"
+            t-on-click="onClick"
+        >
+            <span
+                t-if="state.phase === 'burning'"
+                class="alter-fuse-btn__track"
+                t-att-style="fuseStyle"
+                aria-hidden="true"
+            />
+            <span class="alter-fuse-btn__label" t-esc="displayLabel"/>
+        </button>
+    </t>
+</templates>

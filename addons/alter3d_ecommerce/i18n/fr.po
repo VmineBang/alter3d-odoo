@@ -1,0 +1,2041 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_ecommerce
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_abandoned_cart_form
+msgid "1-Click Convert to Sales Order"
+msgstr "Convertir en commande (1 clic)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_abandoned_cart__state__recovery_sent
+msgid "30-Min WhatsApp Queued"
+msgstr "Relance WhatsApp à 30 min en file"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_store_collection__smart_catalog_type__print_service
+msgid "3D Printed Part / Custom Print"
+msgstr "Pièce imprimée 3D / Impression sur mesure"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_store_collection__smart_catalog_type__printer
+msgid "3D Printer / Machine"
+msgstr "Imprimante 3D / Machine"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_storefront_form
+msgid "58-Wilaya Courier Integration"
+msgstr "Intégration transporteur 58 wilayas"
+
+#. module: alter3d_ecommerce
+#: model:ir.model,name:alter3d_ecommerce.model_alter3d_abandoned_cart
+msgid "ALTER3D Abandoned Cart & Checkout Recovery"
+msgstr "Relance des paniers abandonnés ALTER3D"
+
+#. module: alter3d_ecommerce
+#: model:ir.model,name:alter3d_ecommerce.model_alter3d_abandoned_cart_line
+msgid "ALTER3D Abandoned Cart Line"
+msgstr "Ligne panier abandonné ALTER3D"
+
+#. module: alter3d_ecommerce
+#: model:ir.ui.menu,name:alter3d_ecommerce.menu_alter3d_ecommerce_root
+msgid "ALTER3D E-Commerce"
+msgstr "Boutique en ligne ALTER3D"
+
+#. module: alter3d_ecommerce
+#: model:ir.model,name:alter3d_ecommerce.model_alter3d_storefront
+msgid "ALTER3D E-Commerce Storefront"
+msgstr "Boutique en ligne ALTER3D"
+
+#. module: alter3d_ecommerce
+#: model:ir.model,name:alter3d_ecommerce.model_alter3d_product_review
+msgid "ALTER3D Moderated Product Review"
+msgstr "Avis client modéré ALTER3D"
+
+#. module: alter3d_ecommerce
+#: model:ir.model,name:alter3d_ecommerce.model_alter3d_product_bundle
+msgid "ALTER3D Product Bundle & Quantity-Break Upsell"
+msgstr "Pack produit et remise sur quantité ALTER3D"
+
+#. module: alter3d_ecommerce
+#: model:ir.model,name:alter3d_ecommerce.model_alter3d_product_bundle_line
+msgid "ALTER3D Product Bundle Component Line"
+msgstr "Ligne composant pack ALTER3D"
+
+#. module: alter3d_ecommerce
+#: model:ir.model,name:alter3d_ecommerce.model_alter3d_promo_coupon
+msgid "ALTER3D Promo & Discount Coupon"
+msgstr "Code promo et coupon de réduction ALTER3D"
+
+#. module: alter3d_ecommerce
+#: model:ir.model,name:alter3d_ecommerce.model_alter3d_store_collection
+msgid "ALTER3D Storefront Product Collection"
+msgstr "Collection de produits de la boutique ALTER3D"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_abandoned_cart__state__open
+msgid "Abandoned / Open"
+msgstr "Abandonné / ouvert"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__abandoned_at
+msgid "Abandoned At"
+msgstr "Abandonné le"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart_line__cart_id
+msgid "Abandoned Cart"
+msgstr "Panier abandonné"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__line_ids
+msgid "Abandoned Cart Lines"
+msgstr "Lignes du panier abandonné"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_abandoned_cart_form
+msgid "Abandoned Cart Recovery"
+msgstr "Relance panier abandonné"
+
+#. module: alter3d_ecommerce
+#: model:ir.actions.act_window,name:alter3d_ecommerce.action_alter3d_abandoned_cart
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_abandoned_cart_list
+msgid "Abandoned Carts"
+msgstr "Paniers abandonnés"
+
+#. module: alter3d_ecommerce
+#: model:ir.ui.menu,name:alter3d_ecommerce.menu_alter3d_abandoned_carts
+msgid "Abandoned Carts (PRO-12)"
+msgstr "Paniers abandonnés"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:425
+msgid "Abandoned cart %s has no lines to convert."
+msgstr "Le panier abandonné %s ne contient aucune ligne à convertir."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:622
+msgid "Abandoned cart line must reference either a Product or a Bundle."
+msgstr "Une ligne de panier abandonné doit référencer un produit ou un pack."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:624
+msgid "Abandoned cart line quantity must be strictly positive."
+msgstr "La quantité d'une ligne de panier abandonné doit être strictement positive."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:289
+msgid "Abandoned-cart recovery delay must be at least 5 minutes."
+msgstr "Le délai de relance des paniers abandonnés doit être d'au moins 5 minutes."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__active
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__active
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__active
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_storefront__storefront_state__active
+msgid "Active (Live)"
+msgstr "Actif (En ligne)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:277
+msgid "Add at least one product line before applying a promo coupon."
+msgstr "Ajoutez au moins une ligne de produit avant d'appliquer un code promo."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_storefront__brand_profile__alter_studio
+msgid "Alter 3D Print (02-Cobalt-Matte Active)"
+msgstr "Alter 3D Print (Cobalt Matte actif)"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_review_form
+msgid "Approve & Publish"
+msgstr "Approuver et publier"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_product_review__state__approved
+msgid "Approved (Published)"
+msgstr "Approuvé (Publié)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_product_template__alter3d_approved_review_count
+msgid "Approved Reviews"
+msgstr "Avis approuvés"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:364
+msgid "At least one product or bundle line is required for COD checkout preview."
+msgstr "Au moins une ligne de produit ou de pack est requise pour l'aperçu du paiement COD."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_product_template__alter3d_average_rating
+msgid "Average Star Rating"
+msgstr "Note moyenne (étoiles)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__brand_profile
+msgid "Brand Profile"
+msgstr "Profil de marque"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__brand_theme_code
+msgid "Brand Theme Token"
+msgstr "Jeton du thème de marque"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle_line__bundle_id
+msgid "Bundle"
+msgstr "Pack"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:330
+msgid "Bundle \"%(bundle)s\" expansion price for \"%(prod)s\" (%(pu).2f DA) violates floor %(floor).2f DA."
+msgstr "Le prix du pack « %(bundle)s » pour « %(prod)s » (%(pu).2f DA) est inférieur au prix plancher (%(floor).2f DA)."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:296
+msgid "Bundle \"%s\" has no component lines to expand."
+msgstr "Le pack « %s » ne contient aucun composant à ajouter au devis."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__name
+msgid "Bundle / Upsell Name"
+msgstr "Nom du pack / vente incitative"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__code
+msgid "Bundle Code"
+msgstr "Code du pack"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__line_ids
+msgid "Bundle Component Lines"
+msgstr "Lignes de composants du pack"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_bundle_form
+msgid "Bundle Configuration"
+msgstr "Configuration du pack"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__discount_pct
+msgid "Bundle Discount (%)"
+msgstr "Remise du pack (%)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__bundle_type
+msgid "Bundle Type"
+msgstr "Type de pack"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:433
+msgid "Bundle component quantity must be strictly positive."
+msgstr "La quantité d'un composant du pack doit être strictement positive."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:435
+msgid "Bundle component unit price cannot be negative."
+msgstr "Le prix unitaire d'un composant du pack ne peut pas être négatif."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:417
+msgid "Bundle on line #%s does not belong to this storefront company."
+msgstr "Le pack à la ligne #%s n'appartient pas à la société de cette boutique."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:252
+msgid "Bundle percentage discount must be between 0% and 90%."
+msgstr "La remise en pourcentage du pack doit être comprise entre 0 % et 90 %."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:294
+msgid "Bundle quantity must be strictly positive."
+msgstr "La quantité du pack doit être strictement positive."
+
+#. module: alter3d_ecommerce
+#: model:ir.actions.act_window,name:alter3d_ecommerce.action_alter3d_product_bundle
+#: model:ir.ui.menu,name:alter3d_ecommerce.menu_alter3d_product_bundles
+msgid "Bundles & Upsells"
+msgstr "Packs et ventes incitatives"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:351
+msgid "Bundles can only be expanded onto Draft or Sent quotations."
+msgstr "Un pack ne peut être ajouté qu'à un devis brouillon ou envoyé."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_store_collection__smart_catalog_type__candle
+msgid "Candle / Wax & Fragrance"
+msgstr "Bougie / cire et parfum"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:195
+msgid "Cannot delete promo coupon \"%s\" once redeemed; archive it instead."
+msgstr "Impossible de supprimer le code promo « %s » après utilisation ; archivez-le plutôt."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:258
+msgid "Cart %s is already converted or expired."
+msgstr "Le panier %s est déjà converti ou expiré."
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_abandoned_cart_form
+msgid "Cart Items"
+msgstr "Articles du panier"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__name
+msgid "Cart Reference"
+msgstr "Référence panier"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__cart_token
+msgid "Cart Session Token"
+msgstr "Jeton de session panier"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__cart_subtotal_dzd
+msgid "Cart Subtotal (DA)"
+msgstr "Sous-total panier (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_sale_order__is_cod
+msgid "Cash on Delivery (COD)"
+msgstr "Paiement à la livraison (COD)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle_line__unit_price_dzd
+msgid "Catalog Unit Price (DA)"
+msgstr "Prix unitaire catalogue (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__customer_name
+msgid "Checkout Name"
+msgstr "Nom du client"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__customer_phone
+msgid "Checkout Phone"
+msgstr "Téléphone du client"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:404
+msgid "Checkout line #%s must be a dictionary."
+msgstr "La ligne de commande #%s doit être un dictionnaire."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:407
+msgid "Checkout line #%s quantity must be strictly positive."
+msgstr "La quantité à la ligne #%s doit être strictement positive."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:452
+msgid "Checkout line #%s requires a valid product_id, product_tmpl_id, or bundle_id."
+msgstr "La ligne #%s nécessite un product_id, product_tmpl_id ou bundle_id valide."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/store_collection.py:170
+msgid "Collection \"%s\" is Manual; switch to Smart mode to auto-refresh products."
+msgstr "La collection « %s » est manuelle ; passez en mode dynamique pour actualiser les produits automatiquement."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__collection_type
+msgid "Collection Mode"
+msgstr "Mode de collection"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__name
+msgid "Collection Name"
+msgstr "Nom de la collection"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_store_collection_form
+msgid "Collection Settings"
+msgstr "Paramètres de la collection"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/store_collection.py:132
+msgid "Collection slug must use lowercase letters, digits, and hyphens only."
+msgstr "L'identifiant d'URL de la collection ne peut contenir que des minuscules, des chiffres et des tirets."
+
+#. module: alter3d_ecommerce
+#: model:ir.actions.act_window,name:alter3d_ecommerce.action_alter3d_store_collection
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__collection_count
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__collection_ids
+#: model:ir.ui.menu,name:alter3d_ecommerce.menu_alter3d_store_collections
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_storefront_form
+msgid "Collections"
+msgstr "Collections"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__commune_id
+msgid "Commune"
+msgstr "Commune"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__company_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart_line__company_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__company_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle_line__company_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__company_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__company_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__company_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_bundle_form
+msgid "Component Products"
+msgstr "Produits composants"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__converted_at
+msgid "Converted At"
+msgstr "Converti le"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:539
+msgid "Converted carts cannot be marked expired."
+msgstr "Les paniers convertis ne peuvent pas être marqués comme expirés."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_abandoned_cart__state__converted
+msgid "Converted to Order"
+msgstr "Converti en commande"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__coupon_code
+msgid "Coupon Code"
+msgstr "Code promo"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:158
+msgid "Coupon Valid Until date must be >= Valid From date."
+msgstr "La date de fin de validité du coupon ne peut pas précéder la date de début."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:154
+msgid "Coupon discount value cannot be negative."
+msgstr "La valeur de remise du coupon ne peut pas être négative."
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_storefront_form
+msgid "Courier & PRO-08 COD Policy"
+msgstr "Transporteur et règles COD"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:198
+msgid "Cross-company abandoned cart access is forbidden."
+msgstr "Accès interdit : ce panier abandonné appartient à une autre société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:203
+msgid "Cross-company bundle expansion is forbidden."
+msgstr "Impossible d'ajouter un pack d'une autre société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:349
+msgid "Cross-company bundle expansion onto a Sales Order is forbidden."
+msgstr "Impossible d'ajouter à cette commande un pack d'une autre société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:188
+msgid "Cross-company bundle modification is forbidden."
+msgstr "Impossible de modifier un pack d'une autre société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:392
+msgid "Cross-company or invalid customer reference is forbidden in checkout preview."
+msgstr "Client invalide ou appartenant à une autre société : l'aperçu de commande est refusé."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:117
+msgid "Cross-company promo coupon modification is forbidden."
+msgstr "Impossible de modifier le code promo d'une autre société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:132
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:267
+msgid "Cross-company promo coupon redemption is forbidden."
+msgstr "Impossible d'utiliser le code promo d'une autre société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_review.py:193
+msgid "Cross-company review deletion is forbidden."
+msgstr "Impossible de supprimer l'avis d'une autre société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_review.py:134
+msgid "Cross-company review moderation is forbidden."
+msgstr "Impossible de modérer l'avis d'une autre société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/store_collection.py:118
+msgid "Cross-company store collection modification is forbidden."
+msgstr "Impossible de modifier la collection d'une autre société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:254
+msgid "Cross-company storefront checkout preview is forbidden."
+msgstr "Impossible d'afficher l'aperçu de commande d'une boutique d'une autre société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:239
+msgid "Cross-company storefront modification is forbidden."
+msgstr "Impossible de modifier la boutique d'une autre société."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__currency_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart_line__currency_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__currency_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle_line__currency_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__currency_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__partner_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__partner_id
+msgid "Customer"
+msgstr "Client"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_abandoned_cart_form
+msgid "Customer & Checkout Context"
+msgstr "Client et contexte de commande"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__enable_order_tracking_portal
+msgid "Customer Order-Tracking Portal"
+msgstr "Portail client de suivi de commande"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_review_form
+msgid "Customer Product Review"
+msgstr "Avis produit client"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__comment
+msgid "Customer Review"
+msgstr "Avis client"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_product_template__alter3d_review_ids
+msgid "Customer Reviews"
+msgstr "Avis clients"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__savings_dzd
+msgid "Customer Savings (DA)"
+msgstr "Économie client (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__default_courier_code
+msgid "Default COD Courier"
+msgstr "Transporteur COD par défaut"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__is_default
+msgid "Default Company Storefront"
+msgstr "Boutique par défaut de la société"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__default_courier_account_id
+msgid "Default Courier Account"
+msgstr "Compte transporteur par défaut"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__og_image_url
+msgid "Default OpenGraph Image URL"
+msgstr "URL image OpenGraph par défaut"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__seo_default_description
+msgid "Default SEO / OpenGraph Description"
+msgstr "Description SEO / OpenGraph par défaut"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__seo_default_title
+msgid "Default SEO Title"
+msgstr "Titre SEO par défaut"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__default_lang
+msgid "Default Store Language"
+msgstr "Langue par défaut de la boutique"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__street_address
+msgid "Delivery Address"
+msgstr "Adresse de livraison"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__delivery_type
+msgid "Delivery Mode"
+msgstr "Mode de livraison"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:362
+msgid "Delivery type must be either \"home\" or \"stop_desk\"."
+msgstr "Le mode de livraison doit être « home » (domicile) ou « stop_desk » (point relais)."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:293
+msgid "Deposit and free-shipping thresholds cannot be negative."
+msgstr "Les seuils d'acompte et de livraison gratuite ne peuvent pas être négatifs."
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_promo_coupon_form
+msgid "Discount Rules"
+msgstr "Règles de remise"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__discount_type
+msgid "Discount Type"
+msgstr "Type de remise"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__discount_value
+msgid "Discount Value (% or DA)"
+msgstr "Valeur de remise (% ou DA)"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_storefront_form
+msgid "Dual-Brand Identity"
+msgstr "Double identité de marque"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__enable_dynamic_wilaya_cod
+msgid "Dynamic 58-Wilaya Home / Stop-Desk COD Checkout"
+msgstr "Paiement COD 58 wilayas (domicile / point relais)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:360
+msgid "Dynamic 58-wilaya COD checkout is disabled on storefront \"%s\"."
+msgstr "Le paiement COD 58 wilayas est désactivé sur la boutique « %s »."
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_storefront_form
+msgid "E-Commerce Storefront"
+msgstr "Boutique en ligne"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_order_form_inherit_alter3d_ecommerce
+msgid "E-Commerce Storefront & Promo Coupon"
+msgstr "Boutique en ligne et code promo"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_storefront_list
+msgid "E-Commerce Storefronts"
+msgstr "Boutiques en ligne"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_storefront__default_courier_code__ecom_delivery
+msgid "Ecom Delivery"
+msgstr "Ecom Delivery"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__bundle_price_dzd
+msgid "Effective Bundle Price (DA)"
+msgstr "Prix du pack appliqué (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__enable_reviews
+msgid "Enable Customer Reviews"
+msgstr "Activer les avis clients"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_storefront__default_lang__en
+msgid "English"
+msgstr "Anglais"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__estimated_shipping_dzd
+msgid "Est. Shipping Fee (DA)"
+msgstr "Frais de livraison estimés (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__estimated_total_dzd
+msgid "Est. Total COD (DA)"
+msgstr "Total COD estimé (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_abandoned_cart__state__expired
+msgid "Expired / Closed"
+msgstr "Expiré / clôturé"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:423
+msgid "Expired abandoned carts cannot be converted into orders."
+msgstr "Les paniers abandonnés expirés ne peuvent pas être convertis en commandes."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__enable_drawer_cart
+msgid "Fast Mobile Slide-Out Drawer Cart"
+msgstr "Panier coulissant rapide sur mobile"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_store_collection__smart_catalog_type__filament
+msgid "Filament Spool / Pellet"
+msgstr "Bobine de filament / granulés"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__fixed_bundle_price_dzd
+msgid "Fixed Bundle Price (DA)"
+msgstr "Prix fixe du pack (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_product_bundle__discount_mode__fixed_price
+msgid "Fixed Bundle Price (DZD)"
+msgstr "Prix fixe du pack (DZD)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:152
+msgid "Fixed DZD coupon discount must be strictly positive."
+msgstr "La remise fixe en DZD doit être supérieure à zéro."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_promo_coupon__discount_type__fixed_dzd
+msgid "Fixed Discount (DZD)"
+msgstr "Remise fixe (DZD)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:254
+msgid "Fixed bundle price cannot be negative."
+msgstr "Le prix fixe du pack ne peut pas être négatif."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:220
+msgid "Fixed bundle price must be strictly positive."
+msgstr "Le prix fixe du pack doit être supérieur à zéro."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_storefront__default_lang__fr
+msgid "Français"
+msgstr "Français"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_promo_coupon__discount_type__free_shipping
+msgid "Free Shipping (Livraison Gratuite)"
+msgstr "Livraison gratuite"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_sale_order__alter3d_free_shipping_applied
+msgid "Free Shipping Promo Applied"
+msgstr "Promo livraison gratuite appliquée"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__drawer_cart_free_shipping_bar_dzd
+msgid "Free-Shipping Progress Bar Threshold (DA)"
+msgstr "Seuil de livraison gratuite (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_store_collection__smart_catalog_type__resale
+msgid "General Resale Item"
+msgstr "Article de revente"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:291
+msgid "High-risk COD deposit percentage must be between 0% and 100%."
+msgstr "Le pourcentage d'acompte COD pour les commandes à risque doit être compris entre 0 % et 100 %."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_abandoned_cart__delivery_type__home
+msgid "Home Delivery (À Domicile)"
+msgstr "Livraison à domicile"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__enable_3d_glb_showcase
+msgid "Interactive 3D (.glb) Product View"
+msgstr "Vue produit 3D interactive (.glb)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:461
+msgid "Invalid price or discount on checkout line #%s."
+msgstr "Prix ou remise invalide sur la ligne de commande #%s."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_storefront__brand_profile__layl
+msgid "Layl — ليل (Night & Wax On Hold)"
+msgstr "Layl — ليل (bougies, en attente)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart_line__subtotal_dzd
+msgid "Line Subtotal (DA)"
+msgstr "Sous-total de la ligne (DA)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:465
+msgid "Line price for \"%(prod)s\" (%(net).2f DA) is below its floor sale price (%(floor).2f DA)."
+msgstr "Le prix de la ligne « %(prod)s » (%(net).2f DA) est inférieur à son prix plancher (%(floor).2f DA)."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:432
+msgid "Link a Customer or provide a valid phone number before converting this cart."
+msgstr "Associez un client ou saisissez un numéro de téléphone valide avant de convertir ce panier."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_review.py:158
+msgid "Linked verified purchase order does not belong to the reviewer customer."
+msgstr "La commande vérifiée liée n'appartient pas au client qui a laissé l'avis."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_storefront__storefront_state__maintenance
+msgid "Maintenance Mode"
+msgstr "Mode maintenance"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__require_review_moderation
+msgid "Mandatory Staff Moderation Before Publish"
+msgstr "Modération par l'équipe avant publication"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_store_collection__collection_type__manual
+msgid "Manual Curated"
+msgstr "Sélection manuelle"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_abandoned_cart_form
+msgid "Mark Expired"
+msgstr "Marquer comme expiré"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,help:alter3d_ecommerce.field_sale_order__is_cod
+msgid "Marks e-commerce and 1-page funnel orders intended for Algerian Cash-on-Delivery."
+msgstr "Identifie les commandes de la boutique et du tunnel 1 page destinées au paiement à la livraison (COD)."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__max_discount_dzd
+msgid "Max Discount Cap (DA, 0=Unlimited)"
+msgstr "Plafond de remise (DA, 0 = illimité)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__max_uses
+msgid "Max Redemptions (0=Unlimited)"
+msgstr "Utilisations maximales (0 = illimité)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__min_trigger_qty
+msgid "Min Qty Trigger (e.g. 2 for Buy 2 Save 10%)"
+msgstr "Quantité minimale (ex. : 2 pour -10 % dès 2 unités)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__min_order_dzd
+msgid "Minimum Order Subtotal (DA)"
+msgstr "Sous-total minimum de commande (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__floor_total_dzd
+msgid "Minimum Price-Floor Total (DA)"
+msgstr "Total minimum au prix plancher (DA)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:156
+msgid "Minimum order, max discount cap, and max uses cannot be negative."
+msgstr "Le minimum de commande, le plafond de remise et le nombre maximal d'utilisations ne peuvent pas être négatifs."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:256
+msgid "Minimum trigger quantity must be strictly positive."
+msgstr "La quantité minimale doit être supérieure à zéro."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__moderated_at
+msgid "Moderated At"
+msgstr "Modéré le"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__moderated_by
+msgid "Moderated By"
+msgstr "Modéré par"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_review_list
+msgid "Moderated Product Reviews"
+msgstr "Avis produits modérés"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__moderation_note
+msgid "Moderation Note"
+msgstr "Note de modération"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__state
+msgid "Moderation State"
+msgstr "Statut de modération"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_storefront__storefront_state__on_hold
+msgid "On Hold (Hidden / Staged)"
+msgstr "En attente (masqué / en préparation)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:193
+msgid "Only Operational Owners or Managers may create or modify product bundles."
+msgstr "Seuls les propriétaires opérationnels ou les responsables peuvent créer ou modifier des packs."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:122
+msgid "Only Operational Owners or Managers may create or modify promo coupons."
+msgstr "Seuls les propriétaires opérationnels ou les responsables peuvent créer ou modifier des codes promo."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:244
+msgid "Only Operational Owners or Managers may create or modify storefront configuration."
+msgstr "Seuls les propriétaires opérationnels ou les responsables peuvent configurer la boutique."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_review.py:198
+msgid "Only Operational Owners or Managers may delete product reviews."
+msgstr "Seuls les propriétaires opérationnels ou les responsables peuvent supprimer des avis produits."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_review.py:260
+msgid "Only Owner or Manager may reset a moderated review to Pending."
+msgstr "Seuls le propriétaire ou un responsable peuvent remettre un avis modéré en attente."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_review.py:140
+msgid "Only Owner, Manager, or Sales may create or moderate customer reviews."
+msgstr "Seuls le propriétaire, un responsable ou les ventes peuvent créer ou modérer des avis clients."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:209
+msgid "Only Owner, Manager, or Sales may expand product bundles onto sales orders."
+msgstr "Seuls le propriétaire, un responsable ou les ventes peuvent ajouter des packs à une commande."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:204
+msgid "Only Owner, Manager, or Sales may manage abandoned carts and recovery actions."
+msgstr "Seuls le propriétaire, un responsable ou les ventes peuvent gérer les paniers abandonnés et les relances."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/store_collection.py:124
+msgid "Only Owner, Manager, or Sales may manage storefront collections."
+msgstr "Seuls le propriétaire, un responsable ou les ventes peuvent gérer les collections de la boutique."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:138
+msgid "Only Owner, Manager, or Sales may redeem promo coupons on orders."
+msgstr "Seuls le propriétaire, un responsable ou les ventes peuvent appliquer des codes promo aux commandes."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__sequence
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle_line__sequence
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__sequence
+msgid "Order"
+msgstr "Commande"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:271
+msgid "Order %s already has promo coupon \"%s\" redeemed."
+msgstr "La commande %s utilise déjà le code promo « %s »."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__high_risk_cod_deposit_pct
+msgid "PRO-08 High-Risk COD Deposit (%)"
+msgstr "Acompte COD à risque (%)"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_storefront_form
+msgid "PRO-08 High-Risk Fake-COD Deposit"
+msgstr "Acompte commandes COD à risque"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__high_risk_cod_min_deposit_dzd
+msgid "PRO-08 High-Risk Minimum Deposit (DA)"
+msgstr "Acompte minimum COD à risque (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__abandoned_cart_delay_minutes
+msgid "PRO-12 Abandoned-Cart Recovery Delay (Min)"
+msgstr "Délai relance panier (min)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:267
+msgid "PRO-12: Cart %(cart)s was abandoned less than %(mins)s minutes ago; wait before queuing recovery."
+msgstr "PRO-12 : le panier %(cart)s a été abandonné il y a moins de %(mins)s minutes. Patientez avant de lancer la relance."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_product_review__state__pending
+msgid "Pending Moderation"
+msgstr "En attente de modération"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_promo_coupon__discount_type__percentage
+msgid "Percentage Discount (%)"
+msgstr "Remise en pourcentage (%)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_product_bundle__discount_mode__percentage
+msgid "Percentage Off (%)"
+msgstr "Pourcentage de remise (%)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:149
+msgid "Percentage coupon discount must be > 0% and <= 90%."
+msgstr "La remise en pourcentage doit être supérieure à 0 % et ne pas dépasser 90 %."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__customer_phone_masked
+msgid "Phone (Masked)"
+msgstr "Téléphone (masqué)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__price_floor_compliant
+msgid "Price-Floor Compliant"
+msgstr "Conforme au prix plancher"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:233
+msgid "Price-floor violation on bundle \"%(bundle)s\" component \"%(prod)s\": allocated unit price %(alloc).2f DA is below product floor %(floor).2f DA."
+msgstr "Prix plancher non respecté pour le composant « %(prod)s » du pack « %(bundle)s » : le prix unitaire réparti (%(alloc).2f DA) est inférieur au plancher du produit (%(floor).2f DA)."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:243
+msgid "Price-floor violation on bundle \"%(bundle)s\" component \"%(prod)s\": discounted unit price %(net).2f DA is below product floor %(floor).2f DA."
+msgstr "Prix plancher non respecté pour le composant « %(prod)s » du pack « %(bundle)s » : le prix unitaire remisé (%(net).2f DA) est inférieur au plancher du produit (%(floor).2f DA)."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_bundle.py:222
+msgid "Price-floor violation on bundle \"%(name)s\": fixed price %(price).2f DA is below minimum floor %(floor).2f DA."
+msgstr "Prix plancher non respecté pour le pack « %(name)s » : le prix fixe (%(price).2f DA) est inférieur au plancher minimum (%(floor).2f DA)."
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_bundle_form
+msgid "Pricing & Floor Compliance"
+msgstr "Tarification et respect du prix plancher"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__discount_mode
+msgid "Pricing Mode"
+msgstr "Mode de tarification"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__primary_color_hex
+msgid "Primary Brand Color (Hex)"
+msgstr "Couleur principale (hex)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:283
+msgid "Primary Brand Color must be a valid 6-digit hex code (e.g. #166FFF)."
+msgstr "La couleur principale doit être un code hexadécimal à 6 caractères (ex. : #166FFF)."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart_line__product_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__product_tmpl_id
+msgid "Product"
+msgstr "Produit"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart_line__bundle_id
+msgid "Product Bundle"
+msgstr "Pack produit"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_bundle_form
+msgid "Product Bundle & Quantity-Break Upsell"
+msgstr "Pack produit et remise sur quantité"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_bundle_list
+msgid "Product Bundles & Upsells"
+msgstr "Packs produits et ventes incitatives"
+
+#. module: alter3d_ecommerce
+#: model:ir.actions.act_window,name:alter3d_ecommerce.action_alter3d_product_review
+#: model:ir.ui.menu,name:alter3d_ecommerce.menu_alter3d_product_reviews
+msgid "Product Reviews"
+msgstr "Avis produits"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle_line__product_id
+msgid "Product Variant"
+msgstr "Variante produit"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:454
+msgid "Product on line #%s belongs to another company."
+msgstr "Le produit à la ligne #%s appartient à une autre société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_review.py:153
+msgid "Product review rating must be between 1 and 5."
+msgstr "La note d'un avis produit doit être comprise entre 1 et 5."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:456
+msgid "Product template on line #%s belongs to another company."
+msgstr "Le modèle de produit à la ligne #%s appartient à une autre société."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__product_count
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_store_collection_form
+msgid "Products"
+msgstr "Produits"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__product_tmpl_ids
+msgid "Products in Collection"
+msgstr "Produits de la collection"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__code
+msgid "Promo Code"
+msgstr "Code promo"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_promo_coupon_form
+msgid "Promo Coupon"
+msgstr "Code promo"
+
+#. module: alter3d_ecommerce
+#: model:ir.actions.act_window,name:alter3d_ecommerce.action_alter3d_promo_coupon
+#: model:ir.ui.menu,name:alter3d_ecommerce.menu_alter3d_promo_coupons
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_promo_coupon_list
+msgid "Promo Coupons"
+msgstr "Codes promo"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_sale_order__alter3d_promo_discount_dzd
+msgid "Promo Discount Applied (DA)"
+msgstr "Remise promo appliquée (DA)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:248
+msgid "Promo coupon \"%(code)s\" cannot be applied because the discounted order total (%(net).2f DA) would drop below the product price floor (%(floor).2f DA)."
+msgstr "Impossible d'appliquer le code promo « %(code)s » : le total remisé (%(net).2f DA) passerait sous le prix plancher des produits (%(floor).2f DA)."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:225
+msgid "Promo coupon \"%(code)s\" requires a minimum order subtotal of %(min).2f DA."
+msgstr "Le code promo « %(code)s » exige un sous-total minimum de %(min).2f DA."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:326
+msgid "Promo coupon \"%(code)s\" would drop \"%(prod)s\" below its minimum floor price (%(floor).2f DA)."
+msgstr "Le code promo « %(code)s » ferait passer « %(prod)s » sous son prix plancher (%(floor).2f DA)."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:521
+msgid "Promo coupon \"%s\" does not exist for this store."
+msgstr "Le code promo « %s » n'existe pas pour cette boutique."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:221
+msgid "Promo coupon \"%s\" has expired."
+msgstr "Le code promo « %s » est expiré."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:223
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:293
+msgid "Promo coupon \"%s\" has reached its maximum redemption limit."
+msgstr "Le code promo « %s » a atteint son nombre maximal d'utilisations."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:215
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:291
+msgid "Promo coupon \"%s\" is inactive."
+msgstr "Le code promo « %s » est inactif."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:219
+msgid "Promo coupon \"%s\" is not active yet."
+msgstr "Le code promo « %s » n'est pas encore actif."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:217
+msgid "Promo coupon \"%s\" is not valid on this storefront."
+msgstr "Le code promo « %s » n'est pas valable sur cette boutique."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:146
+msgid "Promo coupon code must be at least 3 characters with no spaces."
+msgstr "Le code promo doit contenir au moins 3 caractères, sans espace."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:286
+msgid "Promo coupon no longer exists."
+msgstr "Ce code promo n'existe plus."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:269
+msgid "Promo coupons can only be applied to Draft or Sent orders."
+msgstr "Un code promo ne peut être appliqué qu'à un devis brouillon ou envoyé."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__name
+msgid "Promotion Name"
+msgstr "Nom de la promotion"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_promo_coupon_form
+msgid "Promotion label"
+msgstr "Libellé de la promotion"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__is_published
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__is_published
+msgid "Published on Storefront"
+msgstr "Publié sur la boutique"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart_line__quantity
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle_line__quantity
+msgid "Quantity"
+msgstr "Quantité"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_product_bundle__bundle_type__qty_break
+msgid "Quantity-Break Upsell (Buy N Save %)"
+msgstr "Remise sur quantité (achetez N, économisez X %)"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_abandoned_cart_form
+msgid "Queue 30-Min Darja WhatsApp Recovery (R-21)"
+msgstr "Planifier relance WhatsApp (30 min)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:273
+msgid "R-21 / PRO-12: Abandoned cart recovery requires a linked same-company Customer record."
+msgstr "R-21 / PRO-12 : la relance d'un panier abandonné exige un client de la même société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:0
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:283
+msgid "R-21 / PRO-12: Customer has opted out (STOP / Refused); WhatsApp recovery is blocked."
+msgstr "R-21 / PRO-12 : le client s'est désinscrit (STOP / refusé). La relance WhatsApp est bloquée."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:0
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:287
+msgid "R-21 / PRO-12: Customer transactional WhatsApp consent must be Granted before cart recovery."
+msgstr "R-21 / PRO-12 : le consentement WhatsApp transactionnel du client doit être accordé avant la relance du panier."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:223
+msgid "RC-2: Abandoned carts must be created in Open state without forged recovery metadata."
+msgstr "RC-2 : un panier abandonné doit être créé à l'état ouvert, sans données de relance renseignées à la main."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:233
+msgid "RC-2: Direct modification of abandoned cart recovery state is forbidden."
+msgstr "RC-2 : il est interdit de modifier directement l'état de relance d'un panier abandonné."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:182
+msgid "RC-2: Direct modification of coupon usage_count is forbidden; redeem via order action."
+msgstr "RC-2 : il est interdit de modifier directement usage_count. Appliquez le code depuis la commande."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:210
+msgid "RC-2: Direct mutation of abandoned cart recovery state is forbidden."
+msgstr "RC-2 : il est interdit de modifier directement l'état de relance d'un panier abandonné."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:163
+msgid "RC-2: Direct mutation of coupon usage_count is forbidden."
+msgstr "RC-2 : il est interdit de modifier directement usage_count d'un code promo."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_review.py:146
+msgid "RC-2: Direct mutation of review moderation state is forbidden."
+msgstr "RC-2 : il est interdit de modifier directement l'état de modération d'un avis."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_review.py:170
+msgid "RC-2: Product reviews must be created in Pending Moderation state."
+msgstr "RC-2 : un avis produit doit être créé à l'état « En attente de modération »."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_review.py:182
+msgid "RC-2: Use Approve / Reject moderation buttons instead of directly modifying review state."
+msgstr "RC-2 : utilisez les boutons Approuver / Rejeter plutôt que de modifier l'état de l'avis directement."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:174
+msgid "RC-2: usage_count cannot be pre-set on coupon creation."
+msgstr "RC-2 : usage_count ne peut pas être renseigné à la création du code promo."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__rating
+msgid "Rating (1–5)"
+msgstr "Note (1–5)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__recovered_by
+msgid "Recovered By"
+msgstr "Relancé par"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:528
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__converted_order_id
+msgid "Recovered Sales Order"
+msgstr "Commande récupérée"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/abandoned_cart.py:243
+msgid "Recovered or converted abandoned carts cannot be deleted."
+msgstr "Impossible de supprimer un panier abandonné relancé ou converti."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__recovery_sent_at
+msgid "Recovery Queued At"
+msgstr "Relance planifiée le"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__state
+msgid "Recovery State"
+msgstr "État de la relance"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_abandoned_cart_form
+msgid "Recovery Status & Totals"
+msgstr "Statut de la relance et totaux"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__recovery_wa_message_id
+msgid "Recovery WhatsApp Message"
+msgstr "Message WhatsApp de relance"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__redemption_order_ids
+msgid "Redeemed Orders"
+msgstr "Commandes avec ce code"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_sale_order__alter3d_promo_coupon_id
+msgid "Redeemed Promo Coupon"
+msgstr "Code promo appliqué"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__usage_count
+msgid "Redemptions Used"
+msgstr "Utilisations"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_store_collection_form
+msgid "Refresh Smart Products"
+msgstr "Actualiser les produits dynamiques"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__regular_total_dzd
+msgid "Regular Catalog Total (DA)"
+msgstr "Total au prix catalogue (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle_line__subtotal_dzd
+msgid "Regular Subtotal (DA)"
+msgstr "Sous-total au prix normal (DA)"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_review_form
+msgid "Reject"
+msgstr "Rejeter"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_product_review__state__rejected
+msgid "Rejected (Hidden)"
+msgstr "Rejeté (masqué)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__remaining_uses
+msgid "Remaining Uses"
+msgstr "Utilisations restantes"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_review_form
+msgid "Reset Pending"
+msgstr "Remettre en attente"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__storefront_id
+msgid "Restricted Storefront (Optional)"
+msgstr "Boutique restreinte (optionnel)"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_review_form
+msgid "Review Comment"
+msgstr "Commentaire de l'avis"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_review_form
+msgid "Review Details"
+msgstr "Détails de l'avis"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__name
+msgid "Review Ref"
+msgstr "Réf. de l'avis"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__title
+msgid "Review Title"
+msgstr "Titre de l'avis"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__reviewer_name
+msgid "Reviewer Display Name"
+msgstr "Nom affiché de l'auteur"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_storefront_form
+msgid "SEO & OpenGraph Defaults"
+msgstr "SEO et OpenGraph par défaut"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__seo_description
+msgid "SEO Meta Description"
+msgstr "Méta-description SEO"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__seo_title
+msgid "SEO Meta Title"
+msgstr "Méta-titre SEO"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_store_collection_form
+msgid "SEO Metadata"
+msgstr "Métadonnées SEO"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_storefront_form
+msgid "SHOPIFY-12 Commerce Features"
+msgstr "Fonctions boutique SHOPIFY-12"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__secondary_color_hex
+msgid "Secondary / Accent Color (Hex)"
+msgstr "Couleur secondaire / accent (hex)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:285
+msgid "Secondary Color must be a valid 6-digit hex code (e.g. #111318)."
+msgstr "La couleur secondaire doit être un code hexadécimal à 6 caractères (ex. : #111318)."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:382
+msgid "Selected Commune must belong to the selected destination Wilaya."
+msgstr "La commune sélectionnée doit appartenir à la wilaya de destination."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__sequence
+msgid "Sequence"
+msgstr "Séquence"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_store_collection__smart_catalog_type__service
+msgid "Service"
+msgstr "Service"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__drawer_cart_show_upsells
+msgid "Show Quantity-Break Upsells in Drawer Cart"
+msgstr "Afficher les remises sur quantité dans le panier coulissant"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_store_collection__smart_catalog_type__mold_silicone
+msgid "Silicone / Mold & Tooling"
+msgstr "Silicone / moule et outillage"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_store_collection_form
+msgid "Smart Collection Filters"
+msgstr "Filtres de la collection dynamique"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__smart_catalog_type
+msgid "Smart Filter: Item Type"
+msgstr "Filtre dynamique : type d'article"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__smart_only_web_ready
+msgid "Smart Filter: Only Web-Publish Ready"
+msgstr "Filtre dynamique : articles prêts pour le web uniquement"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__smart_max_price_dzd
+msgid "Smart Max Price (DA, 0=No Cap)"
+msgstr "Prix max. dynamique (DA, 0 = sans plafond)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__smart_min_price_dzd
+msgid "Smart Min Price (DA)"
+msgstr "Prix min. dynamique (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_store_collection__collection_type__smart
+msgid "Smart Rule-Based"
+msgstr "Dynamique par règles"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/store_collection.py:136
+msgid "Smart collection Max Price must be >= Min Price."
+msgstr "Le prix maximum de la collection dynamique ne peut pas être inférieur au prix minimum."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/store_collection.py:134
+msgid "Smart collection price bounds cannot be negative."
+msgstr "Les bornes de prix de la collection dynamique ne peuvent pas être négatives."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_store_collection__smart_catalog_type__spare_part
+msgid "Spare Part / Nozzle / Build Plate"
+msgstr "Pièce de rechange / buse / plateau d'impression"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_product_bundle__bundle_type__starter_kit
+msgid "Starter Kit / Multi-Product Bundle"
+msgstr "Kit de démarrage / Pack multi-produits"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_abandoned_cart__delivery_type__stop_desk
+msgid "Stop-Desk Pickup (Bureau)"
+msgstr "Retrait en point relais (Stop-Desk)"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:504
+msgid "Stop-Desk pickup is not supported for Wilaya %s."
+msgstr "Le retrait en point relais n'est pas disponible pour la wilaya %s."
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_store_collection_form
+msgid "Store Collection"
+msgstr "Collection de la boutique"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_store_collection_list
+msgid "Store Collections"
+msgstr "Collections de la boutique"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__storefront_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__storefront_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__storefront_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__storefront_id
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_sale_order__alter3d_storefront_id
+msgid "Storefront"
+msgstr "Boutique en ligne"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_bundle__promo_badge_label
+msgid "Storefront Badge Label"
+msgstr "Libellé du badge boutique"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__code
+msgid "Storefront Code / Slug"
+msgstr "Code / identifiant d'URL de la boutique"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__domain_name
+msgid "Storefront Domain"
+msgstr "Nom de domaine"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__name
+msgid "Storefront Name"
+msgstr "Nom de la boutique"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_storefront__storefront_state
+msgid "Storefront Status"
+msgstr "Statut de la boutique"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:281
+msgid "Storefront code must use lowercase letters, digits, and hyphens only."
+msgstr "Le code de la boutique ne peut contenir que des minuscules, des chiffres et des tirets."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:287
+msgid "Storefront domain must be a valid hostname (e.g. alter3dprint.com)."
+msgstr "Le domaine de la boutique doit être un nom d'hôte valide (ex. : alter3dprint.com)."
+
+#. module: alter3d_ecommerce
+#: model:ir.actions.act_window,name:alter3d_ecommerce.action_alter3d_storefront
+#: model:ir.ui.menu,name:alter3d_ecommerce.menu_alter3d_storefronts
+msgid "Storefronts"
+msgstr "Boutiques en ligne"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_store_collection_form
+msgid "Toggle Publish"
+msgstr "Publier / dépublier"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_abandoned_cart_list
+msgid "Total"
+msgstr "Total"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_store_collection__slug
+msgid "URL Slug"
+msgstr "Identifiant d'URL"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart_line__unit_price_dzd
+msgid "Unit Price (DA)"
+msgstr "Prix unitaire (DA)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__date_start
+msgid "Valid From"
+msgstr "Valable à partir du"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__date_end
+msgid "Valid Until"
+msgstr "Valable jusqu'au"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:372
+msgid "Valid destination Algerian Wilaya (01-58) is required."
+msgstr "Une wilaya de destination valide (01 à 58) est requise."
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_promo_coupon_form
+msgid "Validity & Redemptions"
+msgstr "Validité et utilisations"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__is_verified_buyer
+msgid "Verified Buyer"
+msgstr "Acheteur vérifié"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_review_form
+msgid "Verified Buyer & Moderation"
+msgstr "Acheteur vérifié et modération"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_product_review__sale_order_id
+msgid "Verified Purchase Order"
+msgstr "Commande d'achat vérifiée"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/product_review.py:156
+msgid "Verified purchase order must belong to the same company."
+msgstr "La commande vérifiée doit appartenir à la même société."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_abandoned_cart__wilaya_id
+msgid "Wilaya (01-58)"
+msgstr "Wilaya (01-58)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_storefront__default_courier_code__yalidine
+msgid "Yalidine Express"
+msgstr "Yalidine Express"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/storefront.py:264
+msgid "Your role is not authorized to compute storefront COD checkout previews."
+msgstr "Votre rôle ne permet pas de calculer l'aperçu de commande COD de la boutique."
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_storefront__default_courier_code__zr_express
+msgid "ZR Express"
+msgstr "ZR Express"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_promo_coupon_form
+msgid "e.g. ALTER10"
+msgstr "ex. : ALTER10"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_storefront_form
+msgid "e.g. Alter 3D Print Online Store"
+msgstr "ex. : Boutique en ligne Alter 3D Print"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_store_collection_form
+msgid "e.g. Moules Pâtisserie Alimentaires"
+msgstr "ex. : Moules pâtisserie alimentaires"
+
+#. module: alter3d_ecommerce
+#: model_terms:ir.ui.view,arch_db:alter3d_ecommerce.view_alter3d_product_bundle_form
+msgid "e.g. Pack 2 Pièces (-10%)"
+msgstr "ex. : Pack 2 pièces (-10 %)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__alter3d_storefront__default_lang__ar
+msgid "العربية / Darja"
+msgstr "العربية / Darja"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_res_partner__alter3d_launch_ticket_code
+msgid "Ticket Code"
+msgstr "Code du ticket"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_res_partner__alter3d_launch_ticket_percent
+msgid "Ticket Discount (%)"
+msgstr "Réduction du ticket (%)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_res_partner__alter3d_launch_ticket_issued_at
+msgid "Ticket Issued At"
+msgstr "Ticket attribué le"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_res_partner__alter3d_launch_ticket_expires_at
+msgid "Ticket Expires At"
+msgstr "Ticket valable jusqu'au"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_res_partner__alter3d_launch_ticket_expiry_label
+msgid "Expiry (Algiers Time)"
+msgstr "Expiration (heure d'Alger)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_res_partner__alter3d_launch_ticket_status
+msgid "Ticket Status"
+msgstr "Statut du ticket"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_res_partner__alter3d_has_launch_ticket
+msgid "Has Launch Ticket"
+msgstr "A un ticket de lancement"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_res_partner__alter3d_launch_entry_ids
+msgid "Launch Ticket Entries"
+msgstr "Inscriptions au ticket de lancement"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__res_partner__alter3d_launch_ticket_status__available
+msgid "Available"
+msgstr "Disponible"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__res_partner__alter3d_launch_ticket_status__reserved
+msgid "Reserved on quotation"
+msgstr "Réservé sur un devis"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__res_partner__alter3d_launch_ticket_status__redeemed
+msgid "Redeemed"
+msgstr "Utilisé"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__res_partner__alter3d_launch_ticket_status__expired
+msgid "Expired"
+msgstr "Expiré"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields.selection,name:alter3d_ecommerce.selection__res_partner__alter3d_launch_ticket_status__inactive
+msgid "Inactive"
+msgstr "Inactif"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__eligible_partner_id
+msgid "Eligible Customer (Optional)"
+msgstr "Client autorisé (optionnel)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__redemption_state
+msgid "Redemption Status"
+msgstr "Statut d'utilisation"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__redeemed_at
+msgid "Redeemed At (Confirmed Order)"
+msgstr "Utilisé le (commande confirmée)"
+
+#. module: alter3d_ecommerce
+#: model:ir.model.fields,field_description:alter3d_ecommerce.field_alter3d_promo_coupon__launch_entry_id
+msgid "Launch Ticket Entry"
+msgstr "Inscription au ticket de lancement"
+
+#. module: alter3d_ecommerce
+#: model:ir.ui.menu,name:alter3d_ecommerce.menu_alter3d_launch_root
+msgid "Launch Tickets"
+msgstr "Tickets de lancement"
+
+#. module: alter3d_ecommerce
+#: model:ir.ui.menu,name:alter3d_ecommerce.menu_alter3d_launch_campaigns
+msgid "Campaigns"
+msgstr "Campagnes"
+
+#. module: alter3d_ecommerce
+#: model:ir.ui.menu,name:alter3d_ecommerce.menu_alter3d_launch_entries
+msgid "Entries"
+msgstr "Inscriptions"
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:0
+#, python-format
+msgid "Promo coupon \"%s\" is reserved for another customer."
+msgstr "Le code promo « %s » est réservé à un autre client."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:0
+msgid "Launch ticket terms are fixed at issue; only archiving is allowed."
+msgstr "Les conditions d'un ticket de lancement sont fixées à son attribution. Vous pouvez seulement l'archiver."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/promo_coupon.py:0
+msgid "Launch tickets must be one-use percentage coupons bound to one customer with an expiry."
+msgstr "Un ticket de lancement est un code en pourcentage, à usage unique, lié à un seul client et avec une date de fin."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/launch_campaign.py:0
+msgid "This client already has a launch ticket for this campaign."
+msgstr "Ce client a déjà un ticket de lancement pour cette campagne."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/launch_campaign.py:0
+msgid "Pick an existing client of this company first."
+msgstr "Choisissez d'abord un client existant de cette société."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/launch_campaign.py:0
+msgid "Only Owners or Managers may resolve launch ticket identity checks."
+msgstr "Seuls le propriétaire et les responsables peuvent trancher une vérification d'identité."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/launch_campaign.py:0
+msgid "Publish the participation terms and privacy notice in French and English first."
+msgstr "Publiez d'abord le règlement et la notice de confidentialité, en français et en anglais."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/launch_campaign.py:0
+msgid "Only one active launch campaign is allowed per storefront."
+msgstr "Une seule campagne de lancement peut être active par boutique."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/launch_campaign.py:0
+msgid "Only the Owner may approve additional launch ticket stock."
+msgstr "Seul le propriétaire peut ajouter des tickets de lancement."
+
+#. module: alter3d_ecommerce
+#. odoo-python
+#: code:addons/alter3d_ecommerce/models/launch_campaign.py:0
+#, python-format
+msgid "Launch ticket %(pct)s%% · %(campaign)s"
+msgstr "Ticket de lancement %(pct)s%% · %(campaign)s"
+
+#. module: alter3d_ecommerce
+msgid "Remove Promo Coupon"
+msgstr "Retirer le code promo"
+
+#. module: alter3d_ecommerce
+msgid "Remove or release promo coupon \"%s\" before changing the order company."
+msgstr "Retirez ou libérez le code promo « %s » avant de changer la société de la commande."
+
+#. module: alter3d_ecommerce
+msgid "Remove or release promo coupon \"%s\" before changing the order customer."
+msgstr "Retirez ou libérez le code promo « %s » avant de changer le client de la commande."
+
+#. module: alter3d_ecommerce
+msgid "Promo coupons can only be removed from Draft or Sent orders."
+msgstr "Les codes promo ne peuvent être retirés que des devis en brouillon ou envoyés."
+
+#. module: alter3d_ecommerce
+msgid "Anonymize Personal Data"
+msgstr "Anonymiser les données personnelles"
+
+#. module: alter3d_ecommerce
+msgid "Anonymize personal details on this entry? Ticket history and duplicate checks remain active."
+msgstr "Anonymiser les données personnelles de cette inscription ? L'historique du ticket et les contrôles anti-doublon restent actifs."
+
+#. module: alter3d_ecommerce
+msgid "Personal Data Anonymization"
+msgstr "Anonymisation des données personnelles"
+
+#. module: alter3d_ecommerce
+msgid "Held Entry Pending Retention (Days)"
+msgstr "Conservation des vérifications en attente (jours)"
+
+#. module: alter3d_ecommerce
+msgid "Rejected/Expired Entry Anonymization (Days)"
+msgstr "Anonymisation des tickets rejetés ou expirés (jours)"
+
+#. module: alter3d_ecommerce
+msgid "Cross-company launch entry anonymization is forbidden."
+msgstr "Impossible d'anonymiser l'inscription au lancement d'une autre société."
+
+#. module: alter3d_ecommerce
+msgid "Only the Operational Owner may anonymize launch entry personal data."
+msgstr "Seul le propriétaire peut anonymiser les données personnelles d'une inscription au lancement."
+
+#. module: alter3d_ecommerce
+msgid "Unclaimed launch ticket slot discounts are sealed."
+msgstr "Les remises des tickets non attribués sont masquées."
+
+#. module: alter3d_ecommerce
+msgid "Exporting unclaimed launch ticket slot discounts is forbidden."
+msgstr "L'export des remises des tickets non attribués est interdit."
+
+#. module: alter3d_ecommerce
+msgid "Searching or filtering on launch ticket slot discounts is forbidden."
+msgstr "La recherche ou le filtrage sur les remises des tickets non attribués est interdit."
+
+#. module: alter3d_ecommerce
+msgid "Ordering by launch ticket slot discounts is forbidden."
+msgstr "Le tri sur les remises des tickets non attribués est interdit."
+
+#. module: alter3d_ecommerce
+msgid "Grouping or aggregating launch ticket slot discounts is forbidden."
+msgstr "Le regroupement ou le calcul de totaux sur les remises des tickets non attribués est interdit."
+
+#. module: alter3d_ecommerce
+msgid "Filtering aggregates on launch ticket slot discounts is forbidden."
+msgstr "Le filtrage des totaux sur les remises des tickets non attribués est interdit."
+
+#. module: alter3d_ecommerce
+msgid "No connected live WhatsApp session is available for this company."
+msgstr "Aucune session WhatsApp connectée n'est disponible pour cette société."
+
+#. module: alter3d_ecommerce
+msgid "The WhatsApp verification channel is not approved yet."
+msgstr "Le canal de vérification WhatsApp n'est pas encore approuvé."
+
+#. module: alter3d_ecommerce
+msgid "WhatsApp verification delivery failed."
+msgstr "L'envoi du code de vérification WhatsApp a échoué."
+
+#. module: alter3d_ecommerce
+msgid "Sandbox preview cannot be activated in production."
+msgstr "L'aperçu de test ne peut pas être activé en production."
+
+#. module: alter3d_ecommerce
+#: model:ir.actions.act_window,name:alter3d_ecommerce.action_alter3d_launch_campaign
+msgid "Launch Campaigns"
+msgstr "Campagnes de lancement"

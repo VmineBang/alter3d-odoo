@@ -1,0 +1,779 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_ops_hardening
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,help:alter3d_ops_hardening.field_alter3d_backup_run__rpo_target_minutes
+msgid "60 min for hourly online_db_pgdump; 1440 min for nightly_media_2am."
+msgstr "60 min pour online_db_pgdump (toutes les heures) ; 1440 min pour nightly_media_2am."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:177
+msgid "A valid backup artifact filename is required."
+msgstr "Un nom de fichier d'archive de sauvegarde valide est requis."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__acl_scan_ok
+msgid "ACL & Company Rules Verified"
+msgstr "Droits d'accès et règles société vérifiés"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model,name:alter3d_ops_hardening.model_alter3d_system_health_check
+msgid "ALTER3D System Health & Security Integrity Check"
+msgstr "Contrôle d'intégrité, de santé et de sécurité du système ALTER3D"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model,name:alter3d_ops_hardening.model_alter3d_system_health_finding
+msgid "ALTER3D System Health Diagnostic Finding"
+msgstr "Constat du diagnostic de santé du système ALTER3D"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model,name:alter3d_ops_hardening.model_alter3d_backup_run
+msgid "ALTER3D Zero-Downtime Split Backup Run"
+msgstr "Exécution de sauvegarde scindée sans interruption ALTER3D"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:202
+msgid "Active user required to run system health checks."
+msgstr "Un utilisateur actif est requis pour lancer les contrôles de santé du système."
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_backup_run_form
+msgid "Apply Post-Restore Quarantine"
+msgstr "Appliquer la quarantaine après restauration"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__sha256_checksum
+msgid "Archive SHA-256"
+msgstr "SHA-256 de l'archive"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__artifact_size_bytes
+msgid "Archive Size (Bytes)"
+msgstr "Taille de l'archive (octets)"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_backup_run_form
+msgid "Artifact & Zero-Downtime Verification"
+msgstr "Vérification de l'archive et de l'absence d'interruption"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_system_health_check_form
+msgid "Audit Chain & Permission Reflection (P17-01)"
+msgstr "Audit et droits d'accès"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_finding__category__audit_chain
+msgid "Audit Chain Integrity"
+msgstr "Intégrité de la chaîne d'audit"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__audit_entries_verified
+msgid "Audit Entries Verified"
+msgstr "Écritures d'audit vérifiées"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__duration_sec
+msgid "Backup Duration (s)"
+msgstr "Durée de la sauvegarde (s)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__name
+msgid "Backup Ref"
+msgstr "Réf. sauvegarde"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:252
+msgid "Backup SHA-256 checksum must be a valid 64-character lowercase hex digest."
+msgstr "L'empreinte SHA-256 de la sauvegarde doit être un condensat hexadécimal valide de 64 caractères en minuscules."
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_backup_run_form
+msgid "Backup Tier & Targets (R-24)"
+msgstr "Type de sauvegarde et cibles"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__backup_tier
+msgid "Backup Tier (R-24)"
+msgstr "Type de sauvegarde"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:249
+msgid "Backup artifact size must be strictly greater than 0 bytes."
+msgstr "La taille de l'archive de sauvegarde doit être strictement supérieure à 0 octet."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:265
+msgid "Backup run %s is already finalized."
+msgstr "L'exécution de sauvegarde %s est déjà finalisée."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:217
+msgid "Backup run company cannot be reassigned."
+msgstr "La société d'une exécution de sauvegarde ne peut pas être modifiée."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_finding__category
+msgid "Category"
+msgstr "Catégorie"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_finding__code
+msgid "Check Code"
+msgstr "Code du contrôle"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__checked_at
+msgid "Checked At"
+msgstr "Vérifié le"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__checked_by
+msgid "Checked By"
+msgstr "Vérifié par"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__companies_verified_count
+msgid "Companies Verified"
+msgstr "Sociétés vérifiées"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__company_id
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__company_id
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_finding__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__company_rules_verified_count
+msgid "Company ir.rule Verified"
+msgstr "Règles ir.rule des sociétés vérifiées"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_backup_run__state__completed
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_check__state__completed
+msgid "Completed"
+msgstr "Terminé"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__completed_at
+msgid "Completed At"
+msgstr "Terminé le"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:313
+msgid "Completed backup run %s cannot be marked failed."
+msgstr "L'exécution de sauvegarde %s est terminée : impossible de la marquer en échec."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:221
+msgid "Completed or finalized backup ledger records are immutable."
+msgstr "Les enregistrements du journal de sauvegarde terminés ou finalisés sont non modifiables."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:246
+msgid "Completed system health check parameters are immutable."
+msgstr "Les paramètres d'un contrôle de santé terminé sont non modifiables."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:251
+msgid "Completed system health check records are auditable and cannot be deleted."
+msgstr "Les contrôles de santé terminés sont des traces d'audit et ne peuvent pas être supprimés."
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_backup_run_form
+msgid "Continuous HTTP 200 Login Availability"
+msgstr "Disponibilité continue de la connexion (HTTP 200)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_finding__severity__critical
+msgid "Critical"
+msgstr "Critique"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_check__overall_status__critical
+msgid "Critical (Security / Integrity Breach)"
+msgstr "Critique (atteinte à la sécurité / l'intégrité)"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:204
+msgid "Cross-company system health check execution is forbidden."
+msgstr "Le lancement d'un contrôle de santé du système pour une autre société est interdit."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__finding_ids
+msgid "Detailed Health Findings"
+msgstr "Constats de santé détaillés"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_finding__message
+msgid "Details"
+msgstr "Détails"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_system_health_check_form
+msgid "Diagnostic Findings"
+msgstr "Constats du diagnostic"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__summary_report
+msgid "Diagnostic Summary"
+msgstr "Résumé du diagnostic"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_check__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_job_queue_list_ops
+msgid "Durable Job Queue (RC-8)"
+msgstr "File des travaux durables (RC-8)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__executed_by
+msgid "Executed By"
+msgstr "Exécuté par"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:226
+msgid "Executed backup ledger records are permanent audit evidence and cannot be deleted."
+msgstr "Les enregistrements du journal de sauvegarde exécutées sont des preuves d'audit permanentes et ne peuvent pas être supprimés."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_backup_run__state__failed
+msgid "Failed"
+msgstr "Échec"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__failed_jobs_count
+msgid "Failed Queued Jobs"
+msgstr "Travaux en file en échec"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__wa_failed_messages_count
+msgid "Failed WA Messages"
+msgstr "Messages WhatsApp en échec"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_check__backup_rpo_status__healthy
+msgid "Fresh Within RPO"
+msgstr "Récent (dans l'objectif RPO)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__http_probes_total
+msgid "HTTP /web/login Probes"
+msgstr "Sondes HTTP /web/login"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__http_probes_200
+msgid "HTTP 200 OK Responses"
+msgstr "Réponses HTTP 200 OK"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:257
+msgid "HTTP 200 probe count cannot exceed total HTTP probes."
+msgstr "Le nombre de sondes HTTP 200 ne peut pas dépasser le nombre total de sondes HTTP."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_finding__health_check_id
+msgid "Health Check"
+msgstr "Contrôle de santé"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__name
+msgid "Health Check Ref"
+msgstr "Réf. contrôle de santé"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_check__overall_status__healthy
+msgid "Healthy (All Invariants Verified)"
+msgstr "Sain (tous les invariants vérifiés)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_backup_run__backup_tier__online_db_pgdump
+msgid "Hourly Online DB pg_dump (Zero-Downtime R-24)"
+msgstr "Sauvegarde base toutes les heures (sans coupure)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_finding__severity__info
+msgid "Info / Verified"
+msgstr "Info / vérifié"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:180
+msgid "Invalid or unsafe backup artifact filename rejected."
+msgstr "Nom de fichier d'archive de sauvegarde invalide ou dangereux, refusé."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_backup_run__backup_tier__isolated_restore_drill
+msgid "Isolated Restore & RPO/RTO Verification Drill (P17-02)"
+msgstr "Test de restauration isolée"
+
+#. module: alter3d_ops_hardening
+#: model:ir.actions.act_window,name:alter3d_ops_hardening.action_alter3d_job_queue_ops
+#: model:ir.ui.menu,name:alter3d_ops_hardening.menu_alter3d_job_queue_monitor
+msgid "Job Queue Monitor"
+msgstr "Suivi de la file des travaux"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__latest_db_backup_age_hours
+msgid "Latest DB Backup Age (h)"
+msgstr "Âge de la dernière sauvegarde de la base (h)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__latest_media_backup_age_hours
+msgid "Latest Media Backup Age (h)"
+msgstr "Âge de la dernière sauvegarde des médias (h)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__latest_media_backup_id
+msgid "Latest Nightly Media Backup"
+msgstr "Dernière sauvegarde nocturne des médias"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__latest_db_backup_id
+msgid "Latest Online DB Backup"
+msgstr "Dernière sauvegarde de la base en ligne"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__rto_measured_sec
+msgid "Measured Restore RTO (s)"
+msgstr "RTO de restauration mesuré (s)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_finding__category__acl_permissions
+msgid "Model ACL Permissions"
+msgstr "Droits d'accès du modèle (ACL)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_finding__category__company_isolation
+msgid "Multi-Company Isolation"
+msgstr "Isolation multi-sociétés"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_backup_run__backup_tier__nightly_media_2am
+msgid "Nightly 2:00 AM Heavy .3mf / Video / Timelapse Sync (R-24)"
+msgstr "Synchro nuit à 2 h (.3mf, vidéos, timelapses)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__rpo_media_target_hours
+msgid "Nightly Media RPO Target (h)"
+msgstr "Objectif RPO des médias nocturnes (h)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_check__backup_rpo_status__warning_missing_recent
+msgid "No Recent Backup / RPO Warning"
+msgstr "Aucune sauvegarde récente / alerte RPO"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__rpo_db_target_hours
+msgid "Online DB RPO Target (h)"
+msgstr "Objectif RPO de la base en ligne (h)"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:233
+msgid "Only Operational Owners or Managers may create System Health Checks."
+msgstr "Seuls les propriétaires opérationnels ou les responsables peuvent créer des contrôles de santé du système."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:210
+msgid "Only Operational Owners or Workshop Managers may execute System Health Checks."
+msgstr "Seuls les propriétaires opérationnels ou les responsables d'atelier peuvent lancer des contrôles de santé du système."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__notes
+msgid "Operator / Owner Notes"
+msgstr "Notes de l'opérateur / du propriétaire"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_system_health_check_form
+msgid "Optional operational review notes..."
+msgstr "Notes de revue opérationnelle (facultatif)..."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__overall_status
+msgid "Overall Health"
+msgstr "Santé globale"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__pending_jobs_count
+msgid "Pending Queued Jobs"
+msgstr "Travaux en attente dans la file"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_check__overall_status__pending
+msgid "Pending Scan"
+msgstr "Analyse en attente"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__post_restore_quarantine_applied
+msgid "Post-Restore Outbound Quarantine Applied"
+msgstr "Quarantaine des envois appliquée après restauration"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_backup_run_form
+msgid "Post-Restore Safety Quarantine (P17-05)"
+msgstr "Quarantaine après restauration"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__quarantine_applied_at
+msgid "Quarantined At"
+msgstr "Mis en quarantaine le"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__quarantine_applied_by
+msgid "Quarantined By"
+msgstr "Mis en quarantaine par"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__wa_quarantined_sessions_count
+msgid "Quarantined WA Sessions"
+msgstr "Sessions WhatsApp en quarantaine"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_finding__category__queue_backlog
+msgid "Queues & Channel Quarantine"
+msgstr "Files d'attente et quarantaine des canaux"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__queue_health_ok
+msgid "Queues & Channels Healthy"
+msgstr "Files d'attente et canaux sains"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_system_health_check_form
+msgid "Queues & Outbound Channel Health (P17-05)"
+msgstr "Santé des files et canaux"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:196
+msgid "RC-2: Backup runs must be created in Draft state."
+msgstr "RC-2 : une exécution de sauvegarde doit être créée à l'état Brouillon."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:198
+msgid "RC-2: Direct assignment of backup execution or verification metadata is forbidden."
+msgstr "RC-2 : l'affectation directe des métadonnées d'exécution ou de vérification d'une sauvegarde est interdite."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:227
+msgid "RC-2: Direct assignment of health scan findings or results is forbidden."
+msgstr "RC-2 : l'affectation directe des constats ou résultats de l'analyse de santé est interdite."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:210
+msgid "RC-2: Direct modification of backup state, checksums, or HTTP probe counters is forbidden."
+msgstr "RC-2 : la modification directe de l'état d'une sauvegarde, des empreintes ou des compteurs de sondes HTTP est interdite."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:216
+msgid "RC-2: Direct mutation of system health check results is forbidden."
+msgstr "RC-2 : la modification directe des résultats d'un contrôle de santé du système est interdite."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:240
+msgid "RC-2: Health scan results are computed server-side only; use Run Full Health Scan."
+msgstr "RC-2 : les résultats de l'analyse de santé sont calculés uniquement côté serveur ; utilisez « Lancer l'analyse de santé complète »."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:225
+msgid "RC-2: System health checks must be created in Draft/Pending state."
+msgstr "RC-2 : un contrôle de santé du système doit être créé à l'état Brouillon ou En attente."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:706
+msgid "RC-2: System health findings are created exclusively by Run Full Health Scan."
+msgstr "RC-2 : les constats de santé du système sont créés uniquement par « Lancer l'analyse de santé complète »."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:712
+msgid "RC-2: System health findings are immutable and cannot be deleted directly."
+msgstr "RC-2 : les constats de santé du système sont non modifiables et ne peuvent pas être supprimés directement."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:709
+msgid "RC-2: System health findings are immutable."
+msgstr "RC-2 : les constats de santé du système sont non modifiables."
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/backup_run.py:186
+msgid "RC-2: Unauthorized backup ledger state or checksum mutation refused."
+msgstr "RC-2 : modification non autorisée de l'état ou de l'empreinte du journal de sauvegarde, refusée."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_check__backup_rpo_status__breach
+msgid "RPO Breached"
+msgstr "RPO dépassé"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_system_health_check_form
+msgid "Run Full Health Scan"
+msgstr "Lancer l'analyse de santé complète"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__notes
+msgid "Run Notes"
+msgstr "Notes de l'exécution"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__state
+msgid "Run State"
+msgstr "État de l'exécution"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_backup_run__state__running
+msgid "Running"
+msgstr "En cours"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__audit_chain_ok
+msgid "SHA-256 Audit Chain Intact"
+msgstr "Chaîne d'audit SHA-256 intacte"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,help:alter3d_ops_hardening.field_alter3d_backup_run__artifact_filename
+msgid "Safe archive filename inside runtime/backups/ (zero host secrets or raw paths)."
+msgstr "Nom de fichier d'archive sûr dans runtime/backups/ (aucun secret de l'hôte ni chemin brut)."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__artifact_filename
+msgid "Sanitized Artifact Basename"
+msgstr "Nom de base de l'archive (nettoyé)"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_backup_run_form
+msgid "Sanitized backup / restore verification notes..."
+msgstr "Notes de vérification de sauvegarde / restauration (nettoyées)..."
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_system_health_check_form
+msgid "Scan Context & RPO Targets"
+msgstr "Contexte de l'analyse et objectifs RPO"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_backup_run__state__draft
+msgid "Scheduled / Draft"
+msgstr "Planifié / Brouillon"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_finding__severity
+msgid "Severity"
+msgstr "Gravité"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__shipping_unknown_count
+msgid "Shipments in Booking Unknown"
+msgstr "Expéditions en réservation inconnue"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_finding__category__backup_rpo
+msgid "Split Backup RPO"
+msgstr "RPO de la sauvegarde scindée"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__backup_rpo_status
+msgid "Split Backup RPO Status"
+msgstr "Statut RPO de la sauvegarde scindée"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_backup_run_form
+msgid "Split Backup Run (R-24)"
+msgstr "Sauvegarde"
+
+#. module: alter3d_ops_hardening
+#: model:ir.actions.act_window,name:alter3d_ops_hardening.action_alter3d_backup_run
+#: model:ir.ui.menu,name:alter3d_ops_hardening.menu_alter3d_backup_runs
+msgid "Split Backup Runs (R-24)"
+msgstr "Sauvegardes"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__started_at
+msgid "Started At"
+msgstr "Démarré le"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__state
+msgid "Status"
+msgstr "Statut"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_system_health_check_form
+msgid "Summary & Notes"
+msgstr "Résumé et notes"
+
+#. module: alter3d_ops_hardening
+#: model:ir.ui.menu,name:alter3d_ops_hardening.menu_alter3d_ops_hardening_root
+msgid "System Health & Backups"
+msgstr "Santé du système et sauvegardes"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_system_health_check_form
+msgid "System Health & Security Check"
+msgstr "Contrôle de santé et de sécurité du système"
+
+#. module: alter3d_ops_hardening
+#: model:ir.actions.act_window,name:alter3d_ops_hardening.action_alter3d_system_health_check
+#: model:ir.ui.menu,name:alter3d_ops_hardening.menu_alter3d_system_health_checks
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_system_health_check_list
+msgid "System Health Checks"
+msgstr "Contrôles de santé du système"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:244
+msgid "System health check company cannot be reassigned."
+msgstr "La société d'un contrôle de santé du système ne peut pas être modifiée."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_finding__target_name
+msgid "Target Model / Scope"
+msgstr "Modèle cible / périmètre"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__rpo_target_minutes
+msgid "Target RPO (min)"
+msgstr "RPO cible (min)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__rto_target_minutes
+msgid "Target RTO (min)"
+msgstr "RTO cible (min)"
+
+#. module: alter3d_ops_hardening
+#. odoo-python
+#: code:addons/alter3d_ops_hardening/models/system_health_check.py:718
+msgid "Unauthorized health finding mutation refused."
+msgstr "Modification non autorisée d'un constat de santé, refusée."
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__unguarded_models_count
+msgid "Unguarded Models Found"
+msgstr "Modèles sans protection trouvés"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_backup_run__state__verified_restored
+msgid "Verified via Isolated Restore"
+msgstr "Vérifié par restauration isolée"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_finding__severity__warning
+msgid "Warning"
+msgstr "Avertissement"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_system_health_check__overall_status__warning
+msgid "Warning (Action Recommended)"
+msgstr "Avertissement (action recommandée)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__zero_downtime_verified
+msgid "Zero-Downtime HTTP 200 Verified"
+msgstr "HTTP 200 vérifié sans interruption"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_system_health_check_form
+msgid "Zero-Downtime Split Backup RPO (R-24)"
+msgstr "État des sauvegardes"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_backup_run_list
+msgid "Zero-Downtime Split Backups (R-24)"
+msgstr "Sauvegardes"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__models_scanned_count
+msgid "alter3d.* Models Scanned"
+msgstr "Modèles alter3d.* analysés"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_system_health_check__acl_rules_verified_count
+msgid "ir.model.access Rows Verified"
+msgstr "Lignes ir.model.access vérifiées"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__offsite_status
+msgid "Google Drive Offsite Status"
+msgstr "Statut de la sauvegarde hors-site Google Drive"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_backup_run__offsite_status__local_only
+msgid "Local Only"
+msgstr "Local uniquement"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_backup_run__offsite_status__uploaded_verified
+msgid "Connected & Encrypted (Google Drive Verified)"
+msgstr "Connecté et chiffré (Google Drive vérifié)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields.selection,name:alter3d_ops_hardening.selection__alter3d_backup_run__offsite_status__failed
+msgid "Offsite Upload Failed"
+msgstr "Échec de l'envoi hors-site"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__offsite_encrypted
+msgid "AES-256-GCM Encrypted (.enc)"
+msgstr "Chiffré AES-256-GCM (.enc)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__offsite_sha256
+msgid "Encrypted Blob SHA-256 (.enc)"
+msgstr "SHA-256 du fichier chiffré (.enc)"
+
+#. module: alter3d_ops_hardening
+#: model:ir.model.fields,field_description:alter3d_ops_hardening.field_alter3d_backup_run__offsite_verified_at
+msgid "Offsite Checksum Verified At"
+msgstr "Empreinte hors-site vérifiée le"
+
+#. module: alter3d_ops_hardening
+#: model_terms:ir.ui.view,arch_db:alter3d_ops_hardening.view_alter3d_backup_run_form
+msgid "Google Drive Encrypted Offsite Backup"
+msgstr "Sauvegarde hors-site chiffrée Google Drive"
+
+#. module: alter3d_ops_hardening
+#: model:ir.actions.act_window,name:alter3d_ops_hardening.action_alter3d_backup_run
+#: model:ir.ui.menu,name:alter3d_ops_hardening.menu_alter3d_backup_runs
+msgid "Backups"
+msgstr "Sauvegardes"

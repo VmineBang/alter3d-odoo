@@ -1,0 +1,1214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.WhatsAppWebApp">
+        <div
+            class="wa-web-shell"
+            t-att-data-wa-theme="surfaceTone"
+            data-testid="whatsapp-native-web-app"
+        >
+            <div t-att-class="'wa-web-frame is-mobile-' + state.mobilePane">
+                <!-- Far-Left 56px Native WhatsApp Desktop Icon Rail -->
+                <nav class="wa-web-nav-strip" data-testid="wa-web-icon-strip" t-att-aria-label="ui.whatsapp">
+                    <div class="wa-web-strip-top">
+                        <button
+                            type="button"
+                            t-att-class="state.stripSection === 'chats' &amp;&amp; !state.settingsOpen ? 'wa-web-strip-btn is-active' : 'wa-web-strip-btn'"
+                            data-testid="wa-strip-chats"
+                            t-att-title="ui.chatsTab"
+                            t-att-aria-label="ui.chatsTab"
+                            t-on-click="() => this.selectStripSection('chats')"
+                        >
+                            <i class="fa fa-comment" aria-hidden="true"/>
+                            <span t-if="totalUnreadCount &gt; 0" class="wa-web-strip-badge" t-esc="totalUnreadCount"/>
+                        </button>
+
+                        <button
+                            type="button"
+                            t-att-class="state.stripSection === 'status' &amp;&amp; !state.settingsOpen ? 'wa-web-strip-btn is-active' : 'wa-web-strip-btn'"
+                            data-testid="wa-strip-status"
+                            t-att-title="ui.statusTab"
+                            t-att-aria-label="ui.statusTab"
+                            t-on-click="() => this.selectStripSection('status')"
+                        >
+                            <i class="fa fa-bullseye" aria-hidden="true"/>
+                        </button>
+
+                        <button
+                            type="button"
+                            t-att-class="state.stripSection === 'media' &amp;&amp; !state.settingsOpen ? 'wa-web-strip-btn is-active' : 'wa-web-strip-btn'"
+                            data-testid="wa-strip-media"
+                            t-att-title="ui.mediaTab"
+                            t-att-aria-label="ui.mediaTab"
+                            t-on-click="() => this.selectStripSection('media')"
+                        >
+                            <i class="fa fa-picture-o" aria-hidden="true"/>
+                        </button>
+
+                        <button
+                            type="button"
+                            t-att-class="state.stripSection === 'starred' &amp;&amp; !state.settingsOpen ? 'wa-web-strip-btn is-active' : 'wa-web-strip-btn'"
+                            data-testid="wa-strip-starred"
+                            t-att-title="ui.starredTab"
+                            t-att-aria-label="ui.starredTab"
+                            t-on-click="() => this.selectStripSection('starred')"
+                        >
+                            <i class="fa fa-star-o" aria-hidden="true"/>
+                        </button>
+
+                        <button
+                            type="button"
+                            t-att-class="state.stripSection === 'archive' &amp;&amp; !state.settingsOpen ? 'wa-web-strip-btn is-active' : 'wa-web-strip-btn'"
+                            data-testid="wa-strip-archive"
+                            t-att-title="ui.archiveTab"
+                            t-att-aria-label="ui.archiveTab"
+                            t-on-click="() => this.selectStripSection('archive')"
+                        >
+                            <i class="fa fa-archive" aria-hidden="true"/>
+                        </button>
+                    </div>
+
+                    <div class="wa-web-strip-bottom">
+                        <button
+                            type="button"
+                            class="wa-web-strip-btn"
+                            data-testid="wa-web-home-btn"
+                            t-att-title="ui.overview"
+                            t-att-aria-label="ui.overview"
+                            t-on-click="openOverview"
+                        >
+                            <i class="fa fa-th-large" aria-hidden="true"/>
+                        </button>
+
+                        <button
+                            type="button"
+                            t-att-class="state.settingsOpen ? 'wa-web-strip-btn is-active' : 'wa-web-strip-btn'"
+                            data-testid="wa-strip-settings"
+                            t-att-title="ui.paramsShort"
+                            t-att-aria-label="ui.paramsShort"
+                            t-on-click="toggleParamsDrawer"
+                        >
+                            <i class="fa fa-cog" aria-hidden="true"/>
+                        </button>
+
+                        <button
+                            type="button"
+                            class="wa-web-strip-profile"
+                            data-testid="wa-strip-profile"
+                            t-att-title="connectedLineBadgeTitle"
+                            t-att-aria-label="connectedLineBadgeTitle"
+                            t-on-click="toggleParamsDrawer"
+                        >
+                            <span t-esc="connectedLineInitials"/>
+                            <i t-att-class="hasConnectedLine ? 'wa-strip-live-dot is-on' : 'wa-strip-live-dot'" aria-hidden="true"/>
+                        </button>
+                    </div>
+                </nav>
+
+                <!-- Left 340px Native WhatsApp Sidebar -->
+                <aside class="wa-web-sidebar">
+                    <header class="wa-web-head">
+                        <h1 class="wa-web-head-title" t-esc="sidebarHeading"/>
+                        <div class="wa-web-head-actions">
+                            <button
+                                type="button"
+                                class="wa-web-new-btn"
+                                data-testid="wa-new-chat-btn"
+                                t-att-title="ui.newChat"
+                                t-att-aria-label="ui.newChat"
+                                t-on-click="toggleNewChatPopover"
+                            >
+                                <i class="fa fa-plus" aria-hidden="true"/>
+                            </button>
+                            <div class="wa-web-menu-wrap">
+                                <button
+                                    type="button"
+                                    class="wa-web-icon-btn"
+                                    data-testid="wa-more-menu-btn"
+                                    t-att-title="ui.moreActions"
+                                    t-att-aria-label="ui.moreActions"
+                                    t-on-click.stop="toggleHeaderMenu"
+                                >
+                                    <i class="fa fa-ellipsis-v" aria-hidden="true"/>
+                                </button>
+                                <div t-if="state.headerMenuOpen" class="wa-web-dropdown" role="menu" t-on-click.stop="">
+                                    <button type="button" class="wa-web-dropdown-item" role="menuitem" t-on-click="onSyncAllLines">
+                                        <i class="fa fa-refresh" aria-hidden="true"/>
+                                        <span t-esc="ui.syncContactsMedia"/>
+                                    </button>
+                                    <button type="button" class="wa-web-dropdown-item" role="menuitem" data-testid="wa-web-qr-btn" t-on-click="(ev) => this.openQrSettings(null, ev)">
+                                        <i class="fa fa-qrcode" aria-hidden="true"/>
+                                        <span t-esc="ui.lineSettings"/>
+                                    </button>
+                                    <button type="button" class="wa-web-dropdown-item" role="menuitem" data-testid="wa-web-log-btn" t-on-click="openMessageLog">
+                                        <i class="fa fa-list-ul" aria-hidden="true"/>
+                                        <span t-esc="ui.fullLog"/>
+                                    </button>
+                                    <button type="button" class="wa-web-dropdown-item" role="menuitem" t-on-click="toggleParamsDrawer">
+                                        <i class="fa fa-cog" aria-hidden="true"/>
+                                        <span t-esc="ui.paramsTitle"/>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </header>
+
+                    <!-- Inline Quick Start / New Chat Popover -->
+                    <div t-if="state.newChatOpen" class="wa-new-chat-panel" data-testid="wa-new-chat-panel">
+                        <div class="wa-new-chat-top">
+                            <strong t-esc="ui.newChat"/>
+                            <button type="button" class="wa-inline-close" t-att-aria-label="ui.close" t-on-click="closeNewChatPopover">×</button>
+                        </div>
+                        <div class="wa-new-chat-list">
+                            <button type="button" class="wa-new-chat-create" t-on-click="openCreateCustomer">
+                                <span class="wa-new-chat-plus"><i class="fa fa-user-plus" aria-hidden="true"/></span>
+                                <span t-esc="ui.addErpCustomer"/>
+                            </button>
+                            <t t-foreach="consentedCustomers" t-as="cust" t-key="cust.id">
+                                <button type="button" class="wa-new-chat-item" t-on-click="() => this.startCustomerChat(cust)">
+                                    <span class="wa-web-avatar is-sm">
+                                        <img t-if="cust.avatar_url" class="wa-web-avatar-img" t-att-src="cust.avatar_url" alt=""/>
+                                        <span t-elif="cust.initials" t-esc="cust.initials"/>
+                                        <i t-else="" class="fa fa-user" aria-hidden="true"/>
+                                    </span>
+                                    <span class="wa-new-chat-meta">
+                                        <strong t-esc="cust.name"/>
+                                        <small t-if="cust.phone_display" t-esc="cust.phone_display"/>
+                                    </span>
+                                </button>
+                            </t>
+                            <div t-if="syncedPhoneContactsTotal &gt; 0" class="wa-new-chat-top" data-testid="wa-synced-contacts-hdr">
+                                <small t-esc="(isFrench ? 'Contacts téléphone (' : 'Phone contacts (') + syncedPhoneContactsTotal + ')'"/>
+                            </div>
+                            <t t-foreach="syncedPhoneContacts" t-as="pc" t-key="'pc_' + pc.id">
+                                <button type="button" class="wa-new-chat-item" t-on-click="() => this.selectSyncedPhoneContact(pc)">
+                                    <span class="wa-web-avatar is-sm">
+                                        <img t-if="pc.avatar_url &amp;&amp; !state.brokenAvatars['pc_' + pc.id]" class="wa-web-avatar-img" t-att-src="pc.avatar_url" alt="" t-on-error="() => this.onAvatarError('pc_' + pc.id)"/>
+                                        <span t-elif="pc.initials &amp;&amp; !pc.is_silhouette" t-esc="pc.initials"/>
+                                        <i t-else="" class="fa fa-user" aria-hidden="true"/>
+                                    </span>
+                                    <span class="wa-new-chat-meta">
+                                        <strong t-esc="pc.name"/>
+                                        <small t-if="pc.phone_display &amp;&amp; pc.phone_display !== pc.name" t-esc="pc.phone_display"/>
+                                    </span>
+                                </button>
+                            </t>
+                        </div>
+                    </div>
+
+                    <div t-if="state.loadError" class="wa-web-error-bar" role="alert" data-testid="wa-web-error-banner">
+                        <span t-esc="state.loadError"/>
+                        <button type="button" class="wa-params-action-btn" data-testid="wa-web-retry-btn" t-on-click="() => this.loadInbox(true)" t-esc="ui.retry"/>
+                    </div>
+
+                    <!-- Status / Outbound Dispatches View -->
+                    <div t-if="state.stripSection === 'status'" class="wa-web-status-list" data-testid="wa-web-status-view">
+                        <div t-foreach="parameterLines" t-as="ln" t-key="ln.line_slot + '_' + ln.id" class="wa-web-status-card">
+                            <span class="wa-web-avatar">
+                                <span t-esc="ln.initials"/>
+                            </span>
+                            <div class="wa-web-chat-meta">
+                                <span class="wa-web-chat-top">
+                                    <strong t-esc="ln.slot_badge"/>
+                                    <small t-esc="getSessionLabel(ln)"/>
+                                </span>
+                                <span class="wa-web-chat-phone" t-esc="ln.push_name + (ln.phone_display ? (' · ' + ln.phone_display) : '')"/>
+                            </div>
+                        </div>
+                        <p t-if="!recentDispatches.length" class="wa-web-empty" t-esc="ui.noStatusUpdates"/>
+                        <div t-foreach="recentDispatches" t-as="up" t-key="up.id" class="wa-web-status-card">
+                            <span class="wa-web-avatar is-soft"><i class="fa fa-check" aria-hidden="true"/></span>
+                            <div class="wa-web-chat-meta">
+                                <span class="wa-web-chat-top">
+                                    <strong t-esc="up.partner_name"/>
+                                    <small t-esc="up.time_short"/>
+                                </span>
+                                <span class="wa-web-chat-phone" t-esc="formatMessageText(up.body)"/>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Media Gallery View (Médias) -->
+                    <div t-elif="state.stripSection === 'media'" class="wa-web-media-gallery" data-testid="wa-web-media-view">
+                        <div class="wa-web-filter-bar">
+                            <button type="button" t-att-class="state.mediaTabFilter === 'all' ? 'wa-filter-chip is-active' : 'wa-filter-chip'" t-on-click="() => this.setMediaTabFilter('all')" t-esc="ui.filterAll"/>
+                            <button type="button" t-att-class="state.mediaTabFilter === 'image' ? 'wa-filter-chip is-active' : 'wa-filter-chip'" t-on-click="() => this.setMediaTabFilter('image')" t-esc="ui.photosLabel"/>
+                            <button type="button" t-att-class="state.mediaTabFilter === 'audio' ? 'wa-filter-chip is-active' : 'wa-filter-chip'" t-on-click="() => this.setMediaTabFilter('audio')" t-esc="ui.voiceLabel"/>
+                            <button type="button" t-att-class="state.mediaTabFilter === 'document' ? 'wa-filter-chip is-active' : 'wa-filter-chip'" t-on-click="() => this.setMediaTabFilter('document')" t-esc="ui.docsLabel"/>
+                        </div>
+                        <div class="wa-media-gallery-scroll">
+                            <p t-if="!galleryMessages.length" class="wa-web-empty" t-esc="ui.noMediaItems"/>
+                            <div t-else="" class="wa-media-gallery-list">
+                                <div t-foreach="galleryMessages" t-as="gm" t-key="gm.id" class="wa-media-gallery-card" t-on-click="() => this.jumpToMediaMessage(gm)">
+                                    <div t-if="gm.attachment_kind === 'image' &amp;&amp; gm.media_url" class="wa-media-gallery-thumb">
+                                        <img t-att-src="gm.media_url" t-att-alt="gm.media_filename || 'Photo'" loading="lazy"/>
+                                    </div>
+                                    <div t-else="" class="wa-media-gallery-icon">
+                                        <i t-att-class="getMediaIconClass(gm.attachment_kind, gm.is_voice_note)" aria-hidden="true"/>
+                                    </div>
+                                    <div class="wa-web-chat-meta">
+                                        <span class="wa-web-chat-top">
+                                            <strong t-esc="gm.partner_name"/>
+                                            <small t-esc="gm.time_short"/>
+                                        </span>
+                                        <span class="wa-web-chat-phone" t-esc="gm.media_filename || formatMessageText(gm.body)"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chats / Starred / Archive Sidebar -->
+                    <t t-else="">
+                        <!-- Rounded Native Search Pill -->
+                        <div class="wa-web-search">
+                            <i class="fa fa-search" aria-hidden="true"/>
+                            <input
+                                type="search"
+                                data-testid="wa-web-search-input"
+                                t-att-aria-label="ui.search"
+                                t-att-placeholder="ui.search"
+                                t-att-value="state.searchQuery"
+                                t-on-input="onSearchInput"
+                            />
+                            <button
+                                t-if="state.searchQuery"
+                                type="button"
+                                class="wa-search-clear"
+                                t-att-aria-label="ui.close"
+                                t-on-click="clearSearch"
+                            >×</button>
+                        </div>
+
+                        <!-- Lead Onboarding Funnel KPI Pills -->
+                        <div t-if="leadFunnel &amp;&amp; leadFunnel.new_leads !== undefined" class="wa-web-funnel-strip" data-testid="wa-web-funnel-pills">
+                            <span class="wa-web-funnel-pill">
+                                <small t-esc="ui.funnelLeads"/>
+                                <strong t-esc="leadFunnel.new_leads || 0"/>
+                            </span>
+                            <span class="wa-web-funnel-pill">
+                                <small t-esc="ui.funnelValidated"/>
+                                <strong t-esc="(leadFunnel.validated_count || 0) + ' (' + (leadFunnel.validation_pct || 0) + '%)'"/>
+                            </span>
+                            <span class="wa-web-funnel-pill">
+                                <small t-esc="ui.funnelQuotes"/>
+                                <strong t-esc="leadFunnel.quotes_count || 0"/>
+                            </span>
+                            <span class="wa-web-funnel-pill">
+                                <small t-esc="ui.funnelSales"/>
+                                <strong t-esc="leadFunnel.confirmed_sales_count || 0"/>
+                            </span>
+                        </div>
+
+                        <!-- Pending Outbound PDF Approval Queue (OUTBOUND-APPROVAL-4A) -->
+                        <div t-if="pendingApprovals.length" class="wa-web-pending-box" data-testid="wa-web-pending-approvals">
+                            <div class="wa-web-pending-head">
+                                <strong t-esc="ui.pendingApprovalTitle"/>
+                                <span class="wa-filter-count" t-esc="pendingApprovals.length"/>
+                            </div>
+                            <div t-foreach="pendingApprovals.slice(0, 4)" t-as="pa" t-key="pa.id" class="wa-web-pending-card">
+                                <div class="wa-web-pending-meta">
+                                    <strong t-esc="pa.partner_name"/>
+                                    <small t-esc="pa.filename + (pa.sale_order_name ? (' · ' + pa.sale_order_name) : '') + (pa.bon_livraison_ref ? (' · ' + pa.bon_livraison_ref) : '')"/>
+                                </div>
+                                <div class="wa-web-pending-actions">
+                                    <a t-if="pa.media_download_url" class="wa-params-action-btn" t-att-href="pa.media_download_url" target="_blank" rel="noopener">PDF</a>
+                                    <button
+                                        t-if="canApproveOutbound"
+                                        type="button"
+                                        class="wa-params-action-btn is-primary"
+                                        t-att-data-testid="'wa-web-approve-btn-' + pa.id"
+                                        t-att-disabled="state.approvingId === pa.id"
+                                        t-on-click="(ev) => this.onApprovePendingPdf(pa.id, ev)"
+                                        t-esc="ui.approveSendBtn"
+                                    />
+                                    <button
+                                        t-if="canApproveOutbound"
+                                        type="button"
+                                        class="wa-params-action-btn is-danger"
+                                        t-att-data-testid="'wa-web-cancel-btn-' + pa.id"
+                                        t-att-disabled="state.approvingId === pa.id"
+                                        t-on-click="(ev) => this.onCancelPendingPdf(pa.id, ev)"
+                                        t-esc="ui.cancelSendBtn"
+                                    />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Native Filter Pills: Toutes | Non lues <N> | Clients | Contacts | Line Selector -->
+                        <div class="wa-web-filter-bar" data-testid="wa-web-lines-bar">
+                            <button
+                                type="button"
+                                t-att-class="state.chatFilter === 'all' ? 'wa-filter-chip is-active' : 'wa-filter-chip'"
+                                data-testid="wa-filter-all"
+                                t-on-click="() => this.setChatFilter('all')"
+                                t-esc="ui.filterAll"
+                            />
+                            <button
+                                type="button"
+                                t-att-class="state.chatFilter === 'unread' ? 'wa-filter-chip is-active' : 'wa-filter-chip'"
+                                data-testid="wa-filter-unread"
+                                t-on-click="() => this.setChatFilter('unread')"
+                            >
+                                <span t-esc="ui.filterUnread"/>
+                                <b t-if="totalUnreadCount &gt; 0" class="wa-filter-count" t-esc="totalUnreadCount"/>
+                            </button>
+                            <button
+                                type="button"
+                                t-att-class="state.chatFilter === 'clients' ? 'wa-filter-chip is-active' : 'wa-filter-chip'"
+                                data-testid="wa-filter-clients"
+                                t-on-click="() => this.setChatFilter('clients')"
+                                t-esc="ui.filterClients"
+                            />
+                            <button
+                                t-if="syncedPhoneContactsTotal &gt; 0"
+                                type="button"
+                                t-att-class="state.chatFilter === 'contacts' ? 'wa-filter-chip is-active' : 'wa-filter-chip'"
+                                data-testid="wa-filter-contacts"
+                                t-on-click="() => this.setChatFilter('contacts')"
+                            >
+                                <span t-esc="ui.filterContacts"/>
+                                <b class="wa-filter-count" t-esc="syncedPhoneContactsTotal"/>
+                            </button>
+                            <select
+                                t-if="sessions.length"
+                                class="wa-line-filter-select"
+                                data-testid="wa-line-filter-select"
+                                t-att-aria-label="ui.allLines"
+                                t-att-value="state.lineFilter"
+                                t-on-change="onLineSelectFilterChange"
+                            >
+                                <option value="all" t-esc="ui.allLinesShort"/>
+                                <t t-foreach="sessions" t-as="sess" t-key="sess.id">
+                                    <option t-att-value="'' + sess.id" t-esc="getShortLineOption(sess)"/>
+                                </t>
+                            </select>
+                        </div>
+
+                        <!-- Chat Thread List OR Synced WhatsApp Business Contacts Directory -->
+                        <div class="wa-web-chat-list" data-testid="wa-web-chat-list">
+                            <p t-if="state.loading" class="wa-web-empty">…</p>
+                            <t t-elif="state.chatFilter === 'contacts'">
+                                <p t-if="!syncedPhoneContacts.length" class="wa-web-empty" t-esc="ui.noChats"/>
+                                <t t-else="" t-foreach="syncedPhoneContacts" t-as="pc" t-key="'dir_' + pc.id">
+                                    <button
+                                        type="button"
+                                        class="wa-web-chat-row"
+                                        t-att-data-testid="'wa-phone-contact-' + pc.id"
+                                        t-on-click="() => this.selectSyncedPhoneContact(pc)"
+                                    >
+                                        <span class="wa-web-avatar">
+                                            <img
+                                                t-if="pc.avatar_url &amp;&amp; !state.brokenAvatars['dir_' + pc.id]"
+                                                class="wa-web-avatar-img"
+                                                t-att-src="pc.avatar_url"
+                                                alt=""
+                                                t-on-error="() => this.onAvatarError('dir_' + pc.id)"
+                                            />
+                                            <span t-elif="pc.initials &amp;&amp; !pc.is_silhouette" t-esc="pc.initials"/>
+                                            <svg t-else="" class="wa-avatar-silhouette" viewBox="0 0 24 24" aria-hidden="true">
+                                                <path fill="currentColor" d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.34 0-10 1.68-10 5v2h20v-2c0-3.32-6.66-5-10-5z"/>
+                                            </svg>
+                                        </span>
+                                        <span class="wa-web-chat-meta">
+                                            <span class="wa-web-chat-top">
+                                                <strong t-esc="pc.name"/>
+                                            </span>
+                                            <span t-if="pc.phone_display &amp;&amp; pc.phone_display !== pc.name" class="wa-web-chat-phone" t-esc="pc.phone_display"/>
+                                        </span>
+                                    </button>
+                                </t>
+                            </t>
+                            <t t-else="">
+                                <p t-if="!filteredThreads.length &amp;&amp; (!state.searchQuery || !syncedPhoneContacts.length)" class="wa-web-empty" t-esc="emptyListMessage"/>
+                                <t t-foreach="filteredThreads" t-as="th" t-key="th.id">
+                                    <button
+                                        type="button"
+                                        t-att-class="activeThread &amp;&amp; ('' + activeThread.id) === ('' + th.id) ? 'wa-web-chat-row is-active' : 'wa-web-chat-row'"
+                                        t-att-data-testid="'wa-web-thread-' + th.id"
+                                        t-on-click="() => this.selectThread(th)"
+                                    >
+                                        <span class="wa-web-avatar">
+                                            <img
+                                                t-if="th.avatar_url &amp;&amp; !state.brokenAvatars[th.id]"
+                                                class="wa-web-avatar-img"
+                                                t-att-src="th.avatar_url"
+                                                alt=""
+                                                t-on-error="() => this.onAvatarError(th.id)"
+                                            />
+                                            <span t-elif="th.initials &amp;&amp; !th.is_silhouette" t-esc="th.initials"/>
+                                            <svg t-else="" class="wa-avatar-silhouette" viewBox="0 0 24 24" aria-hidden="true">
+                                                <path fill="currentColor" d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.34 0-10 1.68-10 5v2h20v-2c0-3.32-6.66-5-10-5z"/>
+                                            </svg>
+                                        </span>
+
+                                        <span class="wa-web-chat-meta">
+                                            <span class="wa-web-chat-top">
+                                                <span class="wa-chat-name-wrap">
+                                                    <strong t-esc="th.person"/>
+                                                    <i t-if="isThreadStarred(th.id)" class="fa fa-star wa-web-star-mark" aria-hidden="true"/>
+                                                </span>
+                                                <small t-att-class="th.unread_count &gt; 0 ? 'is-unread' : ''" t-esc="th.last_time"/>
+                                            </span>
+
+                                            <span t-if="th.phone_display &amp;&amp; th.phone_display !== th.person" class="wa-web-chat-phone" t-esc="th.phone_display"/>
+
+                                            <span class="wa-web-chat-bottom">
+                                                <span class="wa-chat-preview-line">
+                                                    <span t-if="th.last_direction === 'outbound'" class="wa-out-ticks" aria-hidden="true">✓✓</span>
+                                                    <span t-if="getPreviewMediaIcon(th)" class="wa-preview-media-icon" t-esc="getPreviewMediaIcon(th)"/>
+                                                    <small t-esc="formatMessageText(th.preview)"/>
+                                                </span>
+                                                <b t-if="th.unread_count &gt; 0" class="wa-unread-pill" t-esc="th.unread_count"/>
+                                            </span>
+                                        </span>
+                                    </button>
+                                </t>
+                                <!-- Show matching synced WhatsApp Business phonebook contacts directly in search results -->
+                                <t t-if="state.searchQuery &amp;&amp; syncedPhoneContacts.length">
+                                    <div class="wa-new-chat-top" data-testid="wa-search-phone-contacts-hdr">
+                                        <small t-esc="ui.phoneContactsLabel + ' (' + syncedPhoneContacts.length + ')'"/>
+                                    </div>
+                                    <t t-foreach="syncedPhoneContacts.slice(0, 20)" t-as="spc" t-key="'srch_' + spc.id">
+                                        <button
+                                            type="button"
+                                            class="wa-web-chat-row"
+                                            t-on-click="() => this.selectSyncedPhoneContact(spc)"
+                                        >
+                                            <span class="wa-web-avatar">
+                                                <img
+                                                    t-if="spc.avatar_url &amp;&amp; !state.brokenAvatars['srch_' + spc.id]"
+                                                    class="wa-web-avatar-img"
+                                                    t-att-src="spc.avatar_url"
+                                                    alt=""
+                                                    t-on-error="() => this.onAvatarError('srch_' + spc.id)"
+                                                />
+                                                <span t-elif="spc.initials &amp;&amp; !spc.is_silhouette" t-esc="spc.initials"/>
+                                                <svg t-else="" class="wa-avatar-silhouette" viewBox="0 0 24 24" aria-hidden="true">
+                                                    <path fill="currentColor" d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.34 0-10 1.68-10 5v2h20v-2c0-3.32-6.66-5-10-5z"/>
+                                                </svg>
+                                            </span>
+                                            <span class="wa-web-chat-meta">
+                                                <span class="wa-web-chat-top">
+                                                    <strong t-esc="spc.name"/>
+                                                </span>
+                                                <span t-if="spc.phone_display &amp;&amp; spc.phone_display !== spc.name" class="wa-web-chat-phone" t-esc="spc.phone_display"/>
+                                            </span>
+                                        </button>
+                                    </t>
+                                </t>
+                            </t>
+                        </div>
+                    </t>
+                </aside>
+
+                <!-- Right Pane: Native WhatsApp Desktop Empty State (Pic 2) OR Open Chat -->
+                <main class="wa-web-main">
+                    <t t-set="th" t-value="activeThread"/>
+
+                    <!-- Hidden File Input for Outbound Media (also usable from Empty State quick action) -->
+                    <input
+                        type="file"
+                        t-ref="mediaFileInput"
+                        class="d-none"
+                        accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,audio/ogg,audio/opus,audio/mpeg,audio/mp4,application/pdf,.3mf,.stl"
+                        t-on-change="onMediaFileSelected"
+                    />
+
+                    <!-- PIC 2 EMPTY STATE (When no conversation is selected) -->
+                    <div t-if="!th" class="wa-empty-canvas" data-testid="wa-web-empty-state">
+                        <div class="wa-empty-quick-grid">
+                            <button
+                                type="button"
+                                class="wa-empty-action-card"
+                                data-testid="wa-empty-send-doc"
+                                t-on-click="onEmptyActionSendDocument"
+                            >
+                                <span class="wa-empty-circle">
+                                    <i class="fa fa-file-text-o" aria-hidden="true"/>
+                                </span>
+                                <strong t-esc="ui.emptySendDoc"/>
+                            </button>
+
+                            <button
+                                type="button"
+                                class="wa-empty-action-card"
+                                data-testid="wa-empty-add-contact"
+                                t-on-click="onEmptyActionLinkContact"
+                            >
+                                <span class="wa-empty-circle">
+                                    <i class="fa fa-user-plus" aria-hidden="true"/>
+                                </span>
+                                <strong t-esc="ui.emptyAddContact"/>
+                            </button>
+
+                            <button
+                                type="button"
+                                class="wa-empty-action-card"
+                                data-testid="wa-empty-send-devis"
+                                t-on-click="onEmptyActionSendQuote"
+                            >
+                                <span class="wa-empty-circle">
+                                    <i class="fa fa-file-pdf-o" aria-hidden="true"/>
+                                </span>
+                                <strong t-esc="ui.emptySendQuote"/>
+                            </button>
+                        </div>
+
+                        <p class="wa-empty-lock-note">
+                            <i class="fa fa-lock" aria-hidden="true"/>
+                            <span t-esc="ui.emptySecurityFooter"/>
+                        </p>
+                    </div>
+
+                    <!-- OPEN CHAT VIEW -->
+                    <t t-else="">
+                        <header class="wa-web-main-head">
+                            <div class="wa-web-main-user">
+                                <button type="button" class="wa-web-mobile-back" t-on-click="onMobileBack">
+                                    ← <t t-esc="ui.back"/>
+                                </button>
+                                <span class="wa-web-avatar is-header">
+                                    <img
+                                        t-if="th.avatar_url &amp;&amp; !state.brokenAvatars[th.id]"
+                                        class="wa-web-avatar-img"
+                                        t-att-src="th.avatar_url"
+                                        alt=""
+                                        t-on-error="() => this.onAvatarError(th.id)"
+                                    />
+                                    <span t-elif="th.initials &amp;&amp; !th.is_silhouette" t-esc="th.initials"/>
+                                    <svg t-else="" class="wa-avatar-silhouette" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path fill="currentColor" d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.34 0-10 1.68-10 5v2h20v-2c0-3.32-6.66-5-10-5z"/>
+                                    </svg>
+                                </span>
+                                <div class="wa-main-user-titles">
+                                    <div class="wa-main-user-row1">
+                                        <h2 t-esc="th.person"/>
+                                        <span t-if="th.is_linked" class="wa-erp-client-badge" t-esc="ui.customer"/>
+                                        <span t-if="th.line_label" class="wa-line-tag" t-esc="th.line_label"/>
+                                    </div>
+                                    <small t-if="th.phone_display &amp;&amp; th.phone_display !== th.person" t-esc="th.phone_display"/>
+                                </div>
+                            </div>
+
+                            <div class="wa-web-main-tools">
+                                <button
+                                    type="button"
+                                    class="wa-web-icon-btn"
+                                    data-testid="wa-thread-star-btn"
+                                    t-att-title="ui.starredTab"
+                                    t-att-aria-label="ui.starredTab"
+                                    t-on-click="() => this.toggleStarThread(th.id)"
+                                >
+                                    <i t-att-class="isThreadStarred(th.id) ? 'fa fa-star is-starred' : 'fa fa-star-o'"/>
+                                </button>
+                                <button
+                                    type="button"
+                                    class="wa-web-icon-btn"
+                                    data-testid="wa-thread-archive-btn"
+                                    t-att-title="ui.archiveTab"
+                                    t-att-aria-label="ui.archiveTab"
+                                    t-on-click="() => this.toggleArchiveThread(th.id)"
+                                >
+                                    <i class="fa fa-archive"/>
+                                </button>
+                                <select
+                                    t-if="sessions.length"
+                                    class="wa-web-select"
+                                    data-testid="wa-web-session-select"
+                                    t-att-aria-label="ui.linesSection"
+                                    t-att-value="state.selectedSessionId"
+                                    t-on-change="onSessionSelect"
+                                >
+                                    <t t-foreach="sessions" t-as="s" t-key="s.id">
+                                        <option t-att-value="s.id" t-esc="(s.phone_display || s.name) + ' · ' + getSessionLabel(s)"/>
+                                    </t>
+                                </select>
+                                <button
+                                    type="button"
+                                    class="wa-web-icon-btn"
+                                    data-testid="wa-open-params-btn"
+                                    t-att-title="ui.paramsShort"
+                                    t-att-aria-label="ui.paramsShort"
+                                    t-on-click="toggleParamsDrawer"
+                                >
+                                    <i class="fa fa-cog"/>
+                                </button>
+                                <button
+                                    type="button"
+                                    class="wa-web-icon-btn"
+                                    data-testid="wa-close-chat-btn"
+                                    t-att-title="ui.close"
+                                    t-att-aria-label="ui.close"
+                                    t-on-click="deselectThread"
+                                >×</button>
+                            </div>
+                        </header>
+
+                        <!-- Inline Link-to-ERP-Customer Picker Bar (When Thread is Not Linked Yet) -->
+                        <div t-if="isUnlinked(th)" class="wa-link-customer-bar" data-testid="wa-link-customer-bar">
+                            <span class="wa-link-bar-label">
+                                <i class="fa fa-link" aria-hidden="true"/>
+                                <span t-esc="ui.linkInlinePrompt"/>
+                            </span>
+                            <div class="wa-link-bar-controls">
+                                <input
+                                    type="search"
+                                    class="wa-link-filter-input"
+                                    data-testid="wa-link-filter-input"
+                                    t-att-aria-label="ui.linkFilterPlaceholder"
+                                    t-att-placeholder="ui.linkFilterPlaceholder"
+                                    t-att-value="state.linkSearchQuery"
+                                    t-on-input="onLinkFilterInput"
+                                />
+                                <select
+                                    class="wa-web-select"
+                                    data-testid="wa-link-customer-select"
+                                    t-att-aria-label="ui.chooseCustomer"
+                                    t-att-value="state.linkTargetPartnerId"
+                                    t-on-change="onLinkTargetSelect"
+                                >
+                                    <option value="" t-esc="ui.chooseCustomer"/>
+                                    <optgroup t-if="filteredLinkableCustomers.length" t-att-label="ui.filterClients">
+                                        <t t-foreach="filteredLinkableCustomers" t-as="lc" t-key="lc.id">
+                                            <option t-att-value="lc.id" t-esc="lc.name + (lc.phone_display ? (' · ' + lc.phone_display) : '')"/>
+                                        </t>
+                                    </optgroup>
+                                    <optgroup t-if="filteredLinkablePhoneContacts.length" t-att-label="ui.phoneContactsLabel">
+                                        <t t-foreach="filteredLinkablePhoneContacts" t-as="pc" t-key="'lpc_' + pc.id">
+                                            <option t-att-value="'wa_ct:' + pc.id" t-esc="pc.name + (pc.phone_display &amp;&amp; pc.phone_display !== pc.name ? (' · ' + pc.phone_display) : '')"/>
+                                        </t>
+                                    </optgroup>
+                                </select>
+                                <button
+                                    type="button"
+                                    class="wa-web-pill-btn wa-link-btn"
+                                    data-testid="wa-link-customer-btn"
+                                    t-att-disabled="!state.linkTargetPartnerId || state.linkingPartner"
+                                    t-on-click="onConfirmLinkCustomer"
+                                    t-esc="ui.linkBtn"
+                                />
+                                <button
+                                    type="button"
+                                    class="wa-web-pill-btn is-outline"
+                                    t-on-click="openCreateCustomer"
+                                    t-esc="ui.newCustomerBtn"
+                                />
+                            </div>
+                        </div>
+
+                        <!-- Message Feed with Inline Media Rendering -->
+                        <div t-ref="waWebFeed" class="wa-web-feed" data-testid="wa-web-feed">
+                            <p t-if="!th.messages || !th.messages.length" class="wa-web-sys-pill" t-esc="ui.noMessages"/>
+                            <t t-else="" t-foreach="th.messages" t-as="wm" t-key="wm.id">
+                                <div t-att-class="wm.direction === 'outbound' ? 'wa-web-bubble is-out' : 'wa-web-bubble is-in'">
+                                    <!-- 1. Inline Photo -->
+                                    <div t-if="wm.attachment_kind === 'image'" class="wa-bubble-media-block">
+                                        <button
+                                            t-if="wm.media_url"
+                                            type="button"
+                                            class="wa-bubble-img-btn"
+                                            t-att-aria-label="wm.media_filename || ui.photosLabel"
+                                            t-on-click="() => this.openLightbox(wm)"
+                                        >
+                                            <img
+                                                t-att-src="wm.media_url"
+                                                t-att-alt="wm.media_filename || 'Photo'"
+                                                loading="lazy"
+                                            />
+                                        </button>
+                                        <div t-else="" class="wa-bubble-media-fallback">
+                                            <i class="fa fa-camera" aria-hidden="true"/>
+                                            <span t-esc="wm.media_filename || ui.photoFallback"/>
+                                            <button
+                                                type="button"
+                                                class="wa-media-retry-btn"
+                                                data-testid="wa-retry-media-btn"
+                                                t-att-disabled="state.downloadingMediaIds[wm.id]"
+                                                t-on-click="() => this.retryDownloadMedia(wm)"
+                                            >
+                                                <i class="fa fa-download" aria-hidden="true"/>
+                                                <span t-esc="state.downloadingMediaIds[wm.id] ? ui.downloadingMedia : ui.downloadMediaRetry"/>
+                                            </button>
+                                        </div>
+                                        <p t-if="shouldShowMediaCaption(wm, 'Photo')" class="wa-bubble-caption" t-esc="formatMessageText(wm.media_caption || wm.body)"/>
+                                    </div>
+
+                                    <!-- 2. Inline Video -->
+                                    <div t-elif="wm.attachment_kind === 'video'" class="wa-bubble-media-block">
+                                        <video
+                                            t-if="wm.media_url"
+                                            class="wa-bubble-video"
+                                            controls="controls"
+                                            preload="metadata"
+                                            t-att-src="wm.media_url"
+                                        />
+                                        <div t-else="" class="wa-bubble-media-fallback">
+                                            <i class="fa fa-video-camera" aria-hidden="true"/>
+                                            <span t-esc="wm.media_filename || ui.videoFallback"/>
+                                            <button
+                                                type="button"
+                                                class="wa-media-retry-btn"
+                                                data-testid="wa-retry-media-btn"
+                                                t-att-disabled="state.downloadingMediaIds[wm.id]"
+                                                t-on-click="() => this.retryDownloadMedia(wm)"
+                                            >
+                                                <i class="fa fa-download" aria-hidden="true"/>
+                                                <span t-esc="state.downloadingMediaIds[wm.id] ? ui.downloadingMedia : ui.downloadMediaRetry"/>
+                                            </button>
+                                        </div>
+                                        <p t-if="shouldShowMediaCaption(wm, 'Vidéo')" class="wa-bubble-caption" t-esc="formatMessageText(wm.media_caption || wm.body)"/>
+                                    </div>
+
+                                    <!-- 3. Playable Voice Note / Audio -->
+                                    <div t-elif="wm.is_voice_note || wm.attachment_kind === 'audio' || wm.attachment_kind === 'voice_ogg_opus'" class="wa-bubble-voice">
+                                        <div class="wa-voice-player-row">
+                                            <span class="wa-voice-mic-icon">
+                                                <i class="fa fa-microphone" aria-hidden="true"/>
+                                            </span>
+                                            <audio
+                                                t-if="wm.media_url"
+                                                class="wa-bubble-audio"
+                                                controls="controls"
+                                                preload="metadata"
+                                                t-att-src="wm.media_url"
+                                            />
+                                            <div t-else="" class="wa-voice-fallback-wave">
+                                                <span t-esc="ui.voiceFallback"/>
+                                                <button
+                                                    type="button"
+                                                    class="wa-media-retry-btn"
+                                                    data-testid="wa-retry-media-btn"
+                                                    t-att-disabled="state.downloadingMediaIds[wm.id]"
+                                                    t-on-click="() => this.retryDownloadMedia(wm)"
+                                                >
+                                                    <i class="fa fa-download" aria-hidden="true"/>
+                                                    <span t-esc="state.downloadingMediaIds[wm.id] ? ui.downloadingMedia : ui.downloadMediaRetry"/>
+                                                </button>
+                                            </div>
+                                            <small t-if="wm.voice_duration_sec &gt; 0" class="wa-voice-dur" t-esc="formatVoiceDuration(wm.voice_duration_sec)"/>
+                                        </div>
+                                        <p t-if="wm.voice_transcript" class="wa-voice-transcript" t-esc="wm.voice_transcript"/>
+                                    </div>
+
+                                    <!-- 4. Downloadable PDF / Document Card -->
+                                    <div t-elif="wm.attachment_kind === 'document' || wm.attachment_kind === 'pdf_a4' || wm.attachment_kind === 'pdf_a6'" class="wa-bubble-doc-wrap">
+                                        <div class="wa-bubble-doc-card">
+                                            <span class="wa-doc-ext-badge" t-esc="getDocBadge(wm)"/>
+                                            <div class="wa-doc-card-meta">
+                                                <strong t-esc="wm.media_filename || wm.attachment_name || 'Document.pdf'"/>
+                                                <small t-if="wm.media_size_kb &gt; 0" t-esc="wm.media_size_kb + ' KB'"/>
+                                            </div>
+                                            <a
+                                                t-if="wm.media_download_url || wm.attachment_id"
+                                                class="wa-doc-dl-btn"
+                                                t-att-href="wm.media_download_url || ('/web/content/' + wm.attachment_id + '?download=true')"
+                                                target="_blank"
+                                                rel="noopener"
+                                                t-att-title="ui.download"
+                                                t-att-aria-label="ui.download"
+                                            >
+                                                <i class="fa fa-download" aria-hidden="true"/>
+                                            </a>
+                                            <button
+                                                t-else=""
+                                                type="button"
+                                                class="wa-media-retry-btn"
+                                                data-testid="wa-retry-media-btn"
+                                                t-att-disabled="state.downloadingMediaIds[wm.id]"
+                                                t-on-click="() => this.retryDownloadMedia(wm)"
+                                            >
+                                                <i class="fa fa-download" aria-hidden="true"/>
+                                                <span t-esc="state.downloadingMediaIds[wm.id] ? ui.downloadingMedia : ui.downloadMediaRetry"/>
+                                            </button>
+                                        </div>
+                                        <p t-if="shouldShowDocCaption(wm)" class="wa-bubble-caption" t-esc="formatMessageText(wm.media_caption || wm.body)"/>
+                                    </div>
+
+                                    <!-- 5. Standard Text Message -->
+                                    <p t-else="" class="wa-bubble-text" t-esc="formatMessageText(wm.body)"/>
+
+                                    <div t-if="wm.state === 'pending_approval'" class="wa-bubble-pending-gate" data-testid="wa-web-bubble-pending">
+                                        <span class="wa-pending-pill" t-esc="ui.pendingApprovalBadge"/>
+                                        <div t-if="canApproveOutbound" class="wa-web-pending-actions">
+                                            <button
+                                                type="button"
+                                                class="wa-params-action-btn is-primary"
+                                                t-att-disabled="state.approvingId === wm.id"
+                                                t-on-click="(ev) => this.onApprovePendingPdf(wm.id, ev)"
+                                                t-esc="ui.approveSendBtn"
+                                            />
+                                            <button
+                                                type="button"
+                                                class="wa-params-action-btn is-danger"
+                                                t-att-disabled="state.approvingId === wm.id"
+                                                t-on-click="(ev) => this.onCancelPendingPdf(wm.id, ev)"
+                                                t-esc="ui.cancelSendBtn"
+                                            />
+                                        </div>
+                                    </div>
+
+                                    <span class="wa-web-msg-time">
+                                        <t t-esc="wm.time_short || wm.state"/>
+                                        <span t-if="wm.direction === 'outbound' &amp;&amp; wm.state !== 'pending_approval'" class="wa-msg-ticks" aria-hidden="true">✓✓</span>
+                                    </span>
+                                </div>
+                            </t>
+                        </div>
+
+                        <!-- Staged Attachment Preview Bar (When user selected a file via 📎) -->
+                        <div t-if="state.stagedMedia" class="wa-staged-media-bar" data-testid="wa-staged-media-bar">
+                            <div class="wa-staged-media-info">
+                                <img t-if="state.stagedMedia.previewUrl" class="wa-staged-thumb" t-att-src="state.stagedMedia.previewUrl" alt=""/>
+                                <span t-else="" class="wa-staged-icon">
+                                    <i class="fa fa-paperclip" aria-hidden="true"/>
+                                </span>
+                                <div class="wa-staged-meta">
+                                    <strong t-esc="state.stagedMedia.filename"/>
+                                    <small t-esc="state.stagedMedia.sizeLabel"/>
+                                </div>
+                            </div>
+                            <button type="button" class="wa-inline-close" t-att-aria-label="ui.close" t-on-click="clearStagedMedia">×</button>
+                        </div>
+
+                        <!-- Linked Quick Quote / Ready Bar -->
+                        <div t-if="!isUnlinked(th)" class="wa-web-actions-strip">
+                            <select
+                                t-if="threadQuotes.length"
+                                class="wa-web-select"
+                                data-testid="wa-web-quote-select"
+                                t-att-aria-label="ui.quotePdf"
+                                t-att-value="state.selectedQuoteId"
+                                t-on-change="onQuoteSelect"
+                            >
+                                <t t-foreach="threadQuotes" t-as="qt" t-key="qt.id">
+                                    <option t-att-value="qt.id" t-esc="qt.name + ' — ' + qt.amount_label"/>
+                                </t>
+                            </select>
+                            <button
+                                type="button"
+                                class="wa-web-pill-btn"
+                                data-testid="wa-web-send-devis-btn"
+                                t-att-disabled="state.sendingDevis || !threadQuotes.length"
+                                t-on-click="onSendQuotePdf"
+                            >
+                                <i class="fa fa-file-pdf-o" aria-hidden="true"/>
+                                <span t-esc="ui.quotePdf"/>
+                            </button>
+                            <button
+                                type="button"
+                                class="wa-web-pill-btn is-outline"
+                                t-on-click="onInsertReadyUpdate"
+                                t-esc="ui.dispatchUpdate"
+                            />
+                        </div>
+
+                        <!-- Native WhatsApp Composer Bar -->
+                        <form class="wa-web-composer" t-on-submit.prevent="onSendMessage">
+                            <button
+                                type="button"
+                                class="wa-composer-icon-btn"
+                                data-testid="wa-attach-media-btn"
+                                t-att-title="ui.attachMedia"
+                                t-att-aria-label="ui.attachMedia"
+                                t-att-disabled="state.sending"
+                                t-on-click="triggerMediaPicker"
+                            >
+                                <i class="fa fa-paperclip" aria-hidden="true"/>
+                            </button>
+
+                            <VoicePill
+                                label="''"
+                                autoTranscribe="true"
+                                onRecordStop="boundOnVoiceStop"
+                                onTranscript="boundOnVoiceTranscript"
+                                disabled="state.sending"
+                                className="'is-compact'"
+                            />
+
+                            <input
+                                type="text"
+                                data-testid="wa-web-reply-input"
+                                t-att-aria-label="state.stagedMedia ? ui.captionPlaceholder : ui.replyPlaceholder"
+                                t-att-placeholder="state.stagedMedia ? ui.captionPlaceholder : ui.replyPlaceholder"
+                                t-att-value="state.draftText"
+                                t-on-input="onDraftInput"
+                                t-att-disabled="state.sending"
+                            />
+
+                            <button
+                                type="submit"
+                                class="wa-web-send-btn"
+                                data-testid="wa-web-send-btn"
+                                t-att-title="ui.send"
+                                t-att-aria-label="ui.send"
+                                t-att-disabled="state.sending"
+                            >
+                                <i class="fa fa-paper-plane" aria-hidden="true"/>
+                            </button>
+                        </form>
+                    </t>
+                </main>
+
+                <!-- Full-Window Photo Lightbox Modal -->
+                <div t-if="state.lightboxMedia" class="wa-lightbox-scrim" role="dialog" aria-modal="true" data-testid="wa-media-lightbox" t-on-click="closeLightbox">
+                    <div class="wa-lightbox-bar" t-on-click.stop="">
+                        <div class="wa-lightbox-meta">
+                            <strong t-esc="state.lightboxMedia.partner_name"/>
+                            <small t-esc="state.lightboxMedia.media_filename || state.lightboxMedia.time_short"/>
+                        </div>
+                        <div class="wa-lightbox-actions">
+                            <a
+                                t-if="state.lightboxMedia.media_download_url"
+                                class="wa-lightbox-btn"
+                                t-att-href="state.lightboxMedia.media_download_url"
+                                target="_blank"
+                                rel="noopener"
+                                t-att-title="ui.download"
+                                t-att-aria-label="ui.download"
+                            >
+                                <i class="fa fa-download" aria-hidden="true"/>
+                            </a>
+                            <button
+                                type="button"
+                                class="wa-lightbox-btn"
+                                data-testid="wa-lightbox-close"
+                                t-att-aria-label="ui.close"
+                                t-on-click="closeLightbox"
+                            >×</button>
+                        </div>
+                    </div>
+                    <div class="wa-lightbox-stage" t-on-click.stop="">
+                        <img t-att-src="state.lightboxMedia.media_url" t-att-alt="state.lightboxMedia.media_filename || 'Photo'"/>
+                    </div>
+                </div>
+
+                <!-- In-App Native Paramètres WhatsApp Drawer -->
+                <div t-if="state.settingsOpen" class="wa-params-scrim" data-testid="wa-web-qr-modal" t-on-click="closeQrSettings">
+                    <aside class="wa-params-drawer" role="dialog" aria-modal="true" aria-labelledby="wa-params-title" data-testid="wa-web-settings-drawer" t-on-click.stop="">
+                        <header class="wa-params-head">
+                            <div>
+                                <h3 id="wa-params-title" t-esc="ui.paramsTitle"/>
+                                <small t-esc="ui.paramsSubtitle"/>
+                            </div>
+                            <button t-ref="paramsCloseBtn" type="button" class="wa-web-qr-close" data-testid="wa-params-close-btn" t-att-aria-label="ui.close" t-on-click="closeQrSettings">×</button>
+                        </header>
+
+                        <div class="wa-params-body">
+                            <!-- 1. Line 1 (Amine) & Line 2 (Chahine) Status Cards -->
+                            <section class="wa-params-section" data-testid="wa-settings-lines">
+                                <h4 class="wa-params-sec-title" t-esc="ui.linesSection"/>
+                                <div class="wa-params-line-cards">
+                                    <article
+                                        t-foreach="parameterLines"
+                                        t-as="ln"
+                                        t-key="ln.line_slot + '_' + ln.id"
+                                        class="wa-params-line-card"
+                                        data-testid="wa-settings-line-card"
+                                    >
+                                        <div class="wa-params-line-top">
+                                            <span class="wa-web-avatar" t-esc="ln.initials"/>
+                                            <div class="wa-params-line-info">
+                                                <div class="wa-params-line-row1">
+                                                    <strong t-esc="ln.slot_badge"/>
+                                                    <span t-att-class="getSessionPillClass(ln)">
+                                                        <i class="wa-web-dot" aria-hidden="true"/>
+                                                        <span t-esc="getSessionLabel(ln)"/>
+                                                    </span>
+                                                </div>
+                                                <span class="wa-params-pushname" t-esc="ln.push_name"/>
+                                                <small t-if="ln.phone_display" class="wa-params-phone" t-esc="ln.phone_display"/>
+                                                <small t-else="" class="wa-params-phone is-muted" t-esc="ui.notPairedYet"/>
+                                            </div>
+                                        </div>
+
+                                        <div t-if="ln.exists_in_db" class="wa-params-line-actions">
+                                            <button
+                                                type="button"
+                                                class="wa-params-action-btn is-primary"
+                                                t-att-data-testid="'wa-line-qr-btn-' + ln.id"
+                                                t-att-disabled="state.lineBusy"
+                                                t-on-click="() => this.loadSessionQr(ln.id)"
+                                                t-esc="ui.connectQr"
+                                            />
+                                            <button
+                                                type="button"
+                                                class="wa-params-action-btn"
+                                                t-att-data-testid="'wa-line-sync-btn-' + ln.id"
+                                                t-att-disabled="state.lineBusy"
+                                                t-on-click="() => this.onLineAction(ln.id, 'sync_now')"
+                                                t-esc="ui.syncContactsMedia"
+                                            />
+                                            <button
+                                                t-if="state.paramsData.can_manage_lines"
+                                                type="button"
+                                                class="wa-params-action-btn"
+                                                t-att-data-testid="'wa-line-restart-btn-' + ln.id"
+                                                t-att-disabled="state.lineBusy"
+                                                t-on-click="() => this.onLineAction(ln.id, 'restart')"
+                                                t-esc="ui.restartInstance"
+                                            />
+                                            <button
+                                                t-if="state.paramsData.can_purge_demo"
+                                                type="button"
+                                                class="wa-params-action-btn is-danger"
+                                                t-att-data-testid="'wa-line-logout-btn-' + ln.id"
+                                                t-att-disabled="state.lineBusy"
+                                                t-on-click="() => this.onLineAction(ln.id, 'logout')"
+                                                t-esc="ui.logoutLine"
+                                            />
+                                        </div>
+
+                                        <!-- Inline QR Pairing Box -->
+                                        <div t-if="state.qrSessionId === ln.id &amp;&amp; (state.qrLoading || state.qrData || state.qrError)" class="wa-params-qr-box">
+                                            <p t-if="state.qrLoading" t-esc="ui.loadingQr"/>
+                                            <p t-elif="state.qrError" class="wa-web-qr-error" t-esc="state.qrError"/>
+                                            <div t-elif="state.qrData &amp;&amp; state.qrData.state === 'connected'" class="wa-web-qr-connected">
+                                                <i class="fa fa-check-circle"/>
+                                                <strong t-esc="ui.alreadyConnected"/>
+                                            </div>
+                                            <div t-elif="state.qrData &amp;&amp; state.qrData.base64" class="wa-web-qr-img-wrap">
+                                                <small t-esc="ui.scanQrHint"/>
+                                                <img t-att-src="state.qrData.base64" t-att-alt="ui.qrAlt"/>
+                                                <small t-if="state.qrData.pairingCode" t-esc="ui.pairingCodeLabel + ': ' + state.qrData.pairingCode"/>
+                                            </div>
+                                            <p t-else="" t-esc="(state.qrData &amp;&amp; state.qrData.message) || ui.scanQrHint"/>
+                                        </div>
+                                    </article>
+                                </div>
+                            </section>
+
+                            <!-- 2. Google Drive Encrypted Media & Backup Storage Card -->
+                            <section class="wa-params-section" data-testid="wa-settings-gdrive">
+                                <div class="wa-params-sec-head">
+                                    <h4 class="wa-params-sec-title" t-esc="ui.gdriveSection"/>
+                                    <span t-att-class="gdriveStatusToneClass" t-esc="gdriveStatusLabel"/>
+                                </div>
+                                <div class="wa-gdrive-stats">
+                                    <div class="wa-gdrive-stat-box">
+                                        <strong t-esc="gdriveSummary.wa_media_count + ' ' + ui.filesWord"/>
+                                        <small t-esc="gdriveSummary.wa_media_size_mb + ' MB · ' + ui.privateMediaHint"/>
+                                    </div>
+                                    <div class="wa-gdrive-stat-box">
+                                        <strong t-esc="gdriveSummary.synced_contacts_count + ' ' + ui.contactsWord"/>
+                                        <small t-esc="gdriveSummary.encryption_cipher || 'AES-256-GCM'"/>
+                                    </div>
+                                </div>
+                                <small t-if="gdriveSummary.last_backup_at" class="wa-gdrive-last-run" t-esc="ui.lastBackupLabel + ': ' + gdriveSummary.last_backup_at"/>
+                            </section>
+
+                            <!-- 3. Live Evolution Instance Settings -->
+                            <section t-if="activeSettingsLine" class="wa-params-section" data-testid="wa-settings-evolution">
+                                <div class="wa-params-sec-head">
+                                    <h4 class="wa-params-sec-title" t-esc="ui.evoSettingsSection"/>
+                                    <select
+                                        t-if="existingLines.length &gt; 1"
+                                        class="wa-web-select"
+                                        t-att-value="activeSettingsLine.id"
+                                        t-on-change="onParamsLineSelect"
+                                    >
+                                        <t t-foreach="existingLines" t-as="el" t-key="el.id">
+                                            <option t-att-value="el.id" t-esc="el.slot_badge"/>
+                                        </t>
+                                    </select>
+                                </div>
+
+                                <label class="wa-params-toggle-row">
+                                    <div>
+                                        <strong t-esc="ui.readReceipts"/>
+                                        <small t-esc="ui.readReceiptsHint"/>
+                                    </div>
+                                    <input
+                                        type="checkbox"
+                                        data-testid="wa-toggle-read-receipts"
+                                        t-att-checked="activeSettingsLine.read_receipts ? 'checked' : undefined"
+                                        t-att-disabled="!state.paramsData.can_manage_lines || state.lineBusy ? 'disabled' : undefined"
+                                        t-on-change="(ev) => this.onToggleInstanceSetting('read_receipts', ev)"
+                                    />
+                                </label>
+
+                                <label class="wa-params-toggle-row">
+                                    <div>
+                                        <strong t-esc="ui.alwaysOnline"/>
+                                        <small t-esc="ui.alwaysOnlineHint"/>
+                                    </div>
+                                    <input
+                                        type="checkbox"
+                                        data-testid="wa-toggle-always-online"
+                                        t-att-checked="activeSettingsLine.always_online ? 'checked' : undefined"
+                                        t-att-disabled="!state.paramsData.can_manage_lines || state.lineBusy ? 'disabled' : undefined"
+                                        t-on-change="(ev) => this.onToggleInstanceSetting('always_online', ev)"
+                                    />
+                                </label>
+
+                                <label class="wa-params-toggle-row">
+                                    <div>
+                                        <strong t-esc="ui.rejectCalls"/>
+                                        <small t-esc="ui.rejectCallsHint"/>
+                                    </div>
+                                    <input
+                                        type="checkbox"
+                                        data-testid="wa-toggle-reject-calls"
+                                        t-att-checked="activeSettingsLine.reject_calls ? 'checked' : undefined"
+                                        t-att-disabled="!state.paramsData.can_manage_lines || state.lineBusy ? 'disabled' : undefined"
+                                        t-on-change="(ev) => this.onToggleInstanceSetting('reject_calls', ev)"
+                                    />
+                                </label>
+                            </section>
+
+                            <!-- 4. Notification Sound & Desktop Alerts -->
+                            <section class="wa-params-section" data-testid="wa-settings-alerts">
+                                <h4 class="wa-params-sec-title" t-esc="ui.alertsSection"/>
+                                <label class="wa-params-toggle-row">
+                                    <div>
+                                        <strong t-esc="ui.notifSound"/>
+                                        <small t-esc="ui.notifSoundHint"/>
+                                    </div>
+                                    <input
+                                        type="checkbox"
+                                        data-testid="wa-toggle-sound"
+                                        t-att-checked="state.soundEnabled ? 'checked' : undefined"
+                                        t-on-change="onToggleSound"
+                                    />
+                                </label>
+                                <label class="wa-params-toggle-row">
+                                    <div>
+                                        <strong t-esc="ui.desktopAlerts"/>
+                                        <small t-esc="ui.desktopAlertsHint"/>
+                                    </div>
+                                    <input
+                                        type="checkbox"
+                                        data-testid="wa-toggle-desktop-alerts"
+                                        t-att-checked="state.desktopAlertsEnabled ? 'checked' : undefined"
+                                        t-on-change="onToggleDesktopAlerts"
+                                    />
+                                </label>
+                            </section>
+
+                            <!-- 5. Owner-Only 1-Click Purge Demo Messages -->
+                            <section t-if="state.paramsData.can_purge_demo" class="wa-params-section wa-params-danger-zone" data-testid="wa-settings-purge">
+                                <h4 class="wa-params-sec-title" t-esc="ui.cleanupSection"/>
+                                <p class="wa-params-clean-note" t-esc="ui.cleanupHint"/>
+                                <button
+                                    type="button"
+                                    class="wa-params-purge-btn"
+                                    data-testid="wa-purge-demo-btn"
+                                    t-att-disabled="state.lineBusy"
+                                    t-on-click="onPurgeDemoMessages"
+                                >
+                                    <i class="fa fa-trash-o" aria-hidden="true"/>
+                                    <span t-esc="ui.purgeDemoBtn"/>
+                                    <b t-if="state.paramsData.demo_messages_count &gt; 0" t-esc="state.paramsData.demo_messages_count"/>
+                                </button>
+                            </section>
+                        </div>
+
+                        <footer class="wa-web-qr-foot">
+                            <button type="button" class="wa-web-pill-btn is-outline" t-on-click="openSessionAdmin" t-esc="ui.sessionManager"/>
+                            <button type="button" class="wa-web-pill-btn" t-on-click="refreshQrState" t-esc="ui.refreshStatus"/>
+                        </footer>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

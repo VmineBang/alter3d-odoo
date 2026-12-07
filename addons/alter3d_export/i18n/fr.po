@@ -1,0 +1,497 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_export
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__hs_code__3406_00
+msgid "3406.00 — Artisan Candles & Natural Wax Creations"
+msgstr "3406.00 — Bougies artisanales et créations en cire naturelle"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__hs_code__3916_90
+msgid "3916.90 — Thermoplastic Filament / Monofilament (PLA / PETG)"
+msgstr "3916.90 — Filament thermoplastique / monofilament (PLA / PETG)"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__hs_code__3926_90
+msgid "3926.90 — Technical Plastic Parts, Bucks & Polymer Molds"
+msgstr "3926.90 — Pièces plastiques techniques, maîtres-modèles et moules en polymère"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__hs_code__8485_20
+msgid "8485.20 — Additive Manufacturing / 3D Machines & Parts"
+msgstr "8485.20 — Fabrication additive / imprimantes 3D et pièces"
+
+#. module: alter3d_export
+#: model:ir.model,name:alter3d_export.model_alter3d_export_dossier
+msgid "ALTER3D Worldwide Export & Customs Dossier"
+msgstr "Dossier export et douane ALTER3D"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__awb_or_bl_number
+msgid "AWB / Bill of Lading Ref"
+msgstr "Réf. AWB / connaissement"
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:314
+msgid "Active user required for export compliance operations."
+msgstr "Un utilisateur actif est requis pour les opérations de conformité export."
+
+#. module: alter3d_export
+#: model:ir.model.fields,help:alter3d_export.field_alter3d_export_dossier__bank_domiciliation_ref
+msgid "Algerian commercial bank export domiciliation & repatriation reference."
+msgstr "Référence de domiciliation bancaire de l'export et de rapatriement des fonds (banque commerciale algérienne)."
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__all_mandatory_docs_ready
+msgid "All Mandatory Docs Verified"
+msgstr "Tous les documents obligatoires vérifiés"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__bank_domiciliation_ref
+msgid "Bank Domiciliation Ref"
+msgstr "Réf. de domiciliation bancaire"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__cacqe_or_msds_ready
+msgid "CACQE / MSDS / Material Compliance Ready"
+msgstr "Certificat CACQE / fiche MSDS prêt"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__CIF
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__cif
+msgid "CIF — Cost, Insurance & Freight"
+msgstr "CIF — Coût, assurance et fret"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__CPT
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__cpt
+msgid "CPT — Carriage Paid To"
+msgstr "CPT — Port payé jusqu'à"
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:371
+msgid "Cannot uncheck mandatory compliance documents after Customs Clearance."
+msgstr "Impossible de décocher les documents de conformité obligatoires après le dédouanement."
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__certificate_of_origin_ready
+msgid "Certificate of Origin (CACI / EUR.1) Ready"
+msgstr "Certificat d'origine (CACI / EUR.1) prêt"
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Clearance Audit Timestamps"
+msgstr "Historique du dédouanement"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__invoice_id
+msgid "Commercial Export Invoice"
+msgstr "Facture commerciale export"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__commercial_invoice_ready
+msgid "Commercial Export Invoice Ready (0% TVA Export)"
+msgstr "Facture commerciale export prête (TVA export à 0 %)"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:316
+msgid "Cross-company export dossier operation is forbidden."
+msgstr "Une opération sur un dossier export d'une autre société est interdite."
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__notes
+msgid "Customs & Consignee Instructions"
+msgstr "Douane et instructions au destinataire"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__customs_transitaire_name
+msgid "Customs Broker (Transitaire Agréé)"
+msgstr "Transitaire en douane agréé"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__state__customs_cleared
+msgid "Customs Cleared"
+msgstr "Dédouané"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__customs_cleared_at
+msgid "Customs Cleared At"
+msgstr "Dédouané le"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__customs_cleared_by
+msgid "Customs Cleared By"
+msgstr "Dédouané par"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__customs_declaration_ref
+msgid "Customs EX1 / D10 Declaration Ref"
+msgstr "Réf. déclaration en douane EX1 / D10"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__DAP
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__dap
+msgid "DAP — Delivered At Place"
+msgstr "DAP — Rendu au lieu de destination"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__DDP
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__ddp
+msgid "DDP — Delivered Duty Paid"
+msgstr "DDP — Rendu droits acquittés"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__declared_export_amount
+msgid "Declared Customs Value"
+msgstr "Valeur déclarée en douane"
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:299
+msgid "Declared export value and freight costs cannot be negative."
+msgstr "La valeur export déclarée et les frais de fret ne peuvent pas être négatifs."
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__destination_country_id
+msgid "Destination Country"
+msgstr "Pays de destination"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__destination_city_port
+msgid "Destination Port / Airport"
+msgstr "Port / aéroport de destination"
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Destination, Incoterm & Tariff"
+msgstr "Destination, Incoterm et code douanier"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__packing_list_ready
+msgid "Detailed Packing List Ready"
+msgstr "Liste de colisage détaillée prête"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__docs_verified_at
+msgid "Docs Verified At"
+msgstr "Documents vérifiés le"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__docs_verified_by
+msgid "Docs Verified By"
+msgstr "Documents vérifiés par"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:339
+msgid "EXPORT-01 Compliance Gate: Cannot advance export dossier %(ref)s — missing mandatory items: %(items)s."
+msgstr "Contrôle de conformité EXPORT-01 : impossible de faire avancer le dossier export %(ref)s. Éléments obligatoires manquants : %(items)s."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:288
+msgid "EXPORT-01: Destination Country cannot be Algeria (DZ) on an international export dossier; use domestic 58-wilaya Shipping instead."
+msgstr "EXPORT-01 : le pays de destination ne peut pas être l'Algérie (DZ) sur un dossier export international. Utilisez la livraison nationale (58 wilayas)."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:437
+msgid "EXPORT-01: Dossier must reach Customs Cleared before marking Shipped Abroad."
+msgstr "EXPORT-01 : le dossier doit être dédouané avant d'être marqué comme expédié à l'étranger."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:318
+msgid "EXPORT-01: Only Owner, Finance, Manager, or Shipping may advance export dossiers."
+msgstr "EXPORT-01 : seuls le propriétaire, la finance, le responsable ou l'expédition peuvent faire avancer un dossier export."
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__EXW
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__exw
+msgid "EXW — Ex Works"
+msgstr "EXW — À l'usine"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__estimated_export_margin_dzd
+msgid "Estimated Net Export Margin (DA)"
+msgstr "Marge nette export estimée (DA)"
+
+#. module: alter3d_export
+#: model:ir.ui.menu,name:alter3d_export.menu_alter3d_export_root
+msgid "Export & Customs Hub"
+msgstr "Export et douane"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__export_currency_id
+msgid "Export Billing Currency"
+msgstr "Devise de facturation export"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__state__docs_verified
+msgid "Export Docs Verified"
+msgstr "Documents export vérifiés"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__name
+msgid "Export Dossier Ref"
+msgstr "Réf. dossier export"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__state
+msgid "Export State"
+msgstr "Statut export"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__FOB
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__incoterm__fob
+msgid "FOB — Free On Board"
+msgstr "FOB — Franco à bord"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__partner_id
+msgid "Foreign Buyer / Consignee"
+msgstr "Acheteur étranger / destinataire"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__gross_weight_kg
+msgid "Gross Weight (kg)"
+msgstr "Poids brut (kg)"
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:295
+msgid "Gross weight (kg) must be greater than or equal to Net weight (kg)."
+msgstr "Le poids brut (kg) doit être supérieur ou égal au poids net (kg)."
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__hs_code
+msgid "Harmonized System (HS / SH) Code"
+msgstr "Code du système harmonisé (SH / HS)"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__incoterm
+msgid "Incoterm (ICC 2020)"
+msgstr "Incoterm (ICC 2020)"
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Internal Freight & Margin (Owner / Finance)"
+msgstr "Fret et marge internes (propriétaire / finance)"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__freight_broker_cost_dzd
+msgid "Internal Freight & Transitaire Cost (DA)"
+msgstr "Coût interne du fret et du transitaire (DA)"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__international_carrier
+msgid "International Carrier"
+msgstr "Transporteur international"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__dzd_currency_id
+msgid "Local Currency (DZD)"
+msgstr "Devise locale (DA)"
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Mandatory Clearance Documents"
+msgstr "Documents de dédouanement obligatoires"
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Mandatory Export Compliance Checklist (EXPORT-01)"
+msgstr "Liste de conformité export obligatoire (EXPORT-01)"
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Mark Customs Cleared"
+msgstr "Confirmer le dédouanement"
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Mark Shipped Abroad"
+msgstr "Confirmer l'expédition"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__net_weight_kg
+msgid "Net Weight (kg)"
+msgstr "Poids net (kg)"
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:293
+msgid "Net weight (kg) must be strictly positive."
+msgstr "Le poids net (kg) doit être strictement positif."
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Notes"
+msgstr "Notes"
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:380
+msgid "Only Draft export dossiers can transition to Export Docs Verified."
+msgstr "Seul un dossier export en brouillon peut passer à « Documents export vérifiés »."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:407
+msgid "Only Draft or Docs-Verified dossiers can be marked Customs Cleared."
+msgstr "Seul un dossier en brouillon ou aux documents vérifiés peut être marqué comme dédouané."
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__packages_count
+msgid "Packages / Boxes Count"
+msgstr "Nombre de colis"
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:297
+msgid "Packages count must be at least 1."
+msgstr "Le nombre de colis doit être au moins 1."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:304
+msgid "RC-2: Direct mutation of export compliance state is forbidden."
+msgstr "RC-2 : la modification directe de l'état de conformité export est interdite."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:353
+msgid "RC-2: Export dossiers must start in Draft without forged clearance flags."
+msgstr "RC-2 : un dossier export doit démarrer en brouillon, sans indicateur de dédouanement forcé."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:363
+msgid "RC-2: Use the Export Compliance workflow buttons instead of direct state writes."
+msgstr "RC-2 : utilisez les boutons du circuit de conformité export au lieu de modifier l'état directement."
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__sale_order_id
+msgid "Sales Order"
+msgstr "Commande client"
+
+#. module: alter3d_export
+#: model:ir.model.fields.selection,name:alter3d_export.selection__alter3d_export_dossier__state__shipped_abroad
+msgid "Shipped Abroad"
+msgstr "Expédié à l'étranger"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__shipped_at
+msgid "Shipped At"
+msgstr "Expédié le"
+
+#. module: alter3d_export
+#: model:ir.model.fields,field_description:alter3d_export.field_alter3d_export_dossier__shipped_by
+msgid "Shipped By"
+msgstr "Expédié par"
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:461
+msgid "Shipped export dossiers cannot be cancelled directly."
+msgstr "Un dossier export expédié ne peut pas être annulé directement."
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Verify Mandatory Export Docs"
+msgstr "Vérifier les documents export obligatoires"
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Weights, Packages & Customs Broker"
+msgstr "Poids, colis et transitaire"
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_form
+msgid "Worldwide Export & Customs Compliance Dossier"
+msgstr "Dossier de conformité export et douane"
+
+#. module: alter3d_export
+#: model_terms:ir.ui.view,arch_db:alter3d_export.view_alter3d_export_dossier_list
+msgid "Worldwide Export & Customs Dossiers"
+msgstr "Dossiers export et douane"
+
+#. module: alter3d_export
+#: model:ir.actions.act_window,name:alter3d_export.action_alter3d_export_dossier
+#: model:ir.ui.menu,name:alter3d_export.menu_alter3d_export_dossiers
+msgid "Worldwide Export Dossiers"
+msgstr "Dossiers export"
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:273
+msgid "EXPORT-01: Filtering or searching on internal export freight cost and margin fields is forbidden."
+msgstr "EXPORT-01 : filtrer ou rechercher sur les champs internes de coût de fret et de marge export est interdit."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:308
+msgid "EXPORT-01: Ordering by internal export cost/margin fields is forbidden."
+msgstr "EXPORT-01 : trier selon les champs internes de coût ou de marge export est interdit."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:295
+msgid "EXPORT-01: Exporting protected export freight cost or margin fields is forbidden."
+msgstr "EXPORT-01 : exporter les champs protégés de coût de fret ou de marge export est interdit."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:316
+msgid "EXPORT-01: Filtering aggregates on internal export cost/margin fields is forbidden."
+msgstr "EXPORT-01 : filtrer les agrégats sur les champs internes de coût ou de marge export est interdit."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:285
+msgid "EXPORT-01: Internal export freight cost and DZD margin fields are restricted strictly to Owner and Finance."
+msgstr "EXPORT-01 : les champs internes de coût de fret et de marge en DA sont réservés au propriétaire et à la finance."
+
+#. module: alter3d_export
+#. odoo-python
+#: code:addons/alter3d_export/models/export_dossier.py:311
+msgid "EXPORT-01: Grouping or aggregating internal export cost/margin fields is forbidden."
+msgstr "EXPORT-01 : regrouper ou agréger les champs internes de coût ou de marge export est interdit."

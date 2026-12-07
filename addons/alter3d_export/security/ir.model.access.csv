@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_alter3d_export_dossier_owner,alter3d.export.dossier.owner,model_alter3d_export_dossier,alter3d_security.group_alter3d_owner,1,1,1,1
+access_alter3d_export_dossier_finance,alter3d.export.dossier.finance,model_alter3d_export_dossier,alter3d_security.group_alter3d_finance,1,1,1,0
+access_alter3d_export_dossier_manager,alter3d.export.dossier.manager,model_alter3d_export_dossier,alter3d_security.group_alter3d_manager,1,1,1,0
+access_alter3d_export_dossier_shipping,alter3d.export.dossier.shipping,model_alter3d_export_dossier,alter3d_security.group_alter3d_shipping,1,1,1,0
+access_alter3d_export_dossier_sales_ro,alter3d.export.dossier.sales.ro,model_alter3d_export_dossier,alter3d_security.group_alter3d_sales,1,0,0,0

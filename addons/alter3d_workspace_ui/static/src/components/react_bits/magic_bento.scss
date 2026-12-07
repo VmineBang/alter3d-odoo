@@ -1,0 +1,169 @@
+// MagicBento — 3-Mode Bento Card Entry, Spotlight & Border Glow (Dark / Light / Mix)
+// Strictly C libsass-safe: zero bare min()/max()/clamp()/color-mix()/linear(), rgba(var()) wrapped in unquote(...)!
+
+.magic-bento {
+    --mb-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+    --mb-surface: var(--alter-card-bg, linear-gradient(180deg, #23202d 0%, #1b1824 100%));
+    --mb-edge: var(--alter-card-rim, rgba(255, 255, 255, 0.08));
+    --mb-highlight: var(--alter-card-highlight, rgba(255, 255, 255, 0.06));
+    --mb-shadow: var(--alter-card-shadow, 0 24px 48px -28px rgba(0, 0, 0, 0.85), 0 8px 18px -12px rgba(0, 0, 0, 0.6));
+    --mb-ink: #f4f2f7;
+    --mb-muted: rgba(244, 244, 245, 0.6);
+    --mb-focus: rgba(244, 244, 245, 0.5);
+    --mb-glow-rgb: 181, 205, 255;
+    --mb-glow-alpha: 0.85;
+    --mb-spot-alpha: 0.11;
+    --mb-radius: 32px;
+    --mb-inner-radius: 12px;
+    --mb-pad: var(--card-pad, 18px);
+    --mb-spot-size: 300px;
+    --mb-border-size: 225px;
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    color: var(--mb-ink);
+    -webkit-tap-highlight-color: transparent;
+}
+
+:root[data-surface="light"] .magic-bento,
+:root[data-alter-surface="light"] .magic-bento,
+.magic-bento[data-mb-theme="light"] {
+    --mb-surface: var(--alter-card-bg, linear-gradient(180deg, #ffffff 0%, #f6f5fa 100%));
+    --mb-edge: var(--alter-card-rim, rgba(24, 24, 27, 0.08));
+    --mb-highlight: var(--alter-card-highlight, rgba(255, 255, 255, 1));
+    --mb-shadow: var(--alter-card-shadow, 0 24px 48px -30px rgba(24, 24, 27, 0.28), 0 8px 18px -14px rgba(24, 24, 27, 0.16));
+    --mb-ink: #24202d;
+    --mb-muted: rgba(24, 24, 27, 0.6);
+    --mb-focus: rgba(24, 24, 27, 0.4);
+    --mb-glow-rgb: 35, 70, 125;
+    --mb-glow-alpha: 0.85;
+    --mb-spot-alpha: 0.11;
+}
+
+.magic-bento__cell {
+    position: relative;
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+    --mb-delay: 0ms;
+}
+
+.magic-bento[data-intro] .magic-bento__cell {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0) scale(0.97);
+}
+
+.magic-bento[data-intro] .magic-bento__cell[data-state="in"] {
+    opacity: 1;
+    transform: none;
+    transition:
+        opacity 420ms cubic-bezier(0.22, 1, 0.36, 1) var(--mb-delay, 0ms),
+        transform 760ms var(--mb-spring) var(--mb-delay, 0ms);
+}
+
+.magic-bento__card {
+    position: relative;
+    box-sizing: border-box;
+    display: flex;
+    flex: 1 1 auto;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: var(--h-min, auto);
+    flex-direction: column;
+    overflow: hidden;
+    border: 0;
+    border-radius: var(--mb-radius, 32px);
+    background: var(--mb-surface);
+    box-shadow: var(--mb-shadow);
+    color: var(--mb-ink, var(--ink));
+    text-decoration: none;
+    isolation: isolate;
+    outline: none;
+    transform: perspective(900px) translate3d(var(--mb-tx, 0px), var(--mb-ty, 0px), 0)
+        rotateX(var(--mb-rx, 0deg)) rotateY(var(--mb-ry, 0deg)) scale(var(--mb-press, 1));
+}
+
+.magic-bento__card[data-clickable],
+.magic-bento__card.is_clickable {
+    cursor: pointer;
+}
+
+.magic-bento__card:focus-visible {
+    box-shadow:
+        var(--mb-shadow),
+        0 0 0 2px var(--mb-focus);
+}
+
+.magic-bento__light {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    background: unquote(
+        "radial-gradient(var(--mb-spot-size, 300px) circle at var(--mb-x, -999px) var(--mb-y, -999px), rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-spot-alpha, 0.11) * var(--mb-hot, 0) * 1)) 0%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-spot-alpha, 0.11) * var(--mb-hot, 0) * 0.973)) 15%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-spot-alpha, 0.11) * var(--mb-hot, 0) * 0.837)) 30%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-spot-alpha, 0.11) * var(--mb-hot, 0) * 0.593)) 45%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-spot-alpha, 0.11) * var(--mb-hot, 0) * 0.317)) 60%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-spot-alpha, 0.11) * var(--mb-hot, 0) * 0.104)) 75%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-spot-alpha, 0.11) * var(--mb-hot, 0) * 0.009)) 90%, rgba(var(--mb-glow-rgb, 181, 205, 255), 0) 100%)"
+    );
+    pointer-events: none;
+}
+
+.magic-bento__content {
+    position: relative;
+    z-index: 2;
+    box-sizing: border-box;
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    flex: 1 1 auto;
+    flex-direction: column;
+    padding: var(--mb-pad, var(--card-pad, 18px));
+}
+
+.magic-bento__rim {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    border-radius: inherit;
+    box-shadow:
+        inset 0 0 0 1px var(--mb-edge),
+        inset 0 1px 0 var(--mb-highlight);
+    pointer-events: none;
+}
+
+.magic-bento__border {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    box-sizing: border-box;
+    padding: 1px;
+    border-radius: inherit;
+    background: unquote(
+        "radial-gradient(var(--mb-border-size, 225px) circle at var(--mb-x, -999px) var(--mb-y, -999px), rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-near, 0) * 1)) 0%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-near, 0) * 0.973)) 15%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-near, 0) * 0.837)) 30%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-near, 0) * 0.593)) 45%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-near, 0) * 0.317)) 60%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-near, 0) * 0.104)) 75%, rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-near, 0) * 0.009)) 90%, rgba(var(--mb-glow-rgb, 181, 205, 255), 0) 100%), radial-gradient(circle at var(--mb-wx, -999px) var(--mb-wy, -999px), rgba(var(--mb-glow-rgb, 181, 205, 255), 0) calc(var(--mb-wr, 0px) - 110px), rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-wa, 0) * 0.1)) calc(var(--mb-wr, 0px) - 80px), rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-wa, 0) * 0.32)) calc(var(--mb-wr, 0px) - 52px), rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-wa, 0) * 0.68)) calc(var(--mb-wr, 0px) - 28px), rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-wa, 0) * 0.94)) calc(var(--mb-wr, 0px) - 10px), rgba(var(--mb-glow-rgb, 181, 205, 255), calc(var(--mb-glow-alpha, 0.85) * var(--mb-wa, 0))) calc(var(--mb-wr, 0px) - 3px), rgba(var(--mb-glow-rgb, 181, 205, 255), 0) var(--mb-wr, 0px))"
+    );
+    -webkit-mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+        linear-gradient(#000 0 0) content-box exclude,
+        linear-gradient(#000 0 0);
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .magic-bento[data-intro] .magic-bento__cell,
+    .magic-bento[data-intro] .magic-bento__cell[data-state="in"] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+:root[data-alter-motion="none"] .magic-bento[data-intro] .magic-bento__cell,
+:root[data-alter-motion="none"] .magic-bento[data-intro] .magic-bento__cell[data-state="in"] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+}

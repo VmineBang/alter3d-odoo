@@ -1,0 +1,59 @@
+// SpotlightCard — OWL 2 port of React Bits SpotlightCard (Dark / Light / Mix, C libsass-safe)
+
+.alter-spotlight-card {
+    --spot-x: 50%;
+    --spot-y: 50%;
+    --spot-opacity: 0;
+    --spot-radius: 320px;
+    --spot-color: var(--spot-ink, rgba(181, 205, 255, 0.16));
+
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 1px solid var(--edge, #342e3d);
+    background-color: var(--surface, #1a1720);
+    color: var(--ink, #f4f2f7);
+    isolation: isolate;
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        border-radius: inherit;
+        pointer-events: none;
+        opacity: var(--spot-opacity, 0);
+        transition: opacity 280ms ease;
+        background: unquote(
+            "radial-gradient(var(--spot-radius, 320px) circle at var(--spot-x, 50%) var(--spot-y, 50%), var(--spot-color, var(--spot-ink, rgba(181, 205, 255, 0.16))), transparent 80%)"
+        );
+    }
+
+    &.is-interactive {
+        cursor: pointer;
+
+        &:hover {
+            border-color: var(--accent, #a9c7ff);
+        }
+    }
+}
+
+.alter-spotlight-card__content {
+    position: relative;
+    z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .alter-spotlight-card,
+    .alter-spotlight-card::before {
+        transition: none;
+    }
+}
+
+:root[data-alter-motion="none"] {
+    .alter-spotlight-card,
+    .alter-spotlight-card::before {
+        transition: none;
+    }
+}

@@ -1,0 +1,746 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Client Physical Piece Custody (INTAKE-01) -->
+        <record id="view_alter3d_client_piece_list" model="ir.ui.view">
+            <field name="name">alter3d.client.piece.list</field>
+            <field name="model">alter3d.client.piece</field>
+            <field name="arch" type="xml">
+                <list string="Client Pieces">
+                    <field name="intake_photo_preview" string="Photo" widget="alter_hover_preview"/>
+                    <field name="name" string="Piece No."/>
+                    <field name="partner_id" string="Customer" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping"/>
+                    <field name="piece_name"/>
+                    <field name="intake_purpose" optional="show"/>
+                    <field name="quantity" optional="show"/>
+                    <field name="expected_return_date"/>
+                    <field name="is_overdue" widget="boolean_toggle" readonly="1" optional="show"/>
+                    <field name="state" widget="badge"/>
+                    <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_client_piece_form" model="ir.ui.view">
+            <field name="name">alter3d.client.piece.form</field>
+            <field name="model">alter3d.client.piece</field>
+            <field name="arch" type="xml">
+                <form string="Client Piece Custody">
+                    <header>
+                        <button name="action_mark_received" string="Confirm Reception" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                        <button name="action_start_work" string="Start Scan / CAD / Mold Work" type="object" class="btn-primary" invisible="state != 'received'"/>
+                        <button name="action_mark_ready_for_return" string="Mark Ready for Return" type="object" class="btn-primary" invisible="state != 'in_work'"/>
+                        <button name="action_open_return_handover_wizard" string="Return Handover (Barcode)" type="object" class="btn-primary" invisible="state != 'ready_for_return'"/>
+                        <button name="action_print_reception_a4" string="Bon de Réception (A4)" type="object" class="btn-secondary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping"/>
+                        <button name="action_print_reception_a6" string="Bon de Réception (A6)" type="object" class="btn-secondary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping"/>
+                        <button name="action_print_exit_slip" string="Bon / État de Sortie" type="object" class="btn-secondary" invisible="state in ('draft', 'cancelled')" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping"/>
+                        <button name="action_cancel" string="Cancel" type="object" class="btn-secondary" invisible="state in ('returned', 'cancelled')"/>
+                        <field name="state" widget="statusbar" statusbar_visible="draft,received,in_work,ready_for_return,returned"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" readonly="1"/></h1>
+                            <h2><field name="piece_name" placeholder="Physical part description..."/></h2>
+                        </div>
+                        <group>
+                            <group string="Customer &amp; Intake Details">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="partner_id" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping"/>
+                                <field name="intake_purpose"/>
+                                <field name="quantity"/>
+                                <field name="declared_value_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping"/>
+                                <field name="is_fragile_disclaimer_accepted"/>
+                                <field name="expected_return_date"/>
+                                <field name="barcode"/>
+                            </group>
+                            <group string="Workshop Links &amp; Exit Config">
+                                <field name="sale_order_id" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance"/>
+                                <field name="print_job_id" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator"/>
+                                <field name="mold_master_id"/>
+                                <field name="exit_config_id"/>
+                                <field name="returned_to_name" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping"/>
+                                <field name="return_scan_verified"/>
+                                <field name="return_override_used"/>
+                                <field name="return_override_reason" invisible="not return_override_used"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Condition &amp; Photos" name="condition_photos">
+                                <group>
+                                    <field name="intake_condition_notes"/>
+                                    <field name="piece_description"/>
+                                    <field name="intake_photo_preview" widget="image" class="oe_avatar"/>
+                                    <field name="intake_photo_asset_ids" widget="many2many_tags"/>
+                                    <field name="file_asset_ids" widget="many2many_tags"/>
+                                </group>
+                                <group string="Exit / Sortie Notes">
+                                    <field name="exit_work_summary"/>
+                                    <field name="exit_condition_notes"/>
+                                    <field name="exit_photo_preview" widget="image" class="oe_avatar"/>
+                                    <field name="exit_photo_asset_ids" widget="many2many_tags"/>
+                                </group>
+                            </page>
+                            <page string="Custody Audit Trail" name="custody_audit">
+                                <group>
+                                    <field name="received_by"/>
+                                    <field name="received_at"/>
+                                    <field name="work_started_by"/>
+                                    <field name="work_started_at"/>
+                                    <field name="ready_by"/>
+                                    <field name="ready_at"/>
+                                    <field name="returned_by"/>
+                                    <field name="returned_at"/>
+                                    <field name="cancelled_by"/>
+                                    <field name="cancelled_at"/>
+                                    <field name="cancel_reason"/>
+                                </group>
+                            </page>
+                            <page string="PDF Text Overrides" name="piece_pdf_text_overrides">
+                                <group>
+                                    <group string="Title &amp; Header Overrides">
+                                        <field name="doc_custom_title"/>
+                                        <field name="doc_custom_subtitle"/>
+                                        <field name="doc_custom_payment_note"/>
+                                        <field name="doc_custom_bank_line"/>
+                                    </group>
+                                    <group string="Observations &amp; Signatures">
+                                        <field name="doc_custom_obs_1"/>
+                                        <field name="doc_custom_obs_2"/>
+                                        <field name="doc_custom_left_sig"/>
+                                        <field name="doc_custom_right_sig"/>
+                                    </group>
+                                </group>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_client_piece" model="ir.actions.act_window">
+            <field name="name">Client Pieces</field>
+            <field name="res_model">alter3d.client.piece</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- Client Piece Exit Config -->
+        <record id="view_alter3d_client_piece_exit_config_list" model="ir.ui.view">
+            <field name="name">alter3d.client.piece.exit.config.list</field>
+            <field name="model">alter3d.client.piece.exit.config</field>
+            <field name="arch" type="xml">
+                <list string="Bon de Sortie Configurations">
+                    <field name="name"/>
+                    <field name="default_paper_size"/>
+                    <field name="require_exit_condition_notes"/>
+                    <field name="require_barcode_or_override"/>
+                    <field name="is_default"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_client_piece_exit_config_form" model="ir.ui.view">
+            <field name="name">alter3d.client.piece.exit.config.form</field>
+            <field name="model">alter3d.client.piece.exit.config</field>
+            <field name="arch" type="xml">
+                <form string="Configurable Bon / État de Sortie">
+                    <sheet>
+                        <group>
+                            <group string="Rules &amp; Paper Size">
+                                <field name="name"/>
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="is_default"/>
+                                <field name="default_paper_size"/>
+                                <field name="require_exit_condition_notes"/>
+                                <field name="require_exit_photo"/>
+                                <field name="require_barcode_or_override"/>
+                                <field name="require_recipient_signature_name"/>
+                                <field name="show_declared_value_on_exit"/>
+                                <field name="show_work_summary_on_exit"/>
+                            </group>
+                            <group string="FR / AR Titles &amp; Discharge Clause">
+                                <field name="exit_title_fr"/>
+                                <field name="exit_title_ar"/>
+                                <field name="exit_clause_fr"/>
+                                <field name="exit_clause_ar"/>
+                            </group>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_client_piece_exit_config" model="ir.actions.act_window">
+            <field name="name">État de Sortie Configurations</field>
+            <field name="res_model">alter3d.client.piece.exit.config</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- Document Layout & Paper Manager (P14-01..P14-04) -->
+        <record id="view_alter3d_document_layout_config_list" model="ir.ui.view">
+            <field name="name">alter3d.document.layout.config.list</field>
+            <field name="model">alter3d.document.layout.config</field>
+            <field name="arch" type="xml">
+                <list string="Document Layouts &amp; Templates">
+                    <field name="name"/>
+                    <field name="doc_type"/>
+                    <field name="paper_size"/>
+                    <field name="presentation_mode" optional="show"/>
+                    <field name="revision_no" optional="hide"/>
+                    <field name="last_health_status" widget="badge" optional="show"/>
+                    <field name="state" widget="badge"/>
+                    <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_document_layout_config_form" model="ir.ui.view">
+            <field name="name">alter3d.document.layout.config.form</field>
+            <field name="model">alter3d.document.layout.config</field>
+            <field name="arch" type="xml">
+                <form string="Document Layout &amp; Paper Configuration">
+                    <header>
+                        <button name="action_run_render_health_check" string="Run Render Health Check" type="object" class="btn-secondary"/>
+                        <button name="action_publish_layout" string="Publish Layout Revision" type="object" class="btn-primary" invisible="state == 'published'"/>
+                        <button name="action_reset_draft" string="Reset to Draft (New Rev)" type="object" class="btn-secondary" invisible="state != 'published'"/>
+                        <button name="action_archive_layout" string="Archive" type="object" class="btn-secondary" invisible="state == 'archived'"/>
+                        <field name="state" widget="statusbar" statusbar_visible="draft,published,archived"/>
+                    </header>
+                    <sheet>
+                        <group>
+                            <group string="Document Type &amp; Paper">
+                                <field name="name"/>
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="doc_type"/>
+                                <field name="paper_size"/>
+                                <field name="paperformat_id"/>
+                                <field name="presentation_mode"/>
+                                <field name="language_mode"/>
+                                <field name="is_default"/>
+                                <field name="accent_color"/>
+                                <field name="show_barcode"/>
+                                <field name="report_name"/>
+                            </group>
+                            <group string="Bilingual FR/AR Branding &amp; Health">
+                                <field name="header_title_fr"/>
+                                <field name="header_title_ar"/>
+                                <field name="header_subtitle_fr"/>
+                                <field name="header_subtitle_ar"/>
+                                <field name="footer_text_fr"/>
+                                <field name="footer_text_ar"/>
+                                <field name="header_logo_image" widget="image" class="oe_avatar"/>
+                                <field name="header_logo_asset_id"/>
+                                <field name="revision_no"/>
+                                <field name="last_health_status" widget="badge"/>
+                                <field name="last_health_at"/>
+                                <field name="last_health_message"/>
+                            </group>
+                        </group>
+                        <group string="Advanced Sanitized Snippets (No Scripts / No Data URIs)">
+                            <field name="header_html"/>
+                            <field name="footer_html"/>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_document_layout_config" model="ir.actions.act_window">
+            <field name="name">Document Layouts (A4 / A6 / Labels)</field>
+            <field name="res_model">alter3d.document.layout.config</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- Product Media Gallery (PRODUCT-MEDIA-01) -->
+        <record id="view_alter3d_product_media_list" model="ir.ui.view">
+            <field name="name">alter3d.product.media.list</field>
+            <field name="model">alter3d.product.media</field>
+            <field name="arch" type="xml">
+                <list string="Product Gallery Media">
+                    <field name="sequence" widget="handle"/>
+                    <field name="product_tmpl_id"/>
+                    <field name="product_variant_id"/>
+                    <field name="name"/>
+                    <field name="media_type"/>
+                    <field name="is_cover"/>
+                    <field name="video_url"/>
+                    <field name="alt_text"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_product_media_form" model="ir.ui.view">
+            <field name="name">alter3d.product.media.form</field>
+            <field name="model">alter3d.product.media</field>
+            <field name="arch" type="xml">
+                <form string="Product Photo / Video Media">
+                    <sheet>
+                        <group>
+                            <group>
+                                <field name="name"/>
+                                <field name="product_tmpl_id"/>
+                                <field name="product_variant_id"/>
+                                <field name="sequence"/>
+                                <field name="media_type"/>
+                                <field name="is_cover"/>
+                                <field name="alt_text"/>
+                            </group>
+                            <group>
+                                <field name="image_1920" widget="image" invisible="media_type != 'image'"/>
+                                <field name="file_asset_id" invisible="media_type != 'image'"/>
+                                <field name="video_url" invisible="media_type != 'video'"/>
+                                <field name="company_id" groups="base.group_multi_company"/>
+                            </group>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_product_media" model="ir.actions.act_window">
+            <field name="name">Product Photo &amp; Video Gallery</field>
+            <field name="res_model">alter3d.product.media</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <record id="product_template_form_view_alter3d_media" model="ir.ui.view">
+            <field name="name">product.template.form.alter3d.media</field>
+            <field name="model">product.template</field>
+            <field name="inherit_id" ref="product.product_template_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="//notebook[1]" position="inside">
+                    <page string="Media Gallery &amp; Web Publish" name="alter3d_product_media">
+                        <group>
+                            <group>
+                                <field name="alter3d_web_publish_ready"/>
+                                <field name="alter3d_web_published_at"/>
+                                <button name="action_toggle_web_publish_ready"
+                                        string="Toggle Web Publish Ready"
+                                        type="object"
+                                        class="btn-primary"
+                                        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                            </group>
+                            <group>
+                                <field name="alter3d_media_count"/>
+                                <field name="alter3d_video_count"/>
+                            </group>
+                        </group>
+                        <field name="alter3d_media_ids">
+                            <list editable="bottom">
+                                <field name="sequence" widget="handle"/>
+                                <field name="name"/>
+                                <field name="media_type"/>
+                                <field name="is_cover"/>
+                                <field name="product_variant_id"/>
+                                <field name="video_url"/>
+                                <field name="alt_text"/>
+                                <field name="file_asset_id"/>
+                            </list>
+                        </field>
+                    </page>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- PRO-10 & PRO-11 Extensions on Mold Tooling -->
+        <record id="view_alter3d_mold_job_form_calc_button" model="ir.ui.view">
+            <field name="name">alter3d.mold.job.form.calc.button</field>
+            <field name="model">alter3d.mold.job</field>
+            <field name="inherit_id" ref="alter3d_molds.view_alter3d_mold_job_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//header" position="inside">
+                    <button name="action_open_mold_weight_wizard"
+                            string="Mold Weight Calculator"
+                            type="object"
+                            class="btn-secondary"
+                            invisible="state != 'draft'"/>
+                </xpath>
+            </field>
+        </record>
+
+        <record id="view_alter3d_mold_tooling_form_pro10_11" model="ir.ui.view">
+            <field name="name">alter3d.mold.tooling.form.pro10.11</field>
+            <field name="model">alter3d.mold.tooling</field>
+            <field name="inherit_id" ref="alter3d_molds.view_alter3d_mold_tooling_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//header" position="inside">
+                    <button name="action_print_food_grade_qr_label"
+                            string="Print Food-Grade QR Label"
+                            type="object"
+                            class="btn-secondary"/>
+                    <button name="action_print_tooling_shot_label"
+                            string="Print Tooling Label"
+                            type="object"
+                            class="btn-secondary"/>
+                </xpath>
+                <xpath expr="//field[@name='max_cycles']" position="after">
+                    <field name="shot_life_warn_pct"/>
+                    <field name="shot_life_used_pct"/>
+                    <field name="shot_life_alert" widget="badge"
+                           decoration-success="shot_life_alert == 'ok'"
+                           decoration-warning="shot_life_alert == 'warn_80'"
+                           decoration-danger="shot_life_alert == 'retired_limit'"/>
+                    <field name="shrinkage_pct"/>
+                    <field name="food_grade_qr_payload" invisible="not is_food_contact"/>
+                </xpath>
+            </field>
+        </record>
+
+        <!-- Dual Mold Weight Calculator Wizard (MOLD-CALC-01) -->
+        <record id="view_alter3d_mold_weight_wizard_form" model="ir.ui.view">
+            <field name="name">alter3d.mold.weight.wizard.form</field>
+            <field name="model">alter3d.mold.weight.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Mold Weight Calculator">
+                    <sheet>
+                        <group>
+                            <group string="Calculation Mode &amp; Polymer">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="calc_mode" widget="radio"/>
+                                <field name="accuracy_badge"/>
+                                <field name="material_preset"/>
+                                <field name="material_product_id"/>
+                                <field name="density_g_cm3"/>
+                                <field name="waste_allowance_pct"/>
+                                <field name="mold_job_id"/>
+                                <field name="mold_master_id"/>
+                            </group>
+                            <group string="L × W × H Shell Approx Inputs (±15–25%)" invisible="calc_mode != 'lwh_approx'">
+                                <field name="lwh_geometry"/>
+                                <field name="length_mm"/>
+                                <field name="width_mm"/>
+                                <field name="height_mm"/>
+                                <field name="cavity_displacement_pct" invisible="lwh_geometry != 'box_pour'"/>
+                                <field name="shell_wall_mm" invisible="lwh_geometry != 'shell_wall'"/>
+                            </group>
+                            <group string="CAD Exact Mesh (.STL / .3MF, 98–99%)" invisible="calc_mode != 'cad_exact'">
+                                <field name="file_asset_id"/>
+                                <field name="cad_filename"/>
+                                <field name="cad_file_data" filename="cad_filename"/>
+                                <field name="cad_volume_cm3"/>
+                            </group>
+                        </group>
+                        <group string="Calculated Pour / Sheet Weights">
+                            <field name="net_volume_cm3"/>
+                            <field name="net_weight_grams"/>
+                            <field name="recommended_pour_grams"/>
+                            <field name="min_range_grams"/>
+                            <field name="max_range_grams"/>
+                        </group>
+                    </sheet>
+                    <footer>
+                        <button name="action_compute_and_apply" string="Compute &amp; Apply Weight" type="object" class="btn-primary"/>
+                        <button string="Close" special="cancel" class="btn-secondary"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_mold_weight_wizard" model="ir.actions.act_window">
+            <field name="name">Mold Weight Calculator</field>
+            <field name="res_model">alter3d.mold.weight.wizard</field>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+        </record>
+
+        <!-- Barcode Handover Wizard (P14-05 / R-06) -->
+        <record id="view_alter3d_barcode_handover_wizard_form" model="ir.ui.view">
+            <field name="name">alter3d.barcode.handover.wizard.form</field>
+            <field name="model">alter3d.barcode.handover.wizard</field>
+            <field name="arch" type="xml">
+                <form string="Barcode Handover">
+                    <sheet>
+                        <group>
+                            <group>
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="handover_target_type"/>
+                                <field name="client_piece_id" invisible="handover_target_type != 'client_piece'"/>
+                                <field name="print_handover_id" invisible="handover_target_type != 'print_handover'"/>
+                                <field name="shipment_id" invisible="handover_target_type != 'shipment'"/>
+                                <field name="expected_barcode"/>
+                                <field name="scanned_barcode"/>
+                                <field name="barcode_matched"/>
+                            </group>
+                            <group>
+                                <field name="manual_override" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                                <field name="override_reason" invisible="not manual_override"/>
+                                <field name="recipient_name" invisible="handover_target_type != 'client_piece'"/>
+                                <field name="exit_condition_notes" invisible="handover_target_type != 'client_piece'"/>
+                            </group>
+                        </group>
+                    </sheet>
+                    <footer>
+                        <button name="action_confirm_handover" string="Verify &amp; Confirm Handover" type="object" class="btn-primary"/>
+                        <button string="Cancel" special="cancel" class="btn-secondary"/>
+                    </footer>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_barcode_handover_wizard" model="ir.actions.act_window">
+            <field name="name">Barcode Handover</field>
+            <field name="res_model">alter3d.barcode.handover.wizard</field>
+            <field name="view_mode">form</field>
+            <field name="target">new</field>
+        </record>
+
+        <!-- App Root & Submenus -->
+        <menuitem id="menu_alter3d_documents_root"
+                  name="ALTER3D Documents"
+                  sequence="62"
+                  web_icon="alter3d_documents,static/description/icon.svg"
+                  groups="alter3d_core.group_alter3d_core_user"/>
+
+        <menuitem id="menu_alter3d_client_pieces"
+                  name="Client Pieces"
+                  parent="menu_alter3d_documents_root"
+                  action="action_alter3d_client_piece"
+                  sequence="10"
+                  groups="alter3d_core.group_alter3d_core_user"/>
+
+        <menuitem id="menu_alter3d_barcode_handover"
+                  name="Barcode Handover"
+                  parent="menu_alter3d_documents_root"
+                  action="action_alter3d_barcode_handover_wizard"
+                  sequence="20"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator,alter3d_security.group_alter3d_technician"/>
+
+        <menuitem id="menu_alter3d_mold_weight_calc"
+                  name="Mold Weight Calculator"
+                  parent="menu_alter3d_documents_root"
+                  action="action_alter3d_mold_weight_wizard"
+                  sequence="30"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator,alter3d_security.group_alter3d_technician"/>
+
+        <menuitem id="menu_alter3d_product_media"
+                  name="Product Gallery Media"
+                  parent="menu_alter3d_documents_root"
+                  action="action_alter3d_product_media"
+                  sequence="40"
+                  groups="alter3d_core.group_alter3d_core_user"/>
+
+        <menuitem id="menu_alter3d_document_layouts"
+                  name="Document Layouts (A4 / A6 / Labels)"
+                  parent="menu_alter3d_documents_root"
+                  action="action_alter3d_document_layout_config"
+                  sequence="50"
+                  groups="alter3d_core.group_alter3d_core_user"/>
+
+        <menuitem id="menu_alter3d_exit_configs"
+                  name="État de Sortie Configs"
+                  parent="menu_alter3d_documents_root"
+                  action="action_alter3d_client_piece_exit_config"
+                  sequence="60"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+
+        <!-- Adjustable Hardware Printer & Label Calibration (Xprinter / Brother / Epson) -->
+        <record id="view_alter3d_printer_calibration_list" model="ir.ui.view">
+            <field name="name">alter3d.printer.calibration.list</field>
+            <field name="model">alter3d.printer.calibration</field>
+            <field name="arch" type="xml">
+                <list string="Printer &amp; Label Calibration (Xprinter / Brother / Epson)">
+                    <field name="name"/>
+                    <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                    <field name="is_active_default"/>
+                    <field name="thermal_printer_model"/>
+                    <field name="thermal_preset" optional="show"/>
+                    <field name="thermal_width_mm" optional="hide"/>
+                    <field name="thermal_height_mm" optional="hide"/>
+                    <field name="thermal_dpi" optional="hide"/>
+                    <field name="sheet_printer_brand" optional="show"/>
+                    <field name="a4_borderless" optional="hide"/>
+                    <field name="last_applied_at" optional="show"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_printer_calibration_form" model="ir.ui.view">
+            <field name="name">alter3d.printer.calibration.form</field>
+            <field name="model">alter3d.printer.calibration</field>
+            <field name="arch" type="xml">
+                <form string="Printer &amp; Label Calibration">
+                    <header>
+                        <button name="action_apply_calibration"
+                                string="Apply Calibration to Paper Formats"
+                                type="object"
+                                class="btn-primary"
+                                groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name"/></h1>
+                        </div>
+                        <group>
+                            <group string="Xprinter Thermal Label Roll Calibration">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="is_active_default"/>
+                                <field name="thermal_printer_model"/>
+                                <field name="thermal_preset"/>
+                                <field name="thermal_width_mm" readonly="thermal_preset != 'custom'"/>
+                                <field name="thermal_height_mm" readonly="thermal_preset != 'custom'"/>
+                                <field name="thermal_margin_top_mm"/>
+                                <field name="thermal_margin_left_mm"/>
+                                <field name="thermal_dpi"/>
+                                <field name="thermal_scale_pct"/>
+                            </group>
+                            <group string="Brother / Epson A4 &amp; A6 Sheet Calibration">
+                                <field name="sheet_printer_brand"/>
+                                <field name="sheet_printer_model"/>
+                                <field name="a4_borderless"/>
+                                <field name="a4_margin_top_mm" readonly="a4_borderless"/>
+                                <field name="a4_margin_bottom_mm" readonly="a4_borderless"/>
+                                <field name="a4_margin_left_mm" readonly="a4_borderless"/>
+                                <field name="a4_margin_right_mm" readonly="a4_borderless"/>
+                                <field name="a4_scale_pct"/>
+                                <field name="a6_margin_top_mm"/>
+                                <field name="a6_margin_bottom_mm"/>
+                                <field name="a6_margin_left_mm"/>
+                                <field name="a6_margin_right_mm"/>
+                                <field name="a6_scale_pct"/>
+                                <field name="last_applied_at"/>
+                            </group>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_printer_calibration" model="ir.actions.act_window">
+            <field name="name">Printer Calibration (Xprinter / Brother / Epson)</field>
+            <field name="res_model">alter3d.printer.calibration</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <menuitem id="menu_alter3d_printer_calibration"
+                  name="Printer Calibration (Xprinter / A4)"
+                  parent="menu_alter3d_documents_root"
+                  action="action_alter3d_printer_calibration"
+                  sequence="70"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_printer_operator"/>
+
+        <!-- 100% Adjustable / Editable Document Templates Studio (All PDFs & Labels) -->
+        <record id="view_alter3d_document_customizer_list" model="ir.ui.view">
+            <field name="name">alter3d.document.customizer.list</field>
+            <field name="model">alter3d.document.customizer</field>
+            <field name="arch" type="xml">
+                <list string="Editable Document Templates (All PDFs &amp; Labels)">
+                    <field name="name"/>
+                    <field name="doc_family"/>
+                    <field name="custom_doc_title"/>
+                    <field name="custom_doc_category" optional="show"/>
+                    <field name="seller_box_title" optional="hide"/>
+                    <field name="buyer_box_title" optional="hide"/>
+                    <field name="accent_hex_override" optional="hide"/>
+                    <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_document_customizer_form" model="ir.ui.view">
+            <field name="name">alter3d.document.customizer.form</field>
+            <field name="model">alter3d.document.customizer</field>
+            <field name="arch" type="xml">
+                <form string="Editable Document Template (01-Cobalt Studio)">
+                    <header>
+                        <button name="action_reset_to_brand_defaults"
+                                string="Reset to 01-Cobalt Brand Defaults"
+                                type="object"
+                                class="btn-secondary"
+                                groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name"/></h1>
+                        </div>
+                        <group>
+                            <group string="Document Family &amp; Banner">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="doc_family"/>
+                                <field name="custom_doc_title" placeholder="e.g. DEVIS, FACTURE, BON SIMPLIFIÉ..."/>
+                                <field name="custom_doc_category" placeholder="e.g. DOCUMENT COMMERCIAL, MOUVEMENT DE STOCK..."/>
+                                <field name="accent_hex_override" placeholder="#166FFF"/>
+                                <field name="active"/>
+                            </group>
+                            <group string="Company Header Overrides (Optional)">
+                                <field name="header_tagline_override" placeholder="Impression 3D · Pièces mécaniques sur mesure"/>
+                                <field name="header_phone_1_override" placeholder="07 70 04 31 33"/>
+                                <field name="header_email_1_override" placeholder="amine@alter3dprint.com"/>
+                                <field name="header_phone_2_override" placeholder="05 40 02 69 76"/>
+                                <field name="header_email_2_override" placeholder="chahine@alter3dprint.com"/>
+                                <field name="header_website_override" placeholder="alter3dprint.com"/>
+                                <field name="header_country_override" placeholder="Algérie"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Party Boxes &amp; Table Columns" name="party_columns">
+                                <group>
+                                    <group string="Party Box Headers">
+                                        <field name="seller_box_title" placeholder="VENDEUR / FOURNISSEUR / ORIGINE"/>
+                                        <field name="buyer_box_title" placeholder="CLIENT / DESTINATAIRE"/>
+                                    </group>
+                                    <group string="Table Column Headers (Col 1 – Col 7)">
+                                        <field name="col_1_label"/>
+                                        <field name="col_2_label"/>
+                                        <field name="col_3_label"/>
+                                        <field name="col_4_label"/>
+                                        <field name="col_5_label"/>
+                                        <field name="col_6_label"/>
+                                        <field name="col_7_label"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="Payment Terms, Fiscal &amp; Observations" name="terms_observations">
+                                <group>
+                                    <group string="Default Payment &amp; Fiscal Notes">
+                                        <field name="default_payment_mode" placeholder="Espèces / CCP / Virement"/>
+                                        <field name="default_delivery_delay" placeholder="Selon planning atelier"/>
+                                        <field name="default_bank_ccp_info" placeholder="Caisse / CCP / BaridiMob / Virement bancaire"/>
+                                        <field name="default_tax_exemption_note" placeholder="Régime fiscal ou mention d'exonération"/>
+                                    </group>
+                                    <group string="Default Observations (1 – 3)">
+                                        <field name="default_observation_1"/>
+                                        <field name="default_observation_2"/>
+                                        <field name="default_observation_3"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="Signatures &amp; Bottom Footer" name="signatures_footer">
+                                <group>
+                                    <group string="Left &amp; Right Signature Boxes">
+                                        <field name="left_signature_title"/>
+                                        <field name="left_signature_hint"/>
+                                        <field name="right_signature_title"/>
+                                        <field name="right_signature_hint"/>
+                                    </group>
+                                    <group string="Bottom Bar Footer Overrides">
+                                        <field name="bottom_left_footer" placeholder="ALTER 3D PRINT"/>
+                                        <field name="bottom_right_footer" placeholder="alter3dprint.com"/>
+                                    </group>
+                                </group>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_document_customizer" model="ir.actions.act_window">
+            <field name="name">Editable Document Templates (All PDFs)</field>
+            <field name="res_model">alter3d.document.customizer</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <menuitem id="menu_alter3d_document_customizers"
+                  name="Editable Document Templates (All PDFs)"
+                  parent="menu_alter3d_documents_root"
+                  action="action_alter3d_document_customizer"
+                  sequence="45"
+                  groups="alter3d_core.group_alter3d_core_user"/>
+    </data>
+</odoo>

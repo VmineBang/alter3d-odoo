@@ -1,0 +1,125 @@
+// AlterCatalogFilterBar — Interactive ReactBits PillNav + RubberSegment Filter Bar
+// Dark / Light / Mix aware; strictly C libsass-safe (min()/max()/clamp()/color-mix() wrapped in unquote()).
+
+.alter-catalog-filter-bar {
+    flex: 0 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 16px;
+    padding: 10px 20px;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--edge);
+    box-sizing: border-box;
+    min-width: 0;
+    width: 100%;
+
+    @media (max-width: 768px) {
+        padding: 8px 12px;
+        gap: 8px 10px;
+    }
+}
+
+.alter-catalog-filter-bar__pills {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 1px 0;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+.alter-catalog-pill-nav {
+    --pn-h: 36px;
+    --pn-pad: 3px;
+    --pn-inner: 30px;
+    --pn-x: 12px;
+    --pn-font: 12.5px;
+    --pn-item-gap: 4px;
+    max-width: none;
+
+    .pill-nav__bar {
+        box-shadow: none;
+        border: 1px solid var(--edge);
+    }
+
+    .pill-nav__item {
+        font-weight: 540;
+    }
+
+    .pill-nav__badge {
+        min-width: 18px;
+        height: 18px;
+        padding: 0 5px;
+        font-size: 11px;
+        font-weight: 600;
+        background: unquote("color-mix(in srgb, #166fff 16%, transparent)");
+        color: var(--accent);
+    }
+
+    .pill-nav__slot[data-on] .pill-nav__face-alt .pill-nav__badge {
+        background: rgba(255, 255, 255, 0.22);
+        color: #ffffff;
+    }
+}
+
+.alter-catalog-filter-bar[data-surface="light"] .alter-catalog-pill-nav {
+    .pill-nav__item {
+        background: #ffffff;
+        box-shadow: inset 0 0 0 1px rgba(36, 32, 45, 0.08);
+    }
+
+    .pill-nav__badge {
+        background: rgba(22, 111, 255, 0.12);
+        color: #166fff;
+    }
+}
+
+.alter-catalog-filter-bar[data-surface="dark"] .alter-catalog-pill-nav {
+    .pill-nav__item {
+        background: #1a1720;
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+    }
+
+    .pill-nav__badge {
+        background: rgba(22, 111, 255, 0.22);
+        color: #a9c7ff;
+    }
+}
+
+.alter-catalog-filter-bar__segment {
+    display: inline-flex;
+    align-items: center;
+    margin-left: auto;
+    flex: none;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    @media (max-width: 768px) {
+        margin-left: 0;
+    }
+}
+
+.alter-catalog-spool-segment {
+    --rs-h: 34px;
+    --rs-font: 12.5px;
+    --rs-pad: 12px;
+    border-color: var(--edge);
+
+    .rubber-segment__item {
+        font-weight: 540;
+    }
+}

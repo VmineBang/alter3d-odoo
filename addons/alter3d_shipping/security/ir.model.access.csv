@@ -1,0 +1,31 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_dz_wilaya_core_user,alter3d.dz.wilaya core read,model_alter3d_dz_wilaya,alter3d_core.group_alter3d_core_user,1,0,0,0
+access_dz_wilaya_owner,alter3d.dz.wilaya owner,model_alter3d_dz_wilaya,alter3d_security.group_alter3d_owner,1,1,1,1
+access_dz_wilaya_manager,alter3d.dz.wilaya manager,model_alter3d_dz_wilaya,alter3d_security.group_alter3d_manager,1,1,1,0
+access_dz_commune_core_user,alter3d.dz.commune core read,model_alter3d_dz_commune,alter3d_core.group_alter3d_core_user,1,0,0,0
+access_dz_commune_owner,alter3d.dz.commune owner,model_alter3d_dz_commune,alter3d_security.group_alter3d_owner,1,1,1,1
+access_dz_commune_manager,alter3d.dz.commune manager,model_alter3d_dz_commune,alter3d_security.group_alter3d_manager,1,1,1,0
+access_courier_account_owner,alter3d.courier.account owner,model_alter3d_courier_account,alter3d_security.group_alter3d_owner,1,1,1,1
+access_courier_account_manager,alter3d.courier.account manager,model_alter3d_courier_account,alter3d_security.group_alter3d_manager,1,1,1,0
+access_courier_account_shipping,alter3d.courier.account shipping read,model_alter3d_courier_account,alter3d_security.group_alter3d_shipping,1,0,0,0
+access_courier_account_sales,alter3d.courier.account sales read,model_alter3d_courier_account,alter3d_security.group_alter3d_sales,1,0,0,0
+access_courier_account_finance,alter3d.courier.account finance read,model_alter3d_courier_account,alter3d_security.group_alter3d_finance,1,0,0,0
+access_courier_account_reporting,alter3d.courier.account reporting read,model_alter3d_courier_account,alter3d_security.group_alter3d_reporting,1,0,0,0
+access_courier_tariff_owner,alter3d.courier.tariff owner,model_alter3d_courier_tariff,alter3d_security.group_alter3d_owner,1,1,1,1
+access_courier_tariff_manager,alter3d.courier.tariff manager,model_alter3d_courier_tariff,alter3d_security.group_alter3d_manager,1,1,1,1
+access_courier_tariff_core_read,alter3d.courier.tariff core read,model_alter3d_courier_tariff,alter3d_core.group_alter3d_core_user,1,0,0,0
+access_shipment_owner,alter3d.shipment owner,model_alter3d_shipment,alter3d_security.group_alter3d_owner,1,1,1,1
+access_shipment_manager,alter3d.shipment manager,model_alter3d_shipment,alter3d_security.group_alter3d_manager,1,1,1,1
+access_shipment_shipping,alter3d.shipment shipping,model_alter3d_shipment,alter3d_security.group_alter3d_shipping,1,1,1,0
+access_shipment_sales,alter3d.shipment sales,model_alter3d_shipment,alter3d_security.group_alter3d_sales,1,1,1,0
+access_shipment_finance,alter3d.shipment finance,model_alter3d_shipment,alter3d_security.group_alter3d_finance,1,1,0,0
+access_shipment_warehouse,alter3d.shipment warehouse read,model_alter3d_shipment,alter3d_security.group_alter3d_warehouse,1,0,0,0
+access_shipment_partner,alter3d.shipment partner read,model_alter3d_shipment,alter3d_security.group_alter3d_partner,1,0,0,0
+access_shipment_reporting,alter3d.shipment reporting read,model_alter3d_shipment,alter3d_security.group_alter3d_reporting,1,0,0,0
+access_shipment_event_core_read,alter3d.shipment.event read,model_alter3d_shipment_event,alter3d_core.group_alter3d_core_user,1,0,0,0
+access_manual_trk_wiz_owner,manual tracking wiz owner,model_alter3d_shipment_manual_tracking_wizard,alter3d_security.group_alter3d_owner,1,1,1,1
+access_manual_trk_wiz_manager,manual tracking wiz manager,model_alter3d_shipment_manual_tracking_wizard,alter3d_security.group_alter3d_manager,1,1,1,1
+access_manual_trk_wiz_shipping,manual tracking wiz shipping,model_alter3d_shipment_manual_tracking_wizard,alter3d_security.group_alter3d_shipping,1,1,1,1
+access_manual_trk_wiz_sales,manual tracking wiz sales,model_alter3d_shipment_manual_tracking_wizard,alter3d_security.group_alter3d_sales,1,1,1,1
+access_cod_wiz_owner,cod reconcile wiz owner,model_alter3d_cod_reconcile_wizard,alter3d_security.group_alter3d_owner,1,1,1,1
+access_cod_wiz_finance,cod reconcile wiz finance,model_alter3d_cod_reconcile_wizard,alter3d_security.group_alter3d_finance,1,1,1,1

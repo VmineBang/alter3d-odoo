@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Strict Global Multi-Company Isolation Rules for Phase 21 COD Funnels & Pixels -->
+        <record id="alter3d_cod_funnel_company_rule" model="ir.rule">
+            <field name="name">ALTER3D COD Funnel: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_cod_funnel"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_cod_submission_company_rule" model="ir.rule">
+            <field name="name">ALTER3D COD Submission: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_cod_submission"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_pixel_event_outbox_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Pixel Event Outbox: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_pixel_event_outbox"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+    </data>
+</odoo>

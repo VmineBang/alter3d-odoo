@@ -1,0 +1,628 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_ads_roi
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/parallel_fx_rate.py:148
+msgid "ADS-FX-01 Violation: %(cur)s rate %(rate).2f DZD is below minimum parallel-market floor (%(min).2f DZD). Bank exchange rates (~134-148 DZD) must never be used to value paid ad spend."
+msgstr "ADS-FX-01 : le taux %(cur)s de %(rate).2f DZD est sous le minimum du marché parallèle (%(min).2f DZD). Les taux de change bancaires (~134-148 DZD) ne doivent jamais servir à valoriser les dépenses publicitaires."
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ad_campaign.py:329
+msgid "ADS-FX-01 Violation: Campaign %(cur)s rate %(rate).2f DZD is below parallel-market minimum (%(min).2f DZD). Bank FX rates are strictly forbidden."
+msgstr "ADS-FX-01 : le taux %(cur)s de la campagne (%(rate).2f DZD) est sous le minimum du marché parallèle (%(min).2f DZD). Les taux de change bancaires sont interdits."
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/parallel_fx_rate.py:140
+msgid "ADS-FX-01 Violation: Official bank exchange rates are strictly forbidden for paid ads. Enter the real parallel / square market EUR or USD purchase rate in DZD."
+msgstr "ADS-FX-01 : les taux de change bancaires officiels sont interdits pour la publicité payante. Saisissez le taux d'achat réel de l'EUR ou du USD sur le marché parallèle (square), en DZD."
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ad_campaign.py:322
+msgid "ADS-FX-01 Violation: Paid ad campaigns cannot use official bank exchange rates."
+msgstr "ADS-FX-01 : une campagne publicitaire payante ne peut pas utiliser les taux de change bancaires officiels."
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ad_campaign.py:499
+msgid "ADS-FX-01 Violation: Spend log %(cur)s rate %(rate).2f DZD is below parallel-market floor (%(min).2f DZD)."
+msgstr "ADS-FX-01 : le taux %(cur)s de la ligne de dépense (%(rate).2f DZD) est sous le minimum du marché parallèle (%(min).2f DZD)."
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,help:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__is_bank_rate
+#: model:ir.model.fields,help:alter3d_ads_roi.field_alter3d_parallel_fx_rate__is_bank_rate
+msgid "ADS-FX-01 hard guardrail: Official bank exchange rates are strictly refused for paid ads."
+msgstr "Blocage ADS-FX-01 : les taux de change bancaires officiels sont refusés pour la publicité payante."
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ads_privacy_mixin.py:42
+msgid "ADS-FX-01: Active authenticated Owner or Finance user required."
+msgstr "ADS-FX-01 : connectez-vous avec un compte actif de Propriétaire ou de Finance."
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ads_privacy_mixin.py:74
+msgid "ADS-FX-01: Ad-spend, parallel FX, and margin fields are restricted strictly to Owner and Finance."
+msgstr "ADS-FX-01 : les champs de dépense publicitaire, de change parallèle et de marge sont réservés au Propriétaire et à la Finance."
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ads_privacy_mixin.py:84
+msgid "ADS-FX-01: Exporting protected ad-spend or margin fields is forbidden."
+msgstr "ADS-FX-01 : l'export des champs protégés de dépense publicitaire ou de marge est interdit."
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ads_privacy_mixin.py:62
+msgid "ADS-FX-01: Filtering or searching on protected ad-spend and ROAS fields is forbidden."
+msgstr "ADS-FX-01 : le filtrage et la recherche sur les champs protégés de dépense publicitaire et de ROAS sont interdits."
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ads_privacy_mixin.py:107
+#: code:addons/alter3d_ads_roi/models/ads_privacy_mixin.py:93
+msgid "ADS-FX-01: Grouping or aggregating ad-spend/margin fields is forbidden."
+msgstr "ADS-FX-01 : le regroupement et le cumul des champs de dépense publicitaire et de marge sont interdits."
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ads_privacy_mixin.py:44
+msgid "ADS-FX-01: Parallel-market FX rates, ad spend, and ROAS records are restricted strictly to Operational Owners and Finance."
+msgstr "ADS-FX-01 : les taux du marché parallèle, les dépenses publicitaires et les enregistrements de ROAS sont réservés aux Propriétaires opérationnels et à la Finance."
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ads_privacy_mixin.py:49
+msgid "ADS-FX-01: User is not granted access to the owning company."
+msgstr "ADS-FX-01 : vous n'avez pas accès à la société propriétaire de cet enregistrement."
+
+#. module: alter3d_ads_roi
+#: model:ir.model,name:alter3d_ads_roi.model_alter3d_ads_financial_privacy_mixin
+msgid "ALTER3D Ads Financial & Parallel-FX Server-Side Privacy Mixin"
+msgstr "ALTER3D – Confidentialité serveur des données publicitaires et du change parallèle"
+
+#. module: alter3d_ads_roi
+#: model:ir.model,name:alter3d_ads_roi.model_alter3d_ad_spend_log
+#: model:ir.model,name:alter3d_ads_roi.model_alter3d_ads_financial_privacy_mixin
+msgid "ALTER3D Daily Parallel-FX Ad Spend Log"
+msgstr "ALTER3D – Dépense publicitaire quotidienne (change parallèle)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model,name:alter3d_ads_roi.model_alter3d_ad_campaign
+#: model:ir.model,name:alter3d_ads_roi.model_alter3d_ads_financial_privacy_mixin
+msgid "ALTER3D Paid Ad Campaign & Parallel-FX ROAS Tracker"
+msgstr "ALTER3D – Campagne publicitaire et ROAS au change parallèle"
+
+#. module: alter3d_ads_roi
+#: model:ir.model,name:alter3d_ads_roi.model_alter3d_ads_financial_privacy_mixin
+#: model:ir.model,name:alter3d_ads_roi.model_alter3d_parallel_fx_rate
+msgid "ALTER3D Parallel-Market Foreign Exchange Rate (ADS-FX-01)"
+msgstr "ALTER3D – Taux de change du marché parallèle (ADS-FX-01)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__active
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__active
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_campaign__state__running
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__state__running
+msgid "Active / Running"
+msgstr "Active / En cours"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__campaign_id
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__campaign_id
+msgid "Ad Campaign"
+msgstr "Campagne publicitaire"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_ad_campaign_list
+msgid "Ad Campaigns & True Parallel-FX ROAS"
+msgstr "Campagnes publicitaires et ROAS réel (change parallèle)"
+
+#. module: alter3d_ads_roi
+#: model:ir.actions.act_window,name:alter3d_ads_roi.action_alter3d_ad_campaign
+#: model:ir.ui.menu,name:alter3d_ads_roi.menu_alter3d_ad_campaigns
+msgid "Ad Campaigns & True ROAS"
+msgstr "Campagnes publicitaires et ROAS réel"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__platform
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__platform
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__platform
+msgid "Ad Platform"
+msgstr "Plateforme publicitaire"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__notes
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__notes
+msgid "Ad Set / Creative Note"
+msgstr "Note sur l'ensemble de publicités / le visuel"
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ad_campaign.py:494
+msgid "Ad spend amount cannot be negative."
+msgstr "La dépense publicitaire ne peut pas être négative."
+
+#. module: alter3d_ads_roi
+#: model:ir.ui.menu,name:alter3d_ads_roi.menu_alter3d_ads_roi_root
+msgid "Ads & Parallel ROAS"
+msgstr "Publicité et ROAS parallèle"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__sale_order_ids
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__sale_order_ids
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_ad_campaign_form
+msgid "Attributed Sales Orders"
+msgstr "Commandes attribuées"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__is_bank_rate_forbidden
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__is_bank_rate_forbidden
+msgid "Bank Rate Flag (Forbidden)"
+msgstr "Taux bancaire (interdit)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__campaign_code
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__campaign_code
+msgid "Campaign / UTM Code"
+msgstr "Campagne / code UTM"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__name
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__name
+msgid "Campaign Name"
+msgstr "Nom de la campagne"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_ad_campaign_form
+msgid "Campaign Setup"
+msgstr "Paramétrage de la campagne"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__state
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__state
+msgid "Campaign Status"
+msgstr "Statut de la campagne"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__card_topup_fee_pct
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__card_topup_fee_pct
+msgid "Card / Broker Fee (%)"
+msgstr "Frais carte / courtier (%)"
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/parallel_fx_rate.py:145
+msgid "Card / broker top-up fee percentage must be between 0% and 30%."
+msgstr "Les frais de recharge carte / courtier doivent être compris entre 0 % et 30 %."
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__company_id
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__company_id
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_campaign__state__completed
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__state__completed
+msgid "Completed"
+msgstr "Terminée"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__notes
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__notes
+msgid "Creative / Audience Notes"
+msgstr "Notes sur le visuel / l'audience"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__currency_id
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_parallel_fx_rate_form
+msgid "Currency & Source (Black / Square Market Only)"
+msgstr "Devise et source (marché noir / square uniquement)"
+
+#. module: alter3d_ads_roi
+#: model:ir.actions.act_window,name:alter3d_ads_roi.action_alter3d_ad_spend_log
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__spend_log_ids
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__spend_log_ids
+#: model:ir.ui.menu,name:alter3d_ads_roi.menu_alter3d_ad_spend_logs
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_ad_campaign_form
+msgid "Daily Ad Spend Logs"
+msgstr "Dépenses publicitaires quotidiennes"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_ad_spend_log_list
+msgid "Daily Parallel-FX Ad Spend Logs"
+msgstr "Dépenses publicitaires quotidiennes (change parallèle)"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_ad_campaign_form
+msgid "Daily Spend Logs"
+msgstr "Dépenses quotidiennes"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__delivered_net_revenue_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__delivered_net_revenue_dzd
+msgid "Delivered Net Revenue After Retours (DA)"
+msgstr "CA net livré après retours (DA)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__estimated_cogs_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__estimated_cogs_dzd
+msgid "Delivered Product COGS (DA)"
+msgstr "Coût de revient des produits livrés (DA)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__manual_spend_foreign
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__manual_spend_foreign
+msgid "Direct Foreign Spend (EUR/USD)"
+msgstr "Dépense directe en devise (EUR/USD)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_campaign__state__draft
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__currency_code__EUR
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__currency_code__eur
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_parallel_fx_rate__currency_code__EUR
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_parallel_fx_rate__currency_code__eur
+msgid "EUR (€ — Parallel / Square Rate)"
+msgstr "EUR (€ – taux parallèle / square)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_campaign__foreign_currency__EUR
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_campaign__foreign_currency__eur
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_spend_log__foreign_currency__EUR
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_spend_log__foreign_currency__eur
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__foreign_currency__EUR
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__foreign_currency__eur
+msgid "EUR (€)"
+msgstr "EUR (€)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__effective_rate_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__effective_rate_dzd
+msgid "Effective Ad Card Rate (DZD)"
+msgstr "Taux effectif de la carte publicitaire (DZD)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__date_end
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__date_end
+msgid "End Date"
+msgstr "Date de fin"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__rate_source
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__rate_source
+msgid "FX Rate Source"
+msgstr "Source du taux de change"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__foreign_currency
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__foreign_currency
+msgid "Foreign Ad Currency"
+msgstr "Devise de la publicité"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__foreign_currency
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__currency_code
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__foreign_currency
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__currency_code
+msgid "Foreign Currency"
+msgstr "Devise étrangère"
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ad_campaign.py:326
+msgid "Foreign ad spend cannot be negative."
+msgstr "La dépense publicitaire en devise ne peut pas être négative."
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_campaign__platform__google_ads
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__platform__google_ads
+msgid "Google / YouTube Ads"
+msgstr "Google / YouTube Ads"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__gross_orders_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__gross_orders_dzd
+msgid "Gross Confirmed Orders (DA)"
+msgstr "Commandes confirmées brutes (DA)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__impressions
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__impressions
+msgid "Impressions"
+msgstr "Impressions"
+
+#. module: alter3d_ads_roi
+#. odoo-python
+#: code:addons/alter3d_ads_roi/models/ad_campaign.py:496
+msgid "Impressions and clicks cannot be negative."
+msgstr "Les impressions et les clics ne peuvent pas être négatifs."
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__clicks
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__clicks
+msgid "Link Clicks"
+msgstr "Clics sur le lien"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__currency_id
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__currency_id
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__dzd_currency_id
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__dzd_currency_id
+msgid "Local Currency (DZD)"
+msgstr "Monnaie locale (DZD)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_campaign__platform__meta_ads
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__platform__meta_ads
+msgid "Meta Ads (Instagram & Facebook)"
+msgstr "Meta Ads (Instagram et Facebook)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__delivered_orders_count
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__delivered_orders_count
+msgid "Net Non-Returned Orders"
+msgstr "Commandes nettes non retournées"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__net_profit_after_ads_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__net_profit_after_ads_dzd
+msgid "Net Profit After Ads & Retours (DA)"
+msgstr "Bénéfice net après publicité et retours (DA)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__net_roas_ratio
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__net_roas_ratio
+msgid "Net ROAS (x)"
+msgstr "ROAS net (x)"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_ad_campaign_form
+msgid "Notes"
+msgstr "Notes"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__rate_source__official_bank
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_parallel_fx_rate__rate_source__official_bank
+msgid "Official Bank Rate (FORBIDDEN — ADS-FX-01)"
+msgstr "Taux bancaire officiel (INTERDIT – ADS-FX-01)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__is_bank_rate
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__is_bank_rate
+msgid "Official Bank Rate Source Flag"
+msgstr "Source : taux bancaire officiel"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_ad_campaign_form
+msgid "Paid Ad Campaign & True ROAS"
+msgstr "Campagne publicitaire payante et ROAS réel"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__rate_source__parallel_square
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_parallel_fx_rate__rate_source__parallel_square
+msgid "Parallel / Square Market Purchase (ADS-FX-01)"
+msgstr "Achat sur le marché parallèle / square (ADS-FX-01)"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_parallel_fx_rate_form
+msgid "Parallel DZD Cost Valuation"
+msgstr "Valorisation du coût en DZD (parallèle)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__fx_rate_id
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__fx_rate_id
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__fx_rate_id
+msgid "Parallel FX Rate Log"
+msgstr "Historique des taux parallèles"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__parallel_rate_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__parallel_rate_dzd
+msgid "Parallel Market Rate (DZD per 1 Unit)"
+msgstr "Taux du marché parallèle (DZD pour 1 unité)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__parallel_rate_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__parallel_rate_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__parallel_rate_dzd
+msgid "Parallel Market Rate (DZD)"
+msgstr "Taux du marché parallèle (DZD)"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_ad_campaign_form
+msgid "Parallel-FX Spend & True Net ROAS (Owner / Finance Only)"
+msgstr "Dépense en change parallèle et ROAS net réel (Propriétaire / Finance uniquement)"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_parallel_fx_rate_form
+msgid "Parallel-Market Exchange Rate (ADS-FX-01)"
+msgstr "Taux de change du marché parallèle (ADS-FX-01)"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_parallel_fx_rate_list
+msgid "Parallel-Market FX Rates (ADS-FX-01)"
+msgstr "Taux de change du marché parallèle (ADS-FX-01)"
+
+#. module: alter3d_ads_roi
+#: model:ir.actions.act_window,name:alter3d_ads_roi.action_alter3d_parallel_fx_rate
+msgid "Parallel-Market FX Rates (EUR / USD)"
+msgstr "Taux de change du marché parallèle (EUR / USD)"
+
+#. module: alter3d_ads_roi
+#: model:ir.ui.menu,name:alter3d_ads_roi.menu_alter3d_parallel_fx_rates
+msgid "Parallel-Market FX Rates (EUR/USD)"
+msgstr "Taux de change du marché parallèle (EUR/USD)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_campaign__state__paused
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__state__paused
+msgid "Paused"
+msgstr "En pause"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__platform
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__platform
+msgid "Platform"
+msgstr "Plateforme"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__rate_source__prepaid_card_parallel
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_parallel_fx_rate__rate_source__prepaid_card_parallel
+msgid "Prepaid EUR/USD Ad Card Parallel Top-Up"
+msgstr "Recharge parallèle de la carte publicitaire prépayée EUR/USD"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__notes
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__notes
+msgid "Purchase / Card Batch Note"
+msgstr "Note d'achat / lot de cartes"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__rate_date
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__rate_date
+msgid "Rate Date"
+msgstr "Date du taux"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__name
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_parallel_fx_rate__name
+msgid "Rate Reference"
+msgstr "Référence du taux"
+
+#. module: alter3d_ads_roi
+#: model_terms:ir.ui.view,arch_db:alter3d_ads_roi.view_alter3d_ad_campaign_form
+msgid "Recompute True ROAS & Retours"
+msgstr "Recalculer le ROAS réel et les retours"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__spend_foreign
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__spend_foreign
+msgid "Spend (EUR/USD)"
+msgstr "Dépense (EUR/USD)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__spend_date
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__spend_date
+msgid "Spend Date"
+msgstr "Date de la dépense"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__name
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__name
+msgid "Spend Entry"
+msgstr "Ligne de dépense"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__date_start
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__date_start
+msgid "Start Date"
+msgstr "Date de début"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_campaign__platform__tiktok_ads
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__platform__tiktok_ads
+msgid "TikTok Ads"
+msgstr "TikTok Ads"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__orders_count
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__orders_count
+msgid "Total Attributed Orders"
+msgstr "Total des commandes attribuées"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__spend_foreign
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__spend_foreign
+msgid "Total Foreign Ad Spend (EUR/USD)"
+msgstr "Dépense publicitaire totale en devise (EUR/USD)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__cpc_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__cpc_dzd
+msgid "True CPC (DA)"
+msgstr "CPC réel (DA)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_spend_log__true_spend_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__true_spend_dzd
+msgid "True Parallel Spend (DA)"
+msgstr "Dépense réelle au taux parallèle (DA)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__true_spend_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__true_spend_dzd
+msgid "True Parallel-FX Ad Spend (DA)"
+msgstr "Dépense publicitaire réelle au change parallèle (DA)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__true_cpa_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__true_cpa_dzd
+msgid "True Parallel-FX CPA (DA)"
+msgstr "CPA réel au change parallèle (DA)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__currency_code__USD
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__currency_code__usd
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_parallel_fx_rate__currency_code__USD
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_parallel_fx_rate__currency_code__usd
+msgid "USD ($ — Parallel / Square Rate)"
+msgstr "USD ($ – taux parallèle / square)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_campaign__foreign_currency__USD
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_campaign__foreign_currency__usd
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_spend_log__foreign_currency__USD
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ad_spend_log__foreign_currency__usd
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__foreign_currency__USD
+#: model:ir.model.fields.selection,name:alter3d_ads_roi.selection__alter3d_ads_financial_privacy_mixin__foreign_currency__usd
+msgid "USD ($)"
+msgstr "USD ($)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__retour_shipping_loss_dzd
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__retour_shipping_loss_dzd
+msgid "Yalidine Retour Shipping Losses (DA)"
+msgstr "Pertes d'expédition sur retours Yalidine (DA)"
+
+#. module: alter3d_ads_roi
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ad_campaign__returned_shipments_count
+#: model:ir.model.fields,field_description:alter3d_ads_roi.field_alter3d_ads_financial_privacy_mixin__returned_shipments_count
+msgid "Yalidine Retours Count"
+msgstr "Nombre de retours Yalidine"

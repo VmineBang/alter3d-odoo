@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Stock Lot: supplier batch label + LEGAL-01 food-contact compliance -->
+    <record id="view_production_lot_form_alter3d_inventory" model="ir.ui.view">
+        <field name="name">stock.lot.form.alter3d.inventory</field>
+        <field name="model">stock.lot</field>
+        <field name="inherit_id" ref="stock.view_production_lot_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="before">
+                <div class="alert alert-warning mb-0" role="alert" invisible="not alter3d_supplier_lot_warning">
+                    <field name="alter3d_supplier_lot_warning" readonly="1" nolabel="1"/>
+                </div>
+            </xpath>
+            <xpath expr="//field[@name='ref']" position="after">
+                <field name="alter3d_supplier_lot_ref"/>
+                <field name="alter3d_supplier_lot_warning" invisible="1"/>
+                <field name="is_food_contact"/>
+                <field name="food_grade_cert_ref" invisible="not is_food_contact"/>
+                <field name="food_grade_status" widget="badge" invisible="not is_food_contact" decoration-success="food_grade_status == 'certified'" decoration-warning="food_grade_status == 'pending_cert'"/>
+                <field name="food_grade_compliance_note" invisible="not is_food_contact"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Warehouse: 1 Main Warehouse + 4 internal zones (R-09) -->
+    <record id="view_warehouse_alter3d_inventory" model="ir.ui.view">
+        <field name="name">stock.warehouse.form.alter3d.inventory</field>
+        <field name="model">stock.warehouse</field>
+        <field name="inherit_id" ref="stock.view_warehouse"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='code']" position="after">
+                <field name="is_alter3d_main_warehouse"/>
+            </xpath>
+            <xpath expr="//field[@name='partner_id']" position="after">
+                <field name="alter3d_open_spools_loc_id" readonly="1"/>
+                <field name="alter3d_scrap_loc_id" readonly="1"/>
+                <field name="alter3d_quarantine_loc_id" readonly="1"/>
+                <button name="alter3d_ensure_zones" string="Ensure 4 Internal Zones" type="object" class="btn-secondary"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Company-Scoped Barcode Registry (R-06) -->
+    <record id="view_alter3d_barcode_list" model="ir.ui.view">
+        <field name="name">alter3d.barcode.list</field>
+        <field name="model">alter3d.barcode</field>
+        <field name="arch" type="xml">
+            <list string="ALTER3D Barcodes">
+                <field name="barcode"/>
+                <field name="barcode_type"/>
+                <field name="product_id"/>
+                <field name="lot_id" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="active" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_barcode_form" model="ir.ui.view">
+        <field name="name">alter3d.barcode.form</field>
+        <field name="model">alter3d.barcode</field>
+        <field name="arch" type="xml">
+            <form string="ALTER3D Barcode">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="barcode"/>
+                            <field name="barcode_type"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                        <group>
+                            <field name="product_id"/>
+                            <field name="lot_id"/>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="notes"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_barcode" model="ir.actions.act_window">
+        <field name="name">ALTER3D Barcodes</field>
+        <field name="res_model">alter3d.barcode</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_barcode"
+        name="Barcodes (ALTER3D)"
+        parent="stock.menu_stock_inventory_control"
+        action="action_alter3d_barcode"
+        sequence="35"
+    />
+
+    <!-- 2-Step Stock Request (R-08 / FD-3) -->
+    <record id="view_alter3d_stock_request_list" model="ir.ui.view">
+        <field name="name">alter3d.stock.request.list</field>
+        <field name="model">alter3d.stock.request</field>
+        <field name="arch" type="xml">
+            <list string="2-Step Stock Requests" decoration-success="state == 'approved_posted'" decoration-info="state == 'submitted'" decoration-danger="state == 'rejected'">
+                <field name="name"/>
+                <field name="request_type"/>
+                <field name="warehouse_id" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="submitted_by" optional="show"/>
+                <field name="approved_by" optional="hide"/>
+                <field name="state" widget="badge" decoration-info="state == 'submitted'" decoration-success="state == 'approved_posted'" decoration-danger="state in ('rejected', 'cancelled')"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_stock_request_form" model="ir.ui.view">
+        <field name="name">alter3d.stock.request.form</field>
+        <field name="model">alter3d.stock.request</field>
+        <field name="arch" type="xml">
+            <form string="2-Step Stock Request">
+                <header>
+                    <button name="action_submit" string="Count &amp; Submit" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_approve_and_post" string="Approve &amp; Post" type="object" class="btn-primary" invisible="state != 'submitted'" groups="alter3d_security.group_alter3d_owner"/>
+                    <button name="action_reject" string="Reject" type="object" class="btn-secondary" invisible="state != 'submitted'" groups="alter3d_security.group_alter3d_owner"/>
+                    <button name="action_cancel" string="Cancel" type="object" class="btn-secondary" invisible="state != 'draft'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,submitted,approved_posted"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="company_id" readonly="state != 'draft'" groups="base.group_multi_company"/>
+                            <field name="warehouse_id" readonly="state != 'draft'"/>
+                            <field name="request_type" readonly="state != 'draft'"/>
+                            <field name="location_id" readonly="state != 'draft'" invisible="request_type == 'receipt'"/>
+                            <field name="location_dest_id" readonly="state != 'draft'" invisible="request_type == 'adjustment'"/>
+                        </group>
+                        <group>
+                            <field name="submitted_by" readonly="1"/>
+                            <field name="submitted_at" readonly="1"/>
+                            <field name="approved_by" readonly="1"/>
+                            <field name="approved_at" readonly="1"/>
+                            <field name="picking_id" readonly="1" invisible="not picking_id"/>
+                            <field name="scrap_id" readonly="1" invisible="not scrap_id"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="reason" readonly="state != 'draft'"/>
+                        <field name="rejection_reason" readonly="1" invisible="state != 'rejected'"/>
+                    </group>
+                    <notebook>
+                        <page string="Counted / Movement Lines" name="lines">
+                            <field name="line_ids" readonly="state != 'draft'">
+                                <list editable="bottom">
+                                    <field name="product_id"/>
+                                    <field name="lot_id"/>
+                                    <field name="counted_qty"/>
+                                    <field name="product_uom_id"/>
+                                    <field name="location_id" optional="hide"/>
+                                    <field name="location_dest_id" optional="hide"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_stock_request" model="ir.actions.act_window">
+        <field name="name">2-Step Stock Requests</field>
+        <field name="res_model">alter3d.stock.request</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_stock_request"
+        name="2-Step Stock Requests"
+        parent="stock.menu_stock_warehouse_mgmt"
+        action="action_alter3d_stock_request"
+        sequence="5"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_warehouse,alter3d_security.group_alter3d_purchasing,alter3d_security.group_alter3d_production,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_reporting"
+    />
+</odoo>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.AlterPillNav">
+        <nav
+            t-ref="root"
+            t-att-class="rootClass"
+            t-att-data-layout="layoutVal"
+            t-att-data-items="itemStyleVal"
+            t-att-data-collapsed="state.collapsed ? '' : undefined"
+            t-att-data-open="state.open ? '' : undefined"
+            t-att-data-panel="state.panelShown ? '' : undefined"
+            t-att-style="rootStyle"
+            t-att-aria-label="props.ariaLabel || 'Navigation'"
+        >
+            <span t-if="hasLogo" t-ref="logo" t-att-class="logoClass">
+                <a
+                    t-att-href="props.logoHref || '#overview'"
+                    class="pill-nav__logo-link"
+                    t-att-aria-label="props.logoAlt || 'Alter 3D Print'"
+                    t-on-pointerenter="onLogoPointerEnter"
+                    t-on-click="onLogoClick"
+                >
+                    <span t-ref="mark" class="pill-nav__mark">
+                        <img t-att-src="props.logo" alt="" draggable="false"/>
+                    </span>
+                </a>
+                <span t-if="!isJoined" class="pill-nav__rim"/>
+            </span>
+
+            <div t-if="!state.collapsed" t-ref="bar" t-att-class="barClass">
+                <div t-ref="track" class="pill-nav__track" t-on-pointerleave="onTrackLeave">
+                    <ul class="pill-nav__list">
+                        <li
+                            t-foreach="normalizedItems"
+                            t-as="item"
+                            t-key="item.key"
+                            class="pill-nav__slot"
+                            t-att-data-on="isSlotOn(item_index) ? '' : undefined"
+                            t-on-pointerenter="(ev) => this.onSlotEnter(item_index, ev)"
+                            t-on-pointerdown="(ev) => this.onSlotPress(ev)"
+                            t-on-focusin="(ev) => this.onSlotFocus(item_index, ev)"
+                            t-on-focusout="onSlotBlur"
+                        >
+                            <button
+                                type="button"
+                                class="pill-nav__item"
+                                t-att-data-pill-value="item.value"
+                                t-att-data-testid="item.testid || undefined"
+                                t-att-aria-current="item_index === activeIndex ? 'page' : undefined"
+                                t-att-aria-label="item.ariaLabel"
+                                t-on-click="(ev) => this.onChooseItem(item, item_index, ev, false)"
+                            >
+                                <span t-if="isFill" class="pill-nav__fill" aria-hidden="true"/>
+                                <span class="pill-nav__face">
+                                    <t t-esc="item.label"/>
+                                    <span t-if="item.badge !== null &amp;&amp; item.badge !== undefined &amp;&amp; item.badge !== ''" class="pill-nav__badge" t-esc="item.badge"/>
+                                </span>
+                                <span t-if="isFill" class="pill-nav__face-alt" aria-hidden="true">
+                                    <t t-esc="item.label"/>
+                                    <span t-if="item.badge !== null &amp;&amp; item.badge !== undefined &amp;&amp; item.badge !== ''" class="pill-nav__badge" t-esc="item.badge"/>
+                                </span>
+                            </button>
+                        </li>
+                    </ul>
+                    <span t-if="isGlide" t-ref="glide" class="pill-nav__glide" aria-hidden="true"/>
+                    <div t-if="isGlide" t-ref="ink" class="pill-nav__ink" aria-hidden="true">
+                        <span t-foreach="normalizedItems" t-as="inkItem" t-key="inkItem.key" class="pill-nav__ink-item">
+                            <t t-esc="inkItem.label"/>
+                        </span>
+                    </div>
+                    <span t-if="indicatorVal === 'dot'" t-ref="dot" class="pill-nav__dot" aria-hidden="true"/>
+                </div>
+                <span t-if="!isJoined" class="pill-nav__rim"/>
+            </div>
+
+            <button
+                t-if="state.collapsed"
+                t-ref="toggle"
+                type="button"
+                t-att-class="toggleClass"
+                t-att-aria-expanded="state.open ? 'true' : 'false'"
+                t-att-aria-controls="panelId"
+                t-att-aria-label="toggleAriaLabel"
+                t-on-click="onToggleClick"
+            >
+                <span class="pill-nav__burger" aria-hidden="true">
+                    <span class="pill-nav__line pill-nav__line--top"/>
+                    <span class="pill-nav__line pill-nav__line--bottom"/>
+                </span>
+                <span t-if="!isJoined" class="pill-nav__rim"/>
+            </button>
+
+            <div
+                t-if="state.collapsed &amp;&amp; state.panelShown"
+                t-ref="panel"
+                t-att-id="panelId"
+                class="pill-nav__panel pill-nav__surface"
+            >
+                <ul class="pill-nav__menu">
+                    <li t-foreach="normalizedItems" t-as="menuItem" t-key="menuItem.key">
+                        <button
+                            type="button"
+                            class="pill-nav__row"
+                            t-att-data-pill-value="menuItem.value"
+                            t-att-aria-current="menuItem_index === activeIndex ? 'page' : undefined"
+                            t-att-tabindex="state.open ? undefined : -1"
+                            t-on-click="(ev) => this.onChooseItem(menuItem, menuItem_index, ev, true)"
+                        >
+                            <t t-esc="menuItem.label"/>
+                        </button>
+                    </li>
+                </ul>
+                <span class="pill-nav__rim"/>
+            </div>
+
+            <div t-ref="measure" class="pill-nav__measure" aria-hidden="true">
+                <div t-ref="measureList" class="pill-nav__list">
+                    <span t-foreach="normalizedItems" t-as="mItem" t-key="mItem.key" class="pill-nav__ink-item">
+                        <t t-esc="mItem.label"/>
+                    </span>
+                </div>
+            </div>
+
+            <span t-if="isJoined" class="pill-nav__rim pill-nav__rim--root"/>
+        </nav>
+    </t>
+</templates>

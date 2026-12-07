@@ -1,0 +1,1110 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_printer_hub
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,help:alter3d_printer_hub.field_alter3d_printer__maintenance_threshold_hours
+msgid "0.0 = Not configured (Non configuree per Package J §4.1)."
+msgstr "0,0 = non configuré (Package J §4.1)."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__installed_nozzle_mm__0_2
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_nozzle_mm__0_2
+msgid "0.2 mm"
+msgstr "0.2 mm"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__installed_nozzle_mm__0_4
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_nozzle_mm__0_4
+msgid "0.4 mm"
+msgstr "0.4 mm"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__installed_nozzle_mm__0_6
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_nozzle_mm__0_6
+msgid "0.6 mm"
+msgstr "0.6 mm"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__installed_nozzle_mm__0_8
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_nozzle_mm__0_8
+msgid "0.8 mm"
+msgstr "0.8 mm"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_form
+msgid "3D Printer"
+msgstr "Imprimante 3D"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_list
+msgid "3D Printer Fleet"
+msgstr "Parc d'imprimantes 3D"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__ams_slot_count__4
+msgid "4-Slot AMS / AMS Lite"
+msgstr "AMS 4 emplacements / AMS Lite"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__ams_slot_count__8
+msgid "8-Slot Dual AMS"
+msgstr "Double AMS 8 emplacements"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__ABS
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__abs
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__ABS
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__abs
+msgid "ABS"
+msgstr "ABS"
+
+#. module: alter3d_printer_hub
+#: model:ir.model,name:alter3d_printer_hub.model_alter3d_printer
+msgid "ALTER3D 3D Printer Fleet Record"
+msgstr "Fiche imprimante 3D ALTER3D"
+
+#. module: alter3d_printer_hub
+#: model:ir.model,name:alter3d_printer_hub.model_alter3d_printer_ams_slot
+msgid "ALTER3D Printer AMS Filament Slot"
+msgstr "Emplacement filament AMS de l'imprimante ALTER3D"
+
+#. module: alter3d_printer_hub
+#: model:ir.model,name:alter3d_printer_hub.model_alter3d_printer_queue_slot
+msgid "ALTER3D Printer Queue Scheduled Slot"
+msgstr "Créneau planifié dans la file d'impression ALTER3D"
+
+#. module: alter3d_printer_hub
+#: model:ir.model,name:alter3d_printer_hub.model_alter3d_printer_telemetry
+msgid "ALTER3D Printer Telemetry Observation"
+msgstr "Relevé de télémétrie imprimante ALTER3D"
+
+#. module: alter3d_printer_hub
+#: model:ir.ui.menu,name:alter3d_printer_hub.menu_alter3d_printers_root
+msgid "ALTER3D Printers"
+msgstr "Imprimantes ALTER3D"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__ams_slot_count
+msgid "AMS Capacity"
+msgstr "Capacité AMS"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_form
+msgid "AMS Filament Slots"
+msgstr "Emplacements filament AMS"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__ams_firmware_version
+msgid "AMS Firmware"
+msgstr "Firmware AMS"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__ams_humidity_index
+msgid "AMS Humidity Index (1-5)"
+msgstr "Indice d'humidité AMS (1-5)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__ams_slot_id
+msgid "AMS Slot"
+msgstr "Emplacement AMS"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_ams_slot__slot_label
+msgid "AMS Slot Label"
+msgstr "Libellé de l'emplacement AMS"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__ams_slot_ids
+msgid "AMS Slots"
+msgstr "Emplacements AMS"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:468
+msgid "AMS slot #%(num)s is outside printer %(prt)s capacity (1..%(max)s)."
+msgstr "L'emplacement AMS n° %(num)s dépasse la capacité de l'imprimante %(prt)s (1 à %(max)s)."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:192
+msgid "AMS slot %s has no loaded filament spool."
+msgstr "Aucune bobine n'est chargée dans l'emplacement AMS %s."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__ASA
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__asa
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__ASA
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__asa
+msgid "ASA"
+msgstr "ASA"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__active_slot_no
+msgid "Active AMS Slot #"
+msgstr "N° d'emplacement AMS actif"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__active_job_filename
+msgid "Active Job Filename (.3mf)"
+msgstr "Fichier du travail en cours (.3mf)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__maintenance_hold
+msgid "Active Maintenance Hold"
+msgstr "Blocage maintenance actif"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:291
+msgid "Active user required."
+msgstr "Un utilisateur actif est nécessaire."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:214
+msgid "Assign a loaded AMS slot before starting printing on %s."
+msgstr "Affectez un emplacement AMS chargé avant de lancer l'impression sur %s."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__operator_id
+msgid "Assigned Operator"
+msgstr "Opérateur affecté"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__build_plate_type__supertack
+msgid "Bambu Cool Plate SuperTack"
+msgstr "Bambu Cool Plate SuperTack"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_telemetry__source_mode__lan_mqtt
+msgid "Bambu LAN MQTT"
+msgstr "Bambu LAN MQTT"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__printer_model__bambu_a1_ams_lite
+msgid "Bambu Lab A1 + AMS Lite"
+msgstr "Bambu Lab A1 + AMS Lite"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__printer_model__bambu_a1_mini
+msgid "Bambu Lab A1 Mini"
+msgstr "Bambu Lab A1 Mini"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__printer_model__bambu_p1p
+msgid "Bambu Lab P1P"
+msgstr "Bambu Lab P1P"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__printer_model__bambu_p1s_ams
+msgid "Bambu Lab P1S + AMS"
+msgstr "Bambu Lab P1S + AMS"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__printer_model__bambu_x1c_ams
+msgid "Bambu Lab X1C + AMS"
+msgstr "Bambu Lab X1C + AMS"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__access_mode__bambu_studio_monitor
+msgid "Bambu Studio + Handy Cloud/Monitor (R-19)"
+msgstr "Bambu Studio + Handy Cloud"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_telemetry__source_mode__bambu_studio
+msgid "Bambu Studio / Cloud Monitor"
+msgstr "Bambu Studio / Cloud Monitor"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__last_bed_temp_c
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__bed_temp_c
+msgid "Bed Temp (C)"
+msgstr "Température du plateau (°C)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__nozzle_material__brass
+msgid "Brass"
+msgstr "Laiton"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__build_plate_clean
+msgid "Build Plate Cleaned & Ready"
+msgstr "Plateau nettoyé et prêt"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_queue_slot_form
+msgid "Cancel Slot"
+msgstr "Annuler le créneau"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:477
+msgid "Cannot load spool %(spool)s into AMS slot %(lbl)s: spool must be Active and have > 0g remaining."
+msgstr "Impossible de charger la bobine %(spool)s dans l'emplacement AMS %(lbl)s : la bobine doit être active et avoir plus de 0 g restant."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__chamber_temp_c
+msgid "Chamber Temp (C)"
+msgstr "Température de la chambre (°C)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__company_id
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_ams_slot__company_id
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__company_id
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_queue_slot_form
+msgid "Complete Print Slot"
+msgstr "Terminer le créneau"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__state__completed
+msgid "Completed"
+msgstr "Terminé"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:410
+msgid "Completed queue slots cannot be cancelled."
+msgstr "Impossible d'annuler un créneau déjà terminé."
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_form
+msgid "Connectivity, Telemetry & Maintenance"
+msgstr "Connexion, télémétrie et maintenance"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__build_plate_type__cool_plate
+msgid "Cool Plate"
+msgstr "Cool Plate"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__cumulative_print_hours
+msgid "Cumulative Print Hours"
+msgstr "Heures d'impression cumulées"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__current_layer
+msgid "Current Layer"
+msgstr "Couche actuelle"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:256
+msgid "Direct modification of queue state, pre-flight status, or attempt link is forbidden (RC-2); use authorized operator queue actions."
+msgstr "Il est interdit de modifier directement l'état de la file, le statut du contrôle préalable ou le lien de tentative (RC-2). Utilisez les actions de file réservées aux opérateurs."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__build_plate_type__engineering_plate
+msgid "Engineering Plate"
+msgstr "Engineering Plate"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__operational_state__error
+msgid "Fault / Error"
+msgstr "Défaut / erreur"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:321
+msgid "Finish or pause the active print job on %s before placing Maintenance Hold."
+msgstr "Terminez ou mettez en pause le travail d'impression en cours sur %s avant de bloquer l'imprimante pour maintenance."
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_form
+msgid "Fleet Identity & Hardware"
+msgstr "Identification et matériel"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_ams_slot__is_food_contact
+msgid "Food-Contact"
+msgstr "Contact alimentaire"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__telemetry_state__fresh
+msgid "Fresh"
+msgstr "À jour"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__printer_model__future_fdm
+msgid "Future / Other FDM Unit"
+msgstr "Autre imprimante FDM"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__nozzle_material__hardened_steel
+msgid "Hardened Steel"
+msgstr "Acier trempé"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__hours_since_maintenance
+msgid "Hours Since Maintenance"
+msgstr "Heures depuis la maintenance"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__operational_state__idle
+msgid "Idle / Ready"
+msgstr "Libre / prête"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__build_plate_type
+msgid "Installed Build Plate"
+msgstr "Plateau installé"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__installed_nozzle_mm
+msgid "Installed Nozzle"
+msgstr "Buse installée"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:210
+msgid "Insufficient filament on loaded AMS spool %(spool)s (%(rem).2fg < required %(req).2fg)."
+msgstr "Filament insuffisant sur la bobine AMS %(spool)s : %(rem).2f g restants pour %(req).2f g nécessaires."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__access_mode
+msgid "Integration Mode"
+msgstr "Mode d'intégration"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__access_mode__bambu_lan_dev_optional
+msgid "LAN Developer Mode (Optional per Printer)"
+msgstr "Mode développeur LAN (facultatif par imprimante)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__access_mode__bambu_lan_readonly
+msgid "LAN Read-Only Telemetry (Phase 8)"
+msgstr "Télémétrie LAN en lecture seule (phase 8)"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:205
+msgid "LEGAL-01: Food-contact Print Job %s cannot run with non-food-certified spool %s."
+msgstr "LEGAL-01 : le travail d'impression %s (contact alimentaire) ne peut pas utiliser la bobine %s, qui n'est pas certifiée alimentaire."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__last_telemetry_at
+msgid "Last Telemetry Received At"
+msgstr "Dernière télémétrie reçue le"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_ams_slot__loaded_color
+msgid "Loaded Color"
+msgstr "Couleur chargée"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_ams_slot__loaded_material
+msgid "Loaded Material"
+msgstr "Matière chargée"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_ams_slot__spool_id
+msgid "Loaded Spool"
+msgstr "Bobine chargée"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:194
+msgid "Loaded spool %s in AMS slot is inactive or depleted (<= 0g)."
+msgstr "La bobine %s chargée dans l'emplacement AMS est inactive ou épuisée (0 g ou moins)."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:229
+msgid "MAINTENANCE DUE: %.1f / %.1f hrs reached"
+msgstr "MAINTENANCE À FAIRE : %.1f / %.1f h atteintes"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:225
+msgid "MAINTENANCE HOLD: %s"
+msgstr "BLOCAGE MAINTENANCE : %s"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__lot_id
+msgid "Machine Serial / Lot"
+msgstr "N° de série / lot de la machine"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__equipment_id
+msgid "Maintenance Asset"
+msgstr "Équipement à entretenir"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__maintenance_due
+msgid "Maintenance Due"
+msgstr "Maintenance à faire"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__operational_state__maintenance_hold
+msgid "Maintenance Hold"
+msgstr "Blocage maintenance"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__maintenance_hold_reason
+msgid "Maintenance Hold Reason"
+msgstr "Motif du blocage maintenance"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__maintenance_banner
+msgid "Maintenance Visibility Banner"
+msgstr "Bandeau d'alerte maintenance"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_form
+msgid "Mark Build Plate Cleaned"
+msgstr "Plateau nettoyé"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:196
+msgid "Material mismatch on %(prt)s %(slot)s: job requires %(req)s, but loaded spool is %(act)s."
+msgstr "Matière incompatible sur %(prt)s %(slot)s : le travail demande %(req)s, mais la bobine chargée est en %(act)s."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__ams_slot_count__0
+msgid "No AMS (Single Spool)"
+msgstr "Sans AMS (une seule bobine)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__nozzle_material
+msgid "Nozzle Material"
+msgstr "Matière de la buse"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__last_nozzle_temp_c
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__nozzle_temp_c
+msgid "Nozzle Temp (C)"
+msgstr "Température de la buse (°C)"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:182
+msgid "Nozzle mismatch on %(prt)s: job requires %(req)s mm, but printer has %(inst)s mm installed."
+msgstr "Buse incompatible sur %(prt)s : le travail demande %(req)s mm, mais la buse installée est de %(inst)s mm."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:231
+msgid "OK — %.1f / %.1f hrs until scheduled maintenance"
+msgstr "OK — %.1f / %.1f h avant la maintenance planifiée"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__observed_at
+msgid "Observed At"
+msgstr "Relevé le"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__attempt_id
+msgid "Observed Attempt"
+msgstr "Tentative observée"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__last_progress_pct
+msgid "Observed Progress (%)"
+msgstr "Avancement relevé (%)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__operational_state__offline
+msgid "Offline"
+msgstr "Hors ligne"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:383
+msgid "Only Active queue slots can be completed."
+msgstr "Seul un créneau en cours peut être terminé."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:354
+msgid "Only Scheduled queue slots can be started."
+msgstr "Seul un créneau planifié peut être démarré."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__operational_state
+msgid "Operational State"
+msgstr "État opérationnel"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_queue_slot_list
+msgid "Operator Print Queue Board"
+msgstr "File d'impression de l'opérateur"
+
+#. module: alter3d_printer_hub
+#: model:ir.actions.act_window,name:alter3d_printer_hub.action_alter3d_printer_queue_slot
+#: model:ir.ui.menu,name:alter3d_printer_hub.menu_alter3d_printer_queue_board
+msgid "Operator Queue Board"
+msgstr "File d'impression"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__OTHER
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__other
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__OTHER
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__other
+msgid "Other"
+msgstr "Autre"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__ownership_type__owned_fleet
+msgid "Owned Workshop Fleet (N-2 Asset)"
+msgstr "Parc de l'atelier (immobilisation N-2)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__ownership_type
+msgid "Ownership Class"
+msgstr "Type de propriété"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__PA_CF
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__pa_cf
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__PA_CF
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__pa_cf
+msgid "PA-CF"
+msgstr "PA-CF"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__PETG
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__petg
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__PETG
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__petg
+msgid "PETG"
+msgstr "PETG"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__PLA
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__pla
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__PLA
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__pla
+msgid "PLA"
+msgstr "PLA"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__PLA+
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__pla+
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__PLA+
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__pla+
+msgid "PLA+"
+msgstr "PLA+"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__PVA
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__pva
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__PVA
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__pva
+msgid "PVA / Support"
+msgstr "PVA / support"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__operational_state__paused
+msgid "Paused"
+msgstr "En pause"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__payload_hash
+msgid "Payload SHA-256"
+msgstr "SHA-256 du contenu reçu"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:486
+msgid "Physical spool %(spool)s is already loaded in %(prt)s %(lbl)s."
+msgstr "La bobine %(spool)s est déjà chargée dans %(prt)s %(lbl)s."
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_form
+msgid "Place Maintenance Hold"
+msgstr "Bloquer pour maintenance"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__build_plate_cycles
+msgid "Plate Cycles Since Clean"
+msgstr "Cycles depuis le dernier nettoyage"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_queue_slot_form
+msgid "Pre-Flight Check Summary"
+msgstr "Contrôle avant impression"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__preflight_passed
+msgid "Pre-Flight Passed (INT-02)"
+msgstr "Contrôle préalable OK"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__preflight_summary
+msgid "Pre-Flight Report"
+msgstr "Rapport du contrôle préalable"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:346
+msgid "Pre-flight check failed on %s:\n%s"
+msgstr ""
+"Contrôle préalable échoué sur %s :\n"
+"%s"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__attempt_id
+msgid "Print Attempt"
+msgstr "Tentative d'impression"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__job_id
+msgid "Print Job"
+msgstr "Travail d'impression"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_ams_slot__printer_id
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__printer_id
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__printer_id
+msgid "Printer"
+msgstr "Imprimante"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:142
+msgid "Printer %(prt)s is unavailable for scheduling (state=%(st)s, hold=%(hold)s)."
+msgstr "L'imprimante %(prt)s n'est pas disponible pour la planification (état : %(st)s, blocage : %(hold)s)."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:176
+msgid "Printer %s already has an active running job (%s)."
+msgstr "L'imprimante %s a déjà un travail en cours (%s)."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:138
+msgid "Printer %s is a Resale Stock unit (N-2) and cannot be scheduled for production."
+msgstr "L'imprimante %s est un article de stock destiné à la revente (N-2) et ne peut pas être planifiée en production."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:472
+msgid "Printer %s is configured with 0 AMS slots."
+msgstr "L'imprimante %s est configurée avec 0 emplacement AMS."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__code
+msgid "Printer Code"
+msgstr "Code imprimante"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__error_code
+msgid "Printer Error Code"
+msgstr "Code d'erreur de l'imprimante"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__firmware_version
+msgid "Printer Firmware"
+msgstr "Firmware de l'imprimante"
+
+#. module: alter3d_printer_hub
+#: model:ir.actions.act_window,name:alter3d_printer_hub.action_alter3d_printer
+#: model:ir.ui.menu,name:alter3d_printer_hub.menu_alter3d_printer_fleet
+msgid "Printer Fleet"
+msgstr "Parc d'imprimantes"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__printer_model
+msgid "Printer Model"
+msgstr "Modèle d'imprimante"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__name
+msgid "Printer Name"
+msgstr "Nom de l'imprimante"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_queue_slot_form
+msgid "Printer Queue Slot"
+msgstr "Créneau de la file d'impression"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_telemetry_list
+msgid "Printer Telemetry Log"
+msgstr "Journal de télémétrie"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:132
+msgid "Printer is required on queue slot."
+msgstr "L'imprimante est obligatoire sur un créneau de la file."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:489
+msgid "Printer telemetry observations are append-only and cannot be deleted."
+msgstr "Les relevés de télémétrie sont en ajout seul et ne peuvent pas être supprimés."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:486
+msgid "Printer telemetry observations are append-only and cannot be modified."
+msgstr "Les relevés de télémétrie sont en ajout seul et ne peuvent pas être modifiés."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__operational_state__printing
+msgid "Printing"
+msgstr "En impression"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__state__active
+msgid "Printing (Active)"
+msgstr "En impression (actif)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__progress_pct
+msgid "Progress (%)"
+msgstr "Avancement (%)"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:362
+msgid "Queue Print Job %s first so a physical attempt exists."
+msgstr "Mettez d'abord le travail d'impression %s en file pour créer une tentative physique."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__name
+msgid "Queue Ref"
+msgstr "Réf. file"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__state
+msgid "Queue State"
+msgstr "État dans la file"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:159
+msgid "Queue conflict on %(prt)s: overlaps with scheduled/active slot %(other)s (%(s1)s -> %(e1)s)."
+msgstr "Conflit de file sur %(prt)s : chevauchement avec le créneau planifié ou en cours %(other)s (%(s1)s -> %(e1)s)."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:147
+msgid "Queue slot Scheduled End must be strictly after Scheduled Start."
+msgstr "La fin prévue du créneau doit être postérieure à son début prévu."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:222
+msgid "Queue slots must be created in Scheduled state; use Start Slot to activate."
+msgstr "Un créneau doit être créé à l'état Planifié. Utilisez ensuite Démarrer le créneau."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__received_at
+msgid "Received At"
+msgstr "Reçu le"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_form
+msgid "Record Simulated Heartbeat"
+msgstr "Enregistrer un signal de test"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_form
+msgid "Release Maintenance Hold"
+msgstr "Lever le blocage maintenance"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_ams_slot__remaining_grams
+msgid "Remaining (g)"
+msgstr "Restant (g)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__remaining_minutes
+msgid "Remaining (min)"
+msgstr "Restant (min)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__remaining_minutes
+msgid "Remaining Time (min)"
+msgstr "Temps restant (min)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__printer_status
+msgid "Reported Status"
+msgstr "Statut remonté"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__required_material
+msgid "Required Material"
+msgstr "Matière requise"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__required_nozzle_mm
+msgid "Required Nozzle"
+msgstr "Buse requise"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__ownership_type__resale_stock
+msgid "Resale Stock Unit (Not Dispatchable)"
+msgstr "Stock à revendre (non planifiable)"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:223
+msgid "Resale Stock Unit — Not Dispatchable for Workshop Production"
+msgstr "Stock à revendre — non utilisable pour la production de l'atelier"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__operational_state__retired
+msgid "Retired"
+msgstr "Retirée"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_queue_slot_form
+msgid "Run Pre-Flight Check"
+msgstr "Lancer le contrôle préalable"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:227
+msgid "Schedule Threshold: Not Configured (%.1f hrs logged)"
+msgstr "Seuil de maintenance : non configuré (%.1f h enregistrées)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__state__scheduled
+msgid "Scheduled"
+msgstr "Planifié"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__scheduled_end
+msgid "Scheduled End"
+msgstr "Fin prévue"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_form
+msgid "Scheduled Print Queue"
+msgstr "File d'impression planifiée"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__queue_slot_ids
+msgid "Scheduled Queue"
+msgstr "File planifiée"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__scheduled_start
+msgid "Scheduled Start"
+msgstr "Début prévu"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:189
+msgid "Selected AMS slot does not belong to printer %s."
+msgstr "L'emplacement AMS choisi n'appartient pas à l'imprimante %s."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_queue_slot__sequence
+msgid "Sequence"
+msgstr "Ordre"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__serial_number_display
+msgid "Serial Number"
+msgstr "N° de série"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__maintenance_threshold_hours
+msgid "Service Interval Threshold (hrs)"
+msgstr "Intervalle de maintenance (h)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_telemetry__source_mode__simulation
+msgid "Simulation (Phases 0-7)"
+msgstr "Simulation (phases 0-7)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__access_mode__simulation_manual
+msgid "Simulation / Manual Declaration (Phases 0-7 Safe Mode)"
+msgstr "Simulation / saisie manuelle (phases 0-7, mode sécurisé)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_ams_slot__slot_number
+msgid "Slot #"
+msgstr "N° d'emplacement"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__build_plate_type__smooth_pei
+msgid "Smooth PEI / High Temp Plate"
+msgstr "Smooth PEI / High Temp Plate"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer_telemetry__source_mode
+msgid "Source Mode"
+msgstr "Mode source"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__nozzle_material__stainless
+msgid "Stainless Steel"
+msgstr "Acier inoxydable"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__telemetry_state__stale
+msgid "Stale"
+msgstr "Périmée"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__stale_after_seconds
+msgid "Stale Telemetry Threshold (s)"
+msgstr "Délai avant télémétrie périmée (s)"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_queue_slot_form
+msgid "Start Printing Slot"
+msgstr "Démarrer le créneau"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__TPU
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_ams_slot__loaded_material__tpu
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__TPU
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer_queue_slot__required_material__tpu
+msgid "TPU"
+msgstr "TPU"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__target_bed_temp_c
+msgid "Target Bed Temp (C)"
+msgstr "Température plateau cible (°C)"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__target_nozzle_temp_c
+msgid "Target Nozzle Temp (C)"
+msgstr "Température buse cible (°C)"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:225
+msgid "Technician Hold"
+msgstr "Blocage technicien"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__telemetry_state
+msgid "Telemetry Freshness"
+msgstr "Fraîcheur de la télémétrie"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__telemetry_ids
+msgid "Telemetry History"
+msgstr "Historique de télémétrie"
+
+#. module: alter3d_printer_hub
+#: model:ir.ui.menu,name:alter3d_printer_hub.menu_alter3d_printer_telemetry_log
+msgid "Telemetry Log"
+msgstr "Journal de télémétrie"
+
+#. module: alter3d_printer_hub
+#: model:ir.actions.act_window,name:alter3d_printer_hub.action_alter3d_printer_telemetry
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_form
+msgid "Telemetry Observations"
+msgstr "Relevés de télémétrie"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:482
+msgid "Telemetry observations must be ingested through authorized server collectors."
+msgstr "Les relevés de télémétrie doivent passer par les collecteurs serveur autorisés."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__build_plate_type__textured_pei
+msgid "Textured PEI Plate"
+msgstr "Textured PEI Plate"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_list
+msgid "Total Hours"
+msgstr "Total d'heures"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__total_layers
+msgid "Total Layers"
+msgstr "Nombre de couches"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_queue_telemetry.py:246
+msgid "Unauthorized printer queue transition refused (RC-2)."
+msgstr "Changement non autorisé dans la file d'impression refusé (RC-2)."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields.selection,name:alter3d_printer_hub.selection__alter3d_printer__telemetry_state__unknown
+msgid "Unknown (No Telemetry Yet)"
+msgstr "Inconnu (aucune télémétrie)"
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:281
+msgid "Unload spool %s from AMS slot #%s before reducing AMS slot count."
+msgstr "Déchargez la bobine %s de l'emplacement AMS n° %s avant de réduire le nombre d'emplacements AMS."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:293
+msgid "User is not granted access to the printer owning company."
+msgstr "Vous n'avez pas accès à la société propriétaire de cette imprimante."
+
+#. module: alter3d_printer_hub
+#. odoo-python
+#: code:addons/alter3d_printer_hub/models/printer_fleet.py:309
+msgid "Your role is not authorized to perform this printer operation."
+msgstr "Votre rôle ne permet pas cette opération sur l'imprimante."
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__active_job_thumbnail
+msgid "Active Piece Preview"
+msgstr "Aperçu de la pièce en cours"
+
+#. module: alter3d_printer_hub
+#: model:ir.model.fields,field_description:alter3d_printer_hub.field_alter3d_printer__active_job_thumbnail_128
+msgid "Active Piece Thumbnail"
+msgstr "Miniature de la pièce en cours"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_list
+msgid "Preview"
+msgstr "Aperçu"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_kanban
+msgid "Progress:"
+msgstr "Progression :"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_kanban
+msgid "Left:"
+msgstr "Restant :"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_kanban
+msgid "Nozzle:"
+msgstr "Buse :"
+
+#. module: alter3d_printer_hub
+#: model_terms:ir.ui.view,arch_db:alter3d_printer_hub.view_alter3d_printer_kanban
+msgid "Bed:"
+msgstr "Plateau :"

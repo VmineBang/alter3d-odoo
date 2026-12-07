@@ -1,0 +1,38 @@
+{
+  "appId": "dz.alter3d.erp",
+  "appName": "Alter 3D Print",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false,
+    "allowNavigation": [
+      "erp.alter3dprint.com",
+      "alter3dprint.com",
+      "*.alter3dprint.com",
+      "127.0.0.1",
+      "localhost",
+      "10.0.2.2",
+      "*.alter3d.local"
+    ]
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "launchAutoHide": true,
+      "backgroundColor": "#120F17",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#120F17"
+    },
+    "PushNotifications": {
+      "presentationOptions": [
+        "badge",
+        "sound",
+        "alert"
+      ]
+    }
+  }
+}

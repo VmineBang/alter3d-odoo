@@ -1,0 +1,520 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_contacts
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_contacts
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "ALTER3D Legal & B2B"
+msgstr "Infos fiscales (RC / NIF)"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_partner_role
+msgid "ALTER3D Partner Role"
+msgstr "Rôle du partenaire"
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:430
+msgid "Access denied for partner role operation."
+msgstr "Accès refusé : vous ne pouvez pas modifier le rôle d'un partenaire."
+
+#. module: alter3d_contacts
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Algerian Fiscal & Legal IDs"
+msgstr "Identifiants fiscaux algériens"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_ai
+msgid "Article d'Imposition (AI)"
+msgstr "Article d'Imposition (AI)"
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:456
+msgid "B2B Credit Limit cannot be negative."
+msgstr "La limite de crédit B2B ne peut pas être négative."
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_first_source__b2b_outreach
+msgid "B2B Outreach"
+msgstr "Prospection B2B"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_partner_role__contact
+msgid "Contact / Address"
+msgstr "Contact / Adresse"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_credit_hold
+msgid "Credit Hold"
+msgstr "Crédit bloqué"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_credit_limit_dzd
+msgid "Credit Limit (DZD)"
+msgstr "Limite de Crédit (DZD)"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_partner_role__customer
+msgid "Customer"
+msgstr "Client"
+
+#. module: alter3d_contacts
+#: model:ir.actions.act_window,name:alter3d_contacts.action_alter3d_customers
+msgid "Customers (ALTER3D)"
+msgstr "Clients"
+
+#. module: alter3d_contacts
+#: model:ir.ui.menu,name:alter3d_contacts.menu_alter3d_customers
+msgid "Customers (Company-Scoped)"
+msgstr "Clients"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_phone_dup_tag
+msgid "Duplicate Phone Relationship"
+msgstr "Lien entre doublons de téléphone"
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:686
+msgid "Duplicate phone relationship tags apply only to Customer records."
+msgstr "Le lien entre doublons de téléphone ne s'applique qu'aux fiches client."
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_first_source__facebook
+msgid "Facebook"
+msgstr "Facebook"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_phone_dup_tag__family
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Secondary Contact"
+msgstr "Second contact"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_phone_dup_tag__family
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Family"
+msgstr "Second contact"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_first_source
+msgid "First Acquisition Source"
+msgstr "Première source d'acquisition"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_has_phone_duplicate
+msgid "Has Duplicate Phone"
+msgstr "Téléphone en doublon"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_first_source__instagram
+msgid "Instagram"
+msgstr "Instagram"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_partner_role__internal
+msgid "Internal / System"
+msgstr "Interne / Système"
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:603
+msgid "Internal system partners cannot be deleted."
+msgstr "Les partenaires système internes ne peuvent pas être supprimés."
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_has_transactions
+msgid "Locked by Transactions"
+msgstr "Verrouillé par des transactions"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_duplicate_phone_partner_id
+msgid "Matching Phone Customer"
+msgstr "Client avec le même téléphone"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_nif
+msgid "NIF (Tax ID)"
+msgstr "NIF (identifiant fiscal)"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_nis
+msgid "NIS"
+msgstr "NIS"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_phone_normalized
+msgid "Normalized Phone"
+msgstr "Téléphone normalisé"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_vat_normalized
+msgid "Normalized Tax ID / NIF"
+msgstr "NIF normalisé"
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:452
+msgid "OD-02: A Customer record cannot also act as a Supplier. Create a separate Supplier record."
+msgstr "OD-02 : une fiche client ne peut pas être aussi fournisseur. Créez une fiche fournisseur séparée."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:454
+msgid "OD-02: A Supplier record cannot also act as a Customer. Create a separate Customer record."
+msgstr "OD-02 : une fiche fournisseur ne peut pas être aussi client. Créez une fiche client séparée."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:518
+msgid "OD-02: Cannot mix customer_rank onto a Supplier record."
+msgstr "OD-02 : impossible d'attribuer un rang client (customer_rank) à une fiche fournisseur."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:513
+msgid "OD-02: Cannot mix supplier_rank onto a Customer record."
+msgstr "OD-02 : impossible d'attribuer un rang fournisseur (supplier_rank) à une fiche client."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:448
+msgid "OD-02: Child contact role cannot conflict with its parent commercial partner role."
+msgstr "OD-02 : le rôle d'un contact enfant ne peut pas contredire celui de son partenaire commercial parent."
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,help:alter3d_contacts.field_res_partner__alter3d_partner_role
+msgid "OD-02: Strict separation between Customer and Supplier records per company."
+msgstr "OD-02 : séparation stricte des fiches client et fournisseur par société."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:416
+msgid "OD-02: Your role does not have %(op)s access to Customer records."
+msgstr "OD-02 : votre rôle n'a pas l'accès « %(op)s » aux fiches client."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:428
+msgid "OD-02: Your role does not have %(op)s access to Supplier records."
+msgstr "OD-02 : votre rôle n'a pas l'accès « %(op)s » aux fiches fournisseur."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:575
+msgid "Only system administrators may assign internal partner role."
+msgstr "Seuls les administrateurs système peuvent attribuer le rôle de partenaire interne."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:533
+msgid "Only system administrators may create internal system partners."
+msgstr "Seuls les administrateurs système peuvent créer des partenaires système internes."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:402
+msgid "Only system administrators may create or modify internal system partners."
+msgstr "Seuls les administrateurs système peuvent créer ou modifier des partenaires système internes."
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_first_source__other
+msgid "Other"
+msgstr "Autre"
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:483
+msgid "Owning company is mandatory for Customer, Supplier, and Contact records (R-04)."
+msgstr "La société propriétaire est obligatoire pour les clients, fournisseurs et contacts (R-04)."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:492
+msgid "Owning company is mandatory for Customer, Supplier, and Contact records."
+msgstr "La société propriétaire est obligatoire pour les clients, fournisseurs et contacts."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:440
+msgid "Owning company is mandatory for all Customer, Supplier, and Contact records (R-04)."
+msgstr "La société propriétaire est obligatoire pour tous les clients, fournisseurs et contacts (R-04)."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:467
+msgid "PD-3: A Supplier with the same normalized Tax ID / NIF already exists in this company."
+msgstr "PD-3 : un fournisseur avec le même NIF existe déjà dans cette société."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:487
+msgid "Parent partner must have an owning company."
+msgstr "Le partenaire parent doit avoir une société propriétaire."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:659
+msgid "Partner internal reference \"%(ref)s\" must be unique per owning company."
+msgstr "La référence interne « %(ref)s » doit être unique par société propriétaire."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:396
+msgid "Partner owning company is outside your granted companies."
+msgstr "La société propriétaire du partenaire n'est pas dans vos sociétés autorisées."
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_first_source__phone
+msgid "Phone Call"
+msgstr "Appel téléphonique"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_phone_dup_tagged_at
+msgid "Phone Tag Recorded At"
+msgstr "Lien téléphone enregistré le"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_phone_dup_tagged_by
+msgid "Phone Tag Recorded By"
+msgstr "Lien téléphone enregistré par"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_phone_warning
+msgid "Phone Warning"
+msgstr "Alerte téléphone"
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:443
+msgid "R-04: Contact/Address owning company must match its parent record company."
+msgstr "R-04 : la société propriétaire d'un contact ou d'une adresse doit être celle de sa fiche parente."
+
+#. module: alter3d_contacts
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "R-05 Transaction Lock Status"
+msgstr "Verrouillé (historique existant)"
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:611
+msgid "R-05: Cannot delete \"%(name)s\" because transactions already exist."
+msgstr "R-05 : Impossible de supprimer « %(name)s » car des transactions existent déjà."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:605
+msgid "R-05: Cannot delete \"%(name)s\" because transactions already exist. Archive instead."
+msgstr "R-05 : Impossible de supprimer « %(name)s » car des transactions existent déjà. Archivez-le plutôt."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:556
+msgid "R-05: Company is permanently locked once this partner has transactions."
+msgstr "R-05 : la société est verrouillée définitivement dès que ce partenaire a des transactions."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:558
+msgid "R-05: Internal reference code is permanently locked once this partner has transactions."
+msgstr "R-05 : la référence interne est verrouillée définitivement dès que ce partenaire a des transactions."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:560
+msgid "R-05: Partner role cannot change once transactions exist."
+msgstr "R-05 : le rôle du partenaire ne peut plus changer dès qu'il y a des transactions."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:644
+msgid "R-07: Bulk import requires an explicit company_id column or a single active company."
+msgstr "R-07 : l'import en masse exige une colonne company_id ou une seule société active."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:641
+msgid "R-07: Only Operational Owners or Managers may run bulk partner imports."
+msgstr "R-07 : seuls le propriétaire opérationnel ou les responsables peuvent importer des partenaires en masse."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:509
+msgid "R-14: Only Owner, Manager, or Finance can configure Trusted B2B credit limits."
+msgstr "R-14 : seuls le propriétaire, un responsable ou la finance peuvent fixer les limites de crédit des clients B2B de confiance."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:570
+msgid "R-14: Only Owner, Manager, or Finance can modify B2B trust/credit limit."
+msgstr "R-14 : seuls le propriétaire, un responsable ou la finance peuvent modifier la confiance ou la limite de crédit B2B."
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_rc
+msgid "RC (Registre Commerce)"
+msgstr "RC (registre du commerce)"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_first_source__referral
+msgid "Referral"
+msgstr "Recommandation"
+
+#. module: alter3d_contacts
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Release Credit Hold (Owner)"
+msgstr "Débloquer le crédit (propriétaire)"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_phone_dup_tag__same_company
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Same Company"
+msgstr "Même entreprise"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_phone_dup_tag__shared_phone
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Shared Line"
+msgstr "Ligne commune"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_phone_dup_tag__shared_phone
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Shared Phone"
+msgstr "Ligne commune"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_partner_role__supplier
+msgid "Supplier"
+msgstr "Fournisseur"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_supplier_name_warning
+msgid "Supplier Name Warning"
+msgstr "Alerte nom de fournisseur"
+
+#. module: alter3d_contacts
+#: model:ir.actions.act_window,name:alter3d_contacts.action_alter3d_suppliers
+msgid "Suppliers (ALTER3D)"
+msgstr "Fournisseurs"
+
+#. module: alter3d_contacts
+#: model:ir.ui.menu,name:alter3d_contacts.menu_alter3d_suppliers
+msgid "Suppliers (Company-Scoped)"
+msgstr "Fournisseurs"
+
+#. module: alter3d_contacts
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Tagged:"
+msgstr "Lien :"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_first_source__tiktok
+msgid "TikTok"
+msgstr "TikTok"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_transaction_count
+msgid "Transaction Count"
+msgstr "Nombre de transactions"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields,field_description:alter3d_contacts.field_res_partner__alter3d_is_trusted_b2b
+msgid "Trusted B2B Client"
+msgstr "Client B2B de confiance"
+
+#. module: alter3d_contacts
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Trusted B2B Credit (R-14)"
+msgstr "Crédit B2B"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_first_source__walk_in
+msgid "Walk-In / Counter"
+msgstr "Passage / Comptoir"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_first_source__website
+msgid "Website"
+msgstr "Site web"
+
+#. module: alter3d_contacts
+#: model:ir.model.fields.selection,name:alter3d_contacts.selection__res_partner__alter3d_first_source__whatsapp
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:276
+msgid "⚠️ Another supplier in this company shares the name \"%(name)s\"."
+msgstr "Un autre fournisseur de cette société porte déjà le nom « %(name)s »."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:256
+msgid "Phone number already used in this company. Choose a relationship tag."
+msgstr "Numéro déjà utilisé dans cette société. Choisissez le lien entre les contacts."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:252
+msgid "Phone number already used by %(name)s (%(company)s)."
+msgstr "Numéro déjà utilisé par %(name)s (%(company)s)."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:309
+msgid "Phone number already used by %(name)s."
+msgstr "Numéro déjà utilisé par %(name)s."
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:1
+msgid "Next Activity"
+msgstr "Prochaine activité"
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:1
+msgid "Initials"
+msgstr "Initiales"
+
+#. module: alter3d_contacts
+#. odoo-python
+#: code:addons/alter3d_contacts/models/res_partner.py:219
+msgid "Follow up"
+msgstr "Suivi"
+
+#. module: alter3d_contacts
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Launch Ticket"
+msgstr "Ticket de lancement"
+
+#. module: alter3d_contacts
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Second contact or close relative linked to the same phone number."
+msgstr "Second contact ou proche lié au même numéro de téléphone."
+
+#. module: alter3d_contacts
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Two contacts working at the same company using one number."
+msgstr "Deux contacts de la même entreprise utilisant le même numéro."
+
+#. module: alter3d_contacts
+#: model_terms:ir.ui.view,arch_db:alter3d_contacts.view_partner_form_alter3d_contacts
+msgid "Workshop, front-desk, or shared business phone line."
+msgstr "Ligne d'atelier, standard ou numéro professionnel partagé."

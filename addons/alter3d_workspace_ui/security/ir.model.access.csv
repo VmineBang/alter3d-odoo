@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_alter3d_role_profile_core_read,alter3d.role.workspace.profile.core.read,model_alter3d_role_workspace_profile,alter3d_core.group_alter3d_core_user,1,0,0,0
+access_alter3d_role_profile_owner_write,alter3d.role.workspace.profile.owner,model_alter3d_role_workspace_profile,alter3d_security.group_alter3d_owner,1,1,1,0
+access_alter3d_user_dashboard_core,alter3d.user.dashboard.core,model_alter3d_user_dashboard,alter3d_core.group_alter3d_core_user,1,1,1,1
+access_alter3d_dashboard_widget_core,alter3d.dashboard.widget.core,model_alter3d_dashboard_widget,alter3d_core.group_alter3d_core_user,1,1,1,1

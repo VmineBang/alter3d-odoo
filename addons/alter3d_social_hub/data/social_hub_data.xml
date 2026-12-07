@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="seq_alter3d_social_comment" model="ir.sequence">
+            <field name="name">ALTER3D Social Comment &amp; DM</field>
+            <field name="code">alter3d.social.comment</field>
+            <field name="prefix">SOC-</field>
+            <field name="padding">5</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <!-- Default Social Channels explicitly marked On Hold ("En pause") until account credentials are ready -->
+        <record id="social_account_alter_fb_hold" model="alter3d.social.account">
+            <field name="sequence">10</field>
+            <field name="company_id" ref="alter3d_core.company_alter_3d_print_synthetic"/>
+            <field name="platform">facebook</field>
+            <field name="name">Facebook Alter 3D Print (En pause)</field>
+            <field name="handle">@alter3dprint.fb.hold</field>
+            <field name="is_on_hold" eval="True"/>
+            <field name="connection_state">on_hold</field>
+            <field name="connection_error_message">En pause — en attente des accès comptes sociaux</field>
+        </record>
+
+        <record id="social_account_alter_ig_hold" model="alter3d.social.account">
+            <field name="sequence">20</field>
+            <field name="company_id" ref="alter3d_core.company_alter_3d_print_synthetic"/>
+            <field name="platform">instagram</field>
+            <field name="name">Instagram Alter 3D Print (En pause)</field>
+            <field name="handle">@alter3dprint.ig.hold</field>
+            <field name="is_on_hold" eval="True"/>
+            <field name="connection_state">on_hold</field>
+            <field name="connection_error_message">En pause — en attente des accès comptes sociaux</field>
+        </record>
+
+        <record id="social_account_alter_msg_hold" model="alter3d.social.account">
+            <field name="sequence">30</field>
+            <field name="company_id" ref="alter3d_core.company_alter_3d_print_synthetic"/>
+            <field name="platform">messenger</field>
+            <field name="name">Messenger Alter 3D Print (En pause)</field>
+            <field name="handle">@alter3dprint.msg.hold</field>
+            <field name="is_on_hold" eval="True"/>
+            <field name="connection_state">on_hold</field>
+            <field name="connection_error_message">En pause — en attente des accès comptes sociaux</field>
+        </record>
+
+        <record id="social_account_alter_tg_hold" model="alter3d.social.account">
+            <field name="sequence">40</field>
+            <field name="company_id" ref="alter3d_core.company_alter_3d_print_synthetic"/>
+            <field name="platform">telegram</field>
+            <field name="name">Telegram Alter 3D Print (En pause)</field>
+            <field name="handle">@alter3dprint.tg.hold</field>
+            <field name="is_on_hold" eval="True"/>
+            <field name="connection_state">on_hold</field>
+            <field name="connection_error_message">En pause — en attente des accès comptes sociaux</field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,1707 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_whatsapp
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_partner_form_inherit_alter3d_whatsapp
+msgid "1-Click Enable Order Updates"
+msgstr "Activer les notifications de commande en 1 clic"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_partner_form_inherit_alter3d_whatsapp
+msgid "1-Click STOP Opt-Out"
+msgstr "Désinscription en 1 clic (STOP)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__alert_type__print_failed
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_owner_alert__alert_type__print_failed
+msgid "3D Print Attempt Failed"
+msgstr "Échec de la tentative d'impression 3D"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__print_finished
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__print_finished
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__print_finished
+msgid "3D Print Finished (§34.2)"
+msgstr "Impression 3D terminée (§34.2)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__print_job_id
+msgid "3D Print Job"
+msgstr "Travail d'impression 3D"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__print_nearly_finished
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__print_nearly_finished
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__print_nearly_finished
+msgid "3D Print Nearly Finished (§34.2)"
+msgstr "Impression 3D presque terminée (§34.2)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__print_started
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__print_started
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__print_started
+msgid "3D Print Started (§34.2)"
+msgstr "Impression 3D démarrée (§34.2)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__alert_type__deposit_or_credit_hold
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_owner_alert__alert_type__deposit_or_credit_hold
+msgid "50% Deposit / Unpaid Credit Hold Escalation"
+msgstr "Escalade acompte 50 % / blocage crédit impayé"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_form
+msgid "A4 / A6 / Bordereau PDF"
+msgstr "A4 / A6 / bordereau PDF"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__attachment_kind__pdf_a4
+msgid "A4 Document PDF"
+msgstr "Document PDF A4"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__attachment_kind__pdf_a6
+msgid "A6 Receipt / Bordereau PDF"
+msgstr "Reçu A6 / bordereau PDF"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__attachment_kind__voice_ogg_opus
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_form
+msgid "AI / Staff Voice Note (.ogg/opus Vocaux)"
+msgstr "Note vocale IA / équipe (vocaux .ogg/opus)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_template_form
+msgid "AI-01 Human Cadence & Media"
+msgstr "AI-01 Cadence humaine et médias"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:717
+msgid "AI-01: AI Voice Note requires human approval or a verified template before send."
+msgstr "AI-01 : une note vocale IA nécessite une validation humaine ou un modèle vérifié avant l'envoi."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:222
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:230
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:243
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:591
+msgid "AI-01: Human typing delay must be between 4 and 12 seconds."
+msgstr "AI-01 : le délai de frappe humaine doit être compris entre 4 et 12 secondes."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,help:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__typing_delay_sec
+#: model:ir.model.fields,help:alter3d_whatsapp.field_alter3d_whatsapp_template__typing_delay_sec
+msgid "AI-01: Simulated human typing/recording delay between 4 and 12 seconds to reduce WhatsApp ban risk."
+msgstr "AI-01 : délai simulé de frappe ou d'enregistrement entre 4 et 12 secondes, pour limiter le risque de bannissement WhatsApp."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:715
+msgid "AI-01: Voice note duration must be > 0s and <= 300s."
+msgstr "AI-01 : la durée d'une note vocale doit être supérieure à 0 s et inférieure ou égale à 300 s."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:713
+msgid "AI-01: Voice notes (vocaux) must declare OGG/Opus MIME metadata."
+msgstr "AI-01 : les notes vocales (vocaux) doivent déclarer le type MIME OGG/Opus."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:711
+msgid "AI-01: Voice notes (vocaux) must use .ogg or .opus container extension."
+msgstr "AI-01 : les notes vocales (vocaux) doivent avoir l'extension .ogg ou .opus."
+
+#. module: alter3d_whatsapp
+#: model:ir.model,name:alter3d_whatsapp.model_alter3d_whatsapp_session
+msgid "ALTER3D Evolution API WhatsApp Session"
+msgstr "Session WhatsApp Evolution API ALTER3D"
+
+#. module: alter3d_whatsapp
+#: model:ir.model,name:alter3d_whatsapp.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_whatsapp.model_alter3d_owner_alert
+msgid "ALTER3D PRO-07 Dual-Owner Push & WhatsApp Escalation"
+msgstr "Alerte push et WhatsApp aux propriétaires"
+
+#. module: alter3d_whatsapp
+#: model:ir.model,name:alter3d_whatsapp.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_whatsapp.model_alter3d_whatsapp_template
+msgid "ALTER3D Transactional WhatsApp Template"
+msgstr "Modèle WhatsApp transactionnel ALTER3D"
+
+#. module: alter3d_whatsapp
+#: model:ir.model,name:alter3d_whatsapp.model_alter3d_whatsapp_message
+msgid "ALTER3D WhatsApp Message & Durable Outbox"
+msgstr "Message WhatsApp et boîte d'envoi durable ALTER3D"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__api_key_masked
+msgid "API Key Status"
+msgstr "Statut de la clé API"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_owner_alert_form
+msgid "Acknowledge Alert (Owner)"
+msgstr "Prendre en compte l'alerte (propriétaire)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__approved_at
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__approved_at
+msgid "Acknowledged At"
+msgstr "Prise en compte le"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__approved_by
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__approved_by
+msgid "Acknowledged By (Owner)"
+msgstr "Prise en compte par (propriétaire)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__state__acknowledged
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_owner_alert__state__acknowledged
+msgid "Acknowledged by Owner"
+msgstr "Prise en compte par le propriétaire"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__active
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__active
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__state__draft
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_owner_alert__state__draft
+msgid "Active / Escalated"
+msgstr "Actif / Escaladé"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_session__line_slot__extra
+msgid "Additional Line"
+msgstr "Ligne supplémentaire"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/owner_alert.py:282
+msgid "Alert %s is already acknowledged or closed."
+msgstr "L'alerte %s est déjà prise en compte ou clôturée."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__name
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__name
+msgid "Alert Ref"
+msgstr "Réf. alerte"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__voice_tts_engine__ar_dz_tts
+msgid "Algerian ar-DZ TTS"
+msgstr "TTS arabe algérien (ar-DZ)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__amount_dzd
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__amount_dzd
+msgid "Amount / Exposure (DA)"
+msgstr "Montant / Exposition (DA)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_template_form
+msgid "Approve & Enable Template (Owner)"
+msgstr "Approuver et activer le modèle (propriétaire)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__approved_at
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__approved_at
+msgid "Approved At"
+msgstr "Approuvé le"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__approved_by
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__approved_by
+msgid "Approved By (Owner)"
+msgstr "Approuvé par (propriétaire)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__revision_sha256
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__revision_sha256
+msgid "Approved Content SHA-256"
+msgstr "SHA-256 du contenu approuvé"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__voice_tts_engine__elevenlabs_approved
+msgid "Approved Voice Clone"
+msgstr "Clone vocal approuvé"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__language__ar
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_partner__alter3d_wa_language__ar
+msgid "Arabe"
+msgstr "Arabe"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__body_ar
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__body_ar
+msgid "Arabic Body (العربية)"
+msgstr "Texte en arabe (العربية)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_template_form
+msgid "Arabic Template Body (العربية)"
+msgstr "Texte du modèle en arabe (العربية)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__supports_pdf_attachment
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__supports_pdf_attachment
+msgid "Attach A4/A6/Bordereau PDF"
+msgstr "Joindre le bordereau PDF (A4/A6)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__attachment_kind
+msgid "Attachment Kind"
+msgstr "Type de pièce jointe"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__attachment_sha256
+msgid "Attachment SHA-256"
+msgstr "SHA-256 de la pièce jointe"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:730
+msgid "Attachment must belong to the message owning company."
+msgstr "La pièce jointe doit appartenir à la société du message."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:1107
+msgid "Book the shipment and obtain a tracking code before sending WhatsApp tracking."
+msgstr "Réservez l'expédition et obtenez un code de suivi avant d'envoyer le suivi par WhatsApp."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:253
+msgid "Both French and Arabic template bodies are mandatory before approval."
+msgstr "Les textes du modèle en français et en arabe sont obligatoires avant la validation."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__is_broadcast
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__is_broadcast
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__is_broadcast
+msgid "Broadcast (Locked OFF)"
+msgstr "Diffusion de masse (verrouillée sur OFF)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__line_slot
+msgid "Business Line Slot"
+msgstr "Emplacement de l'activité"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_owner_alert__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_form
+msgid "Channel & R-21 Policy"
+msgstr "Canal et règles d'envoi"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__company_id
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__company_id
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__company_id
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__inbound_link_state__conflict
+msgid "Conflict"
+msgstr "Conflit"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_partner__alter3d_wa_link_state__conflict
+msgid "Conflict (Conflit)"
+msgstr "Conflit"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_session__session_state__connected
+msgid "Connected (Ready)"
+msgstr "Connecté (prêt)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__message_category
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__message_category
+msgid "Consent Category"
+msgstr "Catégorie de consentement"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__shipment_id
+msgid "Courier Shipment"
+msgstr "Expédition transporteur"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__severity__critical
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_owner_alert__severity__critical
+msgid "Critical"
+msgstr "Critique"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:578
+msgid "Cross-company WhatsApp action refused."
+msgstr "Action WhatsApp inter-sociétés refusée."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:643
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:673
+msgid "Cross-company WhatsApp recipient link is forbidden."
+msgstr "Le lien d'un destinataire WhatsApp d'une autre société est interdit."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:413
+msgid "Cross-company WhatsApp session selection is forbidden."
+msgstr "La sélection d'une session WhatsApp d'une autre société est interdite."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__currency_id
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__partner_id
+msgid "Customer / Contact"
+msgstr "Client / Contact"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_partner_form_inherit_alter3d_whatsapp
+msgid "Customer WhatsApp Link & Language"
+msgstr "Lien WhatsApp et langue du client"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:671
+msgid "Customer contact does not exist."
+msgstr "Le contact client n'existe pas."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__is_default
+msgid "Default Company Session"
+msgstr "Session par défaut de la société"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__state__delivered
+msgid "Delivered"
+msgstr "Livré"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__delivered_at
+msgid "Delivered At"
+msgstr "Livré le"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_form
+msgid "Delivery & Idempotency"
+msgstr "Livraison et idempotence"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__idempotency_key
+msgid "Delivery Idempotency Key"
+msgstr "Clé d'idempotence de la livraison"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__state
+msgid "Delivery State"
+msgstr "État de la livraison"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__approval_received
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__approval_received
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__approval_received
+msgid "Design Approval Confirmed (§34.2)"
+msgstr "Validation de la conception confirmée (§34.2)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__devis_sent
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__devis_sent
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__devis_sent
+msgid "Devis / Quotation Sent (R-21)"
+msgstr "Devis envoyé"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:347
+msgid "Direct WhatsApp session state mutation refused (RC-2)."
+msgstr "Modification directe de l'état de la session WhatsApp refusée (RC-2)."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:564
+msgid "Direct modification of WhatsApp delivery state is forbidden (RC-2)."
+msgstr "La modification directe de l'état de livraison WhatsApp est interdite (RC-2)."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:791
+msgid "Direct modification of WhatsApp delivery state or metadata is forbidden (RC-2)."
+msgstr "La modification directe de l'état ou des métadonnées de livraison WhatsApp est interdite (RC-2)."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:376
+msgid "Direct modification of WhatsApp session state is forbidden; use session actions."
+msgstr "La modification directe de l'état de la session WhatsApp est interdite ; utilisez les actions de la session."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__direction
+msgid "Direction"
+msgstr "Direction"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_template_form
+msgid "Disable Family"
+msgstr "Désactiver la famille"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__state__disabled
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__state__disabled
+msgid "Disabled (Désactivé)"
+msgstr "Désactivé"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_session__session_state__disconnected
+msgid "Disconnected"
+msgstr "Déconnecté"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_form
+msgid "Dispatch via Evolution / Dry-Run"
+msgstr "Envoyer via Evolution / simulation"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_owner_alert_form
+msgid "Dispatched Owner WhatsApp Alerts"
+msgstr "Alertes WhatsApp envoyées aux propriétaires"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:793
+msgid "Dispatched or received WhatsApp messages are immutable audit records."
+msgstr "Les messages WhatsApp envoyés ou reçus sont des traces d'audit non modifiables."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__record_ref
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__record_ref
+msgid "Document / Asset Ref"
+msgstr "Réf. document / actif"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__state__draft
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__state__draft
+msgid "Draft (Brouillon)"
+msgstr "Brouillon"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_session__transport_mode__simulation
+msgid "Dry-Run / Simulation (Zero Live Sends)"
+msgstr "Simulation (aucun envoi réel)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_owner_alert_form
+msgid "Dual-Owner Push & WhatsApp Fan-Out (R-01 / PRO-07)"
+msgstr "Notification aux propriétaires"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_session_form
+msgid "Enter Post-Restore Quarantine"
+msgstr "Passer en quarantaine après restauration"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_mold_job_form_inherit_alter3d_pro07
+msgid "Escalate 50% Deposit Hold (PRO-07)"
+msgstr "Alerter blocage acompte 50 %"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_sale_order_form_inherit_alter3d_whatsapp
+msgid "Escalate Hold to Owners (PRO-07)"
+msgstr "Alerter les propriétaires"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_owner_alert_form
+msgid "Escalation Context"
+msgstr "Contexte de l'escalade"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__idempotency_key
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__idempotency_key
+msgid "Escalation Idempotency Key"
+msgstr "Clé d'idempotence de l'escalade"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__alert_type
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__alert_type
+msgid "Escalation Type (PRO-07)"
+msgstr "Type d'alerte"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__template_family
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__template_family
+msgid "Event Family (R-21)"
+msgstr "Type d'événement"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__is_family_enabled
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__is_family_enabled
+msgid "Event Switch Enabled"
+msgstr "Interrupteur de l'événement activé"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_session__provider_mode__evolution_baileys
+msgid "Evolution API (WhatsApp Web / Baileys)"
+msgstr "Evolution API (WhatsApp Web / Baileys)"
+
+#. module: alter3d_whatsapp
+#: model:ir.actions.act_window,name:alter3d_whatsapp.action_alter3d_whatsapp_sessions
+#: model:ir.ui.menu,name:alter3d_whatsapp.menu_alter3d_whatsapp_sessions
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_session_list
+msgid "Evolution API Sessions"
+msgstr "Sessions Evolution API"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_session_form
+msgid "Evolution API WhatsApp Session"
+msgstr "Session WhatsApp Evolution API"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__api_base_url
+msgid "Evolution Base URL"
+msgstr "URL de base Evolution"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__api_key_secret
+msgid "Evolution Global/Instance API Key"
+msgstr "Clé API Evolution (globale ou d'instance)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_session_form
+msgid "Evolution Instance (Baileys Mode)"
+msgstr "Instance Evolution (mode Baileys)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__instance_name
+msgid "Evolution Instance Name"
+msgstr "Nom de l'instance Evolution"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__instance_token_secret
+msgid "Evolution Instance Token"
+msgstr "Jeton de l'instance Evolution"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__provider_message_id
+msgid "Evolution Message ID"
+msgstr "ID du message Evolution"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__session_id
+msgid "Evolution Session"
+msgstr "Session Evolution"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:728
+msgid "FD-8: Cannot dispatch a public or token-shared attachment over WhatsApp."
+msgstr "FD-8 : impossible d'envoyer par WhatsApp une pièce jointe publique ou partagée par jeton."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__state__failed
+msgid "Failed"
+msgstr "Échec"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__alert_type__spool_depleted_0g
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_owner_alert__alert_type__spool_depleted_0g
+msgid "Filament Spool Depleted (0g) / Material Hold"
+msgstr "Bobine de filament épuisée (0 g) / matière bloquée"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__language__fr
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_partner__alter3d_wa_language__fr
+msgid "Français"
+msgstr "Français"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__body_fr
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__body_fr
+msgid "French Body (Français)"
+msgstr "Texte en français (Français)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_template_form
+msgid "French Template Body ({customer_name}, {order_number}, {tracking_number}, {amount})"
+msgstr "Texte du modèle en français ({customer_name}, {order_number}, {tracking_number}, {amount})"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_partner__alter3d_wa_transactional_consent__granted
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_users__alter3d_wa_transactional_consent__granted
+msgid "Granted (Order Updates Enabled)"
+msgstr "Accordé (notifications de commande activées)"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:832
+msgid "HI-01: Attachment SHA-256 hash changed since queuing; dispatch refused."
+msgstr "HI-01 : le hachage SHA-256 de la pièce jointe a changé depuis la mise en file ; envoi refusé."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__voice_human_approved
+msgid "Human Approved Voice / Template"
+msgstr "Voix / modèle validé par un humain"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__voice_tts_engine__human_recorded
+msgid "Human Recorded"
+msgstr "Enregistré par un humain"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__typing_delay_sec
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__typing_delay_sec
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__typing_delay_sec
+msgid "Human Typing Delay (4–12s)"
+msgstr "Délai de frappe humaine (4–12 s)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__direction__inbound
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_search
+msgid "Inbound"
+msgstr "Entrant"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__inbound_reply
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__inbound_reply
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__inbound_reply
+msgid "Inbound Customer Message"
+msgstr "Message client entrant"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__inbound_link_state
+msgid "Inbound Link Resolution"
+msgstr "Rattachement du message entrant"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:753
+msgid "Inbound messages can only be ingested through the verified Evolution webhook."
+msgstr "Les messages entrants ne peuvent être reçus que par le webhook Evolution vérifié."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:1061
+msgid "Internal Print Jobs without a Customer do not send customer WhatsApp updates."
+msgstr "Les travaux d'impression internes sans client n'envoient aucune notification WhatsApp client."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:503
+msgid "Invalid JSON webhook payload."
+msgstr "Charge utile JSON du webhook invalide."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__is_voice_note
+msgid "Is .ogg/opus Voice Note (Vocaux)"
+msgstr "Note vocale .ogg/opus (vocaux)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__language
+msgid "Language"
+msgstr "Langue"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__last_error_redacted
+msgid "Last Error (Redacted)"
+msgstr "Dernière erreur (masquée)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_session__line_slot__line_1_owner
+msgid "Line 1 — Co-Founder 1 (Primary)"
+msgstr "Ligne 1 — Cofondateur 1 (principal)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_session__line_slot__line_2_partner
+msgid "Line 2 — Co-Founder 2 (Partner)"
+msgstr "Ligne 2 — Cofondateur 2 (partenaire)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__inbound_link_state__linked
+msgid "Linked"
+msgstr "Lié"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_partner__alter3d_wa_link_state__linked
+msgid "Linked (Lié)"
+msgstr "Lié"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:726
+msgid "Linked attachment does not exist."
+msgstr "La pièce jointe liée n'existe pas."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_session__transport_mode__live
+msgid "Live Evolution API"
+msgstr "Evolution API en réel"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:840
+msgid "Live Evolution API dispatch is not authorized."
+msgstr "L'envoi réel via Evolution API n'est pas autorisé."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__voice_tts_engine__f5_tts_local
+msgid "Local F5-TTS"
+msgstr "F5-TTS local"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,help:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__is_family_enabled
+#: model:ir.model.fields,help:alter3d_whatsapp.field_alter3d_whatsapp_template__is_family_enabled
+msgid "Master §34.3 & PH-TD-05: Per-family automation switch."
+msgstr "Master §34.3 et PH-TD-05 : interrupteur d'automatisation par famille."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__rendered_body
+msgid "Message Body"
+msgstr "Texte du message"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__message_category
+msgid "Message Category"
+msgstr "Catégorie du message"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__name
+msgid "Message Ref"
+msgstr "Réf. message"
+
+#. module: alter3d_whatsapp
+#: model:ir.ui.menu,name:alter3d_whatsapp.menu_alter3d_whatsapp_messages
+msgid "Messages & Vocaux"
+msgstr "Messages et notes vocales"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_partner__alter3d_wa_phone_normalized
+msgid "Normalized WhatsApp Phone"
+msgstr "Téléphone WhatsApp normalisé"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__notified_owner_ids
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__notified_owner_ids
+msgid "Notified Operational Owners (R-01)"
+msgstr "Propriétaires notifiés"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__voice_mime_type__audio/ogg;_codecs=opus
+msgid "OGG/Opus Voice Note (audio/ogg; codecs=opus)"
+msgstr "Note vocale OGG/Opus (audio/ogg; codecs=opus)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,help:alter3d_whatsapp.field_alter3d_whatsapp_session__provider_mode
+msgid "OWNER-WHATSAPP-EVOLUTION: Meta Official Cloud API is explicitly rejected; Evolution Baileys is used."
+msgstr "OWNER-WHATSAPP-EVOLUTION : l'API Cloud officielle de Meta est explicitement refusée ; Evolution Baileys est utilisé."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:365
+msgid "Only Operational Owners or Managers may create WhatsApp sessions."
+msgstr "Seuls les propriétaires opérationnels ou les responsables peuvent créer des sessions WhatsApp."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:390
+msgid "Only Operational Owners or Managers may update WhatsApp sessions."
+msgstr "Seuls les propriétaires opérationnels ou les responsables peuvent modifier des sessions WhatsApp."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:807
+msgid "Only Outbound messages can be dispatched."
+msgstr "Seuls les messages sortants peuvent être envoyés."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_partner__alter3d_wa_opt_out_keyword
+msgid "Opt-Out Keyword"
+msgstr "Mot-clé de désinscription"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_partner__alter3d_wa_opt_out_at
+msgid "Opted Out At"
+msgstr "Désinscrit le"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__voice_mime_type__audio/opus
+msgid "Opus Stream (audio/opus)"
+msgstr "Flux Opus (audio/opus)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__order_ready
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__order_ready
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__order_ready
+msgid "Order Ready for Pickup / Dispatch (R-21)"
+msgstr "Commande prête"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__order_received
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__order_received
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__order_received
+msgid "Order Received (§34.2)"
+msgstr "Commande reçue (§34.2)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_partner__alter3d_wa_transactional_consent
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_users__alter3d_wa_transactional_consent
+msgid "Order Updates Consent (R-21)"
+msgstr "Accord suivi commande"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__direction__outbound
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_search
+msgid "Outbound"
+msgstr "Sortant"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:756
+msgid "Outbound WhatsApp messages must be created in Queued state (RC-2)."
+msgstr "Les messages WhatsApp sortants doivent être créés à l'état En file d'attente (RC-2)."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_purchase_order__alter3d_pro07_alert_count
+msgid "Owner Alerts (PRO-07)"
+msgstr "Alertes"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__state__approved
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__state__approved
+msgid "Owner Approved (Actif)"
+msgstr "Validé par le propriétaire (actif)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__live_authorized
+msgid "Owner Authorized Live Pairing"
+msgstr "Appairage réel autorisé par le propriétaire"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__whatsapp_message_ids
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__whatsapp_message_ids
+msgid "Owner WhatsApp Dispatches"
+msgstr "Envois WhatsApp aux propriétaires"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_session_form
+msgid "Owner-Only Evolution & Webhook HMAC Secrets"
+msgstr "Secrets Evolution et HMAC du webhook (propriétaire uniquement)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__push_owner_count
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__push_owner_count
+msgid "Owners Push-Notified"
+msgstr "Propriétaires notifiés par push"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__wa_dispatched_count
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__wa_dispatched_count
+msgid "Owners WhatsApp-Notified"
+msgstr "Propriétaires notifiés par WhatsApp"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:400
+msgid "P13-01: Live Evolution API mode requires Operational Owner authorization and API key."
+msgstr "P13-01 : le mode Evolution API réel exige l'autorisation d'un propriétaire opérationnel et une clé API."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:683
+msgid "P13-02 / R-21: Customer transactional WhatsApp consent must be Granted before sending order updates."
+msgstr "P13-02 / R-21 : le consentement WhatsApp transactionnel du client doit être accordé avant l'envoi des notifications de commande."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:665
+msgid "P13-02 / R-21: Outbound customer WhatsApp messages require a linked company Customer with Granted transactional consent."
+msgstr "P13-02 / R-21 : les messages WhatsApp sortants exigent un client de la société lié, avec un consentement transactionnel accordé."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:697
+msgid "P13-02 / R-21: Recipient phone belongs to a company contact without Granted WhatsApp consent or on the STOP opt-out list; send refused."
+msgstr "P13-02 / R-21 : le téléphone du destinataire appartient à un contact de la société sans consentement WhatsApp accordé, ou figure sur la liste de désinscription STOP ; envoi refusé."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:722
+msgid "P13-04: PDF attachment kind requires a linked private ir.attachment record."
+msgstr "P13-04 : une pièce jointe PDF exige un enregistrement ir.attachment privé lié."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:598
+msgid "P13-04: WhatsApp session is in Post-Restore Quarantine; Operational Owner must release it before sending."
+msgstr "P13-04 : la session WhatsApp est en quarantaine après restauration ; un propriétaire opérationnel doit la libérer avant l'envoi."
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_form
+msgid "PDF Attachment & .ogg/opus Vocaux (AI-01)"
+msgstr "Pièce jointe PDF et vocaux .ogg/opus (AI-01)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_owner_alert_form
+msgid "PRO-07 Dual-Owner Escalation"
+msgstr "Alerte propriétaires"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_owner_alert_list
+msgid "PRO-07 Dual-Owner Escalations"
+msgstr "Alertes propriétaires"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__owner_approval_alert
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__owner_approval_alert
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__owner_approval_alert
+msgid "PRO-07 Operational Owner Instant Alert"
+msgstr "Alerte propriétaire"
+
+#. module: alter3d_whatsapp
+#: model:ir.actions.act_window,name:alter3d_whatsapp.action_alter3d_owner_alerts
+#: model:ir.ui.menu,name:alter3d_whatsapp.menu_alter3d_owner_alerts
+msgid "PRO-07 Owner Escalations"
+msgstr "Alertes"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:637
+msgid "PRO-07: owner_approval_alert recipient must be an active Operational Owner of the company."
+msgstr "PRO-07 : le destinataire d'owner_approval_alert doit être un propriétaire opérationnel actif de la société."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:624
+msgid "PRO-07: owner_approval_alert requires a target Operational Owner (owner_user_id)."
+msgstr "PRO-07 : owner_approval_alert exige un propriétaire opérationnel cible (owner_user_id)."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__payment_reminder
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__payment_reminder
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__payment_reminder
+msgid "Payment Balance Reminder (§34.2)"
+msgstr "Rappel de solde à payer (§34.2)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__payment_verification
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__payment_verification
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__payment_verification
+msgid "Payment Verification Update (§34.2)"
+msgstr "Mise à jour de la vérification du paiement (§34.2)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_purchase_order_form_inherit_alter3d_pro07
+msgid "Ping Both Owners (PRO-07)"
+msgstr "Alerter les propriétaires"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__evolution_release_pin
+msgid "Pinned Evolution Release"
+msgstr "Version Evolution figée"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_session__session_state__quarantined_post_restore
+msgid "Post-Restore Quarantine (Outbox Paused)"
+msgstr "Quarantaine après restauration (boîte d'envoi en pause)"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:1059
+msgid "Print Job must be Ready before sending the Order Ready WhatsApp update."
+msgstr "Le travail d'impression doit être prêt avant l'envoi de la notification WhatsApp « Commande prête »."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__document_attachment_id
+msgid "Private PDF / Media Attachment"
+msgstr "PDF / média privé en pièce jointe"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__is_promotional
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__is_promotional
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__is_promotional
+msgid "Promotional (Locked OFF)"
+msgstr "Promotionnel (verrouillé sur OFF)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_partner__alter3d_wa_promotional_consent
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_users__alter3d_wa_promotional_consent
+msgid "Promotional Consent (Locked OFF)"
+msgstr "Consentement promotionnel (verrouillé sur OFF)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__promotions_locked_off
+msgid "Promotions Strictly OFF (R-21)"
+msgstr "Promotions désactivées"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:706
+msgid "Provide a valid customer WhatsApp or phone number before linking WhatsApp."
+msgstr "Renseignez un numéro WhatsApp ou de téléphone client valide avant de lier WhatsApp."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__provider_mode
+msgid "Provider Engine"
+msgstr "Moteur du fournisseur"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__alert_type__po_high_value
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_owner_alert__alert_type__po_high_value
+msgid "Purchase Order >= 100,000 DA TTC Approval Needed"
+msgstr "Validation requise pour un bon de commande fournisseur ≥ 100 000 DA TTC"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__push_dispatched
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__push_dispatched
+msgid "Push Sent (APP-01)"
+msgstr "Push envoyé (APP-01)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_session__session_state__qr_pending
+msgid "QR Pairing Pending"
+msgstr "Appairage QR en attente"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__quarantine_released_at
+msgid "Quarantine Released At"
+msgstr "Quarantaine levée le"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__quarantine_released_by
+msgid "Quarantine Released By"
+msgstr "Quarantaine levée par"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__state__queued
+msgid "Queued (Outbox)"
+msgstr "En file d'envoi"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:645
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:679
+msgid "R-21 / P13-05: Contact has opted out (STOP / Refused); WhatsApp dispatch is blocked."
+msgstr "R-21 / P13-05 : le contact s'est désinscrit (STOP / refusé) ; l'envoi WhatsApp est bloqué."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:659
+msgid "R-21 / P13-05: Recipient phone is registered on the company STOP opt-out list; send refused."
+msgstr "R-21 / P13-05 : le téléphone du destinataire figure sur la liste de désinscription STOP de la société ; envoi refusé."
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_session_form
+msgid "R-21 Ban Protection & Masked Status"
+msgstr "Protection anti-blocage et statut"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_partner_form_inherit_alter3d_whatsapp
+msgid "Order Updates & STOP Opt-Out"
+msgstr "Suivi commande et STOP"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:606
+msgid "R-21: Cannot send WhatsApp messages to a STOP opted-out recipient."
+msgstr "R-21 : impossible d'envoyer des messages WhatsApp à un destinataire désinscrit (STOP)."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,help:alter3d_whatsapp.field_alter3d_whatsapp_session__promotions_locked_off
+msgid "R-21: Promotional & broadcast messaging is permanently locked OFF to prevent WhatsApp bans."
+msgstr "Les messages promotionnels et diffusions de masse restent désactivés pour éviter tout blocage WhatsApp."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:653
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:662
+msgid "R-21: Promotional WhatsApp consent is permanently locked OFF."
+msgstr "R-21 : le consentement WhatsApp promotionnel est verrouillé définitivement sur OFF."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:354
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:372
+msgid "R-21: Promotional WhatsApp messages are strictly locked OFF and cannot be enabled."
+msgstr "R-21 : les messages WhatsApp promotionnels sont strictement verrouillés sur OFF et ne peuvent pas être activés."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:602
+msgid "R-21: Session promotional lock violation."
+msgstr "R-21 : violation du verrou promotionnel de la session."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:242
+msgid "RC-4: Evolution API & webhook secrets are restricted strictly to Operational Owners."
+msgstr "RC-4 : les secrets Evolution API et du webhook sont réservés aux propriétaires opérationnels."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:317
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:322
+msgid "RC-4: Filtering aggregates on Evolution secret fields is forbidden."
+msgstr "RC-4 : le filtrage des agrégats sur les champs secrets Evolution est interdit."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:312
+msgid "RC-4: Grouping or aggregating Evolution secret fields is forbidden."
+msgstr "RC-4 : le regroupement ou l'agrégation des champs secrets Evolution est interdit."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:294
+msgid "RC-4: Ordering by Evolution secret fields is forbidden."
+msgstr "RC-4 : le tri sur les champs secrets Evolution est interdit."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:270
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:278
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:282
+msgid "RC-4: Searching or filtering on Evolution secret fields is forbidden."
+msgstr "RC-4 : la recherche ou le filtrage sur les champs secrets Evolution est interdit."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__state__received
+msgid "Received (Inbound)"
+msgstr "Reçu (entrant)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_form
+msgid "Recipient & Linked Documents"
+msgstr "Destinataire et documents liés"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__recipient_phone_masked
+msgid "Recipient (Masked)"
+msgstr "Destinataire (masqué)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__owner_user_id
+msgid "Recipient Owner (PRO-07)"
+msgstr "Propriétaire destinataire"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__summary
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__summary
+msgid "Redacted Escalation Summary"
+msgstr "Résumé de l'escalade (masqué)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_owner_alert_form
+msgid "Redacted Summary"
+msgstr "Résumé (masqué)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_partner__alter3d_wa_transactional_consent__refused
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_users__alter3d_wa_transactional_consent__refused
+msgid "Refused / STOP Opt-Out"
+msgstr "Refusé / désinscrit STOP"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_session_form
+msgid "Release Quarantine (Owner)"
+msgstr "Lever la quarantaine (propriétaire)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_form
+msgid "Rendered Transactional Message"
+msgstr "Message transactionnel généré"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__retry_count
+msgid "Retries"
+msgstr "Tentatives"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__version_no
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__version_no
+msgid "Revision #"
+msgstr "N° de révision"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__state
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__state
+msgid "Revision State"
+msgstr "État de la révision"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_partner__alter3d_wa_opt_out
+msgid "STOP Opt-Out Active"
+msgstr "Désinscription STOP active"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:837
+msgid "Safety block: Live Evolution HTTP calls are disabled during automated tests."
+msgstr "Blocage de sécurité : les appels HTTP réels vers Evolution sont désactivés pendant les tests automatisés."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__sale_order_id
+msgid "Sales Order"
+msgstr "Commande client"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_search
+msgid "Search WhatsApp Messages"
+msgstr "Rechercher des messages WhatsApp"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:411
+msgid "Selected WhatsApp session is missing or inactive."
+msgstr "La session WhatsApp sélectionnée est absente ou inactive."
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_shipment_form_inherit_alter3d_whatsapp
+msgid "Send Bordereau & Tracking via WhatsApp"
+msgstr "Envoyer le bordereau et le suivi par WhatsApp"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_sale_order_form_inherit_alter3d_whatsapp
+msgid "Send Devis PDF on WhatsApp"
+msgstr "Envoyer le devis PDF par WhatsApp"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__sender_phone
+msgid "Sender Number"
+msgstr "N° de l'expéditeur"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__sender_phone_masked
+msgid "Sender Number (Masked)"
+msgstr "N° de l'expéditeur (masqué)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__state__sent
+msgid "Sent (Dry-Run / Evolution)"
+msgstr "Envoyé (simulation / Evolution)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__sent_at
+msgid "Sent At"
+msgstr "Envoyé le"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__session_epoch
+msgid "Session Epoch"
+msgstr "Époque de la session"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__name
+msgid "Session Label"
+msgstr "Libellé de la session"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__session_state
+msgid "Session State"
+msgstr "État de la session"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__severity
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__severity
+msgid "Severity"
+msgstr "Gravité"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__shipment_delivered
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__shipment_delivered
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__shipment_delivered
+msgid "Shipment Delivered (§34.2)"
+msgstr "Expédition livrée (§34.2)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__shipment_undelivered
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__shipment_undelivered
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__shipment_undelivered
+msgid "Shipment Undelivered Reminder (§34.2)"
+msgstr "Rappel d'expédition non livrée (§34.2)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__res_model
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__res_model
+msgid "Source Model"
+msgstr "Modèle source"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__res_id
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__res_id
+msgid "Source Record ID"
+msgstr "ID de l'enregistrement source"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__state
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_owner_alert__state
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_partner__alter3d_wa_promotional_consent__refused
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_users__alter3d_wa_promotional_consent__refused
+msgid "Strictly OFF (R-21 Ban Protection)"
+msgstr "Désactivé (protection anti-blocage)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__inbound_link_state__suggested
+msgid "Suggested"
+msgstr "Suggéré"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_partner__alter3d_wa_link_state__suggested
+msgid "Suggested (Suggéré)"
+msgstr "Suggéré"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__supports_voice_note
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__supports_voice_note
+msgid "Supports .ogg/opus Vocaux"
+msgstr "Prend en charge les vocaux .ogg/opus"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__state__suppressed
+msgid "Suppressed"
+msgstr "Supprimé"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__template_id
+msgid "Template"
+msgstr "Modèle"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__template_family
+msgid "Template Family"
+msgstr "Famille du modèle"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_template_form
+msgid "Template Family & R-21 Lock"
+msgstr "Type de modèle"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_guarded_workflow_mixin__name
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_template__name
+msgid "Template Name"
+msgstr "Nom du modèle"
+
+#. module: alter3d_whatsapp
+#: model:ir.actions.act_window,name:alter3d_whatsapp.action_alter3d_whatsapp_templates
+msgid "Templates & R-21 Switches"
+msgstr "Modèles de messages"
+
+#. module: alter3d_whatsapp
+#: model:ir.ui.menu,name:alter3d_whatsapp.menu_alter3d_whatsapp_templates
+msgid "Templates & Switches"
+msgstr "Modèles et interrupteurs"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__attachment_kind__none
+msgid "Text Only"
+msgstr "Texte seul"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/owner_alert.py:372
+msgid "This purchase order is below the Owner approval threshold."
+msgstr "Ce bon de commande est en dessous du seuil de validation du propriétaire."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__transport_mode
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__transport_mode
+msgid "Transport Mode"
+msgstr "Mode de transport"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/owner_alert.py:172
+msgid "Unauthorized PRO-07 internal escalation call refused."
+msgstr "Appel interne d'escalade PRO-07 non autorisé, refusé."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:331
+msgid "Unauthorized WhatsApp secret read refused."
+msgstr "Lecture non autorisée d'un secret WhatsApp, refusée."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_partner__alter3d_wa_transactional_consent__unknown
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_users__alter3d_wa_transactional_consent__unknown
+msgid "Unknown (Denies Send)"
+msgstr "Inconnu (envoi refusé)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__inbound_link_state__unlinked
+msgid "Unlinked (Messages non liés)"
+msgstr "Non lié (messages non liés)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__res_partner__alter3d_wa_link_state__unlinked
+msgid "Unlinked (Non lié)"
+msgstr "Non lié"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_search
+msgid "Unlinked Inbound (Messages non liés)"
+msgstr "Entrants non liés (messages non liés)"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:596
+msgid "Valid company-matching Evolution WhatsApp session is required."
+msgstr "Une session WhatsApp Evolution valide, de la même société, est requise."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:609
+msgid "Valid recipient WhatsApp phone number is required."
+msgstr "Un numéro WhatsApp de destinataire valide est requis."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__voice_transcript_text
+msgid "Verified Darja/FR/AR Transcript"
+msgstr "Transcription vérifiée Darja/FR/AR"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__voice_mime_type
+msgid "Voice Codec / MIME"
+msgstr "Codec vocal / MIME"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__voice_duration_sec
+msgid "Voice Duration (s)"
+msgstr "Durée de la note vocale (s)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__voice_filename
+msgid "Voice Note Filename (.ogg/.opus)"
+msgstr "Nom du fichier de la note vocale (.ogg/.opus)"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_search
+msgid "Voice Notes (.ogg/opus)"
+msgstr "Notes vocales (.ogg/opus)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__voice_tts_engine
+msgid "Voice Source Engine (AI-01)"
+msgstr "Moteur source de la voix (AI-01)"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__severity__warning
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_owner_alert__severity__warning
+msgid "Warning"
+msgstr "Avertissement"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__webhook_hmac_secret
+msgid "Webhook HMAC / Shared Secret"
+msgstr "HMAC du webhook / secret partagé"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:506
+msgid "Webhook JSON root must be an object."
+msgstr "La racine du JSON du webhook doit être un objet."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__webhook_secret_masked
+msgid "Webhook Secret Status"
+msgstr "Statut du secret du webhook"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:510
+msgid "Webhook payload requires a provider message_id."
+msgstr "La charge utile du webhook exige un message_id du fournisseur."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:474
+msgid "Webhook rejected: session has no configured webhook verification secret."
+msgstr "Webhook rejeté : la session n'a pas de secret de vérification de webhook configuré."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_session.py:488
+msgid "Webhook signature / shared-secret verification failed."
+msgstr "Échec de la vérification de la signature ou du secret partagé du webhook."
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_partner_form_inherit_alter3d_whatsapp
+msgid "WhatsApp & Consent (R-21)"
+msgstr "WhatsApp et consentement"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_partner__alter3d_wa_phone_masked
+msgid "WhatsApp (Masked)"
+msgstr "WhatsApp (masqué)"
+
+#. module: alter3d_whatsapp
+#: model:ir.ui.menu,name:alter3d_whatsapp.menu_alter3d_whatsapp_root
+msgid "WhatsApp Center"
+msgstr "Centre WhatsApp"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_shipment__alter3d_wa_message_ids
+msgid "WhatsApp Deliveries"
+msgstr "Livraisons WhatsApp"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_partner__alter3d_wa_link_state
+msgid "WhatsApp Link State"
+msgstr "État du lien WhatsApp"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_form
+msgid "WhatsApp Message"
+msgstr "Message WhatsApp"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_message_list
+msgid "WhatsApp Messages & Outbox"
+msgstr "Messages WhatsApp et boîte d'envoi"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_partner__alter3d_wa_phone
+msgid "WhatsApp Number"
+msgstr "N° WhatsApp"
+
+#. module: alter3d_whatsapp
+#: model:ir.actions.act_window,name:alter3d_whatsapp.action_alter3d_whatsapp_messages
+msgid "WhatsApp Outbox & Inbox"
+msgstr "Boîte d'envoi et de réception WhatsApp"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_message__recipient_phone
+msgid "WhatsApp Phone"
+msgstr "Téléphone WhatsApp"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_res_partner__alter3d_wa_language
+msgid "WhatsApp Template Language"
+msgstr "Langue du modèle WhatsApp"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_template_list
+msgid "WhatsApp Templates & Event Switches"
+msgstr "Modèles WhatsApp et interrupteurs d'événements"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_template_form
+msgid "WhatsApp Transactional Template"
+msgstr "Modèle WhatsApp transactionnel"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:575
+msgid "WhatsApp action requires an active internal staff principal."
+msgstr "Une action WhatsApp exige un membre actif du personnel interne."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:798
+msgid "WhatsApp message records are permanent audit entries and cannot be deleted."
+msgstr "Les messages WhatsApp sont des écritures d'audit permanentes et ne peuvent pas être supprimés."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:921
+msgid "WhatsApp template family \"%s\" is disabled or unapproved for this company."
+msgstr "La famille de modèles WhatsApp « %s » est désactivée ou non approuvée pour cette société."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_guarded_workflow_mixin__template_family__shipping_tracking
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_message__template_family__shipping_tracking
+#: model:ir.model.fields.selection,name:alter3d_whatsapp.selection__alter3d_whatsapp_template__template_family__shipping_tracking
+msgid "Yalidine / Courier Tracking & Bordereau PDF (R-21)"
+msgstr "Suivi livraison et bordereau"
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:580
+msgid "Your role is not authorized to trigger this WhatsApp action."
+msgstr "Votre rôle n'est pas autorisé à déclencher cette action WhatsApp."
+
+#. module: alter3d_whatsapp
+#. odoo-python
+#: code:addons/alter3d_whatsapp/models/whatsapp_template_message.py:613
+msgid "inbound_reply cannot be used for outbound WhatsApp messages."
+msgstr "inbound_reply ne peut pas être utilisé pour les messages WhatsApp sortants."
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__sender_push_name
+msgid "Connected Profile Name"
+msgstr "Nom du profil connecté"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__evo_read_receipts
+msgid "Read Receipts"
+msgstr "Confirmations de lecture"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__evo_always_online
+msgid "Always Online"
+msgstr "Toujours en ligne"
+
+#. module: alter3d_whatsapp
+#: model:ir.model.fields,field_description:alter3d_whatsapp.field_alter3d_whatsapp_session__evo_reject_calls
+msgid "Reject Voice/Video Calls"
+msgstr "Rejeter les appels audio/vidéo"
+
+#. module: alter3d_whatsapp
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_whatsapp_session_form
+msgid "Sync Now"
+msgstr "Synchroniser"
+
+#. module: alter3d_whatsapp
+#: model:ir.actions.act_window,name:alter3d_whatsapp.action_alter3d_owner_alerts
+#: model:ir.ui.menu,name:alter3d_whatsapp.menu_alter3d_owner_alerts
+#: model_terms:ir.ui.view,arch_db:alter3d_whatsapp.view_alter3d_owner_alert_list
+msgid "Owner Alerts"
+msgstr "Alertes"
+
+#. module: alter3d_whatsapp
+#: model:ir.ui.menu,name:alter3d_whatsapp.menu_alter3d_whatsapp_sessions
+msgid "WhatsApp Sessions"
+msgstr "Sessions WhatsApp"
+
+#. module: alter3d_whatsapp
+#: model:ir.actions.act_window,name:alter3d_whatsapp.action_alter3d_whatsapp_templates
+msgid "Message Templates"
+msgstr "Modèles de messages"

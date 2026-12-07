@@ -1,0 +1,15 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_alter3d_file_asset_owner,alter3d.file.asset owner,model_alter3d_file_asset,alter3d_security.group_alter3d_owner,1,1,1,1
+access_alter3d_file_asset_manager,alter3d.file.asset manager,model_alter3d_file_asset,alter3d_security.group_alter3d_manager,1,1,1,1
+access_alter3d_file_asset_sales,alter3d.file.asset sales,model_alter3d_file_asset,alter3d_security.group_alter3d_sales,1,1,1,1
+access_alter3d_file_asset_purchasing,alter3d.file.asset purchasing,model_alter3d_file_asset,alter3d_security.group_alter3d_purchasing,1,1,1,1
+access_alter3d_file_asset_warehouse,alter3d.file.asset warehouse,model_alter3d_file_asset,alter3d_security.group_alter3d_warehouse,1,1,1,1
+access_alter3d_file_asset_production,alter3d.file.asset production,model_alter3d_file_asset,alter3d_security.group_alter3d_production,1,1,1,1
+access_alter3d_file_asset_core_ro,alter3d.file.asset core readonly,model_alter3d_file_asset,alter3d_core.group_alter3d_core_user,1,0,0,0
+access_alter3d_file_version_owner,alter3d.file.version owner,model_alter3d_file_version,alter3d_security.group_alter3d_owner,1,1,1,1
+access_alter3d_file_version_manager,alter3d.file.version manager,model_alter3d_file_version,alter3d_security.group_alter3d_manager,1,1,1,1
+access_alter3d_file_version_sales,alter3d.file.version sales,model_alter3d_file_version,alter3d_security.group_alter3d_sales,1,1,1,1
+access_alter3d_file_version_purchasing,alter3d.file.version purchasing,model_alter3d_file_version,alter3d_security.group_alter3d_purchasing,1,1,1,1
+access_alter3d_file_version_warehouse,alter3d.file.version warehouse,model_alter3d_file_version,alter3d_security.group_alter3d_warehouse,1,1,1,1
+access_alter3d_file_version_production,alter3d.file.version production,model_alter3d_file_version,alter3d_security.group_alter3d_production,1,1,1,1
+access_alter3d_file_version_core_ro,alter3d.file.version core readonly,model_alter3d_file_version,alter3d_core.group_alter3d_core_user,1,0,0,0

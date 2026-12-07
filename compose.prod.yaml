@@ -1,0 +1,115 @@
+name: alter3d-odoo-prod
+
+services:
+  postgres:
+    image: postgres:16@sha256:3950ad7c3148ca2175ef1b6c36c9efbf78957ae8fbe8b3a5d7c35af50500382f
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?POSTGRES_USER required (admin superuser only)}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD required}
+      POSTGRES_DB: ${POSTGRES_DB:-postgres}
+      ODOO_DB_USER: ${ODOO_DB_USER:?ODOO_DB_USER required (dedicated NOSUPERUSER role)}
+      ODOO_DB_PASSWORD: ${ODOO_DB_PASSWORD:?ODOO_DB_PASSWORD required}
+      ODOO_PROD_DB: ${ODOO_PROD_DB:-alter3d_prod}
+      EVOLUTION_DB_USER: ${EVOLUTION_DB_USER:?EVOLUTION_DB_USER required (dedicated NOSUPERUSER role)}
+      EVOLUTION_DB_PASSWORD: ${EVOLUTION_DB_PASSWORD:?EVOLUTION_DB_PASSWORD required}
+      EVOLUTION_PROD_DB: ${EVOLUTION_PROD_DB:-alter3d_evolution}
+    ports:
+      - "127.0.0.1:${POSTGRES_PROD_PORT:-25433}:5432"
+    volumes:
+      - alter3d_odoo_prod_pgdata:/var/lib/postgresql/data
+      - ./config/postgres-init-prod-roles.sh:/docker-entrypoint-initdb.d/10-init-prod-roles.sh:ro
+    networks:
+      - alter3d_odoo_prod_net
+    mem_limit: ${POSTGRES_PROD_MEM_LIMIT:-1536m}
+    pids_limit: 256
+    cpus: 2.0
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB:-postgres}"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  odoo-prod:
+    image: odoo:19.0@sha256:03a47921f9eef2c225ded1167fe7828465d2b3177883f30d173bb1c3c792949b
+    # Odoo reads odoo.prod.conf and secrets/ through this dedicated host group, which no host
+    # account may belong to. scripts/check-prod-permissions.sh enforces that.
+    group_add:
+      - "${ODOO_PROD_SECRETS_GID:?ODOO_PROD_SECRETS_GID required (GID of the host group alter3d-secrets, OVH guide 2.3)}"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+    environment:
+      EVOLUTION_INTERNAL_URL: "http://evolution-api:8080"
+      EVOLUTION_API_KEY: "${EVOLUTION_API_KEY:-}"
+    ports:
+      - "127.0.0.1:${ODOO_PROD_HTTP_PORT:-28069}:8069"
+      - "127.0.0.1:${ODOO_PROD_GEVENT_PORT:-28072}:8072"
+    volumes:
+      - alter3d_odoo_prod_filestore:/var/lib/odoo
+      - ./addons:/mnt/extra-addons:ro
+      - ./oca-addons:/mnt/oca-addons:ro
+      - ./mobile_app/www:/mnt/mobile-app-www:ro
+      - ./runtime/config/odoo.prod.conf:/etc/odoo/odoo.conf:ro
+      - ./secrets:/run/alter3d-secrets:ro
+    command: ["odoo", "-c", "/etc/odoo/odoo.conf"]
+    networks:
+      - alter3d_odoo_prod_net
+    mem_limit: ${ODOO_PROD_MEM_LIMIT:-3072m}
+    pids_limit: 512
+    cpus: 2.0
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD-SHELL", "python3 -c \"import urllib.request; r = urllib.request.urlopen('http://127.0.0.1:8069/web/login', timeout=5); assert r.status == 200\""]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  evolution-api:
+    image: evoapicloud/evolution-api:v2.3.7@sha256:1bd8afc4a6cf48822e6cf02469aeae7bd35a12a6b616eacd1291926307f4d339
+    profiles: ["whatsapp"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+    environment:
+      SERVER_URL: "http://127.0.0.1:${EVOLUTION_PROD_HTTP_PORT:-28080}"
+      AUTHENTICATION_API_KEY: ${EVOLUTION_API_KEY:?EVOLUTION_API_KEY required}
+      DATABASE_ENABLED: "true"
+      DATABASE_PROVIDER: "postgresql"
+      DATABASE_CONNECTION_URI: "${EVOLUTION_DATABASE_URI:?EVOLUTION_DATABASE_URI required (dedicated NOSUPERUSER role, never POSTGRES_USER)}"
+      DATABASE_CONNECTION_CLIENT_NAME: "alter3d_evolution"
+      TELEMETRY_ENABLED: "false"
+      CACHE_LOCAL_ENABLED: "true"
+      CACHE_REDIS_ENABLED: "false"
+      CONFIG_SESSION_PHONE_VERSION: "${CONFIG_SESSION_PHONE_VERSION:-2.3000.1056402182}"
+      QRCODE_LIMIT: "30"
+    ports:
+      - "127.0.0.1:${EVOLUTION_PROD_HTTP_PORT:-28080}:8080"
+    volumes:
+      - alter3d_odoo_prod_evolution_instances:/evolution/instances
+    networks:
+      - alter3d_odoo_prod_net
+    mem_limit: 1024m
+    pids_limit: 256
+    cpus: 1.0
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  alter3d_odoo_prod_pgdata:
+    name: alter3d_odoo_prod_pgdata
+  alter3d_odoo_prod_filestore:
+    name: alter3d_odoo_prod_filestore
+  alter3d_odoo_prod_evolution_instances:
+    name: alter3d_odoo_prod_evolution_instances
+
+networks:
+  alter3d_odoo_prod_net:
+    name: alter3d_odoo_prod_net
+    driver: bridge

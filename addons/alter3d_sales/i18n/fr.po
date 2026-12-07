@@ -1,0 +1,1193 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_sales
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:359
+msgid "A payment or deposit is recorded on this order; it cannot be cancelled in 1 click."
+msgstr "Un paiement ou un acompte est enregistré sur cette commande : elle ne peut pas être annulée en 1 clic."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:361
+msgid "A posted invoice exists on this order; reverse the invoice first."
+msgstr "Une facture comptabilisée existe sur cette commande : annulez d'abord la facture."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:181
+msgid "A quotation with stored versions or history can never be deleted; cancel it instead."
+msgstr "Un devis qui a des versions enregistrées ou un historique ne peut pas être supprimé : annulez-le."
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "ALTER3D"
+msgstr "ALTER3D"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_document_report_mixin
+msgid "ALTER3D Document Report Mixin"
+msgstr "Base des rapports documents ALTER3D"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_invoice_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_alter3d_sales_report_invoice_a4
+msgid "ALTER3D Invoice A4 Report (Brand SVG)"
+msgstr "Facture A4 ALTER3D (SVG de marque)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_invoice_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_alter3d_sales_report_invoice_a6
+msgid "ALTER3D Invoice A6 Report (Brand SVG)"
+msgstr "Facture A6 ALTER3D (SVG de marque)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_document_report_mixin
+#: model:ir.model,name:alter3d_sales.model_alter3d_invoice_brand_svg_mixin
+msgid "ALTER3D Invoice Brand SVG Report Mixin"
+msgstr "Base du rapport facture SVG ALTER3D"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_payment_receipt_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_alter3d_sales_report_payment_receipt_a4
+msgid "ALTER3D Payment Receipt A4 Report (Brand SVG)"
+msgstr "Reçu de paiement A4 ALTER3D (SVG de marque)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_payment_receipt_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_alter3d_sales_report_payment_receipt_a6
+msgid "ALTER3D Payment Receipt A6 Report (Brand SVG)"
+msgstr "Reçu de paiement A6 ALTER3D (SVG de marque)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_document_report_mixin
+#: model:ir.model,name:alter3d_sales.model_alter3d_payment_receipt_svg_mixin
+msgid "ALTER3D Payment Receipt Brand SVG Mixin"
+msgstr "Base du reçu de paiement SVG ALTER3D"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_sale_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_alter3d_sales_report_quote_a4
+msgid "ALTER3D Quote A4 Report (Brand SVG)"
+msgstr "Devis A4 ALTER3D (SVG de marque)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_sale_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_alter3d_sales_report_quote_a6
+msgid "ALTER3D Quote A6 Report (Brand SVG)"
+msgstr "Devis A6 ALTER3D (SVG de marque)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_quote_version
+msgid "ALTER3D Quote Version Snapshot"
+msgstr "Version figée du devis ALTER3D"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_document_report_mixin
+#: model:ir.model,name:alter3d_sales.model_alter3d_sale_brand_svg_mixin
+msgid "ALTER3D Sale Brand SVG Report Mixin"
+msgstr "Base du rapport vente SVG ALTER3D"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_sales.model_alter3d_sale_payment
+msgid "ALTER3D Sale Payment / Deposit Receipt"
+msgstr "Reçu de paiement / acompte client ALTER3D"
+
+#. module: alter3d_sales
+#: model:ir.ui.menu,name:alter3d_sales.menu_alter3d_sales_root
+msgid "ALTER3D Sales"
+msgstr "Ventes et devis ALTER3D"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_guarded_workflow_mixin__kind__advance
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_sale_payment__kind__advance
+msgid "Advance"
+msgstr "Avance"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_sale_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_alter3d_sales_report_brand_devis_svg_a4
+msgid "Alter 3D Print — Devis Brand SVG (A4)"
+msgstr "Alter 3D Print — Devis (SVG de marque, A4)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_invoice_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_alter3d_sales_report_brand_facture_svg_a4
+msgid "Alter 3D Print — Facture Brand SVG (A4)"
+msgstr "Alter 3D Print — Facture (SVG de marque, A4)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_sale_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_alter3d_sales_report_brand_proforma_svg_a4
+msgid "Alter 3D Print — Facture Proforma Brand SVG (A4)"
+msgstr "Alter 3D Print — Facture proforma (SVG de marque, A4)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_invoice_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_account_report_invoice
+msgid "Alter 3D Print — Native Invoice Brand SVG"
+msgstr "Alter 3D Print — Facture native (SVG de marque)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_invoice_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_account_report_invoice_with_payments
+msgid "Alter 3D Print — Native Invoice with Payments Brand SVG"
+msgstr "Alter 3D Print — Facture native avec paiements (SVG de marque)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_sale_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_sale_report_saleorder_pro_forma
+msgid "Alter 3D Print — Native Pro-Forma Brand SVG"
+msgstr "Alter 3D Print — Proforma native (SVG de marque)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_sale_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_sale_report_saleorder
+msgid "Alter 3D Print — Native Sale Order Brand SVG"
+msgstr "Alter 3D Print — Commande client native (SVG de marque)"
+
+#. module: alter3d_sales
+#: model:ir.model,name:alter3d_sales.model_alter3d_sale_brand_svg_mixin
+#: model:ir.model,name:alter3d_sales.model_report_sale_report_saleorder_raw
+msgid "Alter 3D Print — Native Sale Order Raw Brand SVG"
+msgstr "Alter 3D Print — Commande client native brute (SVG de marque)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__amount
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__amount
+msgid "Amount"
+msgstr "Montant"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_quote_version__event__approved
+msgid "Approved"
+msgstr "Approuvé"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_order_channel__b2b
+msgid "B2B Contact"
+msgstr "Contact B2B"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_guarded_workflow_mixin__kind__balance
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_sale_payment__kind__balance
+msgid "Balance / Full Payment"
+msgstr "Solde / paiement total"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_balance_due
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_bon_livraison_list
+msgid "Balance Due"
+msgstr "Reste à payer"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_guarded_workflow_mixin__method__bank
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_sale_payment__method__bank
+msgid "Bank Transfer"
+msgstr "Virement bancaire"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_guarded_workflow_mixin__method__baridimob
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_sale_payment__method__baridimob
+msgid "BaridiMob"
+msgstr "BaridiMob"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_doc_mode__bon_simplifie
+msgid "Bon Simplifié / Privé"
+msgstr "Bon Simplifié / Privé"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_guarded_workflow_mixin__method__ccp
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_sale_payment__method__ccp
+msgid "CCP"
+msgstr "CCP"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Cancel Quote (1-click)"
+msgstr "Annuler le devis (1 clic)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_cancel_reason
+msgid "Cancel Reason"
+msgstr "Motif d'annulation"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Cancel this unpaid / unprinted quotation with the selected reason?"
+msgstr "Annuler ce devis non payé et non imprimé avec le motif choisi ?"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_guarded_workflow_mixin__method__cash
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_sale_payment__method__cash
+msgid "Cash"
+msgstr "Espèces"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__company_id
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__company_id
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__content_hash
+msgid "Content Hash (SHA-256)"
+msgstr "Empreinte du contenu (SHA-256)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_order_channel__counter
+msgid "Counter / Walk-in"
+msgstr "Comptoir / Sur place"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__created_at
+msgid "Created At"
+msgstr "Créé le"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__created_by
+msgid "Created By"
+msgstr "Créé par"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_credit_released_by
+msgid "Credit / Pickup Released By"
+msgstr "Crédit / retrait autorisé par"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/report/alter3d_document_reports.py:120
+msgid "Cross-company document report access is forbidden."
+msgstr "L'accès aux rapports d'une autre société est interdit."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__currency_id
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__currency_id
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_version_label
+msgid "Current Version"
+msgstr "Version actuelle"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_account_move__doc_custom_bank_line
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__doc_custom_bank_line
+msgid "Custom Bank / CCP Line Override"
+msgstr "Ligne Banque / CCP personnalisée"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_account_move__doc_custom_left_sig
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__doc_custom_left_sig
+msgid "Custom Left Signature Title Override"
+msgstr "Titre personnalisé de la signature de gauche"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_account_move__doc_custom_obs_1
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__doc_custom_obs_1
+msgid "Custom Observation / Note 1 Override"
+msgstr "Observation 1 personnalisée"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_account_move__doc_custom_obs_2
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__doc_custom_obs_2
+msgid "Custom Observation / Note 2 Override"
+msgstr "Observation 2 personnalisée"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_account_move__doc_custom_subtitle
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__doc_custom_subtitle
+msgid "Custom PDF Category / Subtitle Override"
+msgstr "Catégorie / sous-titre PDF personnalisé"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_account_move__doc_custom_title
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__doc_custom_title
+msgid "Custom PDF Title Override"
+msgstr "Titre PDF personnalisé"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_account_move__doc_custom_payment_note
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__doc_custom_payment_note
+msgid "Custom Payment Mode Override"
+msgstr "Mode de paiement personnalisé"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_account_move__doc_custom_right_sig
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__doc_custom_right_sig
+msgid "Custom Right Signature Title Override"
+msgstr "Titre personnalisé de la signature de droite"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Custom observation line 1..."
+msgstr "Observation personnalisée, ligne 1..."
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Custom observation line 2..."
+msgstr "Observation personnalisée, ligne 2..."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__partner_id
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__partner_id
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_bon_livraison_list
+msgid "Customer"
+msgstr "Client"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__date
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__date
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_bon_livraison_list
+msgid "Date"
+msgstr "Date"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_guarded_workflow_mixin__kind__deposit
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_sale_payment__kind__deposit
+msgid "Deposit"
+msgstr "Acompte"
+
+#. module: alter3d_sales
+#: model:ir.actions.report,name:alter3d_sales.action_report_brand_devis_svg_a4
+msgid "Devis (A4)"
+msgstr "Devis (A4)"
+
+#. module: alter3d_sales
+#: model:ir.actions.report,name:alter3d_sales.action_report_alter3d_quote_a6
+msgid "Devis (A6)"
+msgstr "Devis (A6)"
+
+#. module: alter3d_sales
+#: model:ir.actions.report,name:alter3d_sales.action_report_alter3d_quote_a4
+msgid "Devis / Bon Simplifié (A4)"
+msgstr "Devis / Bon Simplifié (A4)"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Document & Channel"
+msgstr "Document & Canal"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_doc_mode
+msgid "Document Mode"
+msgstr "Format"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__event
+msgid "Event"
+msgstr "Événement"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_order_channel__facebook
+msgid "Facebook"
+msgstr "Facebook"
+
+#. module: alter3d_sales
+#: model:ir.actions.report,name:alter3d_sales.action_report_brand_facture_svg_a4
+msgid "Facture (A4)"
+msgstr "Facture (A4)"
+
+#. module: alter3d_sales
+#: model:ir.actions.report,name:alter3d_sales.action_report_alter3d_invoice_a6
+msgid "Facture (A6)"
+msgstr "Facture (A6)"
+
+#. module: alter3d_sales
+#: model:ir.actions.report,name:alter3d_sales.action_report_alter3d_invoice_a4
+msgid "Facture / Bon Simplifié (A4)"
+msgstr "Facture / Bon Simplifié (A4)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_doc_mode__facture_officielle
+msgid "Facture Officielle"
+msgstr "Facture Officielle"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/report/alter3d_document_reports.py:123
+msgid "Facture Officielle cannot be printed: switch the company to an official fiscal mode and fill its RC, NIF, NIS and AI, or use the Bon Simplifié mode."
+msgstr "Impossible d'imprimer la facture officielle : passez la société en mode fiscal officiel et renseignez son RC, NIF, NIS et AI, ou utilisez le mode Bon Simplifié."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:393
+msgid "Facture Officielle requires an official fiscal mode and the company RC, NIF, NIS and AI."
+msgstr "La facture officielle exige un mode fiscal officiel et le RC, NIF, NIS et AI de la société."
+
+#. module: alter3d_sales
+#: model:ir.actions.report,name:alter3d_sales.action_report_brand_proforma_svg_a4
+msgid "Facture Proforma (A4)"
+msgstr "Facture Proforma (A4)"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order_line.py:55
+msgid "Fiscal mode %(mode)s forbids charging TVA at %(rate)s%% on sales documents."
+msgstr "Le mode fiscal %(mode)s interdit d'appliquer la TVA à %(rate)s%% sur les documents de vente."
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_order_channel__instagram
+msgid "Instagram"
+msgstr "Instagram"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__move_id
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__move_id
+msgid "Journal Entry"
+msgstr "Écriture comptable"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__kind
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__kind
+msgid "Kind"
+msgstr "Type"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__version_label
+msgid "Label"
+msgstr "Étiquette"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_margin_dzd
+msgid "Margin"
+msgstr "Marge"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order_line__alter3d_margin_dzd
+msgid "Margin (restricted)"
+msgstr "Marge (accès restreint)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_margin_preview_offbooks
+msgid "Margin Preview (Off-Books / 0% TVA)"
+msgstr "Aperçu de marge (hors comptabilité / TVA 0 %)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_margin_preview_official_tva
+msgid "Margin Preview (Official 19% TVA + Timbre)"
+msgstr "Aperçu de marge (officiel : TVA 19 % + timbre)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__method
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__method
+msgid "Method"
+msgstr "Méthode"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_cancel_reason__mistake
+msgid "Mistake"
+msgstr "Erreur de saisie"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_payment.py:97
+msgid "No customer receivable account is configured for this company."
+msgstr "Aucun compte client à recevoir n'est configuré pour cette société."
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_cancel_reason__no_reply
+msgid "No reply"
+msgstr "Sans réponse"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__notes
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__notes
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_sale_payment_form
+msgid "Notes"
+msgstr "Notes"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Observations & Signatures"
+msgstr "Observations et signatures"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:319
+msgid "Only approved orders can be handed over."
+msgstr "Seules les commandes approuvées peuvent être remises."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_payment.py:140
+msgid "Only pending payments can be rejected."
+msgstr "Seuls les paiements en attente peuvent être rejetés."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_payment.py:87
+msgid "Only pending payments can be verified."
+msgstr "Seuls les paiements en attente peuvent être vérifiés."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__doc_custom_title
+msgid "Optional per-document banner title override (e.g. DEVIS SPÉCIAL, PROFORMA EXPORT)."
+msgstr "Titre de bannière personnalisé par document, facultatif (ex. DEVIS SPÉCIAL, PROFORMA EXPORT)."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__doc_custom_bank_line
+msgid "Optional per-document override for Banque / CCP / Coordonnées de paiement."
+msgstr "Banque / CCP / coordonnées de paiement personnalisés pour ce document, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__doc_custom_payment_note
+msgid "Optional per-document override for Mode / Conditions de règlement."
+msgstr "Mode / conditions de règlement personnalisés pour ce document, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__doc_custom_obs_1
+msgid "Optional per-document override for Observation line 1."
+msgstr "Observation ligne 1 personnalisée pour ce document, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__doc_custom_obs_2
+msgid "Optional per-document override for Observation line 2."
+msgstr "Observation ligne 2 personnalisée pour ce document, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__doc_custom_left_sig
+msgid "Optional per-document override for left signature box header."
+msgstr "En-tête personnalisé de la case de signature de gauche, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__doc_custom_right_sig
+msgid "Optional per-document override for right signature box header."
+msgstr "En-tête personnalisé de la case de signature de droite, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__doc_custom_subtitle
+msgid "Optional per-document top-left category override (e.g. DOCUMENT COMMERCIAL)."
+msgstr "Catégorie personnalisée en haut à gauche du document, facultatif (ex. DOCUMENT COMMERCIAL)."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_account_move__doc_custom_title
+msgid "Optional per-invoice banner title override (e.g. FACTURE, BON SIMPLIFIÉ)."
+msgstr "Titre de bannière personnalisé pour cette facture, facultatif (ex. FACTURE, BON SIMPLIFIÉ)."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_account_move__doc_custom_bank_line
+msgid "Optional per-invoice override for Banque / CCP / Coordonnées de paiement."
+msgstr "Banque / CCP / coordonnées de paiement personnalisés pour cette facture, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_account_move__doc_custom_payment_note
+msgid "Optional per-invoice override for Mode de règlement."
+msgstr "Mode de règlement personnalisé pour cette facture, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_account_move__doc_custom_obs_1
+msgid "Optional per-invoice override for Observation line 1."
+msgstr "Observation ligne 1 personnalisée pour cette facture, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_account_move__doc_custom_obs_2
+msgid "Optional per-invoice override for Observation line 2."
+msgstr "Observation ligne 2 personnalisée pour cette facture, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_account_move__doc_custom_left_sig
+msgid "Optional per-invoice override for left signature / note header."
+msgstr "En-tête personnalisé de la signature / note de gauche pour cette facture, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_account_move__doc_custom_right_sig
+msgid "Optional per-invoice override for right signature box header."
+msgstr "En-tête personnalisé de la case de signature de droite pour cette facture, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_account_move__doc_custom_subtitle
+msgid "Optional per-invoice top-left category override."
+msgstr "Catégorie personnalisée en haut à gauche de cette facture, facultatif."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_order_channel
+msgid "Order Channel"
+msgstr "Canal"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_order_channel__other
+msgid "Other"
+msgstr "Autre"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "PDF Text Overrides"
+msgstr "Textes PDF personnalisés"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Dual Margin Preview"
+msgstr "Aperçu double marge"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__alter3d_margin_preview_official_tva
+msgid "PRO-05: Projected margin at the same customer price TTC after 19% TVA extraction and cash Droit de Timbre."
+msgstr "Marge prévue au même prix client TTC, après déduction de la TVA 19 % et du droit de timbre en espèces."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__alter3d_margin_preview_offbooks
+msgid "PRO-05: Projected margin under Standard / Off-Books (Bon Simplifie, 0% TVA, 0 Timbre)."
+msgstr "Marge prévue en mode Bon Simplifié (TVA 0 %, timbre 0)."
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Payment & Release"
+msgstr "Paiement et remise"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_sale_payment_form
+msgid "Payment / Deposit"
+msgstr "Paiement / Acompte"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_payment_ids
+msgid "Payments"
+msgstr "Paiements"
+
+#. module: alter3d_sales
+#: model:ir.actions.act_window,name:alter3d_sales.action_alter3d_sale_payment
+#: model:ir.ui.menu,name:alter3d_sales.menu_alter3d_sale_payments
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_sale_payment_list
+msgid "Payments & Deposits"
+msgstr "Paiements et acomptes"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_payment.py:62
+msgid "Payments cannot be recorded on a cancelled quotation."
+msgstr "Impossible d'enregistrer un paiement sur un devis annulé."
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_guarded_workflow_mixin__state__draft
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_sale_payment__state__draft
+msgid "Pending Verification"
+msgstr "En attente de vérification"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_order_channel__phone
+msgid "Phone"
+msgstr "Téléphone"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:355
+msgid "Pick a cancel reason tag (Price / No reply / Mistake) first."
+msgstr "Choisissez d'abord un motif d'annulation (Prix / Sans réponse / Erreur de saisie)."
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_cancel_reason__price
+msgid "Price"
+msgstr "Prix"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__order_id
+msgid "Quotation"
+msgstr "Devis"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:163
+msgid "Quotations must be created as drafts; use the Send / Approve buttons."
+msgstr "Un devis doit être créé en brouillon : utilisez les boutons Envoyer / Approuver."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_quote_floor
+msgid "Quote Floor (untaxed)"
+msgstr "Plancher du devis (HT)"
+
+#. module: alter3d_sales
+#: model:ir.actions.act_window,name:alter3d_sales.action_alter3d_quote_version
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_version_ids
+#: model:ir.ui.menu,name:alter3d_sales.menu_alter3d_quote_versions
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_quote_version_list
+msgid "Quote Versions"
+msgstr "Versions du devis"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:42
+msgid "Quote version snapshots are immutable."
+msgstr "Les versions figées d'un devis ne sont pas modifiables."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:45
+msgid "Quote version snapshots can never be deleted."
+msgstr "Les versions figées d'un devis ne peuvent pas être supprimées."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__alter3d_doc_mode
+msgid "R-22: 1-click toggle printed on the A4/A6 documents."
+msgstr "Bascule en 1 clic, imprimée sur les documents A4 / A6."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__name
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__name
+msgid "Receipt No."
+msgstr "N° de reçu"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_sale_payment_form
+msgid "Reject"
+msgstr "Rejeter"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_guarded_workflow_mixin__state__rejected
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_sale_payment__state__rejected
+msgid "Rejected"
+msgstr "Rejeté"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Release Hold (Owner)"
+msgstr "Lever le blocage (propriétaire)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_credit_released_at
+msgid "Released At"
+msgstr "Levé le"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Restricted (Owner / Manager / Finance)"
+msgstr "Accès restreint (propriétaire / responsable / finance)"
+
+#. module: alter3d_sales
+#: model:ir.actions.report,name:alter3d_sales.action_report_alter3d_payment_receipt_a4
+msgid "Reçu de Paiement (A4)"
+msgstr "Reçu de Paiement (A4)"
+
+#. module: alter3d_sales
+#: model:ir.actions.report,name:alter3d_sales.action_report_alter3d_payment_receipt_a6
+msgid "Reçu de Paiement (A6)"
+msgstr "Reçu de Paiement (A6)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__order_id
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__order_id
+msgid "Sales Order / Quote"
+msgstr "Commande client / devis"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__alter3d_quote_floor
+msgid "Sales cannot send or approve a quote whose untaxed total is below this floor."
+msgstr "Les ventes ne peuvent pas envoyer ni approuver un devis dont le total HT est inférieur à ce plancher."
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_quote_version__event__sent
+msgid "Sent"
+msgstr "Envoyé"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,help:alter3d_sales.field_sale_order__alter3d_work_started
+msgid "Set by the workshop once printing/production starts; blocks 1-click cancellation."
+msgstr "Renseigné par l'atelier au début de l'impression ou de la production ; empêche l'annulation en 1 clic."
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__reference
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__reference
+msgid "Slip / Transfer Reference"
+msgstr "Réf. bordereau / virement"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__snapshot_json
+msgid "Snapshot"
+msgstr "Version figée"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__state
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__state
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:308
+msgid "The customer credit limit would be exceeded: an Operational Owner must release the hold."
+msgstr "La limite de crédit du client serait dépassée : un propriétaire opérationnel doit lever le blocage."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_payment.py:59
+#: code:addons/alter3d_sales/models/sale_payment.py:67
+msgid "The journal entry is set only when the Owner verifies the payment."
+msgstr "L'écriture comptable n'est créée que lorsque le propriétaire vérifie le paiement."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_payment.py:90
+msgid "The quotation is cancelled."
+msgstr "Le devis est annulé."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:269
+msgid "The quote total is below the minimum allowed for this quotation."
+msgstr "Le total du devis est inférieur au minimum autorisé pour ce devis."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order_line.py:104
+msgid "The unit price of \"%(product)s\" is below the minimum allowed price."
+msgstr "Le prix unitaire de « %(product)s » est inférieur au prix minimum autorisé."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:302
+msgid "This customer is on credit hold: an Operational Owner must release it."
+msgstr "Ce client est bloqué pour crédit : un propriétaire opérationnel doit lever le blocage."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:329
+msgid "This order has already been released by an Owner."
+msgstr "Cette commande a déjà été débloquée par un propriétaire."
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_order_channel__tiktok
+msgid "TikTok"
+msgstr "TikTok"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Title & Payment Overrides"
+msgstr "Titre et paiement personnalisés"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__amount_total
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_sale_payment_list
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_bon_livraison_list
+msgid "Total"
+msgstr "Total"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order_line__alter3d_unit_cost
+msgid "Unit Cost (restricted)"
+msgstr "Coût unitaire (accès restreint)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__amount_untaxed
+msgid "Untaxed Amount"
+msgstr "Montant HT"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_guarded_workflow_mixin__state__verified
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_sale_payment__state__verified
+msgid "Verified"
+msgstr "Vérifié"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__approved_at
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__approved_at
+msgid "Verified At"
+msgstr "Vérifié le"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__approved_by
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__approved_by
+msgid "Verified By"
+msgstr "Vérifié par"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_paid_amount
+msgid "Verified Paid"
+msgstr "Déjà payé"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_payment.py:93
+msgid "Verified payments cannot exceed the order total."
+msgstr "Les paiements vérifiés ne peuvent pas dépasser le total de la commande."
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Verify"
+msgstr "Vérifier"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_sale_payment_form
+msgid "Verify (Owner)"
+msgstr "Vérifier (propriétaire)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_quote_version__version_no
+msgid "Version"
+msgstr "Version"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:312
+msgid "Walk-in customers must pay in full before pickup."
+msgstr "Un client sur place doit payer la totalité avant le retrait."
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_order_channel__website
+msgid "Website"
+msgstr "Site Web"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__sale_order__alter3d_order_channel__whatsapp
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_work_started
+msgid "Work Started / Printed"
+msgstr "Travail démarré / imprimé"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:357
+msgid "Work has started on this order; it can no longer be cancelled in 1 click."
+msgstr "Le travail a démarré sur cette commande : elle ne peut plus être annulée en 1 clic."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order.py:161
+#: code:addons/alter3d_sales/models/sale_order.py:168
+msgid "Workflow fields can only be changed through their dedicated buttons."
+msgstr "Les champs du workflow ne se modifient qu'avec leurs boutons dédiés."
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "e.g. 50% Acompte · 50% à la livraison"
+msgstr "ex. 50 % d'acompte · 50 % à la livraison"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "e.g. BON POUR ACCORD · CLIENT"
+msgstr "ex. BON POUR ACCORD · CLIENT"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "e.g. CCP / BaridiMob / Virement BEA"
+msgstr "ex. CCP / BaridiMob / Virement BEA"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "e.g. DEVIS, BON DE LIVRAISON..."
+msgstr "ex. DEVIS, BON DE LIVRAISON..."
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "e.g. DOCUMENT COMMERCIAL..."
+msgstr "ex. DOCUMENT COMMERCIAL..."
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "e.g. VALIDATION · ALTER 3D PRINT"
+msgstr "ex. VALIDATION · ALTER 3D PRINT"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order_doc_override.py:61
+msgid "FIN-02 / R-22: FACTURE title override is forbidden on Bon Simplifié or non-official fiscal documents."
+msgstr "FIN-02 / R-22 : le titre « FACTURE » est interdit sur un Bon Simplifié ou un document non fiscal."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:1
+msgid "Documents"
+msgstr "Documents"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order_doc_override.py:39
+msgid "PDF text overrides on confirmed sales orders or posted invoices are locked (Operational Owner only)."
+msgstr "Les textes PDF personnalisés sont verrouillés sur les commandes confirmées et les factures comptabilisées (propriétaire opérationnel uniquement)."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:1
+msgid "Orders"
+msgstr "Commandes"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:1
+msgid "Payments & Quote History"
+msgstr "Paiements et historique des devis"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order_doc_override.py:43
+msgid "Only Operational Owners or Managers may set or modify custom PDF titles or Bank/CCP payment lines."
+msgstr "Seuls les propriétaires opérationnels ou les responsables peuvent définir ou modifier les titres PDF personnalisés et les lignes Banque / CCP."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:1
+msgid "Details"
+msgstr "Détails"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:1
+msgid "Optional per-document banner title override (Owner/Manager only; e.g. DEVIS SPÉCIAL)."
+msgstr "Titre de bannière personnalisé par document (propriétaire / responsable uniquement ; ex. DEVIS SPÉCIAL)."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/sale_order_doc_override.py:56
+msgid "FIN-02: TVA wording is forbidden in PDF overrides unless the company is in Régime Réel."
+msgstr "FIN-02 : la mention TVA est interdite dans les textes PDF personnalisés, sauf si la société est au régime réel."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:1
+msgid "Optional per-invoice override for Banque / CCP / Coordonnées de paiement (Owner/Manager only)."
+msgstr "Coordonnées Banque / CCP personnalisées par facture (propriétaire / responsable uniquement)."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:1
+msgid "Quotes"
+msgstr "Devis"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:1
+msgid "Optional per-document override for Banque / CCP / Coordonnées de paiement (Owner/Manager only)."
+msgstr "Coordonnées Banque / CCP personnalisées par document (propriétaire / responsable uniquement)."
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:1
+msgid "To invoice"
+msgstr "À facturer"
+
+#. module: alter3d_sales
+#. odoo-python
+#: code:addons/alter3d_sales/models/quote_version.py:1
+msgid "Optional per-invoice banner title override (Owner/Manager only; e.g. FACTURE, BON SIMPLIFIÉ)."
+msgstr "Titre de bannière personnalisé par facture (propriétaire / responsable uniquement ; ex. FACTURE, BON SIMPLIFIÉ)."
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Order lines"
+msgstr "Lignes de commande"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__courier_expected_dzd
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__courier_expected_dzd
+msgid "Expected Courier COD (DA)"
+msgstr "COD transporteur attendu (DA)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_guarded_workflow_mixin__courier_collected_dzd
+#: model:ir.model.fields,field_description:alter3d_sales.field_alter3d_sale_payment__courier_collected_dzd
+msgid "Collected by Courier (DA)"
+msgstr "Encaissé par le transporteur (DA)"
+
+#. module: alter3d_sales
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_guarded_workflow_mixin__method__courier_cod
+#: model:ir.model.fields.selection,name:alter3d_sales.selection__alter3d_sale_payment__method__courier_cod
+msgid "Yalidine / Livraison COD"
+msgstr "Yalidine / Livraison COD"
+
+#. module: alter3d_sales
+#: model:ir.model.fields,field_description:alter3d_sales.field_sale_order__alter3d_quote_stage
+msgid "Type de Proposition"
+msgstr "Étape"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_form_inherit_alter3d_sales
+msgid "Client Piece"
+msgstr "Pièce client"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+msgid "Quote No."
+msgstr "N° Devis"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+msgid "Order No."
+msgstr "N° Commande"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_bon_livraison_list
+msgid "BL No."
+msgstr "N° BL"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+msgid "Salesperson"
+msgstr "Vendeur"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+msgid "Follow-up"
+msgstr "Suivi"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+msgid "Stage"
+msgstr "Étape"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+msgid "Format"
+msgstr "Format"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+msgid "Channel"
+msgstr "Canal"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_bon_livraison_list
+msgid "Paid"
+msgstr "Déjà payé"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_bon_livraison_list
+msgid "Payment"
+msgstr "Règlement"
+
+#. module: alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_quotation_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_order_tree_inherit_alter3d_sales
+#: model_terms:ir.ui.view,arch_db:alter3d_sales.view_alter3d_bon_livraison_list
+msgid "Status"
+msgstr "Statut"

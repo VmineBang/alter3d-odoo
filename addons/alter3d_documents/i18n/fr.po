@@ -1,0 +1,2914 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_documents
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "#166FFF"
+msgstr "#166FFF"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "05 40 02 69 76"
+msgstr "05 40 02 69 76"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "07 70 04 31 33"
+msgstr "07 70 04 31 33"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_printer_calibration__thermal_dpi__203
+msgid "203 DPI (8 dots/mm — Standard Xprinter)"
+msgstr "203 DPI (8 points/mm – Xprinter standard)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_printer_calibration__thermal_dpi__300
+msgid "300 DPI (12 dots/mm — High-Res Xprinter)"
+msgstr "300 DPI (12 points/mm – Xprinter haute résolution)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece__intake_purpose__print_copy
+msgid "3D Print Copy (Reproduction 3D)"
+msgstr "Copie d'impression 3D (Reproduction 3D)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_barcode_handover_wizard__handover_target_type__print_handover
+msgid "3D Print Pickup (PA-04)"
+msgstr "Retrait impression 3D"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece__intake_purpose__scan_3d
+msgid "3D Scanning (Numérisation 3D)"
+msgstr "Numérisation 3D"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__file_asset_ids
+msgid "3D Scans / CAD Vault Assets"
+msgstr "Scans 3D / fichiers CAO du coffre"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece_exit_config__default_paper_size__a4
+msgid "A4"
+msgstr "A4"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__paper_size__a4
+msgid "A4 (210 × 297 mm)"
+msgstr "A4 (210 × 297 mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__sheet_printer_model
+msgid "A4 / A6 Printer Model (Optional)"
+msgstr "Modèle d'imprimante A4 / A6 (facultatif)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__sheet_printer_brand
+msgid "A4 / A6 Sheet Printer Brand"
+msgstr "Marque de l'imprimante A4 / A6"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__a4_margin_bottom_mm
+msgid "A4 Bottom Margin (mm)"
+msgstr "Marge basse A4 (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__a4_margin_left_mm
+msgid "A4 Left Margin (mm)"
+msgstr "Marge gauche A4 (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__a4_margin_right_mm
+msgid "A4 Right Margin (mm)"
+msgstr "Marge droite A4 (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__a4_scale_pct
+msgid "A4 Scale (%)"
+msgstr "Échelle A4 (%)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__a4_margin_top_mm
+msgid "A4 Top Margin (mm)"
+msgstr "Marge haute A4 (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece_exit_config__default_paper_size__a6
+msgid "A6"
+msgstr "A6"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__paper_size__a6
+msgid "A6 (105 × 148 mm)"
+msgstr "A6 (105 × 148 mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__a6_margin_bottom_mm
+msgid "A6 Bottom Margin (mm)"
+msgstr "Marge basse A6 (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__a6_margin_left_mm
+msgid "A6 Left Margin (mm)"
+msgstr "Marge gauche A6 (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__a6_margin_right_mm
+msgid "A6 Right Margin (mm)"
+msgstr "Marge droite A6 (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__a6_scale_pct
+msgid "A6 Scale (%)"
+msgstr "Échelle A6 (%)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__a6_margin_top_mm
+msgid "A6 Top Margin (mm)"
+msgstr "Marge haute A6 (mm)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "ALTER 3D PRINT"
+msgstr "ALTER 3D PRINT"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_barcode_handover_wizard
+msgid "ALTER3D Barcode Handover Verification Wizard (P14-05 / R-06)"
+msgstr "Assistant retrait comptoir"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_client_piece
+msgid "ALTER3D Client Physical Piece Custody (INTAKE-01)"
+msgstr "Garde des pièces clients"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_client_piece_exit_config
+msgid "ALTER3D Client Piece Exit (Etat de Sortie) Config"
+msgstr "ALTER3D – Paramétrage de l'état de sortie des pièces clients"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_document_layout_config
+msgid "ALTER3D Document Layout & Paper Config"
+msgstr "ALTER3D – Mise en page et formats de papier"
+
+#. module: alter3d_documents
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_documents_root
+msgid "ALTER3D Documents"
+msgstr "Documents ALTER3D"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_mold_weight_wizard
+msgid "ALTER3D Dual Mold Weight Calculator Wizard (MOLD-CALC-01)"
+msgstr "Assistant calcul poids moule"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_document_customizer
+msgid "ALTER3D Editable Document Customizer (All PDFs & Labels)"
+msgstr "ALTER3D – Personnalisation des documents (tous les PDF et étiquettes)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_documents_report_mixin
+msgid "ALTER3D Phase 14 Document Report Mixin"
+msgstr "ALTER3D – Rapports de documents (phase 14)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_print_job_svg_mixin
+msgid "ALTER3D Print Job Brand SVG Mixin (Shop-Floor Blindfolded)"
+msgstr "ALTER3D – SVG de marque des travaux d'impression (atelier, sans données sensibles)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_printer_calibration
+msgid "ALTER3D Printer & Label Size Calibration (Xprinter / Brother / Epson)"
+msgstr "ALTER3D – Calibrage des imprimantes et des étiquettes (Xprinter / Brother / Epson)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_product_media
+msgid "ALTER3D Product Gallery Photo & Video"
+msgstr "ALTER3D – Photos et vidéos de la galerie produit"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_purchase_brand_svg_mixin
+msgid "ALTER3D Purchase Brand SVG Mixin"
+msgstr "ALTER3D – SVG de marque des achats"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_stock_picking_svg_mixin
+msgid "ALTER3D Stock Picking Brand SVG Mixin"
+msgstr "ALTER3D – SVG de marque des préparations de stock"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__accent_hex_override
+msgid "Accent Color Hex Override (#RRGGBB)"
+msgstr "Couleur d'accentuation personnalisée (#RRGGBB)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_customizer.py:348
+msgid "Accent Color Hex Override must be a valid 6-digit hex code such as #166FFF."
+msgstr "La couleur d'accentuation doit être un code hexadécimal à 6 chiffres, par exemple #166FFF."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__accuracy_badge
+msgid "Accuracy Badge"
+msgstr "Badge de précision"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__active
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__active
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__active
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__is_active_default
+msgid "Active Company Profile"
+msgstr "Profil de la société active"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:134
+#: code:addons/alter3d_documents/models/client_piece.py:408
+#: code:addons/alter3d_documents/models/document_layout.py:214
+#: code:addons/alter3d_documents/wizard/barcode_handover_wizard.py:97
+msgid "Active user required."
+msgstr "Un utilisateur actif est requis."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_customizer.py:359
+#: code:addons/alter3d_documents/models/printer_calibration.py:162
+msgid "Active user session required."
+msgstr "Connectez-vous avec un compte actif."
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_layout_config_form
+msgid "Advanced Sanitized Snippets (No Scripts / No Data URIs)"
+msgstr "Extraits avancés nettoyés (sans script ni URI de données)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Algérie"
+msgstr "Algérie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__alt_text
+msgid "Alt / SEO Description"
+msgstr "Texte alternatif / description SEO"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_purchase_brand_svg_mixin
+#: model:ir.model,name:alter3d_documents.model_report_purchase_report_purchaseorder
+msgid "Alter 3D Print — Bon de Commande Fournisseur Brand SVG"
+msgstr "Alter 3D Print – Bon de commande fournisseur (SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_stock_picking_svg_mixin
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_stock_picking_bon_reception_a4
+msgid "Alter 3D Print — Bon de Reception Stock (A4 Brand SVG)"
+msgstr "Alter 3D Print – Bon de réception stock (A4, SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_company_business_cards_55x85
+msgid "Alter 3D Print — Cartes de Visite Co-Fondateurs (90x51.43mm Brand SVG)"
+msgstr "Alter 3D Print – Cartes de visite des cofondateurs (90×51,43 mm, SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_purchase_brand_svg_mixin
+#: model:ir.model,name:alter3d_documents.model_report_purchase_report_purchasequotation
+msgid "Alter 3D Print — Demande de Prix Fournisseur Brand SVG"
+msgstr "Alter 3D Print – Demande de prix fournisseur (SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_stock_picking_svg_mixin
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_stock_picking_etat_sortie_a4
+msgid "Alter 3D Print — Etat de Sortie Stock (A4 Brand SVG)"
+msgstr "Alter 3D Print – État de sortie stock (A4, SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_print_job_svg_mixin
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_print_job_part_label_90x50
+msgid "Alter 3D Print — Etiquette Piece Calibree Xprinter (Brand SVG)"
+msgstr "Alter 3D Print – Étiquette de pièce calibrée Xprinter (SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_print_job_svg_mixin
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_print_job_fabrication_sheet_a4
+msgid "Alter 3D Print — Fiche de Fabrication (A4 Brand SVG)"
+msgstr "Alter 3D Print – Fiche de fabrication (A4, SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_mold_job_fabrication_sheet_a4
+msgid "Alter 3D Print — Fiche de Fabrication Moule (A4 Brand SVG)"
+msgstr "Alter 3D Print – Fiche de fabrication moule (A4, SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_stock_picking_svg_mixin
+#: model:ir.model,name:alter3d_documents.model_report_stock_report_deliveryslip
+msgid "Alter 3D Print — Native Delivery Slip Brand SVG"
+msgstr "Alter 3D Print – Bon de livraison Odoo (SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_report_stock_report_deliveryslip
+#: model:ir.model,name:alter3d_documents.model_report_stock_report_picking
+msgid "Alter 3D Print — Native Picking Operations Brand SVG"
+msgstr "Alter 3D Print – Opérations de préparation Odoo (SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_stock_picking_svg_mixin
+#: model:ir.model,name:alter3d_documents.model_report_stock_report_return_document
+msgid "Alter 3D Print — Native Return Slip Brand SVG"
+msgstr "Alter 3D Print – Bon de retour Odoo (SVG de marque)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_printer_calibration_form
+msgid "Apply Calibration to Paper Formats"
+msgstr "Appliquer le calibrage aux formats de papier"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__lwh_geometry
+msgid "Approx Geometry Type"
+msgstr "Forme approximative"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__language_mode__ar
+msgid "Arabic Only (AR)"
+msgstr "Arabe uniquement (AR)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_layout_config_form
+msgid "Archive"
+msgstr "Archiver"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__state__archived
+msgid "Archived"
+msgstr "Archivé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__presentation_mode__auto
+msgid "Auto (Follow Document / Fiscal Mode)"
+msgstr "Auto (selon le document / le mode fiscal)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/report/documents_reports.py:105
+msgid "BD-10b / B-04: Commercial customer slips are restricted from shop-floor roles."
+msgstr "BD-10b / B-04 : les bons clients commerciaux sont interdits aux rôles d'atelier."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:656
+msgid "BD-10b / B-04: Commercial exit slips are restricted from shop-floor roles."
+msgstr "BD-10b / B-04 : les bons de sortie commerciaux sont interdits aux rôles d'atelier."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:644
+#: code:addons/alter3d_documents/models/client_piece.py:650
+msgid "BD-10b / B-04: Commercial reception slips are restricted from shop-floor roles."
+msgstr "BD-10b / B-04 : les bons de réception commerciaux sont interdits aux rôles d'atelier."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:746
+msgid "BD-10b / B-04: Copying or reading copy payloads of client pieces is restricted to commercial/management roles."
+msgstr "BD-10b / B-04 : la copie des pièces clients et la lecture de leurs données copiées sont réservées aux rôles commerciaux et de direction."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:691
+#: code:addons/alter3d_documents/models/client_piece.py:705
+#: code:addons/alter3d_documents/models/client_piece.py:724
+msgid "BD-10b / B-04: Declared client value is restricted from shop-floor roles."
+msgstr "BD-10b / B-04 : la valeur déclarée par le client est interdite aux rôles d'atelier."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:753
+msgid "BD-10b / B-04: Duplicating client pieces is restricted to commercial/management roles."
+msgstr "BD-10b / B-04 : la duplication des pièces clients est réservée aux rôles commerciaux et de direction."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:739
+msgid "BD-10b / B-04: Exporting customer identity or declared value from client pieces is forbidden."
+msgstr "BD-10b / B-04 : l'export de l'identité du client ou de la valeur déclarée des pièces clients est interdit."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:822
+#: code:addons/alter3d_documents/models/client_piece.py:827
+msgid "BD-10b / B-04: Filtering aggregates by customer or declared value is forbidden."
+msgstr "BD-10b / B-04 : le filtrage des totaux par client ou par valeur déclarée est interdit."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:782
+#: code:addons/alter3d_documents/models/client_piece.py:790
+#: code:addons/alter3d_documents/models/client_piece.py:794
+msgid "BD-10b / B-04: Filtering client pieces by customer or declared value is forbidden."
+msgstr "BD-10b / B-04 : le filtrage des pièces clients par client ou par valeur déclarée est interdit."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:817
+msgid "BD-10b / B-04: Grouping or aggregating client pieces by customer or declared value is forbidden."
+msgstr "BD-10b / B-04 : le regroupement et le cumul des pièces clients par client ou par valeur déclarée sont interdits."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:806
+msgid "BD-10b / B-04: Ordering client pieces by customer or declared value is forbidden."
+msgstr "BD-10b / B-04 : le tri des pièces clients par client ou par valeur déclarée est interdit."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/barcode_handover_wizard.py:128
+msgid "Barcode \"%s\" not found in active company registry."
+msgstr "Code-barres « %s » introuvable dans le registre de la société active."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:629
+msgid "Barcode Custody Return Handover (R-06)"
+msgstr "Remise de la pièce au client par code-barres (R-06)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_barcode_handover_wizard_form
+msgid "Barcode Handover & Damaged Sticker Override (R-06)"
+msgstr "Retrait comptoir"
+
+#. module: alter3d_documents
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_barcode_handover
+msgid "Barcode Handover (R-06)"
+msgstr "Retrait comptoir"
+
+#. module: alter3d_documents
+#: model:ir.actions.act_window,name:alter3d_documents.action_alter3d_barcode_handover_wizard
+msgid "Barcode Handover Scanner (R-06)"
+msgstr "Retrait comptoir"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__barcode_matched
+msgid "Barcode Matched"
+msgstr "Code-barres reconnu"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__return_scan_verified
+msgid "Barcode Scan Verified at Exit"
+msgstr "Code-barres scanné et vérifié à la sortie"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_layout_config_form
+msgid "Bilingual FR/AR Branding & Health"
+msgstr "Marque bilingue FR/AR et état"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__language_mode__fr_ar
+msgid "Bilingual French / Arabic (FR + AR)"
+msgstr "Bilingue français / arabe (FR + AR)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_documents_report_mixin
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_client_piece_exit_a4
+msgid "Bon / Etat de Sortie Piece Client A4 (Brand SVG)"
+msgstr "Bon / état de sortie pièce client A4 (SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_client_piece_exit_a4
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_client_piece_exit_a6
+msgid "Bon / Etat de Sortie Piece Client A6 (Brand SVG)"
+msgstr "Bon / état de sortie pièce client A6 (SVG de marque)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Bon / État de Sortie"
+msgstr "Bon / État de sortie"
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_client_piece_exit_a4
+msgid "Bon / État de Sortie Pièce Client (A4)"
+msgstr "Bon / État de sortie pièce client (A4)"
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_client_piece_exit_a6
+msgid "Bon / État de Sortie Pièce Client (A6)"
+msgstr "Bon / État de sortie pièce client (A6)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_customizer__doc_family__bon_simplifie
+msgid "Bon Simplifié — Non Fiscal (A4 & A6)"
+msgstr "Bon simplifié – non fiscal (A4 et A6)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_customizer__doc_family__purchase_order
+msgid "Bon de Commande Fournisseur (A4)"
+msgstr "Bon de commande fournisseur (A4)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_documents_report_mixin
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_client_piece_reception_a4
+msgid "Bon de Reception Piece Client A4 (Brand SVG)"
+msgstr "Bon de réception pièce client A4 (SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_client_piece_reception_a4
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_client_piece_reception_a6
+msgid "Bon de Reception Piece Client A6 (Brand SVG)"
+msgstr "Bon de réception pièce client A6 (SVG de marque)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Bon de Réception (A4)"
+msgstr "Bon de Réception (A4)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Bon de Réception (A6)"
+msgstr "Bon de Réception (A6)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_customizer__doc_family__bon_reception
+msgid "Bon de Réception (Stock & Pièce Client)"
+msgstr "Bon de réception (stock et pièce client)"
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_client_piece_reception_a4
+msgid "Bon de Réception Pièce Client (A4)"
+msgstr "Bon de réception pièce client (A4)"
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_client_piece_reception_a6
+msgid "Bon de Réception Pièce Client (A6)"
+msgstr "Bon de réception pièce client (A6)"
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_stock_picking_bon_reception_a4
+msgid "Bon de Réception Stock (A4)"
+msgstr "Bon de réception stock (A4)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_exit_config_list
+msgid "Bon de Sortie Configurations"
+msgstr "Configurations des bons de sortie"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Bottom Bar Footer Overrides"
+msgstr "Pied de page personnalisé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__bottom_left_footer
+msgid "Bottom Left Brand Footer Override"
+msgstr "Pied de page à gauche (marque)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__bottom_right_footer
+msgid "Bottom Right Website Footer Override"
+msgstr "Pied de page à droite (site web)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__accent_color
+msgid "Brand Accent Color (Hex)"
+msgstr "Couleur d'accentuation de la marque (hex)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_layout.py:203
+msgid "Brand Accent Color must be a valid 6-digit hex code such as #AE040F."
+msgstr "La couleur d'accentuation doit être un code hexadécimal à 6 chiffres, par exemple #AE040F."
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_printer_calibration__sheet_printer_brand__brother
+msgid "Brother (Laser / Inkjet A4 & A6)"
+msgstr "Brother (laser / jet d'encre A4 et A6)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_printer_calibration_form
+msgid "Brother / Epson A4 & A6 Sheet Calibration"
+msgstr "Calibrage des feuilles A4 et A6 (Brother / Epson)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__food_grade_qr_label
+msgid "CACQE Food-Grade QR Certificate Label (PRO-11)"
+msgstr "Étiquette QR alimentaire CACQE"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_tooling__food_grade_qr_payload
+msgid "CACQE Traceability QR Payload"
+msgstr "Données du QR de traçabilité CACQE"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__calc_mode__cad_exact
+msgid "CAD Exact Mesh (.STL / .3MF, 98–99% Accuracy)"
+msgstr "Maillage CAO exact (.STL / .3MF, précision 98–99 %)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_weight_wizard_form
+msgid "CAD Exact Mesh (.STL / .3MF, 98–99%)"
+msgstr "Maillage CAO exact (.STL / .3MF, 98–99 %)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__cad_volume_cm3
+msgid "CAD Mesh Volume (cm³)"
+msgstr "Volume du maillage CAO (cm³)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "CLIENT / DESTINATAIRE"
+msgstr "CLIENT / DESTINATAIRE"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Caisse / CCP / BaridiMob / Virement bancaire"
+msgstr "Caisse / CCP / BaridiMob / Virement bancaire"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_weight_wizard_form
+msgid "Calculated Pour / Sheet Weights"
+msgstr "Poids calculés de coulée / feuille"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__calc_mode
+msgid "Calculation Mode"
+msgstr "Mode de calcul"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_weight_wizard_form
+msgid "Calculation Mode & Polymer"
+msgstr "Mode de calcul et polymère"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__name
+msgid "Calibration Profile"
+msgstr "Profil de calibrage"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_barcode_handover_wizard_form
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__cancel_reason
+msgid "Cancel Reason"
+msgstr "Motif d'annulation"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__cancelled_at
+msgid "Cancelled At"
+msgstr "Annulé le"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__cancelled_by
+msgid "Cancelled By"
+msgstr "Annulé par"
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_company_business_cards_55x85
+msgid "Cartes de Visite Co-Fondateurs (55×85mm)"
+msgstr "Cartes de visite des cofondateurs (55×85 mm)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_list
+msgid "Client Physical Piece Custody"
+msgstr "Garde des pièces physiques clients"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Client Physical Piece Custody (INTAKE-01)"
+msgstr "Garde des pièces clients"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__client_piece_id
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Client Piece Custody"
+msgstr "Garde des pièces clients"
+
+#. module: alter3d_documents
+#: model:ir.actions.act_window,name:alter3d_documents.action_alter3d_client_piece
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_client_pieces
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_list
+msgid "Client Pieces"
+msgstr "Pièces clients"
+
+#. module: alter3d_documents
+#: model:ir.actions.act_window,name:alter3d_documents.action_alter3d_client_piece
+msgid "Client Physical Pieces (INTAKE-01)"
+msgstr "Pièces clients"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__client_piece_exit
+msgid "Client Piece Bon / État de Sortie (INTAKE-01)"
+msgstr "Bon / État de sortie pièce client"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__client_piece_receipt
+msgid "Client Piece Bon de Réception (INTAKE-01)"
+msgstr "Bon de réception pièce client"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_barcode_handover_wizard__handover_target_type__client_piece
+msgid "Client Piece Return (INTAKE-01)"
+msgstr "Restitution de la pièce client"
+
+#. module: alter3d_documents
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_client_pieces
+msgid "Client Pieces (INTAKE-01)"
+msgstr "Pièces clients"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_weight_wizard_form
+msgid "Close"
+msgstr "Fermer"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/report/documents_reports.py:849
+msgid "Co-Founders Business Cards are strictly restricted to Operational Owners."
+msgstr "Les cartes de visite des cofondateurs sont réservées aux Propriétaires opérationnels."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__col_1_label
+msgid "Column 1 Label"
+msgstr "Libellé de la colonne 1"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__col_2_label
+msgid "Column 2 Label"
+msgstr "Libellé de la colonne 2"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__col_3_label
+msgid "Column 3 Label"
+msgstr "Libellé de la colonne 3"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__col_4_label
+msgid "Column 4 Label"
+msgstr "Libellé de la colonne 4"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__col_5_label
+msgid "Column 5 Label"
+msgstr "Libellé de la colonne 5"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__col_6_label
+msgid "Column 6 Label"
+msgstr "Libellé de la colonne 6"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__col_7_label
+msgid "Column 7 Label"
+msgstr "Libellé de la colonne 7"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__company_id
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__company_id
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__company_id
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__company_id
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__company_id
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__company_id
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__company_id
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__is_default
+msgid "Company Default for Type & Size"
+msgstr "Valeur par défaut de la société (type et format)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Company Header Overrides (Optional)"
+msgstr "En-tête personnalisé de la société (facultatif)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_barcode_handover_wizard__handover_target_type__product_lookup
+msgid "Company-Scoped Barcode Verification"
+msgstr "Vérification du code-barres par société"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_weight_wizard_form
+msgid "Compute & Apply Weight"
+msgstr "Calculer et appliquer le poids"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__net_volume_cm3
+msgid "Computed Net Volume (cm³)"
+msgstr "Volume net calculé (cm³)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Condition & Photos"
+msgstr "État et photos"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_exit_config_form
+msgid "Configurable Bon / État de Sortie"
+msgstr "Bon / État de sortie configurable"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Confirm Reception"
+msgstr "Confirmer la réception"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__shipment_id
+msgid "Courier Shipment"
+msgstr "Expédition par transporteur"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_barcode_handover_wizard__handover_target_type__shipment
+msgid "Courier Shipment Dispatch (Phase 12)"
+msgstr "Départ des expéditions par transporteur (phase 12)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/mold_weight_wizard.py:199
+msgid "Cross-company CAD file access is forbidden."
+msgstr "L'accès aux fichiers CAO d'une autre société est interdit."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/barcode_handover_wizard.py:99
+msgid "Cross-company barcode handover is forbidden."
+msgstr "La remise par code-barres pour une autre société est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/report/documents_reports.py:856
+msgid "Cross-company business card printing is forbidden."
+msgstr "L'impression de cartes de visite pour une autre société est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:410
+msgid "Cross-company client piece operation is forbidden."
+msgstr "Toute opération sur les pièces clients d'une autre société est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_customizer.py:361
+msgid "Cross-company document customizer modification is forbidden."
+msgstr "La modification de la personnalisation des documents d'une autre société est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_layout.py:216
+msgid "Cross-company document layout management is forbidden."
+msgstr "La gestion des mises en page de documents d'une autre société est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/report/documents_reports.py:111
+msgid "Cross-company document report access is forbidden."
+msgstr "L'accès aux rapports de documents d'une autre société est interdit."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:136
+msgid "Cross-company exit config modification is forbidden."
+msgstr "La modification du paramétrage de sortie d'une autre société est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/printer_calibration.py:164
+msgid "Cross-company printer calibration modification is forbidden."
+msgstr "La modification du calibrage d'imprimante d'une autre société est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/product_media.py:161
+msgid "Cross-company product publish update is forbidden."
+msgstr "La mise à jour de publication d'un produit d'une autre société est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/report/documents_reports.py:647
+msgid "Cross-company purchase report access is forbidden."
+msgstr "L'accès aux rapports d'achats d'une autre société est interdit."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/report/documents_reports.py:549
+msgid "Cross-company return slip report access is forbidden."
+msgstr "L'accès aux bons de retour d'une autre société est interdit."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/report/documents_reports.py:513
+msgid "Cross-company stock report access is forbidden."
+msgstr "L'accès aux rapports de stock d'une autre société est interdit."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Custody Audit Trail"
+msgstr "Historique de garde"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__barcode
+msgid "Custody Barcode"
+msgstr "Code-barres de garde"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__name
+msgid "Custody Ref"
+msgstr "N° Pièce"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__state
+msgid "Custody State"
+msgstr "Statut de garde"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__material_preset__custom
+msgid "Custom Density"
+msgstr "Densité personnalisée"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__footer_html
+msgid "Custom Footer HTML Snippet (Sanitized)"
+msgstr "Extrait HTML du pied de page (nettoyé)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__header_html
+msgid "Custom Header HTML Snippet (Sanitized)"
+msgstr "Extrait HTML de l'en-tête (nettoyé)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_print_job__doc_custom_left_sig
+msgid "Custom Left Signature Override"
+msgstr "Signature de gauche personnalisée"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__doc_custom_left_sig
+msgid "Custom Left Signature Title Override"
+msgstr "Titre de la signature de gauche personnalisé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece__intake_purpose__custom_mold_copy
+msgid "Custom Mold Copy (Copie Moule)"
+msgstr "Copie de moule personnalisée"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_print_job__doc_custom_obs_1
+msgid "Custom Note Line 1 Override"
+msgstr "Ligne de note 1 personnalisée"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_print_job__doc_custom_obs_2
+msgid "Custom Note Line 2 Override"
+msgstr "Ligne de note 2 personnalisée"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__doc_custom_obs_1
+msgid "Custom Observation 1 Override"
+msgstr "Observation 1 personnalisée"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__doc_custom_obs_2
+msgid "Custom Observation 2 Override"
+msgstr "Observation 2 personnalisée"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__doc_custom_subtitle
+msgid "Custom PDF Category / Subtitle Override"
+msgstr "Catégorie / sous-titre du PDF personnalisé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__doc_custom_title
+msgid "Custom PDF Title Override"
+msgstr "Titre du PDF personnalisé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__doc_custom_bank_line
+msgid "Custom Reference / Project Line Override"
+msgstr "Ligne référence / projet personnalisée"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_print_job__doc_custom_bank_line
+msgid "Custom Reference Line Override"
+msgstr "Ligne de référence personnalisée"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_print_job__doc_custom_right_sig
+msgid "Custom Right Signature Override"
+msgstr "Signature de droite personnalisée"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__doc_custom_right_sig
+msgid "Custom Right Signature Title Override"
+msgstr "Titre de la signature de droite personnalisé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_print_job__doc_custom_title
+msgid "Custom Sheet / Label Title Override"
+msgstr "Titre de la fiche / étiquette personnalisé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_print_job__doc_custom_subtitle
+msgid "Custom Sheet Subtitle / Spec Override"
+msgstr "Sous-titre / spécification de la fiche personnalisé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__doc_custom_payment_note
+msgid "Custom Transport / Delivery Mode Override"
+msgstr "Mode de transport / livraison personnalisé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_print_job__doc_custom_payment_note
+msgid "Custom Workshop Note Override"
+msgstr "Note d'atelier personnalisée"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_list
+msgid "Customer"
+msgstr "Client"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Customer & Intake Details"
+msgstr "Client et détails de la réception"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__partner_id
+msgid "Customer (Required First)"
+msgstr "Client (à choisir en premier)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:463
+msgid "Customer cannot be changed after physical piece reception."
+msgstr "Le client ne peut plus être modifié une fois la pièce physique réceptionnée."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__manual_override
+msgid "Damaged Sticker Override (R-06, Owner/Manager)"
+msgstr "Dérogation étiquette abîmée"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__declared_value_dzd
+msgid "Declared Client Value (DA)"
+msgstr "Valeur déclarée par le client (DA)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:399
+msgid "Declared value cannot be negative."
+msgstr "La valeur déclarée ne peut pas être négative."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__default_bank_ccp_info
+msgid "Default Bank / CCP / Payment Details Override"
+msgstr "Coordonnées bancaires / CCP / paiement par défaut"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__default_delivery_delay
+msgid "Default Delivery / Due Delay Override"
+msgstr "Délai de livraison / d'échéance par défaut"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__is_default
+msgid "Default Exit Config"
+msgstr "Paramétrage de sortie par défaut"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__default_observation_1
+msgid "Default Observation / Note 1 Override"
+msgstr "Observation / note 1 par défaut"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__default_observation_2
+msgid "Default Observation / Note 2 Override"
+msgstr "Observation / note 2 par défaut"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__default_observation_3
+msgid "Default Observation / Note 3 Override"
+msgstr "Observation / note 3 par défaut"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Default Observations (1 – 3)"
+msgstr "Observations par défaut (1 à 3)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Default Payment & Fiscal Notes"
+msgstr "Notes de paiement et fiscales par défaut"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__default_payment_mode
+msgid "Default Payment Mode Override"
+msgstr "Mode de paiement par défaut"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__default_tax_exemption_note
+msgid "Default Taxes / Fiscal Exemption Note Override"
+msgstr "Note sur les taxes / l'exonération fiscale par défaut"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__delivery_note
+msgid "Delivery Note / Bon de Livraison"
+msgstr "Bon de livraison"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_customizer__doc_family__rfq
+msgid "Demande de Prix Fournisseur — RFQ (A4)"
+msgstr "Demande de prix fournisseur – RFQ (A4)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__density_g_cm3
+msgid "Density (g/cm³)"
+msgstr "Densité (g/cm³)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_customizer__doc_family__devis
+msgid "Devis / Quotation (A4 & A6)"
+msgstr "Devis (A4 et A6)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__exit_clause_ar
+msgid "Discharge Clause (AR)"
+msgstr "Clause de décharge (AR)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__exit_clause_fr
+msgid "Discharge Clause (FR)"
+msgstr "Clause de décharge (FR)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__custom_doc_title
+msgid "Document Banner Title"
+msgstr "Titre de la bannière du document"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__custom_doc_category
+msgid "Document Category / Subtitle"
+msgstr "Catégorie / sous-titre du document"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__doc_family
+msgid "Document Family"
+msgstr "Famille de documents"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Document Family & Banner"
+msgstr "Famille de documents et bannière"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_layout_config_form
+msgid "Document Layout & Paper Configuration"
+msgstr "Mise en page et formats de papier"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_layout_config_list
+msgid "Document Layouts & Templates"
+msgstr "Mises en page et modèles de documents"
+
+#. module: alter3d_documents
+#: model:ir.actions.act_window,name:alter3d_documents.action_alter3d_document_layout_config
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_document_layouts
+msgid "Document Layouts (A4 / A6 / Labels)"
+msgstr "Mises en page (A4 / A6 / étiquettes)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__doc_type
+msgid "Document Type"
+msgstr "Type de document"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_layout_config_form
+msgid "Document Type & Paper"
+msgstr "Type de document et papier"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_layout.py:195
+msgid "Document layout %(label)s rejected: %(reason)s."
+msgstr "Mise en page « %(label)s » refusée : %(reason)s."
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece__state__draft
+msgid "Draft Intake"
+msgstr "Réception en brouillon"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/mold_tooling_ext.py:143
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_weight_wizard_form
+msgid "Dual Mold Weight Calculator (MOLD-CALC-01)"
+msgstr "Calcul poids moule"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_job_form_calc_button
+msgid "Dual Weight Calc (MOLD-CALC-01)"
+msgstr "Calcul poids moule"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Editable Document Template (01-Cobalt Studio)"
+msgstr "Modèle de document modifiable (01-Cobalt Studio)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_list
+msgid "Editable Document Templates (All PDFs & Labels)"
+msgstr "Modèles de documents modifiables (tous les PDF et étiquettes)"
+
+#. module: alter3d_documents
+#: model:ir.actions.act_window,name:alter3d_documents.action_alter3d_document_customizer
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_document_customizers
+msgid "Editable Document Templates (All PDFs)"
+msgstr "Modèles de documents modifiables (tous les PDF)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_printer_calibration__sheet_printer_brand__epson
+msgid "Epson (EcoTank / WorkForce A4 & A6)"
+msgstr "Epson (EcoTank / WorkForce A4 et A6)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Espèces / CCP / Virement"
+msgstr "Espèces / CCP / Virement"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Exit / Sortie Notes"
+msgstr "Notes de sortie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__exit_condition_notes
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__exit_condition_notes
+msgid "Exit Condition Notes"
+msgstr "Notes sur l'état à la sortie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__name
+msgid "Exit Config Name"
+msgstr "Nom du paramétrage de sortie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__exit_photo_asset_ids
+msgid "Exit Photo Assets (Vault)"
+msgstr "Photos de sortie (coffre)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__exit_config_id
+msgid "Exit Slip Configuration"
+msgstr "Paramétrage du bon de sortie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__default_paper_size
+msgid "Exit Slip Paper Size"
+msgstr "Format de papier du bon de sortie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__exit_title_ar
+msgid "Exit Title (AR)"
+msgstr "Titre de sortie (AR)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__exit_title_fr
+msgid "Exit Title (FR)"
+msgstr "Titre de sortie (FR)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__max_range_grams
+msgid "Expected Max (g)"
+msgstr "Max attendu (g)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__min_range_grams
+msgid "Expected Min (g)"
+msgstr "Min attendu (g)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__expected_barcode
+msgid "Expected Reference / Barcode"
+msgstr "Référence / code-barres attendu"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__expected_return_date
+msgid "Expected Return Date"
+msgstr "Date de retour prévue"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__expense_document
+msgid "Expense Document"
+msgstr "Justificatif de dépense"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_exit_config_form
+msgid "FR / AR Titles & Discharge Clause"
+msgstr "Titres FR / AR et clause de décharge"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_customizer__doc_family__facture
+msgid "Facture Officielle (A4 & A6)"
+msgstr "Facture officielle (A4 et A6)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_customizer__doc_family__proforma
+msgid "Facture Proforma (A4 & A6)"
+msgstr "Facture proforma (A4 et A6)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__last_health_status__failed
+msgid "Failed"
+msgstr "Échec"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__material_preset__frp_resin
+msgid "Fiberglass FRP Mother-Mold Resin (1.55 g/cm³)"
+msgstr "Résine pour moule mère en fibre de verre FRP (1,55 g/cm³)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_customizer__doc_family__fabrication_sheet
+msgid "Fiche de Fabrication Atelier (A4)"
+msgstr "Fiche de fabrication atelier (A4)"
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_print_job_fabrication_sheet_a4
+msgid "Fiche de Fabrication Impression 3D (A4)"
+msgstr "Fiche de fabrication impression 3D (A4)"
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_mold_job_fabrication_sheet_a4
+msgid "Fiche de Fabrication Moule (A4)"
+msgstr "Fiche de fabrication moule (A4)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__footer_text_ar
+msgid "Footer Note (AR)"
+msgstr "Note de pied de page (AR)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__footer_text_fr
+msgid "Footer Note (FR)"
+msgstr "Note de pied de page (FR)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,help:alter3d_documents.field_alter3d_mold_weight_wizard__cavity_displacement_pct
+msgid "Fraction of outer mold box volume occupied by the positive master buck."
+msgstr "Part du volume de la boîte du moule occupée par le modèle maître positif."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__is_fragile_disclaimer_accepted
+msgid "Fragile / Processing Disclaimer Accepted"
+msgstr "Avertissement fragilité / traitement accepté"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__language_mode__fr
+msgid "French Only (FR)"
+msgstr "Français uniquement (FR)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__a4_borderless
+msgid "Full-Bleed Zero Margin (0 mm)"
+msgstr "Pleine page, sans marge (0 mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_product_template__alter3d_media_count
+msgid "Gallery Media Count"
+msgstr "Nombre de médias de la galerie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_product_template__alter3d_video_count
+msgid "Gallery Videos"
+msgstr "Vidéos de la galerie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__handover_target_type
+msgid "Handover Target Type"
+msgstr "Type de cible de la remise"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__header_country_override
+msgid "Header Country Override"
+msgstr "Pays de l'en-tête (personnalisé)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__header_email_1_override
+msgid "Header Email 1 Override"
+msgstr "E-mail 1 de l'en-tête (personnalisé)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__header_email_2_override
+msgid "Header Email 2 Override"
+msgstr "E-mail 2 de l'en-tête (personnalisé)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__header_phone_1_override
+msgid "Header Phone 1 Override"
+msgstr "Téléphone 1 de l'en-tête (personnalisé)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__header_phone_2_override
+msgid "Header Phone 2 Override"
+msgstr "Téléphone 2 de l'en-tête (personnalisé)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__header_subtitle_ar
+msgid "Header Subtitle (AR)"
+msgstr "Sous-titre de l'en-tête (AR)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__header_subtitle_fr
+msgid "Header Subtitle (FR)"
+msgstr "Sous-titre de l'en-tête (FR)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__header_tagline_override
+msgid "Header Tagline / Slogan Override"
+msgstr "Slogan de l'en-tête (personnalisé)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__header_title_ar
+msgid "Header Title (AR)"
+msgstr "Titre de l'en-tête (AR)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__header_title_fr
+msgid "Header Title (FR)"
+msgstr "Titre de l'en-tête (FR)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__header_website_override
+msgid "Header Website Override"
+msgstr "Site web de l'en-tête (personnalisé)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__last_health_message
+msgid "Health Check Message"
+msgstr "Message de contrôle"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__last_health_status__ok
+msgid "Healthy (Render OK)"
+msgstr "Valide (rendu correct)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__height_mm
+msgid "Height H (mm)"
+msgstr "Hauteur H (mm)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:386
+msgid "INTAKE-01: Client piece custody partner must have role Customer (cannot use Supplier or Internal contact)."
+msgstr "INTAKE-01 : le partenaire de garde d'une pièce client doit avoir le rôle Client (ni fournisseur, ni contact interne)."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:390
+msgid "INTAKE-01: Customer must belong to the same owning company."
+msgstr "INTAKE-01 : le client doit appartenir à la même société."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:483
+msgid "INTAKE-01: Fragile / processing risk disclaimer must be accepted before receiving client piece."
+msgstr "INTAKE-01 : l'avertissement sur la fragilité et les risques du traitement doit être accepté avant de recevoir la pièce client."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:487
+msgid "INTAKE-01: Intake condition notes are required when receiving a client piece."
+msgstr "INTAKE-01 : les notes sur l'état de la pièce sont obligatoires à la réception d'une pièce client."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:472
+msgid "INTAKE-01: Received, active, or returned client piece custody records cannot be deleted."
+msgstr "INTAKE-01 : une garde de pièce client reçue, en cours ou restituée ne peut pas être supprimée."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:380
+msgid "INTAKE-01: Register and select the Customer BEFORE creating a physical piece intake."
+msgstr "INTAKE-01 : créez et sélectionnez le client AVANT d'enregistrer la réception d'une pièce physique."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:383
+msgid "INTAKE-01: Selected Customer record does not exist."
+msgstr "INTAKE-01 : le client sélectionné n'existe pas."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__image_1920
+msgid "Image (1920px)"
+msgstr "Image (1920 px)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Impression 3D · Pièces mécaniques sur mesure"
+msgstr "Impression 3D · Pièces mécaniques sur mesure"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece__state__in_work
+msgid "In Work (Scan / CAD / Mold)"
+msgstr "En cours (scan / CAO / moule)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__intake_condition_notes
+msgid "Intake Condition Notes"
+msgstr "Notes sur l'état à la réception"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__intake_photo_asset_ids
+msgid "Intake Photo Assets (Vault)"
+msgstr "Photos de réception (coffre)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__intake_purpose
+msgid "Intake Purpose"
+msgstr "Objet de la réception"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__production_form
+msgid "Internal Production Form"
+msgstr "Fiche de production interne"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__invoice_facture
+msgid "Invoice / Facture"
+msgstr "Facture"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__calc_mode__lwh_approx
+msgid "L × W × H Shell Approx (±15–25%)"
+msgstr "Coque approximative L × l × H (±15–25 %)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_weight_wizard_form
+msgid "L × W × H Shell Approx Inputs (±15–25%)"
+msgstr "Dimensions approximatives de la coque L × l × H (±15–25 %)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/mold_tooling_ext.py:109
+msgid "LEGAL-01 / PRO-11 Refusal: Tin-Cure Silicone tooling \"%s\" can never carry a Food-Grade QR label."
+msgstr "Refus LEGAL-01 / PRO-11 : l'outillage « %s » en silicone à l'étain ne peut jamais porter d'étiquette QR alimentaire."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__thermal_height_mm
+msgid "Label Height (mm)"
+msgstr "Hauteur de l'étiquette (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__thermal_scale_pct
+msgid "Label Scale (%)"
+msgstr "Échelle de l'étiquette (%)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__thermal_width_mm
+msgid "Label Width (mm)"
+msgstr "Largeur de l'étiquette (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__language_mode
+msgid "Language Mode"
+msgstr "Langue"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__last_applied_at
+msgid "Last Applied to Paper Formats"
+msgstr "Dernière application aux formats de papier"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__last_health_at
+msgid "Last Health Check At"
+msgstr "Dernier contrôle le"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__name
+msgid "Layout Name"
+msgstr "Nom de la mise en page"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_layout.py:336
+msgid "Layout Render Health Check Failed: %s"
+msgstr "Échec du contrôle de rendu de la mise en page : %s"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Left & Right Signature Boxes"
+msgstr "Cases de signature gauche et droite"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__seller_box_title
+msgid "Left Party Box Title (Vendeur / Origine)"
+msgstr "Titre du bloc de gauche (Vendeur / Origine)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__left_signature_title
+msgid "Left Signature Box Title"
+msgstr "Titre de la case de signature de gauche"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__left_signature_hint
+msgid "Left Signature Sub-Hint"
+msgstr "Mention sous la signature de gauche"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__length_mm
+msgid "Length L (mm)"
+msgstr "Longueur L (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__state
+msgid "Lifecycle State"
+msgstr "Statut"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__mold_master_id
+msgid "Linked Mold Master Buck"
+msgstr "Modèle maître du moule lié"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__print_job_id
+msgid "Linked Print Job"
+msgstr "Travail d'impression lié"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__sale_order_id
+msgid "Linked Quotation / Order"
+msgstr "Devis / commande lié"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__file_asset_id
+msgid "Linked Vault Asset"
+msgstr "Fichier du coffre lié"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/mold_weight_wizard.py:217
+msgid "MOLD-CALC-01: CAD Exact mode accepts only .stl or .3mf / .gcode.3mf meshes."
+msgstr "MOLD-CALC-01 : le mode CAO exact n'accepte que les maillages .stl, .3mf ou .gcode.3mf."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/mold_weight_wizard.py:220
+msgid "MOLD-CALC-01: Extracted CAD mesh volume must be strictly positive (check watertight mesh)."
+msgstr "MOLD-CALC-01 : le volume du maillage CAO extrait doit être supérieur à 0. Vérifiez que le maillage est étanche."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/mold_weight_wizard.py:273
+msgid "MOLD-CALC-01: Length, Width, and Height must be strictly positive (mm)."
+msgstr "MOLD-CALC-01 : la longueur, la largeur et la hauteur doivent être supérieures à 0 (mm)."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/mold_weight_wizard.py:267
+msgid "MOLD-CALC-01: Material density (g/cm³) must be strictly positive."
+msgstr "MOLD-CALC-01 : la densité du matériau (g/cm³) doit être supérieure à 0."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/mold_weight_wizard.py:285
+msgid "MOLD-CALC-01: Planned grams can only be pushed onto a Draft mold job."
+msgstr "MOLD-CALC-01 : le poids prévu ne peut être reporté que sur un travail de moule en brouillon."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/mold_weight_wizard.py:277
+msgid "MOLD-CALC-01: Provide a valid .STL/.3MF mesh or positive CAD volume (cm³)."
+msgstr "MOLD-CALC-01 : fournissez un maillage .STL/.3MF valide ou un volume CAO positif (cm³)."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/mold_weight_wizard.py:269
+msgid "MOLD-CALC-01: Waste allowance must be between 0% and 50%."
+msgstr "MOLD-CALC-01 : la marge de perte doit être comprise entre 0 % et 50 %."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__is_cover
+msgid "Main Cover Photo"
+msgstr "Photo de couverture"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Mark Ready for Return"
+msgstr "Marquer prêt pour retour"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__ready_at
+msgid "Marked Ready At"
+msgstr "Marqué prêt le"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__ready_by
+msgid "Marked Ready By"
+msgstr "Marqué prêt par"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_product_template__alter3d_web_published_at
+msgid "Marked Web-Ready At"
+msgstr "Prêt pour le web le"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__cavity_displacement_pct
+msgid "Master Cavity Displacement (%)"
+msgstr "Volume déplacé par le modèle maître (%)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__material_preset
+msgid "Material Density Preset"
+msgstr "Densité du matériau (préréglage)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_tooling__shrinkage_pct
+msgid "Measured Shrinkage (%)"
+msgstr "Retrait mesuré (%)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.product_template_form_view_alter3d_media
+msgid "Media Gallery & Web Publish (PRODUCT-MEDIA-01)"
+msgstr "Galerie photos et web"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__name
+msgid "Media Title / Caption"
+msgstr "Titre / légende du média"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__media_type
+msgid "Media Type"
+msgstr "Type de média"
+
+#. module: alter3d_documents
+#: model:ir.actions.act_window,name:alter3d_documents.action_alter3d_mold_weight_wizard
+msgid "Mold Dual Weight Calculator (MOLD-CALC-01)"
+msgstr "Calcul poids moule"
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_documents_report_mixin
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_mold_tooling_label
+msgid "Mold Tooling Shot-Life & Barcode Label (Brand SVG)"
+msgstr "Durée de vie en coulées et étiquette code-barres de l'outillage de moule (SVG de marque)"
+
+#. module: alter3d_documents
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_mold_weight_calc
+msgid "Mold Weight Calculator (MOLD-CALC-01)"
+msgstr "Calcul poids moule"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__net_weight_grams
+msgid "Net Material Weight (g)"
+msgstr "Poids net de matière (g)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__last_health_status__not_checked
+msgid "Not Checked"
+msgstr "Non contrôlé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_tooling__shot_life_alert__ok
+msgid "OK / Healthy"
+msgstr "OK / Valide"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Observations & Signatures"
+msgstr "Observations et signatures"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__presentation_mode__facture_officielle
+msgid "Official Fiscal (RC / NIF / NIS / AI / TVA)"
+msgstr "Fiscal officiel (RC / NIF / NIS / AI / TVA)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:480
+msgid "Only Draft piece intakes can be marked Received."
+msgstr "Seules les réceptions de pièces en brouillon peuvent être marquées comme reçues."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:141
+msgid "Only Operational Owners or Managers can modify Bon de Sortie configurations."
+msgstr "Seuls les Propriétaires opérationnels ou les Responsables peuvent modifier les paramétrages des bons de sortie."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_customizer.py:366
+msgid "Only Operational Owners or Managers may edit document customizer templates."
+msgstr "Seuls les Propriétaires opérationnels ou les Responsables peuvent modifier les modèles de personnalisation des documents."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_layout.py:221
+msgid "Only Operational Owners or Managers may edit or publish document layouts."
+msgstr "Seuls les Propriétaires opérationnels ou les Responsables peuvent modifier ou publier les mises en page de documents."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/product_media.py:158
+msgid "Only Operational Owners or Managers may mark products Web Publish Ready."
+msgstr "Seuls les Propriétaires opérationnels ou les Responsables peuvent marquer un produit comme prêt pour la publication web."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/printer_calibration.py:169
+msgid "Only Operational Owners or Managers may modify printer calibration profiles."
+msgstr "Seuls les Propriétaires opérationnels ou les Responsables peuvent modifier les profils de calibrage d'imprimante."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:416
+msgid "Only Operational Owners or Managers may perform this action."
+msgstr "Seuls les Propriétaires opérationnels ou les Responsables peuvent effectuer cette action."
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__material_preset__pc_optical
+msgid "Optical Polycarbonate PC (1.20 g/cm³)"
+msgstr "Polycarbonate optique PC (1,20 g/cm³)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,help:alter3d_documents.field_alter3d_document_customizer__accent_hex_override
+msgid "Optional 6-digit hex color (default #166FFF Cobalt)."
+msgstr "Couleur hexadécimale à 6 chiffres, facultative (par défaut #166FFF, cobalt)."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,help:alter3d_documents.field_alter3d_document_layout_config__report_name
+msgid "Optional QWeb report_name validated during render health check."
+msgstr "Nom de rapport QWeb facultatif, vérifié lors du contrôle de rendu."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__sequence
+msgid "Order"
+msgstr "Commande"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_printer_calibration__sheet_printer_brand__other
+msgid "Other Standard A4 / A6 Printer"
+msgstr "Autre imprimante A4 / A6 standard"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__override_reason
+msgid "Override Reason"
+msgstr "Motif de la dérogation"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "PDF Text Overrides"
+msgstr "Textes personnalisés du PDF"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__material_preset__pla
+msgid "PLA+ Master Filament (1.24 g/cm³)"
+msgstr "Filament PLA+ pour modèle maître (1,24 g/cm³)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/mold_tooling_ext.py:52
+msgid "PRO-10: shot_life_warn_pct must be between 0.01 and 100.0%."
+msgstr "PRO-10 : shot_life_warn_pct doit être compris entre 0,01 et 100 %."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/mold_tooling_ext.py:54
+msgid "PRO-10: shrinkage_pct must be between 0 and 25%."
+msgstr "PRO-10 : shrinkage_pct doit être compris entre 0 et 25 %."
+
+#. module: alter3d_documents
+#: model:ir.model,name:alter3d_documents.model_alter3d_documents_report_mixin
+#: model:ir.model,name:alter3d_documents.model_report_alter3d_documents_report_food_grade_qr_label
+msgid "PRO-11 CACQE Food-Grade QR Certificate Label (Brand SVG)"
+msgstr "Étiquette QR alimentaire CACQE"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/mold_tooling_ext.py:120
+msgid "PRO-11 Refusal: Source material lot \"%s\" on mold job is not Food-Contact certified."
+msgstr "Refus PRO-11 : le lot de matière « %s » du travail de moule n'est pas certifié contact alimentaire."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/mold_tooling_ext.py:104
+msgid "PRO-11 Refusal: Tooling \"%s\" is NOT Food-Contact (is_food_contact=False). CACQE Food-Grade QR label cannot be printed."
+msgstr "Refus PRO-11 : l'outillage « %s » n'est pas de qualité contact alimentaire (is_food_contact=False). L'étiquette QR alimentaire CACQE ne peut pas être imprimée."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/mold_tooling_ext.py:113
+msgid "PRO-11 Refusal: Tooling \"%s\" lacks a valid Certificat d'Alimentarité / CACQE reference."
+msgstr "Refus PRO-11 : l'outillage « %s » n'a pas de référence valide de certificat d'alimentarité / CACQE."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/product_media.py:164
+msgid "PRODUCT-MEDIA-01: Add a cover photo or at least one gallery media item before marking Web Publish Ready."
+msgstr "PRODUCT-MEDIA-01 : ajoutez une photo de couverture ou au moins un média de galerie avant de marquer le produit prêt pour la publication web."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/product_media.py:72
+msgid "PRODUCT-MEDIA-01: Image gallery items require an uploaded image or Vault asset."
+msgstr "PRODUCT-MEDIA-01 : une image de galerie exige une image téléversée ou un fichier du coffre."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/product_media.py:78
+msgid "PRODUCT-MEDIA-01: Only an image item may be set as the main product cover."
+msgstr "PRODUCT-MEDIA-01 : seule une image peut servir de couverture principale du produit."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/product_media.py:70
+msgid "PRODUCT-MEDIA-01: Selected variant must belong to the same product template."
+msgstr "PRODUCT-MEDIA-01 : la variante choisie doit appartenir au même modèle de produit."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/product_media.py:76
+msgid "PRODUCT-MEDIA-01: Video items require a valid http(s):// video URL."
+msgstr "PRODUCT-MEDIA-01 : une vidéo exige une URL valide commençant par http:// ou https://."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__paper_size
+msgid "Paper / Label Format"
+msgstr "Format de papier / d'étiquette"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Party Box Headers"
+msgstr "Titres des blocs d'identité"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Party Boxes & Table Columns"
+msgstr "Blocs d'identité et colonnes du tableau"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__payment_receipt
+msgid "Payment / Deposit Receipt"
+msgstr "Reçu de paiement / d'acompte"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Payment Terms, Fiscal & Observations"
+msgstr "Conditions de paiement, mentions fiscales et observations"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_product_media__media_type__image
+msgid "Photo / Image"
+msgstr "Photo / image"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__piece_name
+msgid "Physical Piece / Sample Name"
+msgstr "Nom de la pièce / de l'échantillon"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__piece_description
+msgid "Physical Specifications / Notes"
+msgstr "Caractéristiques physiques / notes"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Physical part description..."
+msgstr "Description de la pièce..."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:397
+msgid "Physical pieces count must be at least 1."
+msgstr "Le nombre de pièces doit être d'au moins 1."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__recipient_name
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__returned_to_name
+msgid "Picked Up By (Name)"
+msgstr "Retiré par (nom)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:529
+msgid "Piece %s must be In Work before marking Ready for Return."
+msgstr "La pièce %s doit être en cours de travail avant d'être marquée prête pour retour."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:553
+msgid "Piece %s must be Ready for Return before returning to customer."
+msgstr "La pièce %s doit être prête pour retour avant d'être rendue au client."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:513
+msgid "Piece %s must be in Received state before starting work."
+msgstr "La pièce %s doit être au statut Reçue avant de commencer le travail."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__quantity
+msgid "Pieces Count"
+msgstr "Nombre de pièces"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__material_preset__platinum_silicone
+msgid "Platinum RTV-2 Silicone (1.15 g/cm³)"
+msgstr "Silicone platine RTV-2 (1,15 g/cm³)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__material_product_id
+msgid "Polymer / Silicone Material (Optional)"
+msgstr "Polymère / silicone (facultatif)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__waste_allowance_pct
+msgid "Pour / Mix Waste Allowance (%)"
+msgstr "Marge de perte coulée / mélange (%)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__presentation_mode
+msgid "Presentation Mode"
+msgstr "Mode de présentation"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_tooling_form_pro10_11
+msgid "Print CACQE Food-Grade QR Label (PRO-11)"
+msgstr "Imprimer étiquette QR alimentaire"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__print_handover_id
+msgid "Print Pickup Handover"
+msgstr "Imprimer le bon de retrait"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_tooling_form_pro10_11
+msgid "Print Tooling Label"
+msgstr "Imprimer l'étiquette d'outillage"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__print_job_ticket
+msgid "Print-Job Ticket"
+msgstr "Ticket de travail d'impression"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_printer_calibration_form
+msgid "Printer & Label Calibration"
+msgstr "Calibrage des imprimantes et étiquettes"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_printer_calibration_list
+msgid "Printer & Label Calibration (Xprinter / Brother / Epson)"
+msgstr "Calibrage des imprimantes et étiquettes (Xprinter / Brother / Epson)"
+
+#. module: alter3d_documents
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_printer_calibration
+msgid "Printer Calibration (Xprinter / A4)"
+msgstr "Calibrage d'imprimante (Xprinter / A4)"
+
+#. module: alter3d_documents
+#: model:ir.actions.act_window,name:alter3d_documents.action_alter3d_printer_calibration
+msgid "Printer Calibration (Xprinter / Brother / Epson)"
+msgstr "Calibrage d'imprimante (Xprinter / Brother / Epson)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/printer_calibration.py:153
+msgid "Printer margin offsets must be between 0 mm and 30 mm."
+msgstr "Le décalage des marges de l'imprimante doit être compris entre 0 mm et 30 mm."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/printer_calibration.py:139
+msgid "Printer scale percentage must be between 50% and 150%."
+msgstr "L'échelle d'impression doit être comprise entre 50 % et 150 %."
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__presentation_mode__bon_simplifie
+msgid "Private / Bon Simplifié (Non Fiscal)"
+msgstr "Privé / Bon simplifié (non fiscal)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__header_logo_asset_id
+msgid "Private Header Graphic Asset"
+msgstr "Visuel d'en-tête privé"
+
+#. module: alter3d_documents
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_product_media
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_product_media_list
+msgid "Product Gallery Media"
+msgstr "Médias de la galerie produit"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_product_template__alter3d_media_ids
+msgid "Product Media Gallery (Photos & Videos)"
+msgstr "Galerie média du produit (photos et vidéos)"
+
+#. module: alter3d_documents
+#: model:ir.actions.act_window,name:alter3d_documents.action_alter3d_product_media
+msgid "Product Photo & Video Gallery"
+msgstr "Galerie photos et vidéos du produit"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_product_media_form
+msgid "Product Photo / Video Media"
+msgstr "Photo / vidéo du produit"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__product_tmpl_id
+msgid "Product Template"
+msgstr "Modèle de produit"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__proforma
+msgid "Proforma"
+msgstr "Proforma"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_layout_config_form
+msgid "Publish Layout Revision"
+msgstr "Publier la révision de la mise en page"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__state__published
+msgid "Published"
+msgstr "Publié"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__published_at
+msgid "Published At"
+msgstr "Publié le"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__published_by
+msgid "Published By"
+msgstr "Publié par"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__revision_no
+msgid "Published Revision"
+msgstr "Révision publiée"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_layout.py:248
+msgid "Published layout revisions are immutable; reset to Draft to create a new revision."
+msgstr "Une révision publiée n'est pas modifiable. Repassez en brouillon pour créer une nouvelle révision."
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__purchase_order
+msgid "Purchase Order"
+msgstr "Bon de commande"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__paperformat_id
+msgid "QWeb Paper Format"
+msgstr "Format de papier QWeb"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__exit_photo_preview
+msgid "Quick Exit Photo"
+msgstr "Photo de sortie rapide"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__intake_photo_preview
+msgid "Quick Intake Photo"
+msgstr "Photo de réception rapide"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__quotation_devis
+msgid "Quotation / Devis"
+msgstr "Devis"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/barcode_handover_wizard.py:147
+msgid "R-06 Handover Blocked: Scanned barcode \"%(scan)s\" does not match expected \"%(exp)s\". Scan the matching sticker or ask an Owner/Manager for a 1-click override."
+msgstr "Remise bloquée (R-06) : le code-barres scanné « %(scan)s » ne correspond pas au code attendu « %(exp)s ». Scannez le bon autocollant ou demandez une dérogation en un clic à un Propriétaire ou Responsable."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__return_override_reason
+msgid "R-06 Override Reason"
+msgstr "Motif de dérogation"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__return_override_used
+msgid "R-06 Override Used at Exit"
+msgstr "Dérogation utilisée"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/barcode_handover_wizard.py:113
+msgid "R-06: Only an Operational Owner or Manager may authorize a damaged-sticker override."
+msgstr "R-06 : seul un Propriétaire opérationnel ou un Responsable peut autoriser la dérogation pour autocollant abîmé."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:574
+msgid "R-06: Scan piece barcode \"%s\" or use Owner/Manager 1-click damaged-sticker override."
+msgstr "R-06 : scannez le code-barres « %s » de la pièce, ou utilisez la dérogation en un clic (Propriétaire / Responsable) pour autocollant abîmé."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:432
+msgid "RC-2: Direct assignment of client piece state, barcode, or audit metadata is forbidden."
+msgstr "RC-2 : la modification directe du statut, du code-barres ou de l'historique d'une pièce client est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_layout.py:230
+msgid "RC-2: Direct assignment of layout lifecycle or health fields is forbidden."
+msgstr "RC-2 : la modification directe du statut ou du contrôle d'une mise en page est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/product_media.py:143
+msgid "RC-2: Direct modification of web publish readiness is forbidden."
+msgstr "RC-2 : la modification directe de l'état « prêt pour le web » est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:454
+msgid "RC-2: Direct write to custody state, barcode, or return audit metadata is forbidden."
+msgstr "RC-2 : l'écriture directe du statut de garde, du code-barres ou de l'historique de restitution est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_layout.py:243
+msgid "RC-2: Direct write to layout state, revision, or health status is forbidden."
+msgstr "RC-2 : l'écriture directe du statut, de la révision ou du contrôle d'une mise en page est interdite."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/mold_tooling_ext.py:87
+msgid "RC-2: Shot-life computed alert fields cannot be forged directly."
+msgstr "RC-2 : les champs d'alerte calculés de durée de vie en coulées ne peuvent pas être modifiés directement."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:449
+msgid "RC-2: Unauthorized client piece state transition refused."
+msgstr "RC-2 : changement de statut d'une pièce client non autorisé, refusé."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_layout.py:238
+msgid "RC-2: Unauthorized document layout state write refused."
+msgstr "RC-2 : modification non autorisée du statut d'une mise en page, refusée."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_product_template__alter3d_web_publish_ready
+msgid "Ready for 1-Click Web Publish"
+msgstr "Prêt pour la publication web en un clic"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece__state__ready_for_return
+msgid "Ready for Customer Return"
+msgstr "Prêt pour retour au client"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__received_at
+msgid "Received At"
+msgstr "Reçu le"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__received_by
+msgid "Received By"
+msgstr "Reçu par"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__intake_date
+msgid "Received Timestamp"
+msgstr "Date et heure de réception"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece__state__received
+msgid "Received in Custody"
+msgstr "Reçue en garde"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__recommended_pour_grams
+msgid "Recommended Pour / Sheet Weight (g)"
+msgstr "Poids recommandé coulée / feuille (g)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__last_health_status
+msgid "Render Health Status"
+msgstr "Statut du contrôle de rendu"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__require_barcode_or_override
+msgid "Require Barcode Scan or R-06 Override"
+msgstr "Exiger scan ou dérogation"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__require_exit_condition_notes
+msgid "Require Exit Condition Notes"
+msgstr "Exiger les notes sur l'état à la sortie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__require_exit_photo
+msgid "Require Exit Photo Asset / Preview"
+msgstr "Exiger une photo de sortie / un aperçu"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__require_recipient_signature_name
+msgid "Require Recipient Name at Return"
+msgstr "Exiger le nom du destinataire au retour"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Reset to 01-Cobalt Brand Defaults"
+msgstr "Rétablir les valeurs 01-Cobalt de la marque"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_layout_config_form
+msgid "Reset to Draft (New Rev)"
+msgstr "Repasser en brouillon (nouvelle révision)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Return Handover (Barcode / R-06)"
+msgstr "Retrait client"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__is_overdue
+msgid "Return Overdue"
+msgstr "Retour en retard"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__returned_at
+msgid "Returned At"
+msgstr "Rendu le"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__returned_by
+msgid "Returned By"
+msgstr "Rendu par"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:612
+msgid "Returned or already cancelled custody pieces cannot be cancelled."
+msgstr "Une pièce déjà rendue ou annulée ne peut pas être annulée."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:460
+msgid "Returned or cancelled client piece records are immutable."
+msgstr "Une pièce client rendue ou annulée n'est plus modifiable."
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece__state__returned
+msgid "Returned to Customer"
+msgstr "Rendue au client"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_client_piece__intake_purpose__reverse_cad
+msgid "Reverse Engineering / CAD"
+msgstr "Rétro-ingénierie / CAO"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_customizer__doc_family__payment_receipt
+msgid "Reçu de Paiement / Acompte (A4 & A6)"
+msgstr "Reçu de paiement / acompte (A4 et A6)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__buyer_box_title
+msgid "Right Party Box Title (Client / Destination)"
+msgstr "Titre du bloc de droite (Client / Destination)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__right_signature_title
+msgid "Right Signature Box Title"
+msgstr "Titre de la case de signature de droite"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__right_signature_hint
+msgid "Right Signature Sub-Hint"
+msgstr "Mention sous la signature de droite"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_exit_config_form
+msgid "Rules & Paper Size"
+msgstr "Règles et format de papier"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_layout_config_form
+msgid "Run Render Health Check"
+msgstr "Lancer le contrôle de rendu"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Régime fiscal ou mention d'exonération"
+msgstr "Régime fiscal ou mention d'exonération"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__sale_order
+msgid "Sales Order"
+msgstr "Commande client"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/barcode_handover_wizard.py:131
+msgid "Scan a barcode or authorize an Owner/Manager override (R-06)."
+msgstr "Scannez un code-barres ou faites autoriser une dérogation par un Propriétaire ou un Responsable (R-06)."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_barcode_handover_wizard__scanned_barcode
+msgid "Scanned Barcode"
+msgstr "Code-barres scanné"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/barcode_handover_wizard.py:167
+msgid "Select a 3D Print Pickup Handover record."
+msgstr "Sélectionnez un retrait d'impression 3D."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/barcode_handover_wizard.py:157
+msgid "Select a Client Piece Custody record."
+msgstr "Sélectionnez une garde de pièce client."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/barcode_handover_wizard.py:177
+msgid "Select a Courier Shipment record."
+msgstr "Sélectionnez une expédition par transporteur."
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Selon planning atelier"
+msgstr "Selon planning atelier"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__shell_wall_mm
+msgid "Shell Wall Thickness (mm)"
+msgstr "Épaisseur de la coque (mm)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/barcode_handover_wizard.py:179
+msgid "Shipment %s must be Booked before dispatch handover."
+msgstr "L'expédition %s doit être réservée avant la remise au transporteur."
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__doc_type__shipping_reference
+msgid "Shipping / Bordereau Reference"
+msgstr "Réf. d'expédition / bordereau"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_tooling__shot_life_alert__retired_limit
+msgid "Shot Limit Reached / Retired"
+msgstr "Limite de coulées atteinte / retiré"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_tooling__shot_life_alert
+msgid "Shot-Life Alert (PRO-10)"
+msgstr "Alerte durée de vie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_tooling__shot_life_used_pct
+msgid "Shot-Life Used (%)"
+msgstr "Durée de vie utilisée (%)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_tooling__shot_life_warn_pct
+msgid "Shot-Life Warning Threshold (%)"
+msgstr "Seuil d'alerte durée de vie (%)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__show_barcode
+msgid "Show Code128 / QR Barcode"
+msgstr "Afficher le code-barres Code128 / QR"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__show_declared_value_on_exit
+msgid "Show Declared Value on Sortie"
+msgstr "Afficher la valeur déclarée sur le bon de sortie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece_exit_config__show_work_summary_on_exit
+msgid "Show Work Performed Summary on Sortie"
+msgstr "Afficher le résumé du travail réalisé sur le bon de sortie"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Signatures & Bottom Footer"
+msgstr "Signatures et pied de page"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__lwh_geometry__box_pour
+msgid "Silicone Mold Box Pour (Box - Cavity Displacement %)"
+msgstr "Coulée de silicone en boîte (boîte − volume déplacé %)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__material_preset__wax_soy
+msgid "Soy / Paraffin Candle Wax (0.90 g/cm³)"
+msgstr "Cire de bougie soja / paraffine (0,90 g/cm³)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__product_variant_id
+msgid "Specific Variant (Optional)"
+msgstr "Variante précise (facultatif)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Start Scan / CAD / Mold Work"
+msgstr "Démarrer le travail scan / CAO / moule"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "Table Column Headers (Col 1 – Col 7)"
+msgstr "En-têtes du tableau (colonnes 1 à 7)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__mold_master_id
+msgid "Target Master Buck (Optional)"
+msgstr "Modèle maître visé (facultatif)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__mold_job_id
+msgid "Target Mold Job (Optional)"
+msgstr "Travail de moule visé (facultatif)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__report_name
+msgid "Target QWeb Report Name"
+msgstr "Nom du rapport QWeb visé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_customizer__name
+msgid "Template Profile Name"
+msgstr "Nom du profil de modèle"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__thermal_dpi
+msgid "Thermal Head Resolution"
+msgstr "Résolution de la tête thermique"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__paper_size__label_50x30
+msgid "Thermal Label 50 × 30 mm"
+msgstr "Étiquette thermique 50 × 30 mm"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_layout_config__paper_size__label_60x40
+msgid "Thermal Label 60 × 40 mm"
+msgstr "Étiquette thermique 60 × 40 mm"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__thermal_margin_left_mm
+msgid "Thermal Left Offset (mm)"
+msgstr "Décalage gauche thermique (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__thermal_printer_model
+msgid "Thermal Printer Model"
+msgstr "Modèle d'imprimante thermique"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__thermal_margin_top_mm
+msgid "Thermal Top Offset (mm)"
+msgstr "Décalage haut thermique (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__lwh_geometry__shell_wall
+msgid "Thermoform / FRP Hollow Shell Wall (mm)"
+msgstr "Paroi de coque creuse thermoformée / FRP (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__material_preset__petg_sheet
+msgid "Thermoform PETG / APET Sheet (1.27 g/cm³)"
+msgstr "Feuille thermoformée PETG / APET (1,27 g/cm³)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_weight_wizard__material_preset__tin_silicone
+msgid "Tin RTV-2 Silicone (1.20 g/cm³)"
+msgstr "Silicone à l'étain RTV-2 (1,20 g/cm³)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Title & Header Overrides"
+msgstr "Titre et en-tête personnalisés"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.product_template_form_view_alter3d_media
+msgid "Toggle Web Publish Ready"
+msgstr "Basculer « prêt pour la publication web »"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,help:alter3d_documents.field_alter3d_printer_calibration__a4_borderless
+msgid "Uncheck if your Brother/Epson printer clips outer 3-5mm borders so safe margins are applied."
+msgstr "Décochez si votre imprimante Brother/Epson coupe les 3 à 5 mm de bord : des marges de sécurité seront alors appliquées."
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__cad_file_data
+msgid "Upload .STL / .3MF Mesh"
+msgstr "Téléverser un maillage .STL / .3MF"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__cad_filename
+msgid "Uploaded CAD Filename"
+msgstr "Nom du fichier CAO téléversé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_document_layout_config__header_logo_image
+msgid "Uploaded Header Logo (PNG/JPG)"
+msgstr "Logo d'en-tête téléversé (PNG/JPG)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/product_media.py:148
+msgid "Use the Toggle Web Publish Ready action (Owner/Manager) instead of direct write."
+msgstr "Utilisez l'action « Basculer prêt pour la publication web » (Propriétaire / Responsable) au lieu d'une modification directe."
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "VENDEUR / FOURNISSEUR / ORIGINE"
+msgstr "VENDEUR / FOURNISSEUR / ORIGINE"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__file_asset_id
+msgid "Vault CAD Asset (.stl / .3mf)"
+msgstr "Fichier CAO du coffre (.stl / .3mf)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_barcode_handover_wizard_form
+msgid "Verify & Confirm Handover"
+msgstr "Vérifier et confirmer la remise"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_product_media__media_type__video
+msgid "Video Link (URL)"
+msgstr "Lien de la vidéo (URL)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_product_media__video_url
+msgid "Video URL (HTTPS)"
+msgstr "URL de la vidéo (HTTPS)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_mold_tooling__shot_life_alert__warn_80
+msgid "Warning: Approaching Shot-Life Limit"
+msgstr "Attention : limite de coulées bientôt atteinte"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_mold_weight_wizard__width_mm
+msgid "Width W (mm)"
+msgstr "Largeur l (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__exit_work_summary
+msgid "Work Performed Summary"
+msgstr "Résumé du travail réalisé"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__work_started_at
+msgid "Work Started At"
+msgstr "Travail démarré le"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_client_piece__work_started_by
+msgid "Work Started By"
+msgstr "Travail démarré par"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_form
+msgid "Workshop Links & Exit Config"
+msgstr "Liens atelier et paramétrage de sortie"
+
+#. module: alter3d_documents
+#: model:ir.model.fields,field_description:alter3d_documents.field_alter3d_printer_calibration__thermal_preset
+msgid "Xprinter Roll Size Preset"
+msgstr "Format de rouleau Xprinter (préréglage)"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_printer_calibration_form
+msgid "Xprinter Thermal Label Roll Calibration"
+msgstr "Calibrage du rouleau d'étiquettes thermiques Xprinter"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/printer_calibration.py:136
+msgid "Xprinter label dimensions must be between 20x15 mm and 220x300 mm."
+msgstr "Les dimensions de l'étiquette Xprinter doivent être comprises entre 20×15 mm et 220×300 mm."
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_printer_calibration__thermal_preset__xprinter_50x30
+msgid "Xprinter — Compact Barcode 50 × 30 mm"
+msgstr "Xprinter – Code-barres compact 50 × 30 mm"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_printer_calibration__thermal_preset__custom
+msgid "Xprinter — Custom Roll Dimensions (mm)"
+msgstr "Xprinter – Dimensions de rouleau personnalisées (mm)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_printer_calibration__thermal_preset__xprinter_90x50
+msgid "Xprinter — Part Label 90 × 50 mm (Brand Default)"
+msgstr "Xprinter – Étiquette de pièce 90 × 50 mm (format par défaut de la marque)"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_printer_calibration__thermal_preset__xprinter_100x150
+msgid "Xprinter — Shipping Bordereau 100 × 150 mm"
+msgstr "Xprinter – Bordereau d'expédition 100 × 150 mm"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_printer_calibration__thermal_preset__xprinter_60x40
+msgid "Xprinter — Standard Sticker 60 × 40 mm"
+msgstr "Xprinter – Autocollant standard 60 × 40 mm"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_printer_calibration__thermal_preset__xprinter_80x50
+msgid "Xprinter — Wide Workshop Label 80 × 50 mm"
+msgstr "Xprinter – Grande étiquette d'atelier 80 × 50 mm"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:419
+msgid "Your role is not authorized to operate client physical piece custody."
+msgstr "Votre rôle ne vous autorise pas à gérer la garde des pièces physiques clients."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/wizard/barcode_handover_wizard.py:101
+msgid "Your role is not authorized to perform barcode handovers."
+msgstr "Votre rôle ne vous autorise pas à effectuer des remises par code-barres."
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "alter3dprint.com"
+msgstr "alter3dprint.com"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "amine@alter3dprint.com"
+msgstr "amine@alter3dprint.com"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "chahine@alter3dprint.com"
+msgstr "chahine@alter3dprint.com"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "e.g. DEVIS, FACTURE, BON SIMPLIFIÉ..."
+msgstr "ex. : DEVIS, FACTURE, BON SIMPLIFIÉ..."
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_document_customizer_form
+msgid "e.g. DOCUMENT COMMERCIAL, MOUVEMENT DE STOCK..."
+msgstr "ex. : DOCUMENT COMMERCIAL, MOUVEMENT DE STOCK..."
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_customizer__doc_family__etat_sortie
+msgid "État / Bon de Sortie (Stock & Pièce Client)"
+msgstr "État / Bon de sortie (stock et pièce client)"
+
+#. module: alter3d_documents
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_exit_configs
+msgid "État de Sortie Configs"
+msgstr "Paramétrages de l'état de sortie"
+
+#. module: alter3d_documents
+#: model:ir.actions.act_window,name:alter3d_documents.action_alter3d_client_piece_exit_config
+msgid "État de Sortie Configurations"
+msgstr "Paramétrages de l'état de sortie"
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_stock_picking_etat_sortie_a4
+msgid "État de Sortie Stock (A4)"
+msgstr "État de sortie stock (A4)"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:566
+msgid "État de Sortie policy requires an exit verification photo before handover."
+msgstr "Le paramétrage de l'état de sortie exige une photo de vérification avant la remise."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:564
+msgid "État de Sortie requires recording exit condition notes before handover."
+msgstr "L'état de sortie exige de noter l'état de la pièce avant la remise."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/client_piece.py:562
+msgid "État de Sortie requires the recipient name before returning the piece."
+msgstr "L'état de sortie exige le nom du destinataire avant de rendre la pièce."
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_mold_tooling_label
+msgid "Étiquette Moule & Cycles"
+msgstr "Étiquette moule et cycles"
+
+#. module: alter3d_documents
+#: model:ir.model.fields.selection,name:alter3d_documents.selection__alter3d_document_customizer__doc_family__part_label
+msgid "Étiquette Pièce Calibrée Xprinter (90 × 50 mm)"
+msgstr "Étiquette pièce calibrée Xprinter (90 × 50 mm)"
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_print_job_part_label_90x50
+msgid "Étiquette Pièce Xprinter (Calibrée)"
+msgstr "Étiquette pièce Xprinter (calibrée)"
+
+#. module: alter3d_documents
+#: model:ir.actions.report,name:alter3d_documents.action_report_food_grade_qr_label
+msgid "Étiquette QR Alimentaire CACQE"
+msgstr "Étiquette QR alimentaire"
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_customizer.py:450
+msgid "FIN-02: TVA wording is forbidden in document templates unless the company is in Régime Réel."
+msgstr "FIN-02 : la mention TVA est interdite dans les modèles de documents tant que la société n'est pas au régime réel."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_customizer.py:324
+msgid "Only Operational Owners or Managers may set or modify custom PDF titles or Bank/CCP lines."
+msgstr "Seuls les Propriétaires opérationnels ou les Responsables peuvent définir ou modifier les titres de PDF personnalisés et les lignes banque / CCP."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_customizer.py:454
+msgid "FIN-02 / R-22: Non-invoice document family \"%s\" cannot use FACTURE as its banner title."
+msgstr "FIN-02 / R-22 : la famille de documents « %s » n'est pas une facture et ne peut pas porter le titre FACTURE."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_layout.py:203
+msgid "Brand Accent Color must be a valid 6-digit hex code such as #166FFF."
+msgstr "La couleur d'accentuation doit être un code hexadécimal à 6 chiffres, par exemple #166FFF."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_customizer.py:320
+msgid "PDF text overrides on finalized records are locked (Operational Owner only)."
+msgstr "Les textes personnalisés du PDF sont verrouillés sur les enregistrements finalisés (Propriétaire opérationnel uniquement)."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_customizer.py:335
+msgid "FIN-02: TVA wording is forbidden in PDF overrides unless the company is in Régime Réel."
+msgstr "FIN-02 : la mention TVA est interdite dans les textes personnalisés du PDF tant que la société n'est pas au régime réel."
+
+#. module: alter3d_documents
+#. odoo-python
+#: code:addons/alter3d_documents/models/document_customizer.py:339
+msgid "FIN-02 / R-22: FACTURE title override is forbidden on custody or workshop slips."
+msgstr "FIN-02 / R-22 : le titre FACTURE est interdit sur les bons de garde et les fiches d'atelier."
+
+#. module: alter3d_documents
+#: model:ir.actions.act_window,name:alter3d_documents.action_alter3d_barcode_handover_wizard
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_barcode_handover
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_barcode_handover_wizard_form
+msgid "Barcode Handover"
+msgstr "Retrait comptoir"
+
+#. module: alter3d_documents
+#: model:ir.actions.act_window,name:alter3d_documents.action_alter3d_mold_weight_wizard
+#: model:ir.ui.menu,name:alter3d_documents.menu_alter3d_mold_weight_calc
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_job_form_calc_button
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_mold_weight_wizard_form
+msgid "Mold Weight Calculator"
+msgstr "Calcul poids moule"
+
+#. module: alter3d_documents
+#: model_terms:ir.ui.view,arch_db:alter3d_documents.view_alter3d_client_piece_list
+msgid "Piece No."
+msgstr "N° Pièce"

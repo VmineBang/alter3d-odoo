@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_res_partner_alter3d_owner,res.partner alter3d owner,base.model_res_partner,alter3d_security.group_alter3d_owner,1,1,1,1
+access_res_partner_alter3d_manager,res.partner alter3d manager,base.model_res_partner,alter3d_security.group_alter3d_manager,1,1,1,1
+access_res_partner_alter3d_sales,res.partner alter3d sales,base.model_res_partner,alter3d_security.group_alter3d_sales,1,1,1,1
+access_res_partner_alter3d_purchasing,res.partner alter3d purchasing,base.model_res_partner,alter3d_security.group_alter3d_purchasing,1,1,1,1
+access_res_partner_alter3d_finance_ro,res.partner alter3d finance readonly,base.model_res_partner,alter3d_security.group_alter3d_finance,1,0,0,0
+access_res_partner_alter3d_shipping_ro,res.partner alter3d shipping readonly,base.model_res_partner,alter3d_security.group_alter3d_shipping,1,0,0,0
+access_res_partner_alter3d_warehouse_ro,res.partner alter3d warehouse readonly,base.model_res_partner,alter3d_security.group_alter3d_warehouse,1,0,0,0
+access_res_partner_alter3d_partner_ro,res.partner alter3d partner readonly,base.model_res_partner,alter3d_security.group_alter3d_partner,1,0,0,0
+access_res_partner_alter3d_reporting_ro,res.partner alter3d reporting readonly,base.model_res_partner,alter3d_security.group_alter3d_reporting,1,0,0,0

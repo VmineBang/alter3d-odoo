@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem
+        id="menu_alter3d_bon_livraison"
+        name="Bons de Livraison (BL)"
+        parent="sale.sale_order_menu"
+        action="action_alter3d_bon_livraison"
+        sequence="15"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_warehouse"
+    />
+    <menuitem
+        id="menu_alter3d_sales_root"
+        name="Payments &amp; Quote History"
+        parent="sale.sale_menu_root"
+        sequence="25"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance"
+    />
+    <record id="menu_alter3d_sales_root" model="ir.ui.menu">
+        <field name="action" eval="False"/>
+    </record>
+    <menuitem
+        id="menu_alter3d_sale_payments"
+        name="Payments &amp; Deposits"
+        parent="menu_alter3d_sales_root"
+        action="action_alter3d_sale_payment"
+        sequence="10"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance"
+    />
+    <menuitem
+        id="menu_alter3d_quote_versions"
+        name="Quote Versions"
+        parent="menu_alter3d_sales_root"
+        action="action_alter3d_quote_version"
+        sequence="20"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance"
+    />
+    <menuitem
+        id="menu_alter3d_email_signatures_3d"
+        name="Signatures Email 3D"
+        parent="menu_alter3d_sales_root"
+        action="action_alter3d_email_signatures_settings"
+        sequence="30"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager"
+    />
+</odoo>

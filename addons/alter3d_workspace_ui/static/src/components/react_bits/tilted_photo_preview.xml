@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.TiltedPhotoPreviewField">
+        <div class="rb-photo-preview-field">
+            <button
+                t-if="hasImage"
+                type="button"
+                class="rb-photo-thumb-btn"
+                data-testid="alter-photo-hover-pill"
+                t-att-title="captionText"
+                t-att-aria-label="captionText"
+                t-on-mouseenter="onMouseEnter"
+                t-on-mousemove="onMouseMove"
+                t-on-mouseleave="onMouseLeave"
+                t-on-click="onOpenModal"
+            >
+                <img
+                    t-if="showThumbImg"
+                    t-att-src="thumbUrl"
+                    t-att-alt="captionText"
+                    class="rb-photo-thumb-img"
+                    loading="lazy"
+                    t-on-error="onThumbError"
+                />
+                <span t-else="" class="rb-photo-thumb-fallback" aria-hidden="true">
+                    <i class="fa fa-picture-o"/>
+                </span>
+            </button>
+            <span t-else="" class="rb-photo-empty-box" t-att-title="noPhotoLabel" aria-hidden="true">
+                <i class="fa fa-cube"/>
+            </span>
+
+            <div
+                t-if="state.hovered &amp;&amp; hasImage"
+                class="rb-tilted-popover"
+                t-att-style="tiltStyle"
+                data-testid="alter-tilted-photo-popover"
+            >
+                <div class="rb-tilted-card" t-att-style="cardTransformStyle">
+                    <img t-att-src="previewUrl" t-att-alt="captionText" class="rb-tilted-card__img"/>
+                    <div class="rb-tilted-card__glare" t-att-style="glareStyle"/>
+                    <div class="rb-tilted-card__caption">
+                        <span t-esc="captionText"/>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                t-if="state.modalOpen &amp;&amp; hasImage"
+                class="rb-photo-lightbox"
+                t-on-click="onCloseModal"
+            >
+                <div class="rb-photo-lightbox__panel" t-on-click.stop="">
+                    <header class="rb-photo-lightbox__head">
+                        <strong t-esc="captionText"/>
+                        <button type="button" class="rb-photo-lightbox__close" t-on-click="onCloseModal">×</button>
+                    </header>
+                    <img t-att-src="previewUrl" t-att-alt="captionText" class="rb-photo-lightbox__img"/>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

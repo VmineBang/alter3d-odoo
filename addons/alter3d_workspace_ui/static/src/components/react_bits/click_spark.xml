@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.ClickSpark">
+        <div
+            t-ref="root"
+            t-att-class="wrapperClass"
+            style="position:relative;display:inline-block;isolation:isolate;"
+        >
+            <t t-slot="default"/>
+            <span
+                t-ref="layer"
+                aria-hidden="true"
+                t-att-style="'position:absolute;inset:0;z-index:' + layerZIndex + ';overflow:visible;pointer-events:none;'"
+            />
+        </div>
+    </t>
+</templates>

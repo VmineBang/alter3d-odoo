@@ -1,0 +1,69 @@
+// BlurShinyText — OWL 2 BlurText + ShinyText entrance & metallic sweep (Dark / Light / Mix, C libsass-safe)
+
+.alter-blur-shiny {
+    --bs-base-ink: var(--ink, #f4f2f7);
+    --bs-shine-peak: #ffffff;
+    --bs-shine-tint: #a9c7ff;
+    --bs-shine-speed: 3.2s;
+
+    display: inline-block;
+    max-width: 100%;
+
+    &__seg {
+        display: inline-block;
+        will-change: transform, filter, opacity;
+        color: var(--bs-base-ink);
+    }
+
+    &.is-animated &__seg {
+        background-image: linear-gradient(
+            115deg,
+            var(--bs-base-ink) 0%,
+            var(--bs-base-ink) 38%,
+            var(--bs-shine-tint) 48%,
+            var(--bs-shine-peak) 52%,
+            var(--bs-base-ink) 62%,
+            var(--bs-base-ink) 100%
+        );
+        background-size: 230% 100%;
+        background-position: 120% 0;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        -webkit-text-fill-color: transparent;
+        animation: alterBlurShinySweep var(--bs-shine-speed, 3.2s) linear infinite;
+    }
+}
+
+:root[data-alter-surface="light"] .alter-blur-shiny,
+:root[data-surface="light"] .alter-blur-shiny,
+body[data-alter-surface="light"] .alter-blur-shiny {
+    --bs-base-ink: var(--ink, #24202d);
+    --bs-shine-peak: #166fff;
+    --bs-shine-tint: #335b9b;
+}
+
+@keyframes alterBlurShinySweep {
+    0% {
+        background-position: 120% 0;
+    }
+    100% {
+        background-position: -120% 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .alter-blur-shiny__seg {
+        animation: none !important;
+        background-image: none !important;
+        color: var(--bs-base-ink) !important;
+        -webkit-text-fill-color: currentColor !important;
+    }
+}
+
+:root[data-alter-motion="none"] .alter-blur-shiny__seg {
+    animation: none !important;
+    background-image: none !important;
+    color: var(--bs-base-ink) !important;
+    -webkit-text-fill-color: currentColor !important;
+}

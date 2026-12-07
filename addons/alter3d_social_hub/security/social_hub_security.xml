@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="alter3d_social_account_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Social Account: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_social_account"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_social_metric_snapshot_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Social Metric Snapshot: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_social_metric_snapshot"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_social_post_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Social Post: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_social_post"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_social_comment_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Social Comment: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_social_comment"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+    </data>
+</odoo>

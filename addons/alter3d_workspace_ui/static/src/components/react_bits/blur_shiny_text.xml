@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.BlurShinyText">
+        <t t-if="resolvedTag === 'h1'">
+            <h1 t-ref="root" t-att-class="rootClass" t-att-style="rootStyle" t-att-aria-label="props.text">
+                <t t-foreach="segments" t-as="seg" t-key="seg.key">
+                    <span class="alter-blur-shiny__seg" t-esc="seg.text"/><t t-if="seg.hasSpace"> </t>
+                </t>
+            </h1>
+        </t>
+        <t t-elif="resolvedTag === 'h2'">
+            <h2 t-ref="root" t-att-class="rootClass" t-att-style="rootStyle" t-att-aria-label="props.text">
+                <t t-foreach="segments" t-as="seg" t-key="seg.key">
+                    <span class="alter-blur-shiny__seg" t-esc="seg.text"/><t t-if="seg.hasSpace"> </t>
+                </t>
+            </h2>
+        </t>
+        <t t-elif="resolvedTag === 'h3'">
+            <h3 t-ref="root" t-att-class="rootClass" t-att-style="rootStyle" t-att-aria-label="props.text">
+                <t t-foreach="segments" t-as="seg" t-key="seg.key">
+                    <span class="alter-blur-shiny__seg" t-esc="seg.text"/><t t-if="seg.hasSpace"> </t>
+                </t>
+            </h3>
+        </t>
+        <t t-elif="resolvedTag === 'p'">
+            <p t-ref="root" t-att-class="rootClass" t-att-style="rootStyle" t-att-aria-label="props.text">
+                <t t-foreach="segments" t-as="seg" t-key="seg.key">
+                    <span class="alter-blur-shiny__seg" t-esc="seg.text"/><t t-if="seg.hasSpace"> </t>
+                </t>
+            </p>
+        </t>
+        <t t-elif="resolvedTag === 'div'">
+            <div t-ref="root" t-att-class="rootClass" t-att-style="rootStyle" t-att-aria-label="props.text">
+                <t t-foreach="segments" t-as="seg" t-key="seg.key">
+                    <span class="alter-blur-shiny__seg" t-esc="seg.text"/><t t-if="seg.hasSpace"> </t>
+                </t>
+            </div>
+        </t>
+        <t t-else="">
+            <span t-ref="root" t-att-class="rootClass" t-att-style="rootStyle" t-att-aria-label="props.text">
+                <t t-foreach="segments" t-as="seg" t-key="seg.key">
+                    <span class="alter-blur-shiny__seg" t-esc="seg.text"/><t t-if="seg.hasSpace"> </t>
+                </t>
+            </span>
+        </t>
+    </t>
+</templates>

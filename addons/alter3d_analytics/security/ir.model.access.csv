@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_kpi_snapshot_owner,alter3d.kpi.snapshot owner,model_alter3d_kpi_snapshot,alter3d_security.group_alter3d_owner,1,1,1,1
+access_kpi_snapshot_finance,alter3d.kpi.snapshot finance,model_alter3d_kpi_snapshot,alter3d_security.group_alter3d_finance,1,1,1,1
+access_kpi_snapshot_manager,alter3d.kpi.snapshot manager,model_alter3d_kpi_snapshot,alter3d_security.group_alter3d_manager,1,1,1,0
+access_kpi_snapshot_core_ro,alter3d.kpi.snapshot core readonly,model_alter3d_kpi_snapshot,alter3d_core.group_alter3d_core_user,1,0,0,0
+access_kpi_breakdown_owner,alter3d.kpi.breakdown.line owner,model_alter3d_kpi_breakdown_line,alter3d_security.group_alter3d_owner,1,0,0,0
+access_kpi_breakdown_finance,alter3d.kpi.breakdown.line finance,model_alter3d_kpi_breakdown_line,alter3d_security.group_alter3d_finance,1,0,0,0
+access_objective_owner,alter3d.company.objective owner,model_alter3d_company_objective,alter3d_security.group_alter3d_owner,1,1,1,1
+access_objective_finance,alter3d.company.objective finance,model_alter3d_company_objective,alter3d_security.group_alter3d_finance,1,1,1,0
+access_objective_core_ro,alter3d.company.objective core readonly,model_alter3d_company_objective,alter3d_core.group_alter3d_core_user,1,0,0,0

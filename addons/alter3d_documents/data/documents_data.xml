@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="seq_alter3d_client_piece" model="ir.sequence">
+            <field name="name">ALTER3D Client Piece Custody Sequence (INTAKE-01)</field>
+            <field name="code">alter3d.client.piece</field>
+            <field name="prefix">ALTER-PCS-</field>
+            <field name="padding">6</field>
+            <field name="company_id" eval="False"/>
+        </record>
+    </data>
+    <data>
+        <!-- Ensure wkhtmltopdf inside Docker always connects to internal port 8069 (never host port 28069) -->
+        <record id="config_param_alter3d_report_url" model="ir.config_parameter">
+            <field name="key">report.url</field>
+            <field name="value">http://127.0.0.1:8069</field>
+        </record>
+        <function model="alter3d.client.piece.exit.config" name="_bootstrap_default_exit_configs"/>
+        <function model="alter3d.printer.calibration" name="_bootstrap_default_calibrations"/>
+        <function model="alter3d.document.customizer" name="_bootstrap_default_customizers"/>
+    </data>
+</odoo>

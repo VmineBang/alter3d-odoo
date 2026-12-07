@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="paperformat_alter3d_brand_a4_svg" model="report.paperformat">
+        <field name="name">Alter 3D Print Brand SVG A4 (210x297mm, Full Bleed)</field>
+        <field name="default" eval="False"/>
+        <field name="format">custom</field>
+        <field name="page_width">210</field>
+        <field name="page_height">297</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">0</field>
+        <field name="margin_bottom">0</field>
+        <field name="margin_left">0</field>
+        <field name="margin_right">0</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">0</field>
+        <field name="dpi">96</field>
+        <field name="disable_shrinking" eval="True"/>
+    </record>
+
+    <record id="paperformat_alter3d_part_label_90x50" model="report.paperformat">
+        <field name="name">Alter 3D Print Xprinter Thermal Label (Default 90x50mm, Adjustable)</field>
+        <field name="default" eval="False"/>
+        <field name="format">custom</field>
+        <field name="page_width">90</field>
+        <field name="page_height">50</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">0</field>
+        <field name="margin_bottom">0</field>
+        <field name="margin_left">0</field>
+        <field name="margin_right">0</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">0</field>
+        <field name="dpi">96</field>
+        <field name="disable_shrinking" eval="True"/>
+    </record>
+
+    <record id="paperformat_alter3d_business_card_55x85" model="report.paperformat">
+        <field name="name">Alter 3D Print Business Card (90x51mm, Zero Margin)</field>
+        <field name="default" eval="False"/>
+        <field name="format">custom</field>
+        <field name="page_width">90</field>
+        <field name="page_height">51</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">0</field>
+        <field name="margin_bottom">0</field>
+        <field name="margin_left">0</field>
+        <field name="margin_right">0</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">0</field>
+        <field name="dpi">96</field>
+        <field name="disable_shrinking" eval="True"/>
+    </record>
+
+    <record id="paperformat_alter3d_label_60x40" model="report.paperformat">
+        <field name="name">ALTER3D Xprinter Sticker 60x40mm (Full Bleed SVG)</field>
+        <field name="default" eval="False"/>
+        <field name="format">custom</field>
+        <field name="page_width">60</field>
+        <field name="page_height">40</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">0</field>
+        <field name="margin_bottom">0</field>
+        <field name="margin_left">0</field>
+        <field name="margin_right">0</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">0</field>
+        <field name="dpi">96</field>
+        <field name="disable_shrinking" eval="True"/>
+    </record>
+
+    <record id="paperformat_alter3d_label_50x30" model="report.paperformat">
+        <field name="name">ALTER3D Xprinter Sticker 50x30mm (Full Bleed SVG)</field>
+        <field name="default" eval="False"/>
+        <field name="format">custom</field>
+        <field name="page_width">50</field>
+        <field name="page_height">30</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">0</field>
+        <field name="margin_bottom">0</field>
+        <field name="margin_left">0</field>
+        <field name="margin_right">0</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">0</field>
+        <field name="dpi">96</field>
+        <field name="disable_shrinking" eval="True"/>
+    </record>
+
+    <record id="action_report_client_piece_reception_a4" model="ir.actions.report">
+        <field name="name">Bon de Réception Pièce Client (A4)</field>
+        <field name="model">alter3d.client.piece</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_client_piece_reception_a4</field>
+        <field name="report_file">alter3d_documents.report_client_piece_reception_a4</field>
+        <field name="print_report_name">'Bon_Reception_%s_A4' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="model_alter3d_client_piece"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_brand_a4_svg"/>
+        <field name="group_ids" eval="[Command.set([ref('alter3d_security.group_alter3d_owner'), ref('alter3d_security.group_alter3d_manager'), ref('alter3d_security.group_alter3d_sales'), ref('alter3d_security.group_alter3d_finance'), ref('alter3d_security.group_alter3d_shipping')])]"/>
+    </record>
+
+    <record id="action_report_client_piece_reception_a6" model="ir.actions.report">
+        <field name="name">Bon de Réception Pièce Client (A6)</field>
+        <field name="model">alter3d.client.piece</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_client_piece_reception_a6</field>
+        <field name="report_file">alter3d_documents.report_client_piece_reception_a6</field>
+        <field name="print_report_name">'Bon_Reception_%s_A6' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="model_alter3d_client_piece"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="alter3d_sales.paperformat_alter3d_a6"/>
+        <field name="group_ids" eval="[Command.set([ref('alter3d_security.group_alter3d_owner'), ref('alter3d_security.group_alter3d_manager'), ref('alter3d_security.group_alter3d_sales'), ref('alter3d_security.group_alter3d_finance'), ref('alter3d_security.group_alter3d_shipping')])]"/>
+    </record>
+
+    <record id="action_report_client_piece_exit_a4" model="ir.actions.report">
+        <field name="name">Bon / État de Sortie Pièce Client (A4)</field>
+        <field name="model">alter3d.client.piece</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_client_piece_exit_a4</field>
+        <field name="report_file">alter3d_documents.report_client_piece_exit_a4</field>
+        <field name="print_report_name">'Etat_Sortie_%s_A4' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="model_alter3d_client_piece"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_brand_a4_svg"/>
+        <field name="group_ids" eval="[Command.set([ref('alter3d_security.group_alter3d_owner'), ref('alter3d_security.group_alter3d_manager'), ref('alter3d_security.group_alter3d_sales'), ref('alter3d_security.group_alter3d_finance'), ref('alter3d_security.group_alter3d_shipping')])]"/>
+    </record>
+
+    <record id="action_report_client_piece_exit_a6" model="ir.actions.report">
+        <field name="name">Bon / État de Sortie Pièce Client (A6)</field>
+        <field name="model">alter3d.client.piece</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_client_piece_exit_a6</field>
+        <field name="report_file">alter3d_documents.report_client_piece_exit_a6</field>
+        <field name="print_report_name">'Etat_Sortie_%s_A6' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="model_alter3d_client_piece"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="alter3d_sales.paperformat_alter3d_a6"/>
+        <field name="group_ids" eval="[Command.set([ref('alter3d_security.group_alter3d_owner'), ref('alter3d_security.group_alter3d_manager'), ref('alter3d_security.group_alter3d_sales'), ref('alter3d_security.group_alter3d_finance'), ref('alter3d_security.group_alter3d_shipping')])]"/>
+    </record>
+
+    <record id="action_report_stock_picking_etat_sortie_a4" model="ir.actions.report">
+        <field name="name">Bon de Sortie Magasin (A4)</field>
+        <field name="model">stock.picking</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_stock_picking_etat_sortie_a4</field>
+        <field name="report_file">alter3d_documents.report_stock_picking_etat_sortie_a4</field>
+        <field name="print_report_name">'Etat_Sortie_Stock_%s_A4' % (object.name or 'draft').replace('/', '_')</field>
+        <field name="binding_model_id" ref="stock.model_stock_picking"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_brand_a4_svg"/>
+    </record>
+
+    <record id="action_report_stock_picking_bon_reception_a4" model="ir.actions.report">
+        <field name="name">Bon de Réception Stock (A4)</field>
+        <field name="model">stock.picking</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_stock_picking_bon_reception_a4</field>
+        <field name="report_file">alter3d_documents.report_stock_picking_bon_reception_a4</field>
+        <field name="print_report_name">'Bon_Reception_Stock_%s_A4' % (object.name or 'draft').replace('/', '_')</field>
+        <field name="binding_model_id" ref="stock.model_stock_picking"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_brand_a4_svg"/>
+    </record>
+
+    <record id="action_report_print_job_fabrication_sheet_a4" model="ir.actions.report">
+        <field name="name">Fiche de Fabrication Impression 3D (A4)</field>
+        <field name="model">alter3d.print.job</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_print_job_fabrication_sheet_a4</field>
+        <field name="report_file">alter3d_documents.report_print_job_fabrication_sheet_a4</field>
+        <field name="print_report_name">'Fiche_Fabrication_%s_A4' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="alter3d_print_engine.model_alter3d_print_job"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_brand_a4_svg"/>
+    </record>
+
+    <record id="action_report_print_job_part_label_90x50" model="ir.actions.report">
+        <field name="name">Étiquette Pièce Xprinter (Calibrée)</field>
+        <field name="model">alter3d.print.job</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_print_job_part_label_90x50</field>
+        <field name="report_file">alter3d_documents.report_print_job_part_label_90x50</field>
+        <field name="print_report_name">'Part_Label_%s' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="alter3d_print_engine.model_alter3d_print_job"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_part_label_90x50"/>
+    </record>
+
+    <record id="action_report_mold_job_fabrication_sheet_a4" model="ir.actions.report">
+        <field name="name">Fiche de Fabrication Moule (A4)</field>
+        <field name="model">alter3d.mold.job</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_mold_job_fabrication_sheet_a4</field>
+        <field name="report_file">alter3d_documents.report_mold_job_fabrication_sheet_a4</field>
+        <field name="print_report_name">'Fiche_Moule_%s_A4' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="alter3d_molds.model_alter3d_mold_job"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_brand_a4_svg"/>
+    </record>
+
+    <record id="action_report_company_business_cards_55x85" model="ir.actions.report">
+        <field name="name">Cartes de Visite Co-Fondateurs (90×51mm)</field>
+        <field name="model">res.company</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_company_business_cards_55x85</field>
+        <field name="report_file">alter3d_documents.report_company_business_cards_55x85</field>
+        <field name="print_report_name">'Cartes_Visite_Alter3DPrint_90x51'</field>
+        <field name="binding_model_id" ref="base.model_res_company"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_business_card_55x85"/>
+        <field name="group_ids" eval="[Command.set([ref('alter3d_security.group_alter3d_owner')])]"/>
+    </record>
+
+    <record id="action_report_food_grade_qr_label" model="ir.actions.report">
+        <field name="name">Étiquette QR Alimentaire CACQE</field>
+        <field name="model">alter3d.mold.tooling</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_food_grade_qr_label</field>
+        <field name="report_file">alter3d_documents.report_food_grade_qr_label</field>
+        <field name="print_report_name">'CACQE_QR_%s' % (object.code or 'mold')</field>
+        <field name="binding_model_id" ref="alter3d_molds.model_alter3d_mold_tooling"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_label_60x40"/>
+    </record>
+
+    <record id="action_report_mold_tooling_label" model="ir.actions.report">
+        <field name="name">Étiquette Moule &amp; Cycles</field>
+        <field name="model">alter3d.mold.tooling</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_documents.report_mold_tooling_label</field>
+        <field name="report_file">alter3d_documents.report_mold_tooling_label</field>
+        <field name="print_report_name">'Tooling_Label_%s' % (object.code or 'mold')</field>
+        <field name="binding_model_id" ref="alter3d_molds.model_alter3d_mold_tooling"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_label_60x40"/>
+    </record>
+
+    <!-- Bind native Stock & Purchase report actions to full-bleed Brand SVG A4 paperformat -->
+    <record id="stock.action_report_delivery" model="ir.actions.report">
+        <field name="paperformat_id" ref="paperformat_alter3d_brand_a4_svg"/>
+    </record>
+    <record id="stock.action_report_picking" model="ir.actions.report">
+        <field name="paperformat_id" ref="paperformat_alter3d_brand_a4_svg"/>
+    </record>
+    <record id="stock.return_label_report" model="ir.actions.report">
+        <field name="paperformat_id" ref="paperformat_alter3d_brand_a4_svg"/>
+    </record>
+    <record id="purchase.action_report_purchase_order" model="ir.actions.report">
+        <field name="paperformat_id" ref="paperformat_alter3d_brand_a4_svg"/>
+    </record>
+    <record id="purchase.report_purchase_quotation" model="ir.actions.report">
+        <field name="paperformat_id" ref="paperformat_alter3d_brand_a4_svg"/>
+    </record>
+</odoo>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.CountUp">
+        <span
+            t-ref="root"
+            t-att-class="rootClass"
+            t-on-pointerenter="onPointerEnter"
+        >
+            <span class="alter-numeric-size" aria-hidden="true" t-esc="finalText"/>
+            <span class="alter-sr-only" t-esc="finalText"/>
+            <span class="alter-numeric-live" aria-hidden="true">
+                <t t-if="showStaticFinal">
+                    <span t-esc="finalText"/>
+                </t>
+                <t t-elif="rollModel">
+                    <span t-ref="live" t-key="'roll-' + state.playId" class="alter-cu-roll">
+                        <span t-if="formatting.prefix" class="alter-cu-slot" t-esc="formatting.prefix"/>
+                        <t t-foreach="rollModel.slots" t-as="slot" t-key="slot.slotIndex">
+                            <span
+                                t-if="slot.isChar"
+                                data-cu-slot="1"
+                                t-att-class="'alter-cu-slot alter-cu-char' + (isSlotCollapsed(slot, rollModel) ? ' is-collapsed' : '')"
+                                t-esc="slot.char"
+                            />
+                            <span
+                                t-else=""
+                                data-cu-slot="1"
+                                t-att-class="'alter-cu-slot alter-cu-col' + (isSlotCollapsed(slot, rollModel) ? ' is-collapsed' : '')"
+                            >
+                                <span class="alter-cu-strip" style="display:flex;flex-direction:column;">
+                                    <span t-foreach="slot.cells" t-as="cell" t-key="cell.off" class="alter-cu-cell" t-esc="cell.digit"/>
+                                </span>
+                            </span>
+                        </t>
+                        <span t-if="rollModel.label" class="alter-cu-slot" t-esc="rollModel.label"/>
+                        <span t-if="formatting.suffix" class="alter-cu-slot" t-esc="formatting.suffix"/>
+                    </span>
+                    <svg t-ref="svg" class="alter-cu-filters" aria-hidden="true" width="0" height="0">
+                        <defs>
+                            <filter
+                                t-foreach="rollModel.columns"
+                                t-as="col"
+                                t-key="col.index"
+                                t-att-id="uid + '-' + col.index"
+                                x="-20%"
+                                y="-50%"
+                                width="140%"
+                                height="200%"
+                                color-interpolation-filters="sRGB"
+                            >
+                                <feGaussianBlur stdDeviation="0 0"/>
+                            </filter>
+                        </defs>
+                    </svg>
+                </t>
+                <t t-else="">
+                    <span t-ref="countText" t-esc="finalText"/>
+                </t>
+            </span>
+        </span>
+    </t>
+</templates>

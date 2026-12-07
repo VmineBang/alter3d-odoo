@@ -1,0 +1,551 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- WhatsApp Outbox / Inbox Messages (P13-04, P13-05, R-21 & AI-01 Vocaux) -->
+    <record id="view_alter3d_whatsapp_message_list" model="ir.ui.view">
+        <field name="name">alter3d.whatsapp.message.list</field>
+        <field name="model">alter3d.whatsapp.message</field>
+        <field name="arch" type="xml">
+            <list string="WhatsApp Messages &amp; Outbox" decoration-success="state in ('sent', 'delivered')" decoration-info="direction == 'inbound'" decoration-danger="state == 'failed'">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="direction" widget="badge"/>
+                <field name="template_family" optional="show"/>
+                <field name="partner_id"/>
+                <field name="recipient_phone_masked" optional="show"/>
+                <field name="language" optional="hide"/>
+                <field name="attachment_kind" optional="show"/>
+                <field name="is_voice_note" optional="hide"/>
+                <field name="typing_delay_sec" optional="hide"/>
+                <field name="transport_mode" widget="badge" optional="hide"/>
+                <field name="sent_at" optional="show"/>
+                <field name="state" widget="badge" decoration-success="state in ('sent', 'delivered')" decoration-info="state in ('queued', 'received')" decoration-danger="state == 'failed'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_whatsapp_message_form" model="ir.ui.view">
+        <field name="name">alter3d.whatsapp.message.form</field>
+        <field name="model">alter3d.whatsapp.message</field>
+        <field name="arch" type="xml">
+            <form string="WhatsApp Message">
+                <header>
+                    <button name="action_approve_and_send_outbound" string="✓ Approuver &amp; Envoyer" type="object" class="btn-primary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager" invisible="state != 'pending_approval' or direction != 'outbound'"/>
+                    <button name="action_cancel_pending_outbound" string="✕ Annuler l'envoi" type="object" class="btn-secondary" invisible="state != 'pending_approval' or direction != 'outbound'"/>
+                    <button name="action_dispatch" string="Dispatch via Evolution / Dry-Run" type="object" class="btn-primary" invisible="state != 'queued' or direction != 'outbound'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="pending_approval,queued,sent,delivered"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Channel &amp; Policy">
+                            <field name="company_id" readonly="state != 'queued'" options="{'no_create': True}"/>
+                            <field name="session_id" readonly="state != 'queued'"/>
+                            <field name="transport_mode" readonly="1"/>
+                            <field name="direction" readonly="1"/>
+                            <field name="template_family" readonly="state != 'queued'"/>
+                            <field name="template_id" readonly="state != 'queued'"/>
+                            <field name="message_category" readonly="1"/>
+                            <field name="typing_delay_sec" readonly="state != 'queued'"/>
+                        </group>
+                        <group string="Recipient &amp; Linked Documents">
+                            <field name="partner_id" readonly="state != 'queued'"/>
+                            <field name="owner_user_id" readonly="1" invisible="not owner_user_id"/>
+                            <field name="recipient_phone" readonly="state != 'queued'" invisible="state != 'queued'"/>
+                            <field name="recipient_phone_masked" readonly="1"/>
+                            <field name="language" readonly="state != 'queued'"/>
+                            <field name="inbound_link_state" readonly="1" invisible="direction != 'inbound'"/>
+                            <field name="sale_order_id" readonly="state != 'queued'"/>
+                            <field name="bon_livraison_ref" readonly="1" invisible="not bon_livraison_ref"/>
+                            <field name="shipment_id" readonly="state != 'queued'"/>
+                            <field name="print_job_id" readonly="state != 'queued'"/>
+                            <field name="approved_by" readonly="1" invisible="not approved_by"/>
+                            <field name="approved_at" readonly="1" invisible="not approved_at"/>
+                        </group>
+                    </group>
+
+                    <group string="Rendered Transactional Message">
+                        <field name="rendered_body" nolabel="1" readonly="state != 'queued'"/>
+                    </group>
+
+                    <notebook>
+                        <page string="PDF &amp; Voice Notes" name="media_vocaux">
+                            <group>
+                                <group string="A4 / A6 / Bordereau PDF">
+                                    <field name="attachment_kind" readonly="state != 'queued'"/>
+                                    <field name="document_attachment_id" readonly="state != 'queued'"/>
+                                    <field name="attachment_sha256" readonly="1"/>
+                                </group>
+                                <group string="AI / Staff Voice Note (.ogg/opus Vocaux)">
+                                    <field name="is_voice_note" readonly="state != 'queued'"/>
+                                    <field name="voice_filename" readonly="state != 'queued'" invisible="not is_voice_note and attachment_kind != 'voice_ogg_opus'"/>
+                                    <field name="voice_mime_type" readonly="state != 'queued'" invisible="not is_voice_note and attachment_kind != 'voice_ogg_opus'"/>
+                                    <field name="voice_duration_sec" readonly="state != 'queued'" invisible="not is_voice_note and attachment_kind != 'voice_ogg_opus'"/>
+                                    <field name="voice_tts_engine" readonly="state != 'queued'" invisible="not is_voice_note and attachment_kind != 'voice_ogg_opus'"/>
+                                    <field name="voice_human_approved" readonly="state != 'queued'" invisible="not is_voice_note and attachment_kind != 'voice_ogg_opus'"/>
+                                    <field name="voice_transcript_text" readonly="state != 'queued'" invisible="not is_voice_note and attachment_kind != 'voice_ogg_opus'"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Delivery &amp; Idempotency" name="delivery">
+                            <group>
+                                <field name="idempotency_key" readonly="state != 'queued'"/>
+                                <field name="provider_message_id" readonly="1"/>
+                                <field name="sent_at" readonly="1"/>
+                                <field name="delivered_at" readonly="1"/>
+                                <field name="retry_count" readonly="1"/>
+                                <field name="last_error_redacted" readonly="1"/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alter3d_whatsapp_message_search" model="ir.ui.view">
+        <field name="name">alter3d.whatsapp.message.search</field>
+        <field name="model">alter3d.whatsapp.message</field>
+        <field name="arch" type="xml">
+            <search string="Search WhatsApp Messages">
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="template_family"/>
+                <filter name="filter_outbound" string="Outbound" domain="[('direction', '=', 'outbound')]"/>
+                <filter name="filter_inbound" string="Inbound" domain="[('direction', '=', 'inbound')]"/>
+                <filter name="filter_unlinked" string="Unlinked Inbound (Messages non liés)" domain="[('direction', '=', 'inbound'), ('inbound_link_state', '=', 'unlinked')]"/>
+                <filter name="filter_vocaux" string="Voice Notes (.ogg/opus)" domain="[('is_voice_note', '=', True)]"/>
+            </search>
+        </field>
+    </record>
+
+    <!-- WhatsApp Templates & Event Switches (P13-03 & R-21) -->
+    <record id="view_alter3d_whatsapp_template_list" model="ir.ui.view">
+        <field name="name">alter3d.whatsapp.template.list</field>
+        <field name="model">alter3d.whatsapp.template</field>
+        <field name="arch" type="xml">
+            <list string="WhatsApp Templates &amp; Event Switches">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="template_family"/>
+                <field name="version_no"/>
+                <field name="typing_delay_sec"/>
+                <field name="supports_pdf_attachment"/>
+                <field name="supports_voice_note"/>
+                <field name="is_family_enabled"/>
+                <field name="state" widget="badge" decoration-success="state == 'approved'" decoration-info="state == 'draft'" decoration-muted="state == 'disabled'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_whatsapp_template_form" model="ir.ui.view">
+        <field name="name">alter3d.whatsapp.template.form</field>
+        <field name="model">alter3d.whatsapp.template</field>
+        <field name="arch" type="xml">
+            <form string="WhatsApp Transactional Template">
+                <header>
+                    <button name="action_owner_approve_template" string="Approve &amp; Enable Template (Owner)" type="object" class="btn-primary" groups="alter3d_security.group_alter3d_owner" invisible="state == 'approved'"/>
+                    <button name="action_disable_template" string="Disable Family" type="object" class="btn-secondary" groups="alter3d_security.group_alter3d_owner" invisible="state != 'approved'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,approved,disabled"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group string="Template Family">
+                            <field name="name" readonly="state != 'draft'"/>
+                            <field name="company_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="template_family" readonly="state != 'draft'"/>
+                            <field name="version_no" readonly="state != 'draft'"/>
+                            <field name="message_category" readonly="1"/>
+                            <field name="is_promotional" readonly="1"/>
+                        </group>
+                        <group string="Cadence &amp; Media">
+                            <field name="is_family_enabled"/>
+                            <field name="typing_delay_sec" readonly="state != 'draft'"/>
+                            <field name="supports_pdf_attachment" readonly="state != 'draft'"/>
+                            <field name="supports_voice_note" readonly="state != 'draft'"/>
+                            <field name="approved_by" readonly="1"/>
+                            <field name="approved_at" readonly="1"/>
+                            <field name="revision_sha256" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="French Template Body ({customer_name}, {order_number}, {tracking_number}, {amount})">
+                        <field name="body_fr" nolabel="1" readonly="state != 'draft'"/>
+                    </group>
+                    <group string="Arabic Template Body (العربية)">
+                        <field name="body_ar" nolabel="1" readonly="state != 'draft'"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- Evolution API Sessions (P13-01) -->
+    <record id="view_alter3d_whatsapp_session_list" model="ir.ui.view">
+        <field name="name">alter3d.whatsapp.session.list</field>
+        <field name="model">alter3d.whatsapp.session</field>
+        <field name="arch" type="xml">
+            <list string="Evolution API Sessions">
+                <field name="name"/>
+                <field name="line_slot"/>
+                <field name="visibility_mode" widget="badge" optional="show" decoration-warning="visibility_mode == 'private_primary_owner'" decoration-info="visibility_mode == 'shared_company'"/>
+                <field name="auto_onboarding_enabled" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="instance_name" optional="hide"/>
+                <field name="provider_mode" optional="hide"/>
+                <field name="transport_mode" widget="badge" optional="show" decoration-info="transport_mode == 'simulation'" decoration-warning="transport_mode == 'live'"/>
+                <field name="promotions_locked_off" optional="hide"/>
+                <field name="sender_push_name" optional="show"/>
+                <field name="sender_phone_masked"/>
+                <field name="api_key_masked" optional="hide"/>
+                <field name="webhook_secret_masked" optional="hide"/>
+                <field name="session_state" widget="badge" decoration-success="session_state == 'connected'" decoration-danger="session_state == 'quarantined_post_restore'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_whatsapp_session_form" model="ir.ui.view">
+        <field name="name">alter3d.whatsapp.session.form</field>
+        <field name="model">alter3d.whatsapp.session</field>
+        <field name="arch" type="xml">
+            <form string="Evolution API WhatsApp Session">
+                <header>
+                    <button name="action_sync_evolution_live_button" string="Sync Now" type="object" class="btn-secondary" invisible="transport_mode != 'live'"/>
+                    <button name="action_enter_post_restore_quarantine" string="Enter Post-Restore Quarantine" type="object" class="btn-warning" groups="alter3d_security.group_alter3d_owner" invisible="session_state == 'quarantined_post_restore'"/>
+                    <button name="action_release_post_restore_quarantine" string="Release Quarantine (Owner)" type="object" class="btn-primary" groups="alter3d_security.group_alter3d_owner" invisible="session_state != 'quarantined_post_restore'"/>
+                    <field name="session_state" widget="statusbar" statusbar_visible="disconnected,qr_pending,connected,quarantined_post_restore"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group string="Evolution Instance (Baileys Mode)">
+                            <field name="name"/>
+                            <field name="line_slot"/>
+                            <field name="visibility_mode"/>
+                            <field name="auto_onboarding_enabled"/>
+                            <field name="company_id" options="{'no_create': True}"/>
+                            <field name="provider_mode"/>
+                            <field name="evolution_release_pin"/>
+                            <field name="instance_name"/>
+                            <field name="api_base_url"/>
+                            <field name="transport_mode"/>
+                            <field name="is_default"/>
+                        </group>
+                        <group string="Safety &amp; Status">
+                            <field name="promotions_locked_off" readonly="1"/>
+                            <field name="sender_push_name" readonly="1"/>
+                            <field name="sender_phone_masked" readonly="1"/>
+                            <field name="evo_read_receipts"/>
+                            <field name="evo_always_online"/>
+                            <field name="evo_reject_calls"/>
+                            <field name="api_key_masked" readonly="1"/>
+                            <field name="webhook_secret_masked" readonly="1"/>
+                            <field name="session_epoch" readonly="1"/>
+                            <field name="quarantine_released_by" readonly="1"/>
+                            <field name="quarantine_released_at" readonly="1"/>
+                        </group>
+                    </group>
+                    <group string="Owner-Only Evolution &amp; Webhook HMAC Secrets" groups="alter3d_security.group_alter3d_owner">
+                        <field name="live_authorized" groups="alter3d_security.group_alter3d_owner"/>
+                        <field name="sender_phone" groups="alter3d_security.group_alter3d_owner"/>
+                        <field name="api_key_secret" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                        <field name="instance_token_secret" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                        <field name="webhook_hmac_secret" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- PRO-07 Dual-Owner Instant Escalation Alerts -->
+    <record id="view_alter3d_owner_alert_list" model="ir.ui.view">
+        <field name="name">alter3d.owner.alert.list</field>
+        <field name="model">alter3d.owner.alert</field>
+        <field name="arch" type="xml">
+            <list string="Owner Alerts" decoration-danger="severity == 'critical' and state == 'draft'" decoration-warning="severity == 'warning' and state == 'draft'" decoration-success="state == 'acknowledged'">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="alert_type"/>
+                <field name="severity" widget="badge" decoration-danger="severity == 'critical'" decoration-warning="severity == 'warning'"/>
+                <field name="record_ref" optional="show"/>
+                <field name="summary"/>
+                <field name="amount_dzd" optional="show"/>
+                <field name="push_owner_count" optional="hide"/>
+                <field name="wa_dispatched_count" optional="hide"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="state" widget="badge" decoration-warning="state == 'draft'" decoration-success="state == 'acknowledged'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_owner_alert_form" model="ir.ui.view">
+        <field name="name">alter3d.owner.alert.form</field>
+        <field name="model">alter3d.owner.alert</field>
+        <field name="arch" type="xml">
+            <form string="Owner Alert">
+                <header>
+                    <button name="action_acknowledge" string="Acknowledge Alert (Owner)" type="object" class="btn-primary" groups="alter3d_security.group_alter3d_owner" invisible="state != 'draft'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,acknowledged"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Escalation Context">
+                            <field name="company_id" readonly="1"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="alert_type"/>
+                            <field name="severity" widget="badge"/>
+                            <field name="record_ref"/>
+                            <field name="res_model"/>
+                            <field name="res_id"/>
+                            <field name="amount_dzd"/>
+                        </group>
+                        <group string="Owner Notifications">
+                            <field name="push_dispatched"/>
+                            <field name="push_owner_count"/>
+                            <field name="wa_dispatched_count"/>
+                            <field name="notified_owner_ids" widget="many2many_tags"/>
+                            <field name="approved_by"/>
+                            <field name="approved_at"/>
+                        </group>
+                    </group>
+                    <group string="Redacted Summary">
+                        <field name="summary" nolabel="1"/>
+                    </group>
+                    <group string="Dispatched Owner WhatsApp Alerts">
+                        <field name="whatsapp_message_ids" nolabel="1">
+                            <list>
+                                <field name="name"/>
+                                <field name="owner_user_id"/>
+                                <field name="recipient_phone_masked"/>
+                                <field name="sent_at"/>
+                                <field name="state" widget="badge"/>
+                            </list>
+                        </field>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- Inherit res.partner for Customer WhatsApp Consent & 1-Click STOP Opt-Out -->
+    <record id="view_partner_form_inherit_alter3d_whatsapp" model="ir.ui.view">
+        <field name="name">res.partner.form.inherit.alter3d.whatsapp</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="alter3d_contacts.view_partner_form_alter3d_contacts"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook[1]" position="inside">
+                <page string="WhatsApp &amp; Consent" name="alter3d_whatsapp" invisible="alter3d_partner_role != 'customer'">
+                    <group>
+                        <group string="Customer WhatsApp Link &amp; Language">
+                            <field name="alter3d_wa_phone"/>
+                            <field name="alter3d_wa_phone_masked" readonly="1"/>
+                            <field name="alter3d_wa_lid" readonly="1" invisible="not alter3d_wa_lid"/>
+                            <field name="alter3d_wa_link_state"/>
+                            <field name="alter3d_wa_language"/>
+                        </group>
+                        <group string="Order Updates &amp; STOP Opt-Out">
+                            <field name="alter3d_wa_transactional_consent"/>
+                            <field name="alter3d_wa_promotional_consent" readonly="1"/>
+                            <field name="alter3d_wa_opt_out"/>
+                            <field name="alter3d_wa_opt_out_keyword" invisible="not alter3d_wa_opt_out"/>
+                            <field name="alter3d_wa_opt_out_at" invisible="not alter3d_wa_opt_out"/>
+                            <div>
+                                <button name="action_wa_grant_order_updates" string="1-Click Enable Order Updates" type="object" class="btn-primary me-2" invisible="alter3d_wa_transactional_consent == 'granted' and not alter3d_wa_opt_out"/>
+                                <button name="action_wa_stop_opt_out" string="1-Click STOP Opt-Out" type="object" class="btn-danger" invisible="alter3d_wa_opt_out"/>
+                            </div>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Inherit sale.order, alter3d.shipment, purchase.order & alter3d.mold.job for 1-click WhatsApp & PRO-07 buttons -->
+    <record id="view_sale_order_form_inherit_alter3d_whatsapp" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.alter3d.whatsapp</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_send_wa_devis" type="object" string="Send Devis PDF on WhatsApp" icon="fa-whatsapp" class="btn-primary"
+                        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales"
+                        invisible="state == 'cancel'"/>
+                <button name="action_escalate_pro07_deposit_hold" type="object" string="Notify Owners" class="btn-warning"
+                        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance"
+                        invisible="state != 'sale'"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_shipment_form_inherit_alter3d_whatsapp" model="ir.ui.view">
+        <field name="name">alter3d.shipment.form.inherit.alter3d.whatsapp</field>
+        <field name="model">alter3d.shipment</field>
+        <field name="inherit_id" ref="alter3d_shipping.view_alter3d_shipment_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_send_wa_bordereau_tracking" type="object" string="Send Bordereau &amp; Tracking via WhatsApp" class="btn-secondary"
+                        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_sales"
+                        invisible="state in ('draft', 'booking_unknown', 'cancelled')"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_purchase_order_form_inherit_alter3d_pro07" model="ir.ui.view">
+        <field name="name">purchase.order.form.inherit.alter3d.pro07</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="alter3d_finance.view_purchase_order_form_inherit_alter3d_finance"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_escalate_pro07_owner_approval" type="object" string="Notify Owners" class="btn-warning"
+                        invisible="not alter3d_requires_owner_approval or state in ('purchase', 'done', 'cancel')"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_mold_job_form_inherit_alter3d_pro07" model="ir.ui.view">
+        <field name="name">alter3d.mold.job.form.inherit.alter3d.pro07</field>
+        <field name="model">alter3d.mold.job</field>
+        <field name="inherit_id" ref="alter3d_molds.view_alter3d_mold_job_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_escalate_pro07_deposit_hold" type="object" string="Notify Owners" class="btn-warning"
+                        invisible="state != 'draft' or not is_commercial"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Actions & App Drawer Menus -->
+    <record id="action_alter3d_whatsapp_messages" model="ir.actions.act_window">
+        <field name="name">WhatsApp Outbox &amp; Inbox</field>
+        <field name="res_model">alter3d.whatsapp.message</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_whatsapp_templates" model="ir.actions.act_window">
+        <field name="name">Message Templates</field>
+        <field name="res_model">alter3d.whatsapp.template</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_whatsapp_sessions" model="ir.actions.act_window">
+        <field name="name">Evolution API Sessions</field>
+        <field name="res_model">alter3d.whatsapp.session</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_owner_alerts" model="ir.actions.act_window">
+        <field name="name">Owner Alerts</field>
+        <field name="res_model">alter3d.owner.alert</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_alter3d_whatsapp_root"
+              name="WhatsApp Center"
+              sequence="60"
+              web_icon="alter3d_whatsapp,static/description/icon.svg"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_purchasing,alter3d_security.group_alter3d_reporting"/>
+
+    <menuitem id="menu_alter3d_whatsapp_messages"
+              name="Messages &amp; Vocaux"
+              parent="menu_alter3d_whatsapp_root"
+              action="action_alter3d_whatsapp_messages"
+              sequence="10"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"/>
+
+    <menuitem id="menu_alter3d_owner_alerts"
+              name="Owner Alerts"
+              parent="menu_alter3d_whatsapp_root"
+              action="action_alter3d_owner_alerts"
+              sequence="20"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_purchasing,alter3d_security.group_alter3d_reporting"/>
+
+    <menuitem id="menu_alter3d_whatsapp_templates"
+              name="Templates &amp; Switches"
+              parent="menu_alter3d_whatsapp_root"
+              action="action_alter3d_whatsapp_templates"
+              sequence="30"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_shipping"/>
+
+    <!-- WhatsApp Client Auto-Onboarding Sheets (WA-ONBOARDING-BOT-01) -->
+    <record id="view_alter3d_whatsapp_onboarding_list" model="ir.ui.view">
+        <field name="name">alter3d.whatsapp.onboarding.list</field>
+        <field name="model">alter3d.whatsapp.onboarding</field>
+        <field name="arch" type="xml">
+            <list string="Fiches d'accueil WhatsApp" decoration-success="state == 'validated'" decoration-info="state in ('invited', 'in_progress')" decoration-muted="state in ('paused_by_human', 'expired')">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="session_id" optional="hide"/>
+                <field name="french_name_title"/>
+                <field name="client_profile" optional="show"/>
+                <field name="wilaya_id" optional="show"/>
+                <field name="commune_id" optional="hide"/>
+                <field name="partner_id" optional="show"/>
+                <field name="validated_at" optional="hide"/>
+                <field name="state" widget="badge" decoration-success="state == 'validated'" decoration-info="state in ('invited', 'in_progress')"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_whatsapp_onboarding_form" model="ir.ui.view">
+        <field name="name">alter3d.whatsapp.onboarding.form</field>
+        <field name="model">alter3d.whatsapp.onboarding</field>
+        <field name="arch" type="xml">
+            <form string="Fiche d'accueil WhatsApp">
+                <header>
+                    <field name="state" widget="statusbar" statusbar_visible="invited,in_progress,validated,paused_by_human"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Contact &amp; Ligne">
+                            <field name="company_id" readonly="1"/>
+                            <field name="session_id" readonly="1"/>
+                            <field name="partner_id" readonly="1"/>
+                            <field name="current_step" readonly="1"/>
+                            <field name="expires_at" readonly="1"/>
+                            <field name="validated_at" readonly="1"/>
+                        </group>
+                        <group string="Informations Client (/bienvenue)">
+                            <field name="raw_name_input" readonly="1"/>
+                            <field name="french_name_title" readonly="1"/>
+                            <field name="client_profile" readonly="1"/>
+                            <field name="organization_name" readonly="1" invisible="not organization_name"/>
+                            <field name="wilaya_id" readonly="1"/>
+                            <field name="commune_id" readonly="1"/>
+                            <field name="street_address" readonly="1"/>
+                        </group>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_whatsapp_onboarding" model="ir.actions.act_window">
+        <field name="name">Fiches d'accueil Clients (/bienvenue)</field>
+        <field name="res_model">alter3d.whatsapp.onboarding</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_alter3d_whatsapp_onboarding"
+              name="Fiches Clients (/bienvenue)"
+              parent="menu_alter3d_whatsapp_root"
+              action="action_alter3d_whatsapp_onboarding"
+              sequence="15"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting"/>
+
+    <menuitem id="menu_alter3d_whatsapp_sessions"
+              name="WhatsApp Sessions"
+              parent="menu_alter3d_whatsapp_root"
+              action="action_alter3d_whatsapp_sessions"
+              sequence="40"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,base.group_system"/>
+</odoo>

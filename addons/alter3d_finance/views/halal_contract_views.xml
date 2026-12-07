@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_alter3d_halal_contract_list" model="ir.ui.view">
+        <field name="name">alter3d.halal.contract.list</field>
+        <field name="model">alter3d.halal.contract</field>
+        <field name="arch" type="xml">
+            <list string="Halal Contracts" decoration-success="state == 'closed'" decoration-muted="state == 'cancelled'">
+                <field name="name"/>
+                <field name="contract_type"/>
+                <field name="asset_description"/>
+                <field name="total_payable"/>
+                <field name="paid_total"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="state"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_halal_contract_form" model="ir.ui.view">
+        <field name="name">alter3d.halal.contract.form</field>
+        <field name="model">alter3d.halal.contract</field>
+        <field name="arch" type="xml">
+            <form string="Halal Financing Contract">
+                <header>
+                    <button name="action_generate_schedule" type="object" string="Generate Schedule" invisible="state != 'draft'"/>
+                    <button name="action_activate" type="object" string="Activate (Owner)" class="btn-primary"
+                            invisible="state != 'draft'" groups="alter3d_security.group_alter3d_owner"/>
+                    <button name="action_cancel" type="object" string="Cancel" invisible="state not in ('draft', 'active')"
+                            groups="alter3d_security.group_alter3d_owner"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,active,closed"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="company_id" groups="base.group_multi_company" readonly="state != 'draft'"/>
+                            <field name="contract_type" readonly="state != 'draft'"/>
+                            <field name="vendor_id" readonly="state != 'draft'"/>
+                            <field name="asset_description" readonly="state != 'draft'"/>
+                        </group>
+                        <group>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="vendor_cost" readonly="state != 'draft'"/>
+                            <field name="markup_amount" readonly="state != 'draft'"/>
+                            <field name="transfer_price" readonly="state != 'draft'" invisible="contract_type != 'ijara'"/>
+                            <field name="total_payable"/>
+                            <field name="riba_rate"/>
+                            <field name="installment_count" readonly="state != 'draft'"/>
+                            <field name="first_due_date" readonly="state != 'draft'"/>
+                            <field name="paid_total"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Schedule (0% Riba)">
+                            <field name="line_ids" readonly="1">
+                                <list>
+                                    <field name="sequence"/>
+                                    <field name="kind"/>
+                                    <field name="due_date"/>
+                                    <field name="amount"/>
+                                    <field name="paid_amount"/>
+                                    <field name="currency_id" column_invisible="1"/>
+                                    <field name="state"/>
+                                    <button name="action_register_payment" type="object" string="Record Payment"
+                                            icon="fa-check" invisible="state == 'paid'"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_halal_contract" model="ir.actions.act_window">
+        <field name="name">Halal Contracts</field>
+        <field name="res_model">alter3d.halal.contract</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

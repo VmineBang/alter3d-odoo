@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="alter3d_sales_brand_svg_styles">
+        <style>
+            @page { margin: 0mm; }
+            html, body, #wrapwrap, main, body.container, .container, .container-fluid {
+                margin: 0 !important;
+                padding: 0 !important;
+                min-width: 0 !important;
+                max-width: none !important;
+                width: 100% !important;
+                background: #FFFFFF;
+                font-family: 'Geist', 'Montserrat', Arial, sans-serif;
+            }
+            .alter3d-brand-svg-article { margin: 0 !important; padding: 0 !important; width: 100% !important; font-family: 'Geist', 'Montserrat', Arial, sans-serif; }
+            .alter3d-brand-svg-page { margin: 0 !important; padding: 0 !important; box-sizing: border-box; overflow: hidden; font-family: 'Geist', 'Montserrat', Arial, sans-serif; }
+            .alter3d-brand-svg-page svg { display: block; width: 100%; height: 100%; margin: 0; padding: 0; font-family: 'Geist', 'Montserrat', Arial, sans-serif; }
+        </style>
+    </template>
+
+    <template id="alter3d_sales_brand_svg_doc_loop">
+        <t t-call="web.html_container">
+            <meta name="barcode-spec" content="Code128"/>
+            <t t-call="alter3d_sales.alter3d_sales_brand_svg_styles"/>
+            <t t-foreach="docs" t-as="doc">
+                <div class="article alter3d-brand-svg-article" t-att-data-oe-model="doc._name" t-att-data-oe-id="doc.id"
+                     t-att-style="'page-break-after: always;' if not doc_last else 'page-break-after: auto;'">
+                    <t t-out="svg_html_by_doc.get(doc.id)"/>
+                </div>
+            </t>
+        </t>
+    </template>
+
+    <!-- Official Brand SVG A4 & A6 Commercial Reports (Devis, Proforma, Facture, Reçu) -->
+    <template id="report_brand_devis_svg_a4">
+        <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_brand_proforma_svg_a4">
+        <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_brand_facture_svg_a4">
+        <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_quote_a4">
+        <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_quote_a6">
+        <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_invoice_a4">
+        <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_invoice_a6">
+        <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_payment_receipt_a4">
+        <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_payment_receipt_a6">
+        <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_bon_livraison_a4">
+        <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+    </template>
+
+    <template id="report_bon_livraison_a6">
+        <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+    </template>
+
+    <!-- Override Native Odoo Sales & Accounting QWeb Reports to Render Official Brand SVGs -->
+    <template id="report_saleorder_brand_override" inherit_id="sale.report_saleorder">
+        <xpath expr="//t[@t-call='sale.report_saleorder_raw']" position="replace">
+            <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+        </xpath>
+    </template>
+
+    <template id="report_saleorder_raw_brand_override" inherit_id="sale.report_saleorder_raw">
+        <xpath expr="//t[@t-call='web.html_container']" position="replace">
+            <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+        </xpath>
+    </template>
+
+    <template id="report_saleorder_proforma_brand_override" inherit_id="sale.report_saleorder_pro_forma">
+        <xpath expr="//t[@t-call='web.html_container']" position="replace">
+            <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+        </xpath>
+    </template>
+
+    <template id="report_invoice_brand_override" inherit_id="account.report_invoice">
+        <xpath expr="//t[@t-call='web.html_container']" position="replace">
+            <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+        </xpath>
+    </template>
+
+    <template id="report_invoice_with_payments_brand_override" inherit_id="account.report_invoice_with_payments">
+        <xpath expr="//t[@t-call='account.report_invoice']" position="replace">
+            <t t-call="alter3d_sales.alter3d_sales_brand_svg_doc_loop"/>
+        </xpath>
+    </template>
+</odoo>

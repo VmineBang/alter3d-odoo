@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="paperformat_alter3d_sales_brand_a4_svg" model="report.paperformat">
+        <field name="name">Alter 3D Print Commercial Brand SVG A4 (210x297mm, Full Bleed)</field>
+        <field name="default" eval="False"/>
+        <field name="format">custom</field>
+        <field name="page_width">210</field>
+        <field name="page_height">297</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">0</field>
+        <field name="margin_bottom">0</field>
+        <field name="margin_left">0</field>
+        <field name="margin_right">0</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">0</field>
+        <field name="dpi">96</field>
+        <field name="disable_shrinking" eval="True"/>
+    </record>
+
+    <record id="paperformat_alter3d_a6" model="report.paperformat">
+        <field name="name">Alter 3D Print Brand SVG A6 (105x148mm, Full Bleed)</field>
+        <field name="default" eval="False"/>
+        <field name="format">A6</field>
+        <field name="orientation">Portrait</field>
+        <field name="margin_top">0</field>
+        <field name="margin_bottom">0</field>
+        <field name="margin_left">0</field>
+        <field name="margin_right">0</field>
+        <field name="header_line" eval="False"/>
+        <field name="header_spacing">0</field>
+        <field name="dpi">96</field>
+        <field name="disable_shrinking" eval="True"/>
+    </record>
+
+    <record id="action_report_brand_devis_svg_a4" model="ir.actions.report">
+        <field name="name">Devis (A4)</field>
+        <field name="model">sale.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_sales.report_brand_devis_svg_a4</field>
+        <field name="report_file">alter3d_sales.report_brand_devis_svg_a4</field>
+        <field name="print_report_name">'Devis_%s_A4' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="sale.model_sale_order"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+
+    <record id="action_report_brand_proforma_svg_a4" model="ir.actions.report">
+        <field name="name">Facture Proforma (A4)</field>
+        <field name="model">sale.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_sales.report_brand_proforma_svg_a4</field>
+        <field name="report_file">alter3d_sales.report_brand_proforma_svg_a4</field>
+        <field name="print_report_name">'Proforma_%s_A4' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="sale.model_sale_order"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+
+    <record id="action_report_brand_facture_svg_a4" model="ir.actions.report">
+        <field name="name">Facture (A4)</field>
+        <field name="model">account.move</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_sales.report_brand_facture_svg_a4</field>
+        <field name="report_file">alter3d_sales.report_brand_facture_svg_a4</field>
+        <field name="print_report_name">'Facture_%s_A4' % (object.name or 'draft').replace('/', '_')</field>
+        <field name="binding_model_id" ref="account.model_account_move"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+
+    <record id="action_report_alter3d_quote_a4" model="ir.actions.report">
+        <field name="name">Devis / Bon Simplifié (A4)</field>
+        <field name="model">sale.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_sales.report_quote_a4</field>
+        <field name="report_file">alter3d_sales.report_quote_a4</field>
+        <field name="print_report_name">'Devis_%s_A4' % (object.name or 'draft')</field>
+        <field name="binding_model_id" eval="False"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+
+    <record id="action_report_alter3d_quote_a6" model="ir.actions.report">
+        <field name="name">Devis (A6)</field>
+        <field name="model">sale.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_sales.report_quote_a6</field>
+        <field name="report_file">alter3d_sales.report_quote_a6</field>
+        <field name="print_report_name">'Devis_%s_A6' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="sale.model_sale_order"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_a6"/>
+    </record>
+
+    <record id="action_report_alter3d_invoice_a4" model="ir.actions.report">
+        <field name="name">Facture / Bon Simplifié (A4)</field>
+        <field name="model">account.move</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_sales.report_invoice_a4</field>
+        <field name="report_file">alter3d_sales.report_invoice_a4</field>
+        <field name="print_report_name">'Facture_%s_A4' % (object.name or 'draft')</field>
+        <field name="binding_model_id" eval="False"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+
+    <record id="action_report_alter3d_invoice_a6" model="ir.actions.report">
+        <field name="name">Facture (A6)</field>
+        <field name="model">account.move</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_sales.report_invoice_a6</field>
+        <field name="report_file">alter3d_sales.report_invoice_a6</field>
+        <field name="print_report_name">'Facture_%s_A6' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="account.model_account_move"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_a6"/>
+    </record>
+
+    <record id="action_report_alter3d_payment_receipt_a4" model="ir.actions.report">
+        <field name="name">Reçu de Paiement (A4)</field>
+        <field name="model">alter3d.sale.payment</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_sales.report_payment_receipt_a4</field>
+        <field name="report_file">alter3d_sales.report_payment_receipt_a4</field>
+        <field name="print_report_name">'Recu_%s_A4' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="model_alter3d_sale_payment"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+
+    <record id="action_report_alter3d_payment_receipt_a6" model="ir.actions.report">
+        <field name="name">Reçu de Paiement (A6)</field>
+        <field name="model">alter3d.sale.payment</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_sales.report_payment_receipt_a6</field>
+        <field name="report_file">alter3d_sales.report_payment_receipt_a6</field>
+        <field name="print_report_name">'Recu_%s_A6' % (object.name or 'draft')</field>
+        <field name="binding_model_id" ref="model_alter3d_sale_payment"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_a6"/>
+    </record>
+
+    <record id="action_report_bon_livraison_a4" model="ir.actions.report">
+        <field name="name">Bon de Livraison (A4)</field>
+        <field name="model">alter3d.bon.livraison</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_sales.report_bon_livraison_a4</field>
+        <field name="report_file">alter3d_sales.report_bon_livraison_a4</field>
+        <field name="print_report_name">'BL_%s_A4' % (object.name or 'draft').replace('/', '_')</field>
+        <field name="binding_model_id" ref="model_alter3d_bon_livraison"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+
+    <record id="action_report_bon_livraison_a6" model="ir.actions.report">
+        <field name="name">Bon de Livraison (A6)</field>
+        <field name="model">alter3d.bon.livraison</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alter3d_sales.report_bon_livraison_a6</field>
+        <field name="report_file">alter3d_sales.report_bon_livraison_a6</field>
+        <field name="print_report_name">'BL_%s_A6' % (object.name or 'draft').replace('/', '_')</field>
+        <field name="binding_model_id" ref="model_alter3d_bon_livraison"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="paperformat_alter3d_a6"/>
+    </record>
+
+    <!-- Bind native Odoo Sales & Invoice report actions to full-bleed Brand SVG A4 paperformat -->
+    <record id="sale.action_report_saleorder" model="ir.actions.report">
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+    <record id="sale.action_report_pro_forma_invoice" model="ir.actions.report">
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+    <record id="sale_pdf_quote_builder.action_report_saleorder_raw" model="ir.actions.report">
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+    <record id="account.account_invoices" model="ir.actions.report">
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+    <record id="account.account_invoices_without_payment" model="ir.actions.report">
+        <field name="paperformat_id" ref="paperformat_alter3d_sales_brand_a4_svg"/>
+    </record>
+</odoo>

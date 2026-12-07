@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.SwipeRow">
+        <div
+            t-att-class="rootClass"
+            t-on-keydown="onKeyDown"
+        >
+            <div
+                t-if="hasActions"
+                t-ref="actions"
+                class="alter-swipe-row__actions"
+                t-att-aria-hidden="state.isOpen ? 'false' : 'true'"
+            >
+                <button
+                    t-foreach="actionsList"
+                    t-as="act"
+                    t-key="act.key"
+                    type="button"
+                    t-att-class="actionClass(act)"
+                    t-att-aria-label="act.ariaLabel || act.label"
+                    t-att-tabindex="state.isOpen ? '0' : '-1'"
+                    t-on-click="(ev) => this.onActionClick(act, ev)"
+                >
+                    <span t-if="act.icon" t-att-class="'fa ' + act.icon" aria-hidden="true"/>
+                    <span t-esc="act.label"/>
+                </button>
+            </div>
+            <div
+                t-ref="track"
+                class="alter-swipe-row__track"
+                t-att-style="trackStyle"
+                t-on-pointerdown="onPointerDown"
+                t-on-pointermove="onPointerMove"
+                t-on-pointerup="onPointerUp"
+                t-on-pointercancel="onPointerCancel"
+                t-on-lostpointercapture="onPointerCancel"
+                t-on-click="onTrackClick"
+            >
+                <t t-slot="default"/>
+            </div>
+        </div>
+    </t>
+</templates>

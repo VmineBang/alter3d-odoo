@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="coming_soon_page" name="Alter 3D Print Launch Page">
+        <html t-att-lang="'en' if initial_lang == 'en' else 'fr'" data-theme="dark">
+            <head>
+                <meta charset="utf-8"/>
+                <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+                <meta name="theme-color" content="#0b0c12"/>
+                <meta name="color-scheme" content="dark light"/>
+                <meta name="referrer" content="strict-origin-when-cross-origin"/>
+                <t t-if="initial_lang == 'en'">
+                    <title>Alter 3D Print · Store opening</title>
+                    <meta name="description" content="Alter 3D Print, 3D printing and custom silicone molds in Algeria. The online store opens soon, with a launch ticket for early sign-ups."/>
+                </t>
+                <t t-else="">
+                    <title>Alter 3D Print · Ouverture de la boutique</title>
+                    <meta name="description" content="Alter 3D Print, impression 3D et moules en silicone sur mesure en Algérie. La boutique en ligne ouvre bientôt, avec un ticket de lancement pour les premiers inscrits."/>
+                </t>
+                <link rel="icon" type="image/svg+xml" href="/alter3d_ecommerce/static/src/launch/brand/alt-symbol.svg?v=4"/>
+                <link rel="shortcut icon" type="image/png" href="/alter3d_ecommerce/static/src/launch/brand/alt-favicon.png?v=4"/>
+                <link rel="preload" href="/alter3d_ecommerce/static/src/launch/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous"/>
+                <link rel="stylesheet" href="/alter3d_ecommerce/static/src/launch/launch.css"/>
+                <script src="/alter3d_ecommerce/static/src/launch/antigravity_magnet.js" defer="defer"></script>
+                <script src="/alter3d_ecommerce/static/src/launch/magic_bento.js" defer="defer"></script>
+                <script src="/alter3d_ecommerce/static/src/launch/scratch_card.js" defer="defer"></script>
+                <script src="/alter3d_ecommerce/static/src/launch/launch_page.js" defer="defer"></script>
+            </head>
+            <body>
+                <canvas id="ls-antigravity" class="ls-bg" aria-hidden="true"></canvas>
+                <div id="ls-app"
+                     class="ls-app"
+                     t-att-data-target-iso="countdown_target_iso or ''"
+                     t-att-data-initial-lang="'en' if initial_lang == 'en' else 'fr'"
+                     t-att-data-live-url="live_url or ''"
+                     t-att-data-campaign-state="campaign_state or 'none'"
+                     t-att-data-verification-mode="verification_mode or 'live'"
+                     t-att-data-csrf="csrf_token or ''"
+                     data-api-base="/alter-launch/api">
+
+                    <header class="ls-topbar">
+                        <span class="ls-brand">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 160" role="img" aria-label="Alter 3D Print" class="ls-logo">
+                                <g id="symbol" transform="translate(11.98 18) scale(0.558483)">
+                                    <path class="ls-logo__facet" d="M91.4 14.2L116 0L143.6 15.93L119 30.13L118.6 30.82L91 14.89Z M62 113.66L92.45 96.08L92.45 131.28Z M142 62.8L173 116.49L142 134.39Z"/>
+                                    <path fill="currentColor" fill-rule="evenodd" d="M91.4 14.2L119 30.13L119 222.03L90.8 205.75L90.8 165.12L49.2 141.1L30.5 173.49L7.2 160.04Z M92 61.7L62 113.66L92 130.98Z"/>
+                                    <path fill="currentColor" d="M142 62.8L173 116.49L142 98.6Z M165.6 151.9L185 140.7L204.4 174.3Z"/>
+                                </g>
+                                <path id="wordmark" transform="translate(39.56 -232.61) scale(0.60437)" fill="currentColor" d="M189.35 558 217.81 483.12H226.77L255.22 558H240.7L222.29 505.24L203.87 558ZM202.92 545.23V532.26H242.32V545.23Z M278.43 483.12V541.01Q278.43 542.92 279.51 544Q280.58 545.08 282.53 545.08H285.35V558.05H278.32Q271.97 558.05 268.46 554.34Q264.95 550.63 264.95 543.88V483.12Z M311.48 558.26Q304.45 558.26 301.28 554.6Q298.12 550.94 298.12 544.1V488.99H311.6V541.22Q311.6 543.13 312.37 544.21Q313.15 545.29 314.64 545.29H318.41V558.26ZM292.61 516.14V504.54H318.41V516.14Z M354.44 558.77Q342.88 558.77 336.52 552.52Q330.15 546.27 330.15 534.83V528.8Q330.15 516.85 336.26 510.31Q342.37 503.77 353.51 503.77Q364.03 503.77 369.78 511.51Q375.52 519.24 375.52 533.27V536.77H339.05V527.43H363.15L363.03 526.41Q362.48 521.49 360.06 518.75Q357.64 516.01 353.51 516.01Q348.27 516.01 345.37 519.2Q342.48 522.39 342.48 528.23V535.03Q342.48 540.7 345.63 543.78Q348.77 546.87 354.44 546.87Q357.33 546.87 360.18 545.82Q363.02 544.76 365.32 542.83L374.13 550.79Q370 554.6 364.84 556.69Q359.69 558.77 354.44 558.77Z M389.64 558V504.54H403.97V558ZM419.59 519.04Q418.54 517.9 416.93 517.32Q415.32 516.74 413.2 516.74Q408.81 516.74 406.39 519.49Q403.97 522.25 403.97 527.14L402.88 513.86Q405.13 509.13 408.73 506.45Q412.32 503.77 416.65 503.77Q420.04 503.77 422.79 504.83Q425.54 505.88 427.59 507.94Z M481.45 558.77Q474.77 558.77 469.56 556.33Q464.35 553.89 461.26 549.27Q458.16 544.64 457.72 538.08H471.62Q472.17 541.78 474.41 543.74Q476.65 545.7 480.17 545.7Q484.4 545.7 486.71 543.37Q489.02 541.03 489.02 536.79V534.95Q489.02 530.44 487.07 528Q485.13 525.55 481.54 525.55H475.38V512.58H481.54Q484.52 512.58 486.15 510.45Q487.78 508.31 487.78 504.45V502.99Q487.78 499.36 486 497.39Q484.21 495.41 480.97 495.41Q477.9 495.41 475.74 497.59Q473.58 499.77 472.8 503.89H458.96Q460 493.64 466.19 487.99Q472.39 482.35 481.4 482.35Q491.29 482.35 496.7 487.42Q502.11 492.5 502.11 501.81V503.9Q502.11 509.17 499.41 513.08Q496.71 517 491.75 518.91Q497.28 520.16 500.31 524.64Q503.35 529.11 503.35 536.04V538.12Q503.35 547.96 497.61 553.37Q491.87 558.77 481.45 558.77Z M525.34 558V545.03H543.13Q550.32 545.03 554.26 541.5Q558.2 537.96 558.2 531.58V509.54Q558.2 503.11 554.26 499.6Q550.32 496.08 543.13 496.08H525.34V483.12H542.82Q556.84 483.12 564.5 490.15Q572.15 497.18 572.15 509.95V531.17Q572.15 539.24 568.85 545.28Q565.54 551.33 559.01 554.66Q552.47 558 542.77 558ZM518.23 558V483.12H531.71V558Z M620.38 528.95V515.99H644.33Q648.37 515.99 650.87 513.26Q653.37 510.52 653.37 506.09Q653.37 501.53 650.9 498.81Q648.42 496.08 644.33 496.08H620.38V483.12H643.97Q651.01 483.12 656.26 485.98Q661.5 488.84 664.41 493.99Q667.32 499.14 667.32 506.09Q667.32 512.99 664.4 518.14Q661.48 523.29 656.23 526.12Q650.98 528.95 643.97 528.95ZM614.12 558V483.12H627.6V558Z M678.4 558V504.54H692.73V558ZM708.36 519.04Q707.3 517.9 705.69 517.32Q704.08 516.74 701.96 516.74Q697.57 516.74 695.15 519.49Q692.73 522.25 692.73 527.14L691.64 513.86Q693.9 509.13 697.49 506.45Q701.09 503.77 705.41 503.77Q708.8 503.77 711.55 504.83Q714.3 505.88 716.35 507.94Z M723.85 496.6V483.12H737.33V496.6ZM723.85 558V504.54H737.33V558Z M752.87 558V504.54H766.35V558ZM784.04 558V525.61Q784.04 521.34 781.68 519.04Q779.32 516.74 774.98 516.74Q770.85 516.74 768.6 519.02Q766.35 521.3 766.35 525.44L765.26 513.86Q767.61 509.02 771.05 506.4Q774.49 503.77 779.71 503.77Q788.21 503.77 792.86 509.46Q797.52 515.15 797.52 525.55V558Z M827.72 558.26Q820.68 558.26 817.52 554.6Q814.36 550.94 814.36 544.1V488.99H827.84V541.22Q827.84 543.13 828.61 544.21Q829.38 545.29 830.88 545.29H834.65V558.26ZM808.85 516.14V504.54H834.65V516.14Z"/>
+                            </svg>
+                        </span>
+                        <div class="ls-controls">
+                            <div class="ls-seg" role="group" aria-label="Thème" data-aria-fr="Thème" data-aria-en="Theme">
+                                <button type="button" class="ls-seg__btn" data-theme-value="dark" aria-pressed="true"><span data-l="fr">Sombre</span><span data-l="en">Dark</span></button>
+                                <button type="button" class="ls-seg__btn" data-theme-value="light" aria-pressed="false"><span data-l="fr">Clair</span><span data-l="en">Light</span></button>
+                                <button type="button" class="ls-seg__btn" data-theme-value="mix" aria-pressed="false">Mix</button>
+                            </div>
+                            <div class="ls-seg" role="group" aria-label="Langue" data-aria-fr="Langue" data-aria-en="Language">
+                                <button type="button" class="ls-seg__btn" data-lang-value="fr" lang="fr" t-att-aria-pressed="'false' if initial_lang == 'en' else 'true'">FR</button>
+                                <button type="button" class="ls-seg__btn" data-lang-value="en" lang="en" t-att-aria-pressed="'true' if initial_lang == 'en' else 'false'">EN</button>
+                            </div>
+                        </div>
+                    </header>
+
+                    <main class="ls-main">
+                        <section class="ls-hero" aria-labelledby="ls-hero-title">
+                            <p class="ls-chip"><span class="ls-chip__dot" aria-hidden="true"></span><span data-l="fr">Boutique en ligne · 58 wilayas</span><span data-l="en">Online store · 58 wilayas</span></p>
+                            <h1 id="ls-hero-title" class="ls-hero__title">
+                                <span class="ls-hero-soon"><span data-l="fr">La boutique Alter 3D Print ouvre bientôt.</span><span data-l="en">The Alter 3D Print store opens soon.</span></span>
+                                <span class="ls-hero-live"><span data-l="fr">La boutique Alter 3D Print est ouverte.</span><span data-l="en">The Alter 3D Print store is open.</span></span>
+                            </h1>
+                            <p class="ls-hero__lead"><span data-l="fr">Vous l’imaginez. On le fabrique. Impression 3D, moules en silicone sur mesure et pièces techniques, livrés dans les 58 wilayas.</span><span data-l="en">A different way to make it. 3D printing, custom silicone molds and technical parts, delivered across all 58 wilayas.</span></p>
+                        </section>
+
+                        <div id="ls-bento" class="magic-bento ls-grid">
+                            <div class="magic-bento__cell">
+                                <article id="ls-countdown" class="magic-bento__card ls-countdown" aria-labelledby="ls-countdown-eyebrow" data-ag-ignore="">
+                                    <div class="magic-bento__light" aria-hidden="true"></div>
+                                    <div class="magic-bento__content">
+                                        <p id="ls-countdown-eyebrow" class="ls-eyebrow"><span data-l="fr">Ouverture</span><span data-l="en">Opening</span></p>
+                                        <h2 class="ls-card-title" data-show="counting"><span data-l="fr">La boutique ouvre dans</span><span data-l="en">The store opens in</span></h2>
+                                        <h2 class="ls-card-title" data-show="unset"><span data-l="fr">Date d'ouverture bientôt annoncée</span><span data-l="en">Opening date coming soon</span></h2>
+                                        <h2 class="ls-card-title" data-show="live"><span data-l="fr">La boutique est ouverte</span><span data-l="en">The store is open</span></h2>
+
+                                        <div class="ls-units" data-show="counting" aria-hidden="true">
+                                            <div class="ls-unit" data-unit="days"><span class="ls-unit__digits" data-digits=""></span><span class="ls-unit__label"><span data-l="fr">Jours</span><span data-l="en">Days</span></span></div>
+                                            <div class="ls-unit" data-unit="hours"><span class="ls-unit__digits" data-digits=""></span><span class="ls-unit__label"><span data-l="fr">Heures</span><span data-l="en">Hours</span></span></div>
+                                            <div class="ls-unit" data-unit="minutes"><span class="ls-unit__digits" data-digits=""></span><span class="ls-unit__label"><span data-l="fr">Min</span><span data-l="en">Min</span></span></div>
+                                            <div class="ls-unit" data-unit="seconds"><span class="ls-unit__digits" data-digits=""></span><span class="ls-unit__label"><span data-l="fr">Sec</span><span data-l="en">Sec</span></span></div>
+                                        </div>
+                                        <p class="ls-target" data-show="counting">
+                                            <span id="ls-target-fr" data-l="fr"><t t-if="target_label_fr">Ouverture le <t t-esc="target_label_fr"/><t t-if="'Alger' not in (target_label_fr or '')">, heure d'Alger</t>.</t></span>
+                                            <span id="ls-target-en" data-l="en"><t t-if="target_label_en">Opens on <t t-esc="target_label_en"/><t t-if="'Algiers' not in (target_label_en or '')">, Algiers time</t>.</t></span>
+                                        </p>
+
+                                        <p class="ls-card-text" data-show="unset"><span data-l="fr">Nous publierons la date ici dès qu'elle sera fixée. Le ticket de lancement sera annoncé ici aussi.</span><span data-l="en">We'll post the date here as soon as it's set. The launch ticket will be announced here too.</span></p>
+
+                                        <div data-show="live">
+                                            <p class="ls-card-text"><span data-l="fr">Les commandes sont ouvertes dans les 58 wilayas.</span><span data-l="en">Orders are open across all 58 wilayas.</span></p>
+                                        </div>
+
+                                        <div class="ls-card-foot">
+                                            <p class="ls-note" data-show="counting"><span data-l="fr">UTC+1 · Même horaire sur tous les appareils.</span><span data-l="en">UTC+1 · Same schedule on every device.</span></p>
+                                            <div data-show="live">
+                                                <a t-if="live_url" id="ls-live-link" class="ls-btn ls-btn--primary" t-att-href="live_url"><span data-l="fr">Visiter la boutique</span><span data-l="en">Visit the store</span></a>
+                                                <p t-else="" class="ls-note"><span data-l="fr">Rechargez la page dans quelques minutes.</span><span data-l="en">Reload the page in a few minutes.</span></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="magic-bento__rim" aria-hidden="true"></div>
+                                    <div class="magic-bento__border" aria-hidden="true"></div>
+                                </article>
+                            </div>
+
+                            <div class="magic-bento__cell">
+                                <article id="ls-ticket-card" class="magic-bento__card ls-ticket" t-att-data-campaign="campaign_state or 'none'" aria-labelledby="ls-ticket-title" data-ag-ignore="">
+                                    <div class="magic-bento__light" aria-hidden="true"></div>
+                                    <div class="magic-bento__content">
+                                        <p class="ls-eyebrow"><span data-l="fr">Ticket de lancement</span><span data-l="en">Launch ticket</span><span t-if="verification_mode == 'preview'" class="ls-badge"><span data-l="fr">Aperçu</span><span data-l="en">Preview</span></span></p>
+                                        <h2 id="ls-ticket-title" class="ls-card-title"><span data-l="fr">Grattez votre réduction</span><span data-l="en">Scratch for your discount</span></h2>
+                                        <p t-if="verification_mode == 'preview'" class="ls-card-text"><span data-l="fr">Aperçu avec données fictives : après le formulaire, vous passez directement au ticket, sans code WhatsApp.</span><span data-l="en">Preview with test data: after the form you go straight to the ticket, with no WhatsApp code.</span></p>
+                                        <p t-else="" class="ls-card-text"><span data-l="fr">Inscrivez-vous, confirmez votre numéro WhatsApp, puis grattez votre ticket. Une participation par personne.</span><span data-l="en">Sign up, confirm your WhatsApp number, then scratch your ticket. One entry per person.</span></p>
+                                        <ol class="ls-steps">
+                                            <li><span class="ls-steps__n" aria-hidden="true">1</span><span data-l="fr">Formulaire</span><span data-l="en">Form</span></li>
+                                            <li t-if="verification_mode != 'preview'"><span class="ls-steps__n" aria-hidden="true">2</span><span data-l="fr">Code WhatsApp</span><span data-l="en">WhatsApp code</span></li>
+                                            <li><span class="ls-steps__n" aria-hidden="true"><t t-if="verification_mode == 'preview'">2</t><t t-else="">3</t></span><span data-l="fr">Ticket à gratter</span><span data-l="en">Scratch ticket</span></li>
+                                        </ol>
+                                        <div class="ls-card-foot">
+                                            <div data-campaign-show="open has">
+                                                <button type="button" id="ls-open-ticket" class="ls-btn ls-btn--primary" data-action="open-ticket" aria-haspopup="dialog">
+                                                    <span class="ls-label-new"><span data-l="fr">Obtenir mon ticket</span><span data-l="en">Get my ticket</span></span>
+                                                    <span class="ls-label-has"><span data-l="fr">Voir mon ticket</span><span data-l="en">See my ticket</span></span>
+                                                </button>
+                                            </div>
+                                            <p class="ls-note" data-campaign-show="scheduled nohas"><span data-l="fr">Les inscriptions ouvrent bientôt. Revenez sur cette page.</span><span data-l="en">Sign-ups open soon. Check back on this page.</span></p>
+                                            <p class="ls-note" data-campaign-show="none nohas"><span data-l="fr">Le ticket de lancement sera disponible bientôt.</span><span data-l="en">The launch ticket will be available soon.</span></p>
+                                            <p class="ls-note" data-campaign-show="closed nohas"><span data-l="fr">Les tickets de lancement ne sont plus disponibles.</span><span data-l="en">Launch tickets are no longer available.</span></p>
+                                        </div>
+                                    </div>
+                                    <div class="magic-bento__rim" aria-hidden="true"></div>
+                                    <div class="magic-bento__border" aria-hidden="true"></div>
+                                </article>
+                            </div>
+                        </div>
+                    </main>
+
+                    <footer class="ls-footer">
+                        <span class="ls-footer__item"><span data-l="fr">Atelier d'impression 3D · Alger</span><span data-l="en">3D printing studio · Algiers</span></span>
+                        <a t-if="support_whatsapp_url" class="ls-footer__item" t-att-href="support_whatsapp_url" target="_blank" rel="noopener noreferrer"><span data-l="fr">Nous écrire sur WhatsApp</span><span data-l="en">Message us on WhatsApp</span></a>
+                        <button type="button" class="ls-footer__item" data-action="open-legal" aria-haspopup="dialog"><span data-l="fr">Règlement et confidentialité</span><span data-l="en">Rules and privacy</span></button>
+                    </footer>
+
+                    <p id="ls-live-announcer" class="ls-sr-only" aria-live="polite"></p>
+                </div>
+
+                <dialog id="ls-dialog" class="ls-dialog" data-step="form" aria-labelledby="ls-dialog-kicker" data-ag-ignore="">
+                    <div class="ls-dialog__inner">
+                        <div class="ls-dialog__head">
+                            <p id="ls-dialog-kicker" class="ls-dialog__kicker"><span data-l="fr">Ticket de lancement</span><span data-l="en">Launch ticket</span></p>
+                            <button type="button" class="ls-close-x" data-action="close" aria-label="Fermer" data-aria-fr="Fermer" data-aria-en="Close">×</button>
+                        </div>
+
+                        <section class="ls-step" data-step="form" aria-labelledby="ls-form-title">
+                            <h2 id="ls-form-title" class="ls-dialog__title" tabindex="-1" data-step-focus=""><span data-l="fr">Vos coordonnées</span><span data-l="en">Your details</span></h2>
+                            <p t-if="verification_mode == 'preview'" class="ls-dialog__lead"><span data-l="fr">Aperçu : utilisez des données fictives. Le ticket s'affiche juste après le formulaire.</span><span data-l="en">Preview: use test data. The ticket shows right after the form.</span></p>
+                            <p t-else="" class="ls-dialog__lead"><span data-l="fr">Nous enverrons un code sur WhatsApp pour confirmer votre numéro.</span><span data-l="en">We'll send a code on WhatsApp to confirm your number.</span></p>
+
+                            <form id="ls-form" method="post" action="/alter-launch/api/register" novalidate="novalidate" autocomplete="on">
+                                <input type="hidden" name="csrf_token" t-att-value="csrf_token or ''"/>
+                                <div class="ls-fields">
+                                    <div class="ls-field ls-field--wide">
+                                        <label class="ls-field__label" for="ls-f-name"><span data-l="fr">Nom complet</span><span data-l="en">Full name</span></label>
+                                        <input id="ls-f-name" class="ls-input" type="text" name="full_name" autocomplete="name" maxlength="120" required="required" aria-describedby="ls-err-full_name"/>
+                                        <p id="ls-err-full_name" class="ls-field__error" hidden="hidden"></p>
+                                    </div>
+                                    <div class="ls-field">
+                                        <label class="ls-field__label" for="ls-f-phone"><span data-l="fr">Numéro WhatsApp</span><span data-l="en">WhatsApp number</span></label>
+                                        <input id="ls-f-phone" class="ls-input" type="tel" name="phone" inputmode="tel" autocomplete="tel" maxlength="20" required="required" aria-describedby="ls-hint-phone ls-err-phone"/>
+                                        <p id="ls-hint-phone" class="ls-field__hint"><span data-l="fr">Exemple : 0550 12 34 56</span><span data-l="en">Example: 0550 12 34 56</span></p>
+                                        <p id="ls-err-phone" class="ls-field__error" hidden="hidden"></p>
+                                    </div>
+                                    <div class="ls-field">
+                                        <label class="ls-field__label" for="ls-f-email"><span data-l="fr">E-mail</span><span data-l="en">Email</span></label>
+                                        <input id="ls-f-email" class="ls-input" type="email" name="email" inputmode="email" autocomplete="email" maxlength="254" required="required" aria-describedby="ls-err-email"/>
+                                        <p id="ls-err-email" class="ls-field__error" hidden="hidden"></p>
+                                    </div>
+                                    <div class="ls-field ls-field--wide">
+                                        <label class="ls-field__label" for="ls-f-street"><span data-l="fr">Adresse</span><span data-l="en">Street address</span></label>
+                                        <input id="ls-f-street" class="ls-input" type="text" name="street" autocomplete="street-address" maxlength="200" required="required" aria-describedby="ls-err-street"/>
+                                        <p id="ls-err-street" class="ls-field__error" hidden="hidden"></p>
+                                    </div>
+                                    <div class="ls-field">
+                                        <label class="ls-field__label" for="ls-f-city"><span data-l="fr">Commune</span><span data-l="en">City</span></label>
+                                        <input id="ls-f-city" class="ls-input" type="text" name="city" autocomplete="address-level2" maxlength="80" required="required" aria-describedby="ls-err-city"/>
+                                        <p id="ls-err-city" class="ls-field__error" hidden="hidden"></p>
+                                    </div>
+                                    <div class="ls-field">
+                                        <label class="ls-field__label" for="ls-f-wilaya">Wilaya</label>
+                                        <select id="ls-f-wilaya" class="ls-input" name="wilaya_code" required="required" aria-describedby="ls-err-wilaya_code">
+                                            <option value="">—</option>
+                                            <t t-foreach="wilayas or []" t-as="wilaya">
+                                                <option t-att-value="wilaya['code']"><t t-esc="wilaya['code']"/> · <t t-esc="wilaya['name']"/></option>
+                                            </t>
+                                        </select>
+                                        <p id="ls-err-wilaya_code" class="ls-field__error" hidden="hidden"></p>
+                                    </div>
+                                    <div class="ls-field ls-field--wide">
+                                        <label class="ls-field__label" for="ls-f-company"><span data-l="fr">Entreprise</span><span data-l="en">Company</span> <span class="ls-field__opt"><span data-l="fr">(facultatif)</span><span data-l="en">(optional)</span></span></label>
+                                        <input id="ls-f-company" class="ls-input" type="text" name="company_name" autocomplete="organization" maxlength="120" aria-describedby="ls-err-company_name"/>
+                                        <p id="ls-err-company_name" class="ls-field__error" hidden="hidden"></p>
+                                    </div>
+                                    <div class="ls-field ls-field--wide">
+                                        <label class="ls-check" for="ls-f-terms">
+                                            <input id="ls-f-terms" type="checkbox" name="accept_terms" value="1" required="required" aria-describedby="ls-err-accept_terms"/>
+                                            <span><span data-l="fr">J'accepte le règlement du ticket de lancement et la politique de confidentialité.</span><span data-l="en">I accept the launch ticket rules and the privacy policy.</span></span>
+                                        </label>
+                                        <p id="ls-err-accept_terms" class="ls-field__error" hidden="hidden"></p>
+                                        <details class="ls-legal-toggle">
+                                            <summary><span data-l="fr">Lire le règlement et la confidentialité</span><span data-l="en">Read the rules and privacy policy</span></summary>
+                                            <div class="ls-legal-body">
+                                                <div data-l="fr">
+                                                    <h3>Règlement</h3>
+                                                    <p class="ls-legal-text" t-esc="terms_fr"/>
+                                                    <h3>Confidentialité</h3>
+                                                    <p class="ls-legal-text" t-esc="privacy_fr"/>
+                                                </div>
+                                                <div data-l="en">
+                                                    <h3>Rules</h3>
+                                                    <p class="ls-legal-text" t-esc="terms_en"/>
+                                                    <h3>Privacy</h3>
+                                                    <p class="ls-legal-text" t-esc="privacy_en"/>
+                                                </div>
+                                            </div>
+                                        </details>
+                                    </div>
+                                    <div class="ls-field ls-field--wide">
+                                        <label class="ls-check" for="ls-f-marketing">
+                                            <input id="ls-f-marketing" type="checkbox" name="marketing_opt_in" value="1"/>
+                                            <span><span data-l="fr">Je veux recevoir les offres Alter 3D Print sur WhatsApp et par e-mail (facultatif).</span><span data-l="en">Send me Alter 3D Print offers on WhatsApp and by email (optional).</span></span>
+                                        </label>
+                                        <p class="ls-privacy-note"><span data-l="fr">Vos coordonnées servent à attribuer votre ticket et à vous joindre pour cette offre.</span><span data-l="en">We use your details to issue your ticket and contact you about this offer.</span></p>
+                                    </div>
+                                </div>
+                                <p id="ls-form-notice" class="ls-notice" role="status" hidden="hidden"></p>
+                                <div class="ls-actions">
+                                    <button type="button" class="ls-btn ls-btn--ghost" data-action="close"><span data-l="fr">Fermer</span><span data-l="en">Close</span></button>
+                                    <button type="submit" class="ls-btn ls-btn--primary" data-submit=""><span class="ls-btn__label"><span data-l="fr">Continuer</span><span data-l="en">Continue</span></span><span class="ls-btn__busy"></span></button>
+                                </div>
+                            </form>
+                        </section>
+
+                        <section class="ls-step" data-step="otp" aria-labelledby="ls-otp-title">
+                            <h2 id="ls-otp-title" class="ls-dialog__title" tabindex="-1" data-step-focus=""><span data-l="fr">Confirmez votre numéro</span><span data-l="en">Confirm your number</span></h2>
+                            <p class="ls-dialog__lead"><span data-l="fr">Nous avons envoyé un code à 6 chiffres sur WhatsApp au <b class="ls-phone-slot"></b>.</span><span data-l="en">We sent a 6-digit code on WhatsApp to <b class="ls-phone-slot"></b>.</span> <span id="ls-otp-ttl"></span></p>
+                            <form id="ls-otp-form" method="post" action="/alter-launch/api/verify" novalidate="novalidate" autocomplete="off">
+                                <div class="ls-field">
+                                    <label class="ls-field__label" for="ls-otp-code"><span data-l="fr">Code WhatsApp</span><span data-l="en">WhatsApp code</span></label>
+                                    <input id="ls-otp-code" class="ls-input ls-input--code" type="text" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required="required" aria-describedby="ls-err-code"/>
+                                    <p id="ls-err-code" class="ls-field__error" hidden="hidden"></p>
+                                </div>
+                                <div class="ls-otp-row">
+                                    <button type="button" id="ls-resend" class="ls-btn ls-btn--ghost">Renvoyer le code</button>
+                                    <button type="button" id="ls-change-number" class="ls-btn ls-btn--link"><span data-l="fr">Modifier mon numéro</span><span data-l="en">Change my number</span></button>
+                                </div>
+                                <p id="ls-otp-notice" class="ls-notice" role="status" hidden="hidden"></p>
+                                <div class="ls-actions">
+                                    <button type="button" class="ls-btn ls-btn--ghost" data-action="close"><span data-l="fr">Fermer</span><span data-l="en">Close</span></button>
+                                    <button type="submit" class="ls-btn ls-btn--primary" data-submit=""><span class="ls-btn__label"><span data-l="fr">Continuer</span><span data-l="en">Continue</span></span><span class="ls-btn__busy"></span></button>
+                                </div>
+                            </form>
+                        </section>
+
+                        <section class="ls-step" data-step="loading" aria-labelledby="ls-loading-title">
+                            <h2 id="ls-loading-title" class="ls-dialog__title" tabindex="-1" data-step-focus=""><span data-l="fr">Votre ticket</span><span data-l="en">Your ticket</span></h2>
+                            <div class="ls-loading" role="status"><span class="ls-spinner" aria-hidden="true"></span><span data-l="fr">Chargement…</span><span data-l="en">Loading…</span></div>
+                            <div class="ls-actions">
+                                <button type="button" class="ls-btn ls-btn--ghost" data-action="close"><span data-l="fr">Fermer</span><span data-l="en">Close</span></button>
+                            </div>
+                        </section>
+
+                        <section class="ls-step" data-step="scratch" aria-labelledby="ls-scratch-title">
+                            <h2 id="ls-scratch-title" class="ls-dialog__title" tabindex="-1" data-step-focus="">
+                                <span class="ls-scratch-title-ready"><span data-l="fr">Votre ticket est prêt</span><span data-l="en">Your ticket is ready</span></span>
+                                <span class="ls-scratch-title-revealed"><span data-l="fr">Ticket attribué</span><span data-l="en">Ticket issued</span></span>
+                            </h2>
+                            <div class="ls-scratch-stage">
+                                <div id="ls-scratch-wrap" class="ls-scratch">
+                                    <div id="ls-ticket-result" class="ls-ticket-result" aria-hidden="true">
+                                        <span id="ls-ticket-percent" class="ls-ticket-percent"></span>
+                                        <span id="ls-ticket-word" class="ls-ticket-word"></span>
+                                        <span id="ls-ticket-code" class="ls-ticket-code"></span>
+                                    </div>
+                                    <canvas id="ls-scratch" class="ls-scratch__foil" width="360" height="224" role="img" aria-label="Carte à gratter"></canvas>
+                                    <canvas id="ls-scratch-fx" class="ls-scratch__fx" aria-hidden="true"></canvas>
+                                </div>
+                            </div>
+                            <p class="ls-scratch-hint"><span data-l="fr">Grattez la carte avec le doigt ou la souris.</span><span data-l="en">Scratch the card with your finger or mouse.</span></p>
+                            <div class="ls-scratch-tools">
+                                <button type="button" id="ls-reveal-btn" class="ls-btn ls-btn--ghost"><span data-l="fr">Révéler sans gratter</span><span data-l="en">Reveal without scratching</span></button>
+                            </div>
+                            <div class="ls-ticket-details">
+                                <div class="ls-code-row">
+                                    <strong id="ls-ticket-code-2"></strong>
+                                    <button type="button" id="ls-copy-code" class="ls-btn ls-btn--ghost"><span data-l="fr">Copier le code</span><span data-l="en">Copy code</span></button>
+                                </div>
+                                <p id="ls-ticket-expiry" class="ls-details-text"></p>
+                                <p class="ls-details-text"><span data-l="fr">Utilisez ce code une fois, sur la boutique ou en commandant sur WhatsApp. Gardez-le pour vous.</span><span data-l="en">Use this code once, in the store or when ordering on WhatsApp. Keep it to yourself.</span></p>
+                            </div>
+                            <p id="ls-scratch-notice" class="ls-notice" role="status" hidden="hidden"></p>
+                            <div class="ls-actions">
+                                <button type="button" class="ls-btn ls-btn--ghost" data-action="close"><span data-l="fr">Fermer</span><span data-l="en">Close</span></button>
+                            </div>
+                        </section>
+
+                        <section class="ls-step" data-step="message" aria-labelledby="ls-msg-title">
+                            <h2 id="ls-msg-title" class="ls-dialog__title" tabindex="-1" data-step-focus=""></h2>
+                            <p id="ls-msg-text" class="ls-dialog__lead"></p>
+                            <div class="ls-actions">
+                                <button type="button" class="ls-btn ls-btn--ghost" data-action="close"><span data-l="fr">Fermer</span><span data-l="en">Close</span></button>
+                                <button type="button" id="ls-msg-retry" class="ls-btn ls-btn--ghost" hidden="hidden"><span data-l="fr">Réessayer</span><span data-l="en">Try again</span></button>
+                                <a t-if="support_whatsapp_url" id="ls-msg-support" class="ls-btn ls-btn--primary" t-att-href="support_whatsapp_url" target="_blank" rel="noopener noreferrer" hidden="hidden"><span data-l="fr">Écrire sur WhatsApp</span><span data-l="en">Message on WhatsApp</span></a>
+                            </div>
+                        </section>
+
+                        <p id="ls-dialog-live" class="ls-sr-only" aria-live="polite"></p>
+                    </div>
+                </dialog>
+
+                <dialog id="ls-legal-dialog" class="ls-dialog" aria-labelledby="ls-legal-title" data-ag-ignore="">
+                    <div class="ls-dialog__inner">
+                        <div class="ls-dialog__head">
+                            <h2 id="ls-legal-title" class="ls-dialog__title" tabindex="-1"><span data-l="fr">Règlement et confidentialité</span><span data-l="en">Rules and privacy</span></h2>
+                            <button type="button" class="ls-close-x" data-action="close-legal" aria-label="Fermer" data-aria-fr="Fermer" data-aria-en="Close">×</button>
+                        </div>
+                        <div data-l="fr">
+                            <h3>Règlement</h3>
+                            <p class="ls-legal-text" t-esc="terms_fr"/>
+                            <h3>Confidentialité</h3>
+                            <p class="ls-legal-text" t-esc="privacy_fr"/>
+                        </div>
+                        <div data-l="en">
+                            <h3>Rules</h3>
+                            <p class="ls-legal-text" t-esc="terms_en"/>
+                            <h3>Privacy</h3>
+                            <p class="ls-legal-text" t-esc="privacy_en"/>
+                        </div>
+                        <div class="ls-actions">
+                            <button type="button" class="ls-btn ls-btn--ghost" data-action="close-legal"><span data-l="fr">Fermer</span><span data-l="en">Close</span></button>
+                        </div>
+                    </div>
+                </dialog>
+            </body>
+        </html>
+    </template>
+</odoo>

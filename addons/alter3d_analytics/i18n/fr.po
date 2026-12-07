@@ -1,0 +1,1228 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_analytics
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_analytics
+#: model:ir.ui.menu,name:alter3d_analytics.menu_alter3d_analytics_root
+msgid "ALTER3D BI & Analytics"
+msgstr "BI et analytique ALTER3D"
+
+#. module: alter3d_analytics
+#: model:ir.model,name:alter3d_analytics.model_alter3d_bi_financial_privacy_mixin
+#: model:ir.model,name:alter3d_analytics.model_alter3d_kpi_breakdown_line
+msgid "ALTER3D BI Financial Breakdown Line"
+msgstr "Ligne de ventilation financière BI ALTER3D"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_list
+msgid "ALTER3D BI KPI Snapshots"
+msgstr "Relevés KPI de la BI ALTER3D"
+
+#. module: alter3d_analytics
+#: model:ir.model,name:alter3d_analytics.model_alter3d_bi_financial_privacy_mixin
+#: model:ir.model,name:alter3d_analytics.model_alter3d_company_objective
+msgid "ALTER3D Company Operational & Financial Objectives"
+msgstr "Objectifs opérationnels et financiers de la société ALTER3D"
+
+#. module: alter3d_analytics
+#: model:ir.model,name:alter3d_analytics.model_alter3d_bi_financial_privacy_mixin
+msgid "ALTER3D Financial BI Server-Side Privacy Mixin"
+msgstr "Confidentialité côté serveur de la BI financière ALTER3D (mixin)"
+
+#. module: alter3d_analytics
+#: model:ir.model,name:alter3d_analytics.model_alter3d_cod_risk_scorer
+msgid "ALTER3D PRO-08 Fake-COD & Retour Risk Scorer"
+msgstr "Score risque retour COD"
+
+#. module: alter3d_analytics
+#: model:ir.model,name:alter3d_analytics.model_alter3d_bi_financial_privacy_mixin
+#: model:ir.model,name:alter3d_analytics.model_alter3d_kpi_snapshot
+msgid "ALTER3D Reconciled BI KPI Snapshot"
+msgstr "Relevé KPI rapproché de la BI ALTER3D"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_form
+msgid "ALTER3D Reconciled BI Snapshot"
+msgstr "Relevé BI rapproché ALTER3D"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__avg_order_value_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__avg_order_value_dzd
+msgid "AOV (DA)"
+msgstr "Panier moyen (DA)"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_company_objective_form
+msgid "Activate"
+msgstr "Activer"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__state__active
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_company_objective__state__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__candle_batches_active_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__candle_batches_active_count
+msgid "Active Candle Batches"
+msgstr "Lots de bougies actifs"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__mold_jobs_active_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__mold_jobs_active_count
+msgid "Active Mold Jobs"
+msgstr "Travaux de moules actifs"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__shipments_active_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__shipments_active_count
+msgid "Active Shipments"
+msgstr "Expéditions actives"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__active_spool_remaining_grams
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__active_spool_remaining_grams
+msgid "Active Spools Remaining (g)"
+msgstr "Reste des bobines actives (g)"
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:128
+msgid "Active user required."
+msgstr "Utilisateur actif requis."
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__actual_profit_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__actual_profit_dzd
+msgid "Actual Accounting Profit (DA)"
+msgstr "Bénéfice comptable réel (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__actual_completed_jobs
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__actual_completed_jobs
+msgid "Actual Completed Jobs"
+msgstr "Travaux terminés réels"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__actual_failure_rate_pct
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__actual_failure_rate_pct
+msgid "Actual Failure Rate (%)"
+msgstr "Taux d'échec réel (%)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__actual_revenue_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__actual_revenue_dzd
+msgid "Actual Net Sales HT (DA)"
+msgstr "Ventes nettes HT réelles (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__actual_print_hours
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__actual_print_hours
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__actual_print_hours
+msgid "Actual Print Hours"
+msgstr "Heures d'impression réelles"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__estimated_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__estimated_cost_dzd
+msgid "Allocated / Expense Cost (DA)"
+msgstr "Coût alloué / dépenses (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__period_type__annual
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_company_objective__period_type__annual
+msgid "Annual"
+msgstr "Annuel"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__as_of_date
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__as_of_date
+msgid "As-Of Date"
+msgstr "Date d'arrêté"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__attempt_failure_rate_pct
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__attempt_failure_rate_pct
+msgid "Attempt Failure Rate (%)"
+msgstr "Taux d'échec par tentative (%)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__average_order_value_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__average_order_value_dzd
+msgid "Average Order Value (DA)"
+msgstr "Valeur moyenne des commandes (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__custody_bank_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__custody_bank_dzd
+msgid "Bank Balance (DA)"
+msgstr "Solde bancaire (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__custody_baridimob_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__custody_baridimob_dzd
+msgid "BaridiMob Balance (DA)"
+msgstr "Solde BaridiMob (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__dimension_type
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__dimension_type
+msgid "Breakdown Dimension"
+msgstr "Axe de ventilation"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__custody_ccp_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__custody_ccp_dzd
+msgid "CCP Balance (DA)"
+msgstr "Solde CCP (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_res_partner__alter3d_cod_total_count
+msgid "COD Completed/Returned"
+msgstr "COD terminé / retourné"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_res_partner__alter3d_cod_delivered_count
+msgid "COD Delivered"
+msgstr "COD livré"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__cod_retour_rate_pct
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__cod_retour_rate_pct
+#: model:ir.model.fields,field_description:alter3d_analytics.field_res_partner__alter3d_cod_retour_rate_pct
+msgid "COD Retour Rate (%)"
+msgstr "Taux de retour COD (%)"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_partner_form_inherit_pro08_cod_risk
+msgid "COD Retour Risk (PRO-08)"
+msgstr "Risque retour COD"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__returned_shipment_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__returned_shipment_count
+msgid "COD Retours"
+msgstr "Retours COD"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_res_partner__alter3d_cod_retour_count
+msgid "COD Retours Count"
+msgstr "Nombre de retours COD"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_shipment__alter3d_cod_risk_reason
+msgid "COD Risk Note"
+msgstr "Note de risque COD"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_sale_order__alter3d_cod_risk_reason
+msgid "COD Risk Rationale"
+msgstr "Justification du risque COD"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_sale_order__alter3d_cod_risk_override_reason
+msgid "COD Risk Release Reason"
+msgstr "Motif de levée du risque COD"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_sale_order__alter3d_cod_risk_override_at
+msgid "COD Risk Released At"
+msgstr "Risque COD levé le"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_sale_order__alter3d_cod_risk_override_by
+msgid "COD Risk Released By"
+msgstr "Risque COD levé par"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__breakdown_line_ids
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__breakdown_line_ids
+msgid "Channel, Source, Customer & Company Breakdowns"
+msgstr "Ventilations par canal, source, client et société"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_form
+msgid "Channels, First Source, Customer Profit & Company Subtotals"
+msgstr "Canaux, première source, bénéfice client et sous-totaux par société"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_company_objective_form
+msgid "Close Period"
+msgstr "Clôturer la période"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__state__closed
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_company_objective__state__closed
+msgid "Closed"
+msgstr "Clôturé"
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:160
+msgid "Closed company objectives are immutable."
+msgstr "Un objectif de société clôturé n'est pas modifiable."
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__company_id
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__company_id
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_company_objective_form
+msgid "Company Objective"
+msgstr "Objectif de société"
+
+#. module: alter3d_analytics
+#: model:ir.ui.menu,name:alter3d_analytics.menu_alter3d_company_objectives
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_company_objective_list
+msgid "Company Objectives"
+msgstr "Objectifs de société"
+
+#. module: alter3d_analytics
+#: model:ir.actions.act_window,name:alter3d_analytics.action_alter3d_company_objective
+msgid "Company Objectives (P15-06)"
+msgstr "Objectifs"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__orders_confirmed_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__orders_confirmed_count
+msgid "Confirmed Orders"
+msgstr "Commandes confirmées"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__orders_confirmed_value_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__orders_confirmed_value_dzd
+msgid "Confirmed Orders Value HT (DA)"
+msgstr "Valeur des commandes confirmées HT (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__consolidated_company_ids
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__consolidated_company_ids
+msgid "Consolidated Companies"
+msgstr "Sociétés consolidées"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_form
+msgid "Consolidated Scope"
+msgstr "Périmètre consolidé"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__consolidation_label
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__consolidation_label
+msgid "Consolidation Scope Label"
+msgstr "Libellé du périmètre de consolidation"
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/cod_risk_scorer.py:274
+msgid "Cross-company COD risk release is forbidden."
+msgstr "La levée du risque COD entre sociétés est interdite."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/cod_risk_scorer.py:248
+#: code:addons/alter3d_analytics/models/cod_risk_scorer.py:90
+msgid "Cross-company COD risk scoring is forbidden."
+msgstr "L'évaluation du risque COD entre sociétés est interdite."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:812
+msgid "Cross-company KPI reconciliation is forbidden."
+msgstr "Le rapprochement des KPI entre sociétés est interdit."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:851
+msgid "Cross-company KPI snapshot creation is forbidden."
+msgstr "La création d'un relevé KPI entre sociétés est interdite."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:130
+msgid "Cross-company objective operation is forbidden."
+msgstr "Les opérations sur objectifs entre sociétés sont interdites."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:185
+msgid "Cross-company objective refresh is forbidden."
+msgstr "L'actualisation d'un objectif entre sociétés est interdite."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/cod_risk_scorer.py:94
+msgid "Cross-company or invalid partner COD risk scoring is forbidden."
+msgstr "L'évaluation du risque COD entre sociétés, ou pour un partenaire invalide, est interdite."
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__currency_id
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__currency_id
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__currency_id
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_form
+msgid "Custody Cash, CCP, BaridiMob & Bank"
+msgstr "Trésorerie : espèces, CCP, BaridiMob et banque"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__partner_id
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__partner_id
+msgid "Customer"
+msgstr "Client"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_sale_order__alter3d_cod_retour_count
+msgid "Customer COD Retours"
+msgstr "Retours COD du client"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__dimension_type__first_source
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_kpi_breakdown_line__dimension_type__first_source
+msgid "Customer First Acquisition Source"
+msgstr "Première source d'acquisition du client"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__dimension_type__customer_profitability
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_kpi_breakdown_line__dimension_type__customer_profitability
+msgid "Customer Profitability"
+msgstr "Rentabilité client"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__dashboard_scope
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__dashboard_scope
+msgid "Dashboard Scope"
+msgstr "Périmètre du tableau de bord"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__shipments_delivered_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__shipments_delivered_count
+msgid "Delivered Shipments"
+msgstr "Expéditions livrées"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__state__draft
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_company_objective__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__date_to
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__date_to
+msgid "End Date"
+msgstr "Date de fin"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__attempts_failed_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__attempts_failed_count
+msgid "Failed Attempts"
+msgstr "Tentatives échouées"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_shipment__alter3d_cod_risk_level
+msgid "Fake-COD Risk (PRO-08)"
+msgstr "Risque COD"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_res_partner__alter3d_cod_risk_level
+#: model:ir.model.fields,field_description:alter3d_analytics.field_sale_order__alter3d_cod_risk_level
+#: model:ir.model.fields,field_description:alter3d_analytics.field_res_users__alter3d_cod_risk_level
+msgid "Fake-COD Risk Level (PRO-08)"
+msgstr "Risque COD"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__filament_consumed_grams
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__filament_consumed_grams
+msgid "Filament Consumed (g)"
+msgstr "Filament consommé (g)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__filament_waste_grams
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__filament_waste_grams
+msgid "Filament Waste (g)"
+msgstr "Perte de filament (g)"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_form
+msgid "Filament, Molds, Repairs & Client Pieces"
+msgstr "Filament, moules, réparations et pièces client"
+
+#. module: alter3d_analytics
+#: model:ir.ui.menu,name:alter3d_analytics.menu_alter3d_kpi_financial
+msgid "Financial & Consolidated BI"
+msgstr "BI financière et consolidée"
+
+#. module: alter3d_analytics
+#: model:ir.actions.act_window,name:alter3d_analytics.action_alter3d_kpi_financial
+msgid "Financial & Consolidated BI (Owner / Finance)"
+msgstr "BI financière et consolidée (propriétaire / finance)"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_form
+msgid "Financial & Custody BI (Owner / Finance Only)"
+msgstr "BI financière et trésorerie (propriétaire / finance uniquement)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__dashboard_scope__financial
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_kpi_snapshot__dashboard_scope__financial
+msgid "Financial & Profitability BI (Owner / Finance Only)"
+msgstr "BI financière et rentabilité (propriétaire / finance uniquement)"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_company_objective_form
+msgid "Financial Targets & Actuals (Owner / Finance Only)"
+msgstr "Objectifs financiers et réalisations (propriétaire / finance uniquement)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__candle_units_good_qty
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__candle_units_good_qty
+msgid "Good Candles Produced"
+msgstr "Bougies conformes produites"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_shipment__alter3d_cod_risk_level__high_deposit_required
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__res_partner__alter3d_cod_risk_level__high_deposit_required
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__sale_order__alter3d_cod_risk_level__high_deposit_required
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__res_users__alter3d_cod_risk_level__high_deposit_required
+msgid "High Risk — Deposit Required (PRO-08)"
+msgstr "Risque élevé — acompte requis"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__period_type
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__period_type
+msgid "Horizon"
+msgstr "Horizon"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__dimension_type__company_subtotal
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_kpi_breakdown_line__dimension_type__company_subtotal
+msgid "Independent Company Subtotal"
+msgstr "Sous-total société indépendante"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__intercompany_exposure_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__intercompany_exposure_dzd
+msgid "Inter-Company Balance Exposure (DA)"
+msgstr "Exposition aux soldes inter-sociétés (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__inventory_valuation_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__inventory_valuation_dzd
+msgid "Inventory Stock Valuation (DA)"
+msgstr "Valorisation du stock (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__jobs_completed_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__jobs_completed_count
+msgid "Jobs Completed / Delivered"
+msgstr "Travaux terminés / livrés"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__jobs_open_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__jobs_open_count
+msgid "Jobs Open in Workshop"
+msgstr "Travaux ouverts à l'atelier"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__snapshot_id
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__snapshot_id
+msgid "KPI Snapshot"
+msgstr "Relevé KPI"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__dimension_key
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__dimension_key
+msgid "Key"
+msgstr "Clé"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__label
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__label
+msgid "Label"
+msgstr "Libellé"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_shipment__alter3d_cod_risk_level__low
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__res_partner__alter3d_cod_risk_level__low
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__sale_order__alter3d_cod_risk_level__low
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__res_users__alter3d_cod_risk_level__low
+msgid "Low Risk"
+msgstr "Risque faible"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__low_stock_products_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__low_stock_products_count
+msgid "Low-Stock Rules Triggered"
+msgstr "Règles de stock bas déclenchées"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__custody_cash_main_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__custody_cash_main_dzd
+msgid "Main Cash Balance (DA)"
+msgstr "Solde caisse principale (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__margin_offbooks_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__margin_offbooks_dzd
+msgid "Margin Off-Books (DA)"
+msgstr "Marge hors comptabilité (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__margin_official_tva_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__margin_official_tva_dzd
+msgid "Margin Official 19% TVA (DA)"
+msgstr "Marge officielle TVA 19 % (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__target_max_failure_rate_pct
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__target_max_failure_rate_pct
+msgid "Max Failure Rate Target (%)"
+msgstr "Taux d'échec maximal visé (%)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_shipment__alter3d_cod_risk_level__medium
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__res_partner__alter3d_cod_risk_level__medium
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__sale_order__alter3d_cod_risk_level__medium
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__res_users__alter3d_cod_risk_level__medium
+msgid "Medium Risk (Confirm Call First)"
+msgstr "Risque moyen (confirmer d'abord par appel)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__mold_tooling_warn_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__mold_tooling_warn_count
+msgid "Mold Shot Warnings (>=80% / Retired)"
+msgstr "Alertes tirages de moule (>= 80 % / retiré)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__period_type__monthly
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_company_objective__period_type__monthly
+msgid "Monthly"
+msgstr "Mensuel"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__dashboard_scope__consolidated
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_kpi_snapshot__dashboard_scope__consolidated
+msgid "Multi-Company Consolidated BI (Owner / Finance Only)"
+msgstr "BI consolidée multi-sociétés (propriétaire / finance uniquement)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__revenue_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__revenue_dzd
+msgid "Net Revenue HT (DA)"
+msgstr "Chiffre d'affaires net HT (DA)"
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:117
+msgid "Objective End Date must be on or after Start Date."
+msgstr "La date de fin de l'objectif doit être égale ou postérieure à la date de début."
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__name
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__name
+msgid "Objective Name"
+msgstr "Nom de l'objectif"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_company_objective_form
+msgid "Objective Scope"
+msgstr "Périmètre de l'objectif"
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:119
+msgid "Objective target values cannot be negative."
+msgstr "Les valeurs cibles de l'objectif ne peuvent pas être négatives."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:176
+msgid "Only Active objectives can be closed."
+msgstr "Seuls les objectifs actifs peuvent être clôturés."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:167
+msgid "Only Draft objectives can be activated."
+msgstr "Seuls les objectifs en brouillon peuvent être activés."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:135
+msgid "Only Operational Owners or Finance may create or manage company objectives."
+msgstr "Seuls les propriétaires opérationnels ou la finance peuvent créer ou gérer les objectifs de société."
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__open_client_pieces_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__open_client_pieces_count
+msgid "Open Client Pieces (INTAKE-01)"
+msgstr "Pièces clients en cours"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__open_repair_tickets_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__open_repair_tickets_count
+msgid "Open Customer Repairs"
+msgstr "Réparations client ouvertes"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__open_pm_requests_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__open_pm_requests_count
+msgid "Open PM Requests"
+msgstr "Demandes de maintenance préventive ouvertes"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__dimension_type__order_channel
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_kpi_breakdown_line__dimension_type__order_channel
+msgid "Order Channel (Master §38)"
+msgstr "Canal de commande (Master §38)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__order_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__order_count
+msgid "Orders"
+msgstr "Commandes"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__overdue_client_pieces_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__overdue_client_pieces_count
+msgid "Overdue Client Pieces"
+msgstr "Pièces client en retard"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__total_fleet_printers
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__total_fleet_printers
+msgid "Owned Fleet Printers"
+msgstr "Imprimantes du parc"
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:676
+msgid "P15-03 Access Denied: Breakdown metrics are restricted to Owner and Finance."
+msgstr "P15-03 Accès refusé : les indicateurs de ventilation sont réservés au propriétaire et à la finance."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:334
+msgid "P15-03 Access Denied: Cannot delete financial BI snapshots."
+msgstr "P15-03 Accès refusé : impossible de supprimer des relevés BI financiers."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:327
+msgid "P15-03 Access Denied: Cannot modify financial BI snapshots."
+msgstr "P15-03 Accès refusé : impossible de modifier des relevés BI financiers."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:513
+msgid "P15-03 Access Denied: Financial BI computation requires Owner or Finance role."
+msgstr "P15-03 Accès refusé : le calcul de la BI financière exige le rôle propriétaire ou finance."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:253
+msgid "P15-03 Access Denied: Financial and Consolidated BI dashboards are restricted strictly to Owner and Finance."
+msgstr "P15-03 Accès refusé : les tableaux de bord BI financiers et consolidés sont strictement réservés au propriétaire et à la finance."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:299
+msgid "P15-03 Access Denied: Financial and Consolidated BI snapshots are forbidden for your role."
+msgstr "P15-03 Accès refusé : les relevés BI financiers et consolidés sont interdits pour votre rôle."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/bi_privacy_mixin.py:102
+msgid "P15-03 Access Denied: Financial, custody cash, and margin KPIs are restricted to Owner and Finance."
+msgstr "P15-03 Accès refusé : les KPI financiers, de trésorerie et de marge sont réservés au propriétaire et à la finance."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:268
+msgid "P15-03 Access Denied: Querying financial or consolidated snapshots is forbidden."
+msgstr "P15-03 Accès refusé : l'interrogation des relevés financiers ou consolidés est interdite."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/bi_privacy_mixin.py:78
+msgid "P15-03 Access Denied: Your role cannot query, filter, or group financial BI metric \"%s\"."
+msgstr "P15-03 Accès refusé : votre rôle ne peut pas interroger, filtrer ni regrouper l'indicateur BI financier « %s »."
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__pm_rules_due_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__pm_rules_due_count
+msgid "PM Rules Due"
+msgstr "Règles de maintenance préventive échues"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__pro05_margin_offbooks_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__pro05_margin_offbooks_dzd
+msgid "PRO-05 Margin Off-Books (DA)"
+msgstr "Marge hors TVA (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__pro05_margin_official_tva_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__pro05_margin_official_tva_dzd
+msgid "PRO-05 Margin Official 19% TVA + Timbre (DA)"
+msgstr "Marge officielle TVA + timbre (DA)"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_order_form_inherit_pro08_cod_risk
+msgid "PRO-08 Fake-COD & Retour Risk Scorer"
+msgstr "Risque retour COD"
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/cod_risk_scorer.py:348
+msgid "PRO-08 Fake-COD Hold: %(reason)s. Collect a verified deposit or request Owner/Manager COD risk release before booking COD shipment."
+msgstr "PRO-08 Blocage faux COD : %(reason)s. Encaissez un acompte vérifié ou demandez la levée du risque COD au propriétaire ou au responsable avant de réserver l'expédition COD."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/cod_risk_scorer.py:271
+msgid "PRO-08: Only Operational Owners or Managers can release a high-risk COD hold."
+msgstr "PRO-08 : seuls les propriétaires opérationnels ou les responsables peuvent lever un blocage COD à risque élevé."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/cod_risk_scorer.py:86
+msgid "PRO-08: Your role is not authorized to query customer COD risk scores."
+msgstr "PRO-08 : votre rôle n'est pas autorisé à interroger les scores de risque COD des clients."
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__accounting_profit_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__accounting_profit_dzd
+msgid "Period Accounting Profit (DA)"
+msgstr "Bénéfice comptable de la période (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__date_to
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__date_to
+msgid "Period End"
+msgstr "Fin de période"
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:245
+msgid "Period End must be on or after Period Start."
+msgstr "La fin de période doit être égale ou postérieure au début de période."
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__invoiced_sales_total_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__invoiced_sales_total_dzd
+msgid "Period Gross Invoiced (DA)"
+msgstr "Total facturé brut de la période (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__invoiced_sales_untaxed_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__invoiced_sales_untaxed_dzd
+msgid "Period Net Sales HT (DA)"
+msgstr "Ventes nettes HT de la période (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__posted_expenses_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__posted_expenses_dzd
+msgid "Period Posted Expenses (DA)"
+msgstr "Dépenses comptabilisées de la période (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__date_from
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__date_from
+msgid "Period Start"
+msgstr "Début de période"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__custody_petty_cash_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__custody_petty_cash_dzd
+msgid "Petty Cash Balance (DA)"
+msgstr "Solde petite caisse (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__attempts_total_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__attempts_total_count
+msgid "Print Attempts"
+msgstr "Tentatives d'impression"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__print_hours_attainment_pct
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__print_hours_attainment_pct
+msgid "Print Hours Attainment (%)"
+msgstr "Atteinte des heures d'impression (%)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__capacity_hours_per_day
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__capacity_hours_per_day
+msgid "Printer Capacity (h/day)"
+msgstr "Capacité d'une imprimante (h/jour)"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_form
+msgid "Printer Fleet & Print Engine (P15-04)"
+msgstr "Imprimantes et production"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__printer_utilization_pct
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__printer_utilization_pct
+msgid "Printer Utilization (%)"
+msgstr "Taux d'utilisation des imprimantes (%)"
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:247
+msgid "Printer daily capacity must be between 0.1 and 24 hours."
+msgstr "La capacité quotidienne d'une imprimante doit être comprise entre 0,1 et 24 heures."
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__maintenance_hold_printers
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__maintenance_hold_printers
+msgid "Printers on Maintenance Hold"
+msgstr "Imprimantes bloquées en maintenance"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__active_printing_printers
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__active_printing_printers
+msgid "Printing Now"
+msgstr "En cours d'impression"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__profit_attainment_pct
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__profit_attainment_pct
+msgid "Profit Attainment (%)"
+msgstr "Atteinte du bénéfice (%)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__period_type__quarterly
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_company_objective__period_type__quarterly
+msgid "Quarterly"
+msgstr "Trimestriel"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__quote_to_order_conversion_pct
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__quote_to_order_conversion_pct
+msgid "Quote->Order Conversion (%)"
+msgstr "Conversion devis → commande (%)"
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:931
+msgid "RC-2: Breakdown lines are generated exclusively by KPI snapshot reconciliation."
+msgstr "RC-2 : les lignes de ventilation sont générées uniquement par le rapprochement du relevé KPI."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:934
+msgid "RC-2: Breakdown lines are immutable reconciled BI records."
+msgstr "RC-2 : les lignes de ventilation sont des enregistrements BI rapprochés, non modifiables."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:937
+msgid "RC-2: Breakdown lines cannot be deleted directly."
+msgstr "RC-2 : les lignes de ventilation ne peuvent pas être supprimées directement."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/cod_risk_scorer.py:229
+msgid "RC-2: COD risk release metadata cannot be forged on order creation."
+msgstr "RC-2 : les métadonnées de levée du risque COD ne peuvent pas être falsifiées à la création de la commande."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:142
+msgid "RC-2: Direct assignment of objective state or actuals is forbidden."
+msgstr "RC-2 : il est interdit d'affecter directement l'état ou les réalisations d'un objectif."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/cod_risk_scorer.py:240
+msgid "RC-2: Direct modification of COD risk release metadata is forbidden."
+msgstr "RC-2 : il est interdit de modifier directement les métadonnées de levée du risque COD."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:155
+msgid "RC-2: Direct write to objective state or actuals is forbidden."
+msgstr "RC-2 : il est interdit d'écrire directement l'état ou les réalisations d'un objectif."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:283
+msgid "RC-2: KPI values cannot be hand-written; use Compute / Reconcile Snapshot."
+msgstr "RC-2 : les valeurs KPI ne peuvent pas être saisies à la main. Utilisez « Calculer / Rapprocher le relevé »."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:321
+msgid "RC-2: Reconciled KPI metrics are read-only and cannot be edited manually."
+msgstr "RC-2 : les indicateurs KPI rapprochés sont en lecture seule et ne peuvent pas être modifiés à la main."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/cod_risk_scorer.py:235
+msgid "RC-2: Unauthorized COD risk release mutation refused."
+msgstr "RC-2 : modification non autorisée de la levée du risque COD : refusée."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:292
+msgid "RC-2: Unauthorized KPI snapshot mutation refused."
+msgstr "RC-2 : modification non autorisée d'un relevé KPI : refusée."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:943
+msgid "RC-2: Unauthorized breakdown line creation refused."
+msgstr "RC-2 : création non autorisée d'une ligne de ventilation : refusée."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/kpi_snapshot.py:949
+msgid "RC-2: Unauthorized breakdown line purge refused."
+msgstr "RC-2 : purge non autorisée des lignes de ventilation : refusée."
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/company_objective.py:150
+msgid "RC-2: Unauthorized company objective state/actual mutation refused."
+msgstr "RC-2 : modification non autorisée de l'état ou des réalisations d'un objectif de société : refusée."
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_form
+msgid "Reconcile From Live Tables"
+msgstr "Rapprocher depuis les tables en direct"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__reconciled_at
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__reconciled_at
+msgid "Reconciled Timestamp"
+msgstr "Horodatage du rapprochement"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_company_objective_form
+msgid "Refresh Actuals"
+msgstr "Actualiser les réalisations"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_order_form_inherit_pro08_cod_risk
+msgid "Refresh COD Risk Score"
+msgstr "Actualiser le score de risque COD"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_order_form_inherit_pro08_cod_risk
+msgid "Release COD Risk Hold (Owner/Mgr)"
+msgstr "Lever le blocage risque COD (propriétaire / resp.)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__retour_losses_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__retour_losses_dzd
+msgid "Retour Fee Losses (DA)"
+msgstr "Pertes sur frais de retour (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__shipments_returned_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__shipments_returned_count
+msgid "Returned (Retour) Shipments"
+msgstr "Expéditions retournées"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__revenue_attainment_pct
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__revenue_attainment_pct
+msgid "Revenue Attainment (%)"
+msgstr "Atteinte du chiffre d'affaires (%)"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_form
+msgid "Sales, Expenses, Profit & PRO-05 Margins"
+msgstr "Ventes, dépenses et marges"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__scheduled_print_hours
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__scheduled_print_hours
+msgid "Scheduled Print Hours"
+msgstr "Heures d'impression planifiées"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__shipping_fees_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__shipping_fees_dzd
+msgid "Shipping Fees Separate (DA)"
+msgstr "Frais de livraison facturés à part (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__name
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__name
+msgid "Snapshot Reference"
+msgstr "Référence du relevé"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_form
+msgid "Snapshot Scope & Period"
+msgstr "Périmètre et période du relevé"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__spools_low_or_drying_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__spools_low_or_drying_count
+msgid "Spools Low / Needs Drying"
+msgstr "Bobines basses / à sécher"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__date_from
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__date_from
+msgid "Start Date"
+msgstr "Date de début"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__state
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__state
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__target_company_id
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_breakdown_line__target_company_id
+msgid "Subtotal Company"
+msgstr "Sous-total société"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__attempts_succeeded_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__attempts_succeeded_count
+msgid "Succeeded Attempts"
+msgstr "Tentatives réussies"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__target_profit_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__target_profit_dzd
+msgid "Target Accounting Profit (DA)"
+msgstr "Bénéfice comptable cible (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__target_completed_jobs
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__target_completed_jobs
+msgid "Target Completed Jobs"
+msgstr "Travaux terminés cibles"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__target_revenue_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__target_revenue_dzd
+msgid "Target Net Sales HT (DA)"
+msgstr "Ventes nettes HT cibles (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__target_print_hours
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__target_print_hours
+msgid "Target Print Hours"
+msgstr "Heures d'impression cibles"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__today_sales_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__today_sales_dzd
+msgid "Today Invoiced Sales (DA)"
+msgstr "Ventes facturées aujourd'hui (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__today_expenses_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__today_expenses_dzd
+msgid "Today Posted Expenses (DA)"
+msgstr "Dépenses comptabilisées aujourd'hui (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__custody_total_liquid_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__custody_total_liquid_dzd
+msgid "Total Liquid Custody (DA)"
+msgstr "Total des liquidités (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__quotations_total_count
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__quotations_total_count
+msgid "Total Quotations"
+msgstr "Total des devis"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__receivables_unpaid_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__receivables_unpaid_dzd
+msgid "Unpaid Customer Receivables (DA)"
+msgstr "Créances clients impayées (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__payables_unpaid_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__payables_unpaid_dzd
+msgid "Unpaid Supplier Payables (DA)"
+msgstr "Dettes fournisseurs impayées (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__verified_payments_collected_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__verified_payments_collected_dzd
+msgid "Verified Payments Collected (DA)"
+msgstr "Paiements vérifiés encaissés (DA)"
+
+#. module: alter3d_analytics
+#: model:res.groups,name:alter3d_analytics.group_alter3d_bi_financial
+msgid "View Financial & Consolidated BI Dashboards"
+msgstr "Voir les tableaux de bord BI financiers et consolidés"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_sale_order__alter3d_zone_cod_retour_rate_pct
+msgid "Wilaya/Commune COD Retour Rate (%)"
+msgstr "Taux de retour COD par wilaya / commune (%)"
+
+#. module: alter3d_analytics
+#: model:ir.actions.act_window,name:alter3d_analytics.action_alter3d_kpi_operational
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_bi_financial_privacy_mixin__dashboard_scope__operational
+#: model:ir.model.fields.selection,name:alter3d_analytics.selection__alter3d_kpi_snapshot__dashboard_scope__operational
+#: model:ir.ui.menu,name:alter3d_analytics.menu_alter3d_kpi_operational
+msgid "Workshop Operational BI"
+msgstr "BI opérationnelle atelier"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_kpi_snapshot_form
+msgid "Workshop Operational BI (Zero Financial Data)"
+msgstr "BI opérationnelle atelier (aucune donnée financière)"
+
+#. module: alter3d_analytics
+#: model_terms:ir.ui.view,arch_db:alter3d_analytics.view_alter3d_company_objective_form
+msgid "Workshop Targets & Actuals"
+msgstr "Objectifs et réalisations atelier"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__fiscal_year
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_company_objective__fiscal_year
+msgid "Year"
+msgstr "Année"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__yesterday_sales_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__yesterday_sales_dzd
+msgid "Yesterday Invoiced Sales (DA)"
+msgstr "Ventes facturées hier (DA)"
+
+#. module: alter3d_analytics
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_bi_financial_privacy_mixin__yesterday_expenses_dzd
+#: model:ir.model.fields,field_description:alter3d_analytics.field_alter3d_kpi_snapshot__yesterday_expenses_dzd
+msgid "Yesterday Posted Expenses (DA)"
+msgstr "Dépenses comptabilisées hier (DA)"
+
+#. module: alter3d_analytics
+#. odoo-python
+#: code:addons/alter3d_analytics/models/bi_privacy_mixin.py:1
+msgid "Reporting"
+msgstr "Rapports"

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_alter3d_export_dossier_list" model="ir.ui.view">
+            <field name="name">alter3d.export.dossier.list</field>
+            <field name="model">alter3d.export.dossier</field>
+            <field name="arch" type="xml">
+                <list string="Worldwide Export &amp; Customs Dossiers">
+                    <field name="name"/>
+                    <field name="destination_country_id"/>
+                    <field name="incoterm" widget="badge"/>
+                    <field name="hs_code"/>
+                    <field name="export_currency_id"/>
+                    <field name="declared_export_amount"/>
+                    <field name="packages_count"/>
+                    <field name="gross_weight_kg"/>
+                    <field name="bank_domiciliation_ref"/>
+                    <field name="customs_transitaire_name"/>
+                    <field name="all_mandatory_docs_ready"/>
+                    <field name="state" widget="badge"/>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_export_dossier_form" model="ir.ui.view">
+            <field name="name">alter3d.export.dossier.form</field>
+            <field name="model">alter3d.export.dossier</field>
+            <field name="arch" type="xml">
+                <form string="Worldwide Export &amp; Customs Compliance Dossier">
+                    <header>
+                        <button name="action_verify_docs"
+                                string="Verify Mandatory Export Docs"
+                                type="object"
+                                class="btn-primary"
+                                invisible="state != 'draft'"/>
+                        <button name="action_clear_customs"
+                                string="Mark Customs Cleared"
+                                type="object"
+                                class="btn-primary"
+                                invisible="state not in ('draft', 'docs_verified')"/>
+                        <button name="action_mark_shipped_abroad"
+                                string="Mark Shipped Abroad"
+                                type="object"
+                                class="btn-success"
+                                invisible="state != 'customs_cleared'"/>
+                        <button name="action_cancel_dossier"
+                                string="Cancel"
+                                type="object"
+                                invisible="state in ('shipped_abroad', 'cancelled')"/>
+                        <field name="state" widget="statusbar" statusbar_visible="draft,docs_verified,customs_cleared,shipped_abroad"/>
+                    </header>
+                    <sheet>
+                        <div class="oe_title">
+                            <h1><field name="name" readonly="1"/></h1>
+                        </div>
+                        <group>
+                            <group string="Destination, Incoterm &amp; Tariff">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="partner_id"/>
+                                <field name="destination_country_id"/>
+                                <field name="destination_city_port"/>
+                                <field name="incoterm"/>
+                                <field name="hs_code"/>
+                                <field name="export_currency_id"/>
+                                <field name="declared_export_amount"/>
+                            </group>
+                            <group string="Weights, Packages &amp; Customs Broker">
+                                <field name="sale_order_id"/>
+                                <field name="invoice_id"/>
+                                <field name="packages_count"/>
+                                <field name="net_weight_kg"/>
+                                <field name="gross_weight_kg"/>
+                                <field name="bank_domiciliation_ref"/>
+                                <field name="customs_transitaire_name"/>
+                                <field name="customs_declaration_ref"/>
+                                <field name="international_carrier"/>
+                                <field name="awb_or_bl_number"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Mandatory Export Compliance Checklist (EXPORT-01)" name="compliance">
+                                <group>
+                                    <group string="Mandatory Clearance Documents">
+                                        <field name="certificate_of_origin_ready"/>
+                                        <field name="commercial_invoice_ready"/>
+                                        <field name="packing_list_ready"/>
+                                        <field name="cacqe_or_msds_ready"/>
+                                        <field name="all_mandatory_docs_ready"/>
+                                    </group>
+                                    <group string="Clearance Audit Timestamps">
+                                        <field name="docs_verified_by"/>
+                                        <field name="docs_verified_at"/>
+                                        <field name="customs_cleared_by"/>
+                                        <field name="customs_cleared_at"/>
+                                        <field name="shipped_by"/>
+                                        <field name="shipped_at"/>
+                                    </group>
+                                </group>
+                            </page>
+                            <page string="Internal Freight &amp; Margin (Owner / Finance)"
+                                  name="export_finance"
+                                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance">
+                                <group>
+                                    <field name="freight_broker_cost_dzd"/>
+                                    <field name="estimated_export_margin_dzd"/>
+                                </group>
+                            </page>
+                            <page string="Notes" name="notes">
+                                <field name="notes"/>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_export_dossier" model="ir.actions.act_window">
+            <field name="name">Worldwide Export Dossiers</field>
+            <field name="res_model">alter3d.export.dossier</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <menuitem id="menu_alter3d_export_root"
+                  name="Export &amp; Customs Hub"
+                  web_icon="alter3d_export,static/description/icon.svg"
+                  groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_shipping"
+                  sequence="76"/>
+
+        <menuitem id="menu_alter3d_export_dossiers"
+                  name="Worldwide Export Dossiers"
+                  parent="menu_alter3d_export_root"
+                  action="action_alter3d_export_dossier"
+                  sequence="10"/>
+    </data>
+</odoo>

@@ -1,0 +1,9 @@
+# Local critical alert unit triggered via OnFailure=alter3d-backup-alert@%n.service.
+# Writes strictly locally to journald (crit) and /var/log/alter3d-backup-alerts.log; zero outbound network or email.
+[Unit]
+Description=ALTER3D local critical alert for failed backup unit %i
+
+[Service]
+Type=oneshot
+PrivateNetwork=yes
+ExecStart=/bin/sh -eu -c 'ts="$(date -u +%%Y-%%m-%%dT%%H:%%M:%%SZ)"; msg="$ts CRITICAL backup unit failed: $1 (host=$(hostname))"; printf "%%s\n" "$msg" | /usr/bin/systemd-cat -t alter3d-backup-alert -p crit; umask 077; printf "%%s\n" "$msg" >> /var/log/alter3d-backup-alerts.log' sh "%i"

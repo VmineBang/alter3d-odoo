@@ -1,0 +1,24 @@
+# Alter 3D Print — Odoo configuration for the isolated restore copy (compose.quarantine.yaml).
+# Rendered by scripts/render-prod-config.ps1 -TemplatePath from scripts/restore-quarantine.sh.
+# No scheduled action runs (max_cron_threads = 0) and no mail can leave (invalid SMTP host,
+# plus an internal-only Docker network and the neutralized database).
+
+[options]
+addons_path = /usr/lib/python3/dist-packages/odoo/addons,/mnt/oca-addons,/mnt/extra-addons
+data_dir = /var/lib/odoo
+admin_passwd = __ODOO_ADMIN_PASSWD__
+db_host = postgres
+db_port = 5432
+db_user = __ODOO_DB_USER__
+db_password = __ODOO_DB_PASSWORD__
+db_name = __ODOO_PROD_DB__
+dbfilter = ^__ODOO_PROD_DB__$
+http_interface = __ODOO_HTTP_INTERFACE__
+http_port = 8069
+proxy_mode = False
+list_db = False
+without_demo = True
+workers = 0
+max_cron_threads = 0
+smtp_server = quarantine.invalid
+log_level = info

@@ -1,0 +1,212 @@
+// Alter 3D Print — Dark-Glass Enterprise Login Screen over Antigravity 3D Tetrahedron Canvas
+// Strictly C libsass-safe: zero bare min()/max()/clamp()/color-mix()
+
+@font-face {
+    font-family: "Geist";
+    src: url("/alter3d_workspace_ui/static/src/fonts/geist-latin.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+html:has(.o_alter3d_login_card),
+body.bg-100:has(.o_alter3d_login_card) {
+    background-color: #0b0a10 !important;
+    font-family: "Geist", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+    color: #f4f2f7 !important;
+    min-height: 100vh;
+}
+
+body.bg-100 {
+    background-color: #0b0a10 !important;
+    font-family: "Geist", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+    color: #f4f2f7;
+
+    #wrapwrap,
+    main {
+        position: relative;
+        background: transparent !important;
+    }
+
+    main > .container {
+        position: relative;
+        z-index: 2;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }
+}
+
+.o_alter3d_login_antigravity {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+    background: #0b0a10;
+    display: block;
+}
+
+.card.o_database_list.o_alter3d_login_card,
+.o_alter3d_login_card {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    background-color: rgba(27, 24, 35, 0.84) !important;
+    background-image: linear-gradient(180deg, rgba(38, 34, 50, 0.78) 0%, rgba(21, 19, 29, 0.88) 100%) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(1.35);
+    backdrop-filter: blur(20px) saturate(1.35);
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-top: 2px solid #166fff !important;
+    border-radius: 20px !important;
+    box-shadow:
+        0 28px 64px -20px rgba(0, 0, 0, 0.86),
+        0 0 0 1px rgba(22, 111, 255, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+    color: #f4f2f7 !important;
+    margin-top: 0;
+
+    .card-body,
+    .card-header,
+    .card-footer,
+    .oe_login_form,
+    .o_login_auth {
+        background: transparent !important;
+        background-color: transparent !important;
+        color: #f4f2f7 !important;
+    }
+
+    .card-body {
+        padding: 2.1rem 2rem 1.9rem;
+    }
+
+    .text-muted,
+    .o_login_auth .text-muted {
+        color: rgba(244, 242, 247, 0.58) !important;
+    }
+
+    .o_login_auth .passkey_login_link.list-group-item,
+    .o_login_auth .list-group-item {
+        background-color: rgba(255, 255, 255, 0.06) !important;
+        border: 1px solid rgba(255, 255, 255, 0.14) !important;
+        color: #e2e8f0 !important;
+        border-radius: 12px !important;
+        transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+
+        &:hover,
+        &:focus-visible {
+            background-color: rgba(22, 111, 255, 0.14) !important;
+            border-color: #166fff !important;
+            color: #ffffff !important;
+        }
+    }
+
+    .o_alter3d_login_logo {
+        height: 48px;
+        width: auto;
+        max-width: 230px;
+        display: inline-block;
+        margin: 0.25rem auto 0.35rem;
+    }
+
+    .o_alter3d_login_logo_svg {
+        height: 64px;
+        width: auto;
+        max-width: 268px;
+        display: block;
+        margin: 0.2rem auto 0.5rem;
+        filter: none !important;
+    }
+
+    .border-bottom {
+        border-color: rgba(255, 255, 255, 0.1) !important;
+    }
+
+    .form-label,
+    label {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: #f4f2f7 !important;
+        margin-bottom: 0.35rem;
+    }
+
+    .form-control {
+        background-color: rgba(14, 12, 20, 0.76) !important;
+        border: 1px solid rgba(255, 255, 255, 0.14) !important;
+        border-radius: 10px;
+        padding: 0.58rem 0.78rem;
+        font-size: 0.88rem;
+        color: #ffffff !important;
+
+        &::placeholder {
+            color: rgba(244, 242, 247, 0.45) !important;
+        }
+
+        &:focus {
+            background-color: rgba(16, 14, 24, 0.9) !important;
+            border-color: #166fff !important;
+            box-shadow: 0 0 0 3px rgba(22, 111, 255, 0.28) !important;
+            outline: none;
+        }
+    }
+
+    .o_show_password {
+        border-color: rgba(255, 255, 255, 0.14) !important;
+        background-color: rgba(34, 30, 44, 0.85) !important;
+        color: #c8c3d4 !important;
+
+        &:hover,
+        &:focus-visible {
+            color: #ffffff !important;
+            border-color: #166fff !important;
+        }
+    }
+
+    .btn-primary {
+        background-color: #166fff !important;
+        border-color: #166fff !important;
+        color: #ffffff !important;
+        font-weight: 600;
+        font-size: 0.9rem;
+        padding: 0.64rem 1.25rem;
+        border-radius: 999px !important;
+        box-shadow: 0 10px 24px -10px rgba(22, 111, 255, 0.68);
+        transition: background-color 160ms ease, transform 140ms ease, box-shadow 160ms ease;
+
+        &:hover,
+        &:focus-visible {
+            background-color: #297bff !important;
+            border-color: #297bff !important;
+            box-shadow: 0 12px 28px -10px rgba(22, 111, 255, 0.82);
+        }
+    }
+
+    .btn-link,
+    a:not(.btn) {
+        color: #93b8ff !important;
+    }
+
+    .alert-danger {
+        background-color: rgba(185, 28, 28, 0.22) !important;
+        border-color: rgba(248, 113, 113, 0.45) !important;
+        color: #fecaca !important;
+        border-radius: 12px;
+    }
+
+    .alert-success {
+        background-color: rgba(22, 163, 74, 0.2) !important;
+        border-color: rgba(142, 217, 180, 0.45) !important;
+        color: #bbf7d0 !important;
+        border-radius: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_alter3d_login_card .btn-primary {
+        transition: none !important;
+    }
+}

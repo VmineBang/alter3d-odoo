@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Strict global owning-company isolation rules (never allow company_id = False) -->
+        <record id="alter3d_whatsapp_session_company_rule" model="ir.rule">
+            <field name="name">ALTER3D WhatsApp Session: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_whatsapp_session"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_whatsapp_template_company_rule" model="ir.rule">
+            <field name="name">ALTER3D WhatsApp Template: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_whatsapp_template"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_whatsapp_message_company_rule" model="ir.rule">
+            <field name="name">ALTER3D WhatsApp Message: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_whatsapp_message"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_whatsapp_contact_company_rule" model="ir.rule">
+            <field name="name">ALTER3D WhatsApp Contact: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_whatsapp_contact"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_owner_alert_company_rule" model="ir.rule">
+            <field name="name">ALTER3D PRO-07 Owner Alert: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_owner_alert"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_whatsapp_suppression_company_rule" model="ir.rule">
+            <field name="name">ALTER3D WhatsApp STOP Suppression: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_whatsapp_suppression"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_whatsapp_onboarding_company_rule" model="ir.rule">
+            <field name="name">ALTER3D WhatsApp Onboarding: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_whatsapp_onboarding"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+    </data>
+</odoo>

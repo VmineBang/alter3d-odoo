@@ -1,0 +1,745 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_files
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__nozzle_hint__0_2
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__nozzle_hint__0_2
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__nozzle_hint__0_2
+msgid "0.2 mm"
+msgstr "0.2 mm"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__nozzle_hint__0_4
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__nozzle_hint__0_4
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__nozzle_hint__0_4
+msgid "0.4 mm"
+msgstr "0.4 mm"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__nozzle_hint__0_6
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__nozzle_hint__0_6
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__nozzle_hint__0_6
+msgid "0.6 mm"
+msgstr "0.6 mm"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__nozzle_hint__0_8
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__nozzle_hint__0_8
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__nozzle_hint__0_8
+msgid "0.8 mm"
+msgstr "0.8 mm"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__file_format__3mf
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__file_format__3mf
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__file_format__3mf
+msgid "3MF"
+msgstr "3MF"
+
+#. module: alter3d_files
+#: model:ir.actions.act_window,name:alter3d_files.action_alter3d_file_trash
+msgid "90-Day Recoverable Trash"
+msgstr "Corbeille (récupérable 90 jours)"
+
+#. module: alter3d_files
+#: model:ir.ui.menu,name:alter3d_files.menu_alter3d_file_trash
+msgid "90-Day Trash"
+msgstr "Corbeille 90 jours"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:189
+msgid "A saved owning record ID is required before attaching files (AR1-R1)."
+msgstr "AR1-R1 : enregistrez d'abord l'enregistrement parent avant d'y joindre des fichiers."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:533
+msgid "A2: Cross-company deliberate file copying is forbidden."
+msgstr "A2 : la copie volontaire de fichiers entre sociétés est interdite."
+
+#. module: alter3d_files
+#: model_terms:ir.ui.view,arch_db:alter3d_files.view_alter3d_file_asset_form
+msgid "ALTER3D File Asset"
+msgstr "ALTER3D – Fichier"
+
+#. module: alter3d_files
+#: model:ir.model,name:alter3d_files.model_alter3d_file_version
+msgid "ALTER3D File Asset Version"
+msgstr "ALTER3D – Version de fichier"
+
+#. module: alter3d_files
+#: model:ir.ui.menu,name:alter3d_files.menu_alter3d_files_root
+msgid "ALTER3D Files"
+msgstr "Fichiers ALTER3D"
+
+#. module: alter3d_files
+#: model:ir.model,name:alter3d_files.model_alter3d_file_asset
+#: model:ir.model,name:alter3d_files.model_alter3d_guarded_workflow_mixin
+msgid "ALTER3D Private CAD & File Asset"
+msgstr "ALTER3D – Fichier privé et CAO"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:117
+msgid "AR-1: Attachment company_id cannot differ from owning record company."
+msgstr "AR-1 : la société de la pièce jointe doit être celle de l'enregistrement parent."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:80
+msgid "AR-1: Attachment company_id must match owning record company_id."
+msgstr "AR-1 : la société de la pièce jointe doit correspondre à celle de l'enregistrement parent."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:59
+msgid "AR-1: Cross-company attachment access is forbidden."
+msgstr "AR-1 : l'accès aux pièces jointes d'une autre société est interdit."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:40
+msgid "AR-1: Owning record %(model)s(%(id)s) does not exist."
+msgstr "AR-1 : l'enregistrement parent %(model)s(%(id)s) n'existe pas."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:36
+msgid "AR-1: Protected attachment requires a saved owning record ID (save record first)."
+msgstr "AR-1 : une pièce jointe protégée exige un enregistrement parent déjà sauvegardé. Enregistrez-le d'abord."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:34
+msgid "AR-1: Protected attachment requires a valid owning model."
+msgstr "AR-1 : une pièce jointe protégée exige un modèle parent valide."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:256
+msgid "AR1-R1: Relinking a file asset to another record is forbidden."
+msgstr "AR1-R1 : il est interdit de rattacher un fichier à un autre enregistrement."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:107
+msgid "AR1-R1: Relinking a protected attachment to another record is forbidden."
+msgstr "AR1-R1 : il est interdit de rattacher une pièce jointe protégée à un autre enregistrement."
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__active
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_files
+#: model_terms:ir.ui.view,arch_db:alter3d_files.view_alter3d_file_asset_form
+msgid "Approval & 90-Day Trash Metadata"
+msgstr "Validation et corbeille 90 jours"
+
+#. module: alter3d_files
+#: model_terms:ir.ui.view,arch_db:alter3d_files.view_alter3d_file_asset_form
+msgid "Approve & Lock"
+msgstr "Valider et verrouiller"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__state__approved
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__state__approved
+msgid "Approved / Confirmed"
+msgstr "Validé / Confirmé"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__approved_at
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__approved_at
+msgid "Approved At"
+msgstr "Validé le"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__approved_by
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__approved_by
+msgid "Approved By"
+msgstr "Validé par"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__asset_kind
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__asset_kind
+msgid "Asset Kind"
+msgstr "Type de fichier"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__name
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__name
+msgid "Asset Name"
+msgstr "Nom du fichier"
+
+#. module: alter3d_files
+#: model_terms:ir.ui.view,arch_db:alter3d_files.view_alter3d_file_asset_form
+msgid "Asset Ownership & Format"
+msgstr "Propriétaire et format"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:385
+msgid "Attach a file version before approving the file asset."
+msgstr "Ajoutez une version du fichier avant de le valider."
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__attachment_id
+msgid "Attachment"
+msgstr "Pièce jointe"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__asset_kind__cad_3mf
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__asset_kind__cad_3mf
+msgid "Bambu / 3MF Project"
+msgstr "Projet Bambu / 3MF"
+
+#. module: alter3d_files
+#: model:ir.ui.menu,name:alter3d_files.menu_alter3d_file_assets
+msgid "CAD & File Vault"
+msgstr "Coffre CAO et fichiers"
+
+#. module: alter3d_files
+#: model_terms:ir.ui.view,arch_db:alter3d_files.view_alter3d_file_asset_form
+msgid "CAD / Slicing Hints"
+msgstr "Indications CAO / slicing"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:352
+msgid "Cannot replace with empty file data."
+msgstr "Impossible de remplacer par un fichier vide."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:303
+msgid "Cannot store an empty file version."
+msgstr "Impossible d'enregistrer une version de fichier vide."
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__asset_kind__certificate
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__asset_kind__certificate
+msgid "Certificate / Compliance Doc"
+msgstr "Certificat / document de conformité"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__company_id
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__company_id
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__source_asset_id
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__source_asset_id
+msgid "Copied From Asset"
+msgstr "Copié depuis le fichier"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:139
+msgid "Cross-company attachment access refused."
+msgstr "Accès refusé : cette pièce jointe appartient à une autre société."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:374
+msgid "Cross-company file approval or restore is forbidden."
+msgstr "La validation ou la restauration d'un fichier d'une autre société est interdite."
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__current_sha256
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__current_sha256
+msgid "Current SHA-256"
+msgstr "SHA-256 actuel"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__current_version_id
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__current_version_id
+msgid "Current Version"
+msgstr "Version actuelle"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:530
+msgid "Destination record does not exist."
+msgstr "L'enregistrement de destination n'existe pas."
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__state__draft
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_files
+#: model_terms:ir.ui.view,arch_db:alter3d_files.view_alter3d_file_asset_form
+msgid "Draft File Upload (R-10)"
+msgstr "Dépôt de fichier en brouillon (R-10)"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:418
+msgid "Draft files can be deleted directly; Trash applies to Approved files."
+msgstr "Un fichier en brouillon se supprime directement. La corbeille ne concerne que les fichiers validés."
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_product_product__effective_image_1920
+msgid "Effective Product Photo"
+msgstr "Photo produit retenue"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_product_product__effective_image_128
+msgid "Effective Product Photo (128)"
+msgstr "Photo produit retenue (128)"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__estimated_grams
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__estimated_grams
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__estimated_grams
+msgid "Estimated Grams (g)"
+msgstr "Poids estimé (g)"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__estimated_hours
+msgid "Estimated Hours (h)"
+msgstr "Durée estimée (h)"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__estimated_hours
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__estimated_hours
+msgid "Estimated Print Hours (h)"
+msgstr "Durée d'impression estimée (h)"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:157
+msgid "FD-8 / R-10: Versioned vault attachments cannot be deleted directly; use the file asset Draft delete or 90-day Trash workflow."
+msgstr "FD-8 / R-10 : une pièce jointe versionnée du coffre ne peut pas être supprimée directement. Supprimez le fichier en brouillon ou passez par la corbeille 90 jours."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:123
+msgid "FD-8: Generating external share tokens for protected files is disabled."
+msgstr "FD-8 : la création de liens de partage externes est désactivée pour les fichiers protégés."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:99
+msgid "FD-8: Protected files cannot be made public or assigned external share tokens."
+msgstr "FD-8 : un fichier protégé ne peut pas être rendu public ni recevoir de lien de partage externe."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:74
+msgid "FD-8: Public sharing or access tokens on protected files are forbidden."
+msgstr "FD-8 : le partage public et les liens d'accès sont interdits sur les fichiers protégés."
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__asset_id
+msgid "File Asset"
+msgstr "Fichier"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__file_format
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__file_format
+msgid "File Format"
+msgstr "Format du fichier"
+
+#. module: alter3d_files
+#: model:ir.actions.act_window,name:alter3d_files.action_alter3d_file_assets
+msgid "File Vault"
+msgstr "Coffre de fichiers"
+
+#. module: alter3d_files
+#: model_terms:ir.ui.view,arch_db:alter3d_files.view_alter3d_file_asset_list
+msgid "File Vault Assets"
+msgstr "Fichiers du coffre"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:195
+msgid "File asset owning company must match the owning record company."
+msgstr "La société du fichier doit correspondre à celle de l'enregistrement parent."
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__filename
+msgid "Filename"
+msgstr "Nom du fichier"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__file_format
+msgid "Format"
+msgstr "Format"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__asset_kind__gcode
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__asset_kind__gcode
+msgid "G-Code Slice"
+msgstr "Tranchage G-code"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__file_format__gcode
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__file_format__gcode
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__file_format__gcode
+msgid "GCODE"
+msgstr "G-code"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_product_product__has_own_variant_image
+msgid "Has Own Variant Photo"
+msgstr "Photo propre à la variante"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__in_trash
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__in_trash
+msgid "In Trash"
+msgstr "Dans la corbeille"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__state__trashed
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__state__trashed
+msgid "In Trash (90d)"
+msgstr "Corbeille (90 j)"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:527
+msgid "Invalid copy destination record."
+msgstr "Enregistrement de destination de la copie invalide."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:187
+msgid "Invalid owning model \"%s\"."
+msgstr "Modèle parent « %s » invalide."
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__file_format__jpg
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__file_format__jpg
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__file_format__jpg
+msgid "JPG"
+msgstr "JPG"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__is_locked
+msgid "Locked (Approved)"
+msgstr "Verrouillé (validé)"
+
+#. module: alter3d_files
+#: model_terms:ir.ui.view,arch_db:alter3d_files.view_alter3d_file_asset_form
+msgid "Move to 90d Trash"
+msgstr "Mettre à la corbeille (90 j)"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__notes
+msgid "Notes"
+msgstr "Notes"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__nozzle_hint
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__nozzle_hint
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__nozzle_hint
+msgid "Nozzle Hint"
+msgstr "Buse conseillée"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__file_format__obj
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__file_format__obj
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__file_format__obj
+msgid "OBJ"
+msgstr "OBJ"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__asset_kind__cad_obj
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__asset_kind__cad_obj
+msgid "OBJ Mesh"
+msgstr "Maillage OBJ"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__file_format__glb
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__file_format__glb
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__file_format__glb
+msgid "GLB"
+msgstr "GLB"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__asset_kind__cad_glb
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__asset_kind__cad_glb
+msgid "GLB 3D Binary"
+msgstr "Maillage 3D GLB (binaire)"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:372
+msgid "Only Operational Owners or Managers can approve or restore file assets."
+msgstr "Seuls les Propriétaires opérationnels ou les Responsables peuvent valider ou restaurer un fichier."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:383
+msgid "Only draft file assets can be approved."
+msgstr "Seuls les fichiers en brouillon peuvent être validés."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:453
+msgid "Only trashed file assets can be restored."
+msgstr "Seuls les fichiers de la corbeille peuvent être restaurés."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:483
+msgid "Only trashed files can be purged."
+msgstr "Seuls les fichiers de la corbeille peuvent être purgés."
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__asset_kind__other
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__file_format__other
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__file_format__other
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__asset_kind__other
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__file_format__other
+msgid "Other"
+msgstr "Autre"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__res_model
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__res_model
+msgid "Owning Model"
+msgstr "Modèle parent"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__res_id
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__res_id
+msgid "Owning Record ID"
+msgstr "ID de l'enregistrement parent"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:192
+msgid "Owning record does not exist."
+msgstr "L'enregistrement parent n'existe pas."
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__file_format__pdf
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__file_format__pdf
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__file_format__pdf
+msgid "PDF"
+msgstr "PDF"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__file_format__png
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__file_format__png
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__file_format__png
+msgid "PNG"
+msgstr "PNG"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__printer_model_hint
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__printer_model_hint
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__printer_model_hint
+msgid "Printer Model Hint"
+msgstr "Imprimante conseillée"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__purge_after
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__purge_after
+msgid "Purge Eligible After (90d)"
+msgstr "Purgeable à partir du (90 j)"
+
+#. module: alter3d_files
+#: model_terms:ir.ui.view,arch_db:alter3d_files.view_alter3d_file_asset_form
+msgid "Purge Expired (90d+)"
+msgstr "Purger les fichiers expirés (90 j+)"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:652
+msgid "R-10: Approved file versions cannot be deleted while active."
+msgstr "R-10 : une version de fichier validée ne peut pas être supprimée tant qu'elle est active."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:657
+msgid "R-10: Approved file versions cannot be deleted; move the asset to Trash instead."
+msgstr "R-10 : une version de fichier validée ne peut pas être supprimée. Mettez le fichier à la corbeille."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:349
+msgid "R-10: Approved files are locked; upload a new version instead of replacing."
+msgstr "R-10 : un fichier validé est verrouillé. Ajoutez une nouvelle version au lieu de le remplacer."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:300
+msgid "R-10: Cannot add versions to a trashed file asset."
+msgstr "R-10 : impossible d'ajouter une version à un fichier qui est dans la corbeille."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:485
+msgid "R-10: File cannot be purged before its 90-day retention expires (purge_after=%s)."
+msgstr "R-10 : le fichier ne peut pas être purgé avant la fin des 90 jours de conservation (purge_after=%s)."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/ir_attachment_guard.py:146
+msgid "R-10: Invalid vault attachment deletion token."
+msgstr "R-10 : jeton de suppression de pièce jointe du coffre invalide."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:642
+msgid "R-10: Locked file versions are immutable."
+msgstr "R-10 : une version de fichier verrouillée n'est pas modifiable."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:259
+msgid "R-10: Trashed file assets cannot be modified; restore first."
+msgstr "R-10 : un fichier de la corbeille ne peut pas être modifié. Restaurez-le d'abord."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:507
+msgid "R-10: Trashed files cannot be permanently deleted before 90-day expiry; use Restore or wait until purge_after."
+msgstr "R-10 : un fichier de la corbeille ne peut pas être supprimé définitivement avant 90 jours. Restaurez-le ou attendez la date purge_after."
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:649
+msgid "R-10: Unauthorized internal file version deletion."
+msgstr "R-10 : suppression non autorisée d'une version de fichier."
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__asset_kind__image
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__asset_kind__image
+msgid "Reference Image"
+msgstr "Image de référence"
+
+#. module: alter3d_files
+#: model_terms:ir.ui.view,arch_db:alter3d_files.view_alter3d_file_asset_form
+msgid "Restore from Trash"
+msgstr "Restaurer"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__sha256_hash
+msgid "SHA-256 Hash"
+msgstr "Empreinte SHA-256"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__file_format__step
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__file_format__step
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__file_format__step
+msgid "STEP"
+msgstr "STEP"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__asset_kind__cad_step
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__asset_kind__cad_step
+msgid "STEP CAD"
+msgstr "CAO STEP"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__file_format__stl
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_version__file_format__stl
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__file_format__stl
+msgid "STL"
+msgstr "STL"
+
+#. module: alter3d_files
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_file_asset__asset_kind__cad_stl
+#: model:ir.model.fields.selection,name:alter3d_files.selection__alter3d_guarded_workflow_mixin__asset_kind__cad_stl
+msgid "STL Mesh"
+msgstr "Maillage STL"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__file_size
+msgid "Size (Bytes)"
+msgstr "Taille (octets)"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__state
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__state
+msgid "State"
+msgstr "Statut"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__trash_reason
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__trash_reason
+msgid "Trash Reason"
+msgstr "Motif de mise à la corbeille"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__trashed_at
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__trashed_at
+msgid "Trashed At"
+msgstr "Mis à la corbeille le"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__trashed_by
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__trashed_by
+msgid "Trashed By"
+msgstr "Mis à la corbeille par"
+
+#. module: alter3d_files
+#. odoo-python
+#: code:addons/alter3d_files/models/file_vault.py:83
+msgid "Unsupported file data payload."
+msgstr "Format de données du fichier non pris en charge."
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__draft_file_data
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__draft_file_data
+msgid "Upload File"
+msgstr "Téléverser un fichier"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__draft_filename
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__draft_filename
+msgid "Upload Filename"
+msgstr "Nom du fichier téléversé"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__uploaded_at
+msgid "Uploaded At"
+msgstr "Téléversé le"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__uploaded_by
+msgid "Uploaded By"
+msgstr "Téléversé par"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_version__version_number
+msgid "Version #"
+msgstr "N° de version"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__version_ids
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__version_ids
+#: model_terms:ir.ui.view,arch_db:alter3d_files.view_alter3d_file_asset_form
+msgid "Version History"
+msgstr "Historique des versions"
+
+#. module: alter3d_files
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_file_asset__version_count
+#: model:ir.model.fields,field_description:alter3d_files.field_alter3d_guarded_workflow_mixin__version_count
+msgid "Versions"
+msgstr "Versions"

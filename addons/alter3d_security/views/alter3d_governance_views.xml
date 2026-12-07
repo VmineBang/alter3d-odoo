@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Inherit Company list view to display FIN-02 fiscal mode alongside name -->
+    <record id="view_company_tree_inherit_alter3d_security" model="ir.ui.view">
+        <field name="name">res.company.list.inherit.alter3d.security</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="after">
+                <field name="alter3d_fiscal_mode"/>
+                <field name="currency_id"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Partner Operations (R-02) -->
+    <record id="view_alter3d_partner_operation_list" model="ir.ui.view">
+        <field name="name">alter3d.partner.operation.list</field>
+        <field name="model">alter3d.partner.operation</field>
+        <field name="arch" type="xml">
+            <list string="Partner Operations" decoration-success="state == 'approved'" decoration-muted="state == 'cancelled'">
+                <field name="name"/>
+                <field name="date"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="partner_label"/>
+                <field name="operation_type"/>
+                <field name="amount" sum="Total"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="approved_by"/>
+                <field name="state" widget="badge" decoration-info="state == 'draft'" decoration-success="state == 'approved'" decoration-danger="state == 'cancelled'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_partner_operation_form" model="ir.ui.view">
+        <field name="name">alter3d.partner.operation.form</field>
+        <field name="model">alter3d.partner.operation</field>
+        <field name="arch" type="xml">
+            <form string="Partner Operation">
+                <header>
+                    <button name="action_approve" string="Approve" type="object" class="btn-primary" invisible="state != 'draft'" groups="alter3d_security.group_alter3d_owner"/>
+                    <button name="action_cancel" string="Cancel" type="object" class="btn-secondary" invisible="state != 'draft'" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,approved,cancelled"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="company_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="partner_user_id" readonly="state != 'draft'"/>
+                            <field name="partner_label" readonly="state != 'draft'"/>
+                            <field name="operation_type" readonly="state != 'draft'"/>
+                        </group>
+                        <group>
+                            <field name="date" readonly="state != 'draft'"/>
+                            <field name="amount" readonly="state != 'draft'"/>
+                            <field name="currency_id" readonly="1"/>
+                            <field name="approved_by" readonly="1"/>
+                            <field name="approved_at" readonly="1"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="notes" readonly="state != 'draft'" placeholder="Optional transaction reference or notes..."/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_partner_operation" model="ir.actions.act_window">
+        <field name="name">Partner Operations</field>
+        <field name="res_model">alter3d.partner.operation</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Company Shareholding (P1-03) -->
+    <record id="view_alter3d_company_shareholding_list" model="ir.ui.view">
+        <field name="name">alter3d.company.shareholding.list</field>
+        <field name="model">alter3d.company.shareholding</field>
+        <field name="arch" type="xml">
+            <list string="Company Shareholding" create="0" delete="0">
+                <field name="company_id"/>
+                <field name="founder_name"/>
+                <field name="partner_user_id"/>
+                <field name="share_pct" sum="Total %"/>
+                <field name="is_designated_approver"/>
+                <field name="last_event_id"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_company_shareholding_form" model="ir.ui.view">
+        <field name="name">alter3d.company.shareholding.form</field>
+        <field name="model">alter3d.company.shareholding</field>
+        <field name="arch" type="xml">
+            <form string="Company Shareholding" create="0" delete="0">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="company_id" readonly="1"/>
+                            <field name="founder_name" readonly="1"/>
+                            <field name="partner_user_id" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="share_pct" readonly="1"/>
+                            <field name="is_designated_approver"/>
+                            <field name="last_event_id" readonly="1"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_company_shareholding" model="ir.actions.act_window">
+        <field name="name">Company Shareholding</field>
+        <field name="res_model">alter3d.company.shareholding</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Ownership Events (P1-03) -->
+    <record id="view_alter3d_ownership_event_list" model="ir.ui.view">
+        <field name="name">alter3d.ownership.event.list</field>
+        <field name="model">alter3d.ownership.event</field>
+        <field name="arch" type="xml">
+            <list string="Ownership Events" decoration-success="state == 'approved'" decoration-muted="state == 'cancelled'">
+                <field name="name"/>
+                <field name="effective_date"/>
+                <field name="company_id"/>
+                <field name="reason"/>
+                <field name="approved_by"/>
+                <field name="state" widget="badge" decoration-info="state == 'draft'" decoration-success="state == 'approved'" decoration-danger="state == 'cancelled'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_ownership_event_form" model="ir.ui.view">
+        <field name="name">alter3d.ownership.event.form</field>
+        <field name="model">alter3d.ownership.event</field>
+        <field name="arch" type="xml">
+            <form string="Ownership Event">
+                <header>
+                    <button name="action_approve" string="Approve Ownership Change" type="object" class="btn-primary" invisible="state != 'draft'" groups="alter3d_security.group_alter3d_owner"/>
+                    <button name="action_cancel" string="Cancel" type="object" class="btn-secondary" invisible="state != 'draft'" groups="alter3d_security.group_alter3d_owner"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,approved,cancelled"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="company_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="effective_date" readonly="state != 'draft'"/>
+                        </group>
+                        <group>
+                            <field name="approved_by" readonly="1"/>
+                            <field name="approved_at" readonly="1"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="reason" readonly="state != 'draft'" placeholder="Written reason for ownership structure update..."/>
+                    </group>
+                    <notebook>
+                        <page string="Target Allocations" name="allocations">
+                            <field name="line_ids" readonly="state != 'draft'">
+                                <list editable="bottom">
+                                    <field name="founder_name"/>
+                                    <field name="partner_user_id"/>
+                                    <field name="target_share_pct" sum="Total %"/>
+                                    <field name="is_designated_approver"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_ownership_event" model="ir.actions.act_window">
+        <field name="name">Ownership Events</field>
+        <field name="res_model">alter3d.ownership.event</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Immutable Audit Log (P1-04) -->
+    <record id="view_alter3d_audit_log_list" model="ir.ui.view">
+        <field name="name">alter3d.audit.log.list</field>
+        <field name="model">alter3d.audit.log</field>
+        <field name="arch" type="xml">
+            <list string="Audit Log" create="0" edit="0" delete="0">
+                <field name="company_id"/>
+                <field name="seq_num"/>
+                <field name="logged_at"/>
+                <field name="event_code"/>
+                <field name="actor_login"/>
+                <field name="summary"/>
+                <field name="res_model"/>
+                <field name="res_id"/>
+                <field name="entry_hash"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_audit_log_form" model="ir.ui.view">
+        <field name="name">alter3d.audit.log.form</field>
+        <field name="model">alter3d.audit.log</field>
+        <field name="arch" type="xml">
+            <form string="Audit Log Entry" create="0" edit="0" delete="0">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="company_id" readonly="1"/>
+                            <field name="seq_num" readonly="1"/>
+                            <field name="logged_at" readonly="1"/>
+                            <field name="event_code" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="actor_user_id" readonly="1"/>
+                            <field name="actor_login" readonly="1"/>
+                            <field name="res_model" readonly="1"/>
+                            <field name="res_id" readonly="1"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="summary" readonly="1"/>
+                        <field name="prev_hash" readonly="1"/>
+                        <field name="entry_hash" readonly="1"/>
+                        <field name="details_json" readonly="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_audit_log" model="ir.actions.act_window">
+        <field name="name">Audit Log</field>
+        <field name="res_model">alter3d.audit.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Security Settings (P1-02) -->
+    <record id="view_alter3d_security_settings_list" model="ir.ui.view">
+        <field name="name">alter3d.security.settings.list</field>
+        <field name="model">alter3d.security.settings</field>
+        <field name="arch" type="xml">
+            <list string="Security Settings" create="0" delete="0">
+                <field name="name"/>
+                <field name="primary_security_admin_user_id"/>
+                <field name="bootstrap_admin_login"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_security_settings_form" model="ir.ui.view">
+        <field name="name">alter3d.security.settings.form</field>
+        <field name="model">alter3d.security.settings</field>
+        <field name="arch" type="xml">
+            <form string="ALTER3D Security Settings" create="0" delete="0">
+                <sheet>
+                    <group>
+                        <field name="name" readonly="1"/>
+                        <field name="primary_security_admin_user_id" options="{'no_create': True}"/>
+                        <field name="bootstrap_admin_login"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_alter3d_security_settings" model="ir.actions.act_window">
+        <field name="name">Security Settings</field>
+        <field name="res_model">alter3d.security.settings</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- ALTER3D Governance Root App Menu -->
+    <menuitem
+        id="menu_alter3d_governance_root"
+        name="ALTER3D Governance"
+        sequence="45"
+        web_icon="alter3d_security,static/description/icon.svg"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_finance"
+    />
+    <record id="menu_alter3d_governance_root" model="ir.ui.menu">
+        <field name="action" eval="False"/>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_partner_operations"
+        name="Partner Operations"
+        parent="menu_alter3d_governance_root"
+        action="action_alter3d_partner_operation"
+        sequence="10"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_finance"
+    />
+
+    <menuitem
+        id="menu_alter3d_shareholding"
+        name="Company Shareholding"
+        parent="menu_alter3d_governance_root"
+        action="action_alter3d_company_shareholding"
+        sequence="20"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_finance"
+    />
+
+    <menuitem
+        id="menu_alter3d_ownership_events"
+        name="Ownership Events"
+        parent="menu_alter3d_governance_root"
+        action="action_alter3d_ownership_event"
+        sequence="30"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_finance"
+    />
+
+    <menuitem
+        id="menu_alter3d_audit_log"
+        name="Audit Log"
+        parent="menu_alter3d_governance_root"
+        action="action_alter3d_audit_log"
+        sequence="40"
+        groups="alter3d_security.group_alter3d_owner"
+    />
+
+    <menuitem
+        id="menu_alter3d_security_settings"
+        name="Security Settings"
+        parent="menu_alter3d_governance_root"
+        action="action_alter3d_security_settings"
+        sequence="50"
+        groups="alter3d_security.group_alter3d_owner,base.group_system"
+    />
+
+    <menuitem
+        id="menu_alter3d_companies_fiscal"
+        name="Companies &amp; Fiscal Mode"
+        parent="menu_alter3d_governance_root"
+        action="base.action_res_company_form"
+        sequence="60"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"
+    />
+</odoo>

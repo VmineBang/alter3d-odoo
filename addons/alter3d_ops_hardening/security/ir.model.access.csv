@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_alter3d_health_check_owner,alter3d.system.health.check.owner,model_alter3d_system_health_check,alter3d_security.group_alter3d_owner,1,1,1,0
+access_alter3d_health_check_manager,alter3d.system.health.check.manager,model_alter3d_system_health_check,alter3d_security.group_alter3d_manager,1,1,1,0
+access_alter3d_health_check_reporting,alter3d.system.health.check.reporting,model_alter3d_system_health_check,alter3d_security.group_alter3d_reporting,1,0,0,0
+access_alter3d_health_finding_owner,alter3d.system.health.finding.owner,model_alter3d_system_health_finding,alter3d_security.group_alter3d_owner,1,0,0,0
+access_alter3d_health_finding_manager,alter3d.system.health.finding.manager,model_alter3d_system_health_finding,alter3d_security.group_alter3d_manager,1,0,0,0
+access_alter3d_health_finding_reporting,alter3d.system.health.finding.reporting,model_alter3d_system_health_finding,alter3d_security.group_alter3d_reporting,1,0,0,0
+access_alter3d_backup_run_owner,alter3d.backup.run.owner,model_alter3d_backup_run,alter3d_security.group_alter3d_owner,1,1,1,0
+access_alter3d_backup_run_manager,alter3d.backup.run.manager,model_alter3d_backup_run,alter3d_security.group_alter3d_manager,1,0,0,0
+access_alter3d_backup_run_reporting,alter3d.backup.run.reporting,model_alter3d_backup_run,alter3d_security.group_alter3d_reporting,1,0,0,0

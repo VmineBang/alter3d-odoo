@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_alter3d_bon_livraison_list" model="ir.ui.view">
+        <field name="name">alter3d.bon.livraison.list</field>
+        <field name="model">alter3d.bon.livraison</field>
+        <field name="arch" type="xml">
+            <list string="Bons de Livraison" decoration-success="state in ('confirmed', 'invoiced')" decoration-muted="state == 'cancelled'">
+                <header>
+                    <button name="action_create_facture_from_bl" string="Créer Facture" type="object" class="btn-primary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales"/>
+                </header>
+                <field name="name" string="BL No."/>
+                <field name="date_bl" string="Date" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="partner_id" string="Customer"/>
+                <field name="sale_order_id" optional="show"/>
+                <field name="payment_gate_state" widget="badge" optional="hide" decoration-warning="payment_gate_state == 'pending'" decoration-info="payment_gate_state in ('cod_authorized', 'b2b_credit_approved')" decoration-success="payment_gate_state == 'paid_full'"/>
+                <field name="handover_gate_state" widget="badge" optional="hide" decoration-warning="handover_gate_state == 'pending'" decoration-success="handover_gate_state == 'validated'"/>
+                <field name="amount_total" string="Total" sum="Total DA"/>
+                <field name="paid_amount" string="Paid" sum="Paid"/>
+                <field name="balance_due" string="Balance Due" sum="Balance Due"/>
+                <field name="alter3d_payment_status_badge" string="Payment" widget="badge" optional="show" decoration-danger="alter3d_payment_status_badge == 'unpaid'" decoration-warning="alter3d_payment_status_badge == 'partial'" decoration-success="alter3d_payment_status_badge == 'paid'"/>
+                <field name="invoice_id" optional="hide"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="state" string="Status" widget="badge" decoration-warning="state == 'waiting_gates'" decoration-success="state in ('confirmed', 'invoiced')" decoration-muted="state == 'cancelled'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_bon_livraison_form" model="ir.ui.view">
+        <field name="name">alter3d.bon.livraison.form</field>
+        <field name="model">alter3d.bon.livraison</field>
+        <field name="arch" type="xml">
+            <form string="Bon de Livraison">
+                <header>
+                    <button name="action_approve_payment_gate_auto" string="Valider Règlement" type="object" class="btn-primary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance" invisible="payment_gate_state != 'pending' or state == 'cancelled'"/>
+                    <button name="action_approve_payment_gate_paid_full" string="Payé intégralement" type="object" class="btn-secondary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance" invisible="payment_gate_state != 'pending' or state == 'cancelled'"/>
+                    <button name="action_approve_payment_gate_cod" string="Autoriser COD" type="object" class="btn-secondary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance" invisible="payment_gate_state != 'pending' or state == 'cancelled' or not has_cod_order"/>
+                    <button name="action_approve_payment_gate_b2b" string="Accord Crédit B2B" type="object" class="btn-secondary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance" invisible="payment_gate_state != 'pending' or state == 'cancelled'"/>
+                    <button name="action_validate_handover_and_destock" string="Valider Remise" type="object" class="btn-primary" invisible="handover_gate_state == 'validated' or state == 'cancelled'"/>
+                    <button name="action_confirm_bl" string="Confirmer BL" type="object" class="btn-primary" invisible="state not in ('draft', 'waiting_gates')"/>
+                    <button name="action_create_facture_from_bl" string="Convertir en Facture" type="object" class="btn-primary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales" invisible="state != 'confirmed'"/>
+                    <button name="action_download_brand_pdf" string="⬇ Télécharger PDF" type="object" class="btn-secondary"/>
+                    <button name="action_open_email_draft_wizard" string="✉ Brouillon Email" type="object" class="btn-secondary"/>
+                    <button name="action_queue_whatsapp_pdf_approval" string="💬 Approbation WhatsApp" type="object" class="btn-secondary"/>
+                    <button name="action_cancel_bl" string="Annuler" type="object" class="btn-secondary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance" invisible="state in ('confirmed', 'invoiced', 'cancelled')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="waiting_gates,confirmed,invoiced"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Client &amp; Commande">
+                            <field name="company_id" readonly="state in ('confirmed', 'invoiced', 'cancelled') or payment_gate_state != 'pending'" options="{'no_create': True}"/>
+                            <field name="partner_id" readonly="state in ('confirmed', 'invoiced', 'cancelled') or payment_gate_state != 'pending'"/>
+                            <field name="sale_order_id" readonly="1"/>
+                            <field name="date_bl" readonly="state in ('confirmed', 'invoiced', 'cancelled')"/>
+                            <field name="recipient_name" readonly="state in ('confirmed', 'invoiced', 'cancelled')" placeholder="Nom du réceptionnaire / transporteur..."/>
+                            <field name="settlement_mode" readonly="state in ('confirmed', 'invoiced', 'cancelled')"/>
+                        </group>
+                        <group string="Double Verrou &amp; Situation Financière">
+                            <field name="currency_id" invisible="1"/>
+                            <field name="has_cod_order" invisible="1"/>
+                            <field name="payment_gate_state" widget="badge" decoration-warning="payment_gate_state == 'pending'" decoration-info="payment_gate_state in ('cod_authorized', 'b2b_credit_approved')" decoration-success="payment_gate_state == 'paid_full'"/>
+                            <field name="handover_gate_state" widget="badge" decoration-warning="handover_gate_state == 'pending'" decoration-success="handover_gate_state == 'validated'"/>
+                            <field name="alter3d_payment_status_badge" widget="badge" decoration-danger="alter3d_payment_status_badge == 'unpaid'" decoration-warning="alter3d_payment_status_badge == 'partial'" decoration-success="alter3d_payment_status_badge == 'paid'"/>
+                            <field name="amount_total"/>
+                            <field name="paid_amount"/>
+                            <field name="balance_due"/>
+                            <field name="destock_picking_id" invisible="not destock_picking_id"/>
+                            <field name="invoice_id" invisible="not invoice_id"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Articles &amp; Pièces Livrées" name="lines">
+                            <field name="line_ids" readonly="state in ('confirmed', 'invoiced', 'cancelled') or payment_gate_state != 'pending'">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="product_id" readonly="sale_line_id"/>
+                                    <field name="description"/>
+                                    <field name="lot_id" optional="hide"/>
+                                    <field name="uom_id" optional="show" readonly="sale_line_id"/>
+                                    <field name="quantity"/>
+                                    <field name="price_unit" readonly="sale_line_id"/>
+                                    <field name="discount" readonly="1" optional="show"/>
+                                    <field name="subtotal" sum="Total (DA)"/>
+                                    <field name="sale_line_id" column_invisible="1"/>
+                                    <field name="currency_id" column_invisible="1"/>
+                                </list>
+                            </field>
+                            <group>
+                                <field name="notes" readonly="state in ('confirmed', 'invoiced', 'cancelled')" placeholder="Observations atelier ou réserves éventuelles à la remise..."/>
+                            </group>
+                        </page>
+                        <page string="Traçabilité des Verrous" name="audit">
+                            <group>
+                                <group string="Verrou 1 : Finance / Propriétaire">
+                                    <field name="payment_gate_approved_by"/>
+                                    <field name="payment_gate_approved_at"/>
+                                </group>
+                                <group string="Verrou 2 : Atelier / Magasin">
+                                    <field name="handover_validated_by"/>
+                                    <field name="handover_validated_at"/>
+                                    <field name="confirmed_by"/>
+                                    <field name="confirmed_at"/>
+                                </group>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alter3d_bon_livraison_search" model="ir.ui.view">
+        <field name="name">alter3d.bon.livraison.search</field>
+        <field name="model">alter3d.bon.livraison</field>
+        <field name="arch" type="xml">
+            <search string="Rechercher Bons de Livraison">
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="sale_order_id"/>
+                <filter name="filter_waiting" string="En attente verrous" domain="[('state', '=', 'waiting_gates')]"/>
+                <filter name="filter_confirmed" string="Confirmés (À facturer)" domain="[('state', '=', 'confirmed')]"/>
+                <filter name="filter_invoiced" string="Facturés" domain="[('state', '=', 'invoiced')]"/>
+                <separator/>
+                <filter name="filter_unpaid" string="Non payé / Partiel" domain="[('payment_gate_state', '!=', 'paid_full')]"/>
+                <group>
+                    <filter name="group_partner" string="Client" context="{'group_by': 'partner_id'}"/>
+                    <filter name="group_state" string="Statut BL" context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_alter3d_bon_livraison" model="ir.actions.act_window">
+        <field name="name">Bons de Livraison (BL)</field>
+        <field name="res_model">alter3d.bon.livraison</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_alter3d_bon_livraison_search"/>
+    </record>
+</odoo>

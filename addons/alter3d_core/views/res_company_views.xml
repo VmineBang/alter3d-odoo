@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_company_form_inherit_alter3d_core" model="ir.ui.view">
+        <field name="name">res.company.form.inherit.alter3d.core</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='currency_id']" position="after">
+                <field name="alter3d_fiscal_mode"/>
+            </xpath>
+            <xpath expr="//sheet" position="inside">
+                <group string="Alter 3D Print Brand Identity &amp; Contacts">
+                    <group string="Brand &amp; Founders">
+                        <field name="alter3d_brand_slogan"/>
+                        <field name="alter3d_brand_slogan_fr"/>
+                        <field name="alter3d_brand_tagline_fr"/>
+                        <field name="alter3d_cofounder_1_name"/>
+                        <field name="alter3d_cofounder_2_name"/>
+                    </group>
+                    <group string="Document Header Contacts">
+                        <field name="alter3d_contact_phone_1"/>
+                        <field name="alter3d_contact_email_1"/>
+                        <field name="alter3d_contact_phone_2"/>
+                        <field name="alter3d_contact_email_2"/>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

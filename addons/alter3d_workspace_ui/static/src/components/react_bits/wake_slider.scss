@@ -1,0 +1,92 @@
+// WakeSlider — React Bits vertical pill-bar wake progress slider (Dark / Light / Mix, C libsass-safe)
+
+.rb-wake-slider {
+    --wake-track: #27272a;
+    --wake-fill: #f5f5f5;
+    --wake-crest: #60a5fa;
+    --wake-readout: #f4f2f7;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 2px 0;
+
+    &__track {
+        flex: 1 1 auto;
+        min-width: 0;
+        height: var(--wake-peak-h, 48px);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 5px;
+        cursor: pointer;
+        user-select: none;
+        touch-action: pan-y;
+    }
+
+    &__bar {
+        display: block;
+        flex: 1 1 0%;
+        min-width: 2px;
+        max-width: 4px;
+        height: var(--wake-rest-h, 18px);
+        border-radius: 999px;
+        background: var(--wake-track);
+        will-change: height;
+        transition: background-color 160ms ease, box-shadow 160ms ease;
+
+        &.is-filled {
+            background: var(--wake-fill);
+        }
+
+        &.is-frontier {
+            background: var(--wake-crest);
+            box-shadow: 0 0 10px unquote("color-mix(in srgb, var(--wake-crest) 55%, transparent)");
+        }
+    }
+
+    &.is-hovering &__bar.is-filled {
+        background: linear-gradient(180deg, var(--wake-crest) 0%, var(--wake-fill) 100%);
+    }
+
+    &__readout {
+        flex: 0 0 auto;
+        min-width: 38px;
+        text-align: right;
+        font-family: var(--alter-sans, "Geist", system-ui, sans-serif);
+        font-size: 13px;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums lining-nums;
+        letter-spacing: -0.02em;
+        color: var(--wake-readout);
+    }
+}
+
+.is_narrow_card .rb-wake-slider__track {
+    gap: 3px;
+}
+
+@media (max-width: 520px) {
+    .rb-wake-slider__track {
+        gap: 3px;
+    }
+}
+
+:root[data-alter-surface="light"] .rb-wake-slider,
+:root[data-surface="light"] .rb-wake-slider,
+body[data-alter-surface="light"] .rb-wake-slider,
+body[data-surface="light"] .rb-wake-slider {
+    --wake-track: #dcdce2;
+    --wake-fill: #166fff;
+    --wake-crest: #18181b;
+    --wake-readout: #18181b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rb-wake-slider__bar {
+        transition: none !important;
+    }
+}

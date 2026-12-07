@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Sales prepares quotes natively (no accounting groups: partner balances stay hidden). -->
+        <record id="alter3d_security.group_alter3d_sales" model="res.groups">
+            <field name="implied_ids" eval="[Command.link(ref('sales_team.group_sale_salesman'))]"/>
+        </record>
+
+        <record id="alter3d_quote_version_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Quote Version: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_quote_version"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_sale_payment_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Sale Payment: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_sale_payment"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_bon_livraison_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Bon de Livraison: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_bon_livraison"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_bon_livraison_line_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Bon de Livraison Line: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_bon_livraison_line"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_email_draft_wizard_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Document Email Draft Wizard: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_document_email_draft_wizard"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+    </data>
+</odoo>

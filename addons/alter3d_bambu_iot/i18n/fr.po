@@ -1,0 +1,1612 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_bambu_iot
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_studio_import__file_format__3mf
+msgid "3MF"
+msgstr "3MF"
+
+#. module: alter3d_bambu_iot
+#: model:ir.actions.act_window,name:alter3d_bambu_iot.action_alter3d_bambu_studio_import
+msgid "3MF / STL Imports (PRO-04)"
+msgstr "Imports 3MF / STL"
+
+#. module: alter3d_bambu_iot
+#: model:ir.ui.menu,name:alter3d_bambu_iot.menu_alter3d_bambu_studio_imports
+msgid "3MF / STL Parser (PRO-04)"
+msgstr "Analyse 3MF / STL"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_bambu_studio_import_list
+msgid "3MF / STL Parser History (PRO-04)"
+msgstr "Historique analyses 3MF / STL"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:465
+msgid "AF-09: File SHA-256 mismatch on %s; re-approve design before dispatching."
+msgstr "AF-09 : l'empreinte SHA-256 du fichier ne correspond plus pour %s. Faites valider à nouveau la conception avant l'envoi."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model,name:alter3d_bambu_iot.model_alter3d_bambu_media
+msgid "ALTER3D Bambu Camera & Timelapse Hook"
+msgstr "Caméra et timelapse Bambu ALTER3D"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model,name:alter3d_bambu_iot.model_alter3d_bambu_capability
+msgid "ALTER3D Bambu Printer Capability Record"
+msgstr "Capacité d'imprimante Bambu ALTER3D"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model,name:alter3d_bambu_iot.model_alter3d_bambu_credential
+msgid "ALTER3D Bambu Printer Credential"
+msgstr "Identifiant d'imprimante Bambu ALTER3D"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model,name:alter3d_bambu_iot.model_alter3d_bambu_adapter
+msgid "ALTER3D Bambu Printer Normalized Adapter"
+msgstr "Adaptateur d'imprimante Bambu ALTER3D (normalisé)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model,name:alter3d_bambu_iot.model_alter3d_bambu_studio_import
+msgid "ALTER3D Bambu Studio Import Record"
+msgstr "Import Bambu Studio ALTER3D"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model,name:alter3d_bambu_iot.model_alter3d_bambu_command
+msgid "ALTER3D Bambu Supervised Printer Command"
+msgstr "Commande supervisée d'imprimante Bambu ALTER3D"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model,name:alter3d_bambu_iot.model_alter3d_bambu_telemetry_sync
+msgid "ALTER3D Bambu Telemetry Sync Observation"
+msgstr "Synchronisation de télémétrie Bambu ALTER3D"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model,name:alter3d_bambu_iot.model_alter3d_bambu_file_parser
+msgid "ALTER3D Safe 3MF and STL Parser"
+msgstr "Analyseur sécurisé 3MF et STL ALTER3D"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__ams_humidity_index
+msgid "AMS Humidity Index"
+msgstr "Indice d'humidité AMS"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__ams_mapping
+msgid "AMS Slot & Humidity Mapping"
+msgstr "Emplacements AMS et humidité"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__state__acknowledged
+msgid "Acknowledged"
+msgstr "Accusée de réception"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__acknowledged_at
+msgid "Acknowledged At"
+msgstr "Accusée le"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_capability__active
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__active_slot_no
+msgid "Active AMS Slot #"
+msgstr "Emplacement AMS actif n°"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__required_mode__any
+msgid "Any Active Mode"
+msgstr "Tout mode actif"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__file_version_id
+msgid "Approved File Version"
+msgstr "Version de fichier approuvée"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_media__state__archived
+msgid "Archived (R-24 Nightly Media)"
+msgstr "Archivé (sauvegarde nuit)"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:887
+msgid "Attach a .3mf or .stl file version before parsing."
+msgstr "Joignez une version de fichier .3mf ou .stl avant l'analyse."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__attempt_id
+msgid "Attempt"
+msgstr "Tentative"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__bbox_x_mm
+msgid "BBox X (mm)"
+msgstr "Boîte X (mm)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__bbox_y_mm
+msgid "BBox Y (mm)"
+msgstr "Boîte Y (mm)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__bbox_z_mm
+msgid "BBox Z (mm)"
+msgstr "Boîte Z (mm)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__required_mode__bambu_cloud_handy
+msgid "Bambu Cloud / Handy Monitor"
+msgstr "Bambu Cloud / Handy (suivi seul)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.ui.menu,name:alter3d_bambu_iot.menu_alter3d_bambu_commands
+msgid "Bambu Commands"
+msgstr "Commandes Bambu"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_credential__credential_kind__bambu_connect_token
+msgid "Bambu Connect Authorization"
+msgstr "Autorisation Bambu Connect"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_connection_mode
+msgid "Bambu Connection Mode"
+msgstr "Mode de connexion Bambu"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_device_serial
+msgid "Bambu Device Serial / USN"
+msgstr "N° de série / USN de l'appareil Bambu"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_fleet_iot.py:200
+msgid "Bambu FTPS port must be between 1 and 65535."
+msgstr "Le port FTPS Bambu doit être compris entre 1 et 65535."
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_printer_form_bambu_iot
+msgid "Bambu IoT & Capabilities (Phase 8)"
+msgstr "Bambu IoT et capacités (phase 8)"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_fleet_iot.py:194
+msgid "Bambu LAN IP %(ip)s is rejected: only private LAN (RFC1918) or loopback addresses are permitted."
+msgstr "L'adresse IP LAN Bambu %(ip)s est refusée : seules les adresses de réseau local privé (RFC1918) ou de bouclage sont autorisées."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_fleet_iot.py:190
+msgid "Bambu LAN IP must be a literal private/loopback IPv4 or IPv6 address (SSRF protection)."
+msgstr "L'adresse IP LAN Bambu doit être une adresse IPv4 ou IPv6 privée ou de bouclage, saisie telle quelle (protection SSRF)."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_telemetry_sync__source_mode__lan_mqtt
+msgid "Bambu LAN MQTT"
+msgstr "Bambu LAN MQTT"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_fleet_iot.py:198
+msgid "Bambu MQTT port must be between 1 and 65535."
+msgstr "Le port MQTT Bambu doit être compris entre 1 et 65535."
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_bambu_credential_form
+msgid "Bambu Printer Credential"
+msgstr "Identifiant d'imprimante Bambu"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_printer__bambu_connection_mode__bambu_cloud_handy
+msgid "Bambu Studio + Handy Cloud Monitor (R-19)"
+msgstr "Bambu Studio + Handy Cloud"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_telemetry_sync__source_mode__bambu_studio
+msgid "Bambu Studio / Handy Cloud"
+msgstr "Bambu Studio / Handy Cloud"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_bambu_command_form
+msgid "Bambu Supervised Command"
+msgstr "Commande Bambu supervisée"
+
+#. module: alter3d_bambu_iot
+#: model:ir.actions.act_window,name:alter3d_bambu_iot.action_alter3d_bambu_command
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_bambu_command_list
+msgid "Bambu Supervised Commands"
+msgstr "Commandes Bambu supervisées"
+
+#. module: alter3d_bambu_iot
+#: model:ir.actions.act_window,name:alter3d_bambu_iot.action_alter3d_bambu_telemetry_sync
+#: model:ir.ui.menu,name:alter3d_bambu_iot.menu_alter3d_bambu_telemetry_sync
+msgid "Bambu Telemetry Sync"
+msgstr "Synchronisation télémétrie Bambu"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_bambu_telemetry_sync_list
+msgid "Bambu Telemetry Sync Log"
+msgstr "Journal de synchronisation télémétrie Bambu"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_telemetry_sync_ids
+msgid "Bambu Telemetry Syncs"
+msgstr "Synchronisations télémétrie Bambu"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__raw_gcode_state
+msgid "Bambu gcode_state"
+msgstr "Bambu gcode_state"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:127
+msgid "Bambu telemetry sync entries must be recorded through server-side telemetry collectors."
+msgstr "Les entrées de synchronisation télémétrie Bambu doivent être enregistrées par les collecteurs de télémétrie du serveur."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:134
+msgid "Bambu telemetry sync records are append-only and cannot be deleted."
+msgstr "Les synchronisations télémétrie Bambu sont en ajout seul et ne peuvent pas être supprimées."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:131
+msgid "Bambu telemetry sync records are append-only and immutable."
+msgstr "Les synchronisations télémétrie Bambu sont en ajout seul et non modifiables."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__bed_temp_c
+msgid "Bed Temp (C)"
+msgstr "Temp. plateau (°C)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__approved_file_sha256
+msgid "Bound SHA-256"
+msgstr "SHA-256 lié"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_file_asset__pro04_bbox_mm
+msgid "Bounding Box (mm)"
+msgstr "Dimensions du modèle (mm)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__direction__control
+msgid "CONTROL"
+msgstr "CONTRÔLE"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_media_ids
+msgid "Camera & Timelapse Hooks"
+msgstr "Caméra et timelapse"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_printer_form_bambu_iot
+msgid "Camera & Timelapse Hooks (P8-06)"
+msgstr "Caméra et timelapse"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_media__media_type__camera_snapshot
+msgid "Camera Snapshot"
+msgstr "Capture caméra"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__camera_snapshot
+msgid "Camera Snapshot / Stream Descriptor"
+msgstr "Capture caméra / descripteur de flux"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_bambu_command_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__command_type__cancel_job
+msgid "Cancel Print"
+msgstr "Annuler l'impression"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__state__cancelled
+msgid "Cancelled"
+msgstr "Annulée"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:576
+msgid "Cannot cancel a dispatched/acknowledged/uncertain command directly."
+msgstr "Impossible d'annuler directement une commande envoyée, accusée ou incertaine."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:460
+msgid "Cannot dispatch a trashed file asset (%s)."
+msgstr "Impossible d'envoyer un fichier mis à la corbeille (%s)."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:410
+msgid "Cannot dispatch commands to Resale Stock unit %s."
+msgstr "Impossible d'envoyer des commandes à l'unité de stock de revente %s."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:245
+msgid "Cannot parse empty 3MF file."
+msgstr "Impossible d'analyser un fichier 3MF vide."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:515
+msgid "Cannot parse empty STL file."
+msgstr "Impossible d'analyser un fichier STL vide."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_capability__capability_key
+msgid "Capability"
+msgstr "Capacité"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_capability_ids
+msgid "Capability Matrix"
+msgstr "Matrice des capacités"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_printer_form_bambu_iot
+msgid "Capture Camera Hook"
+msgstr "Capturer la caméra"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__source_mode
+msgid "Capture Source Mode"
+msgstr "Mode de capture"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_media__state__captured
+msgid "Captured"
+msgstr "Capturé"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__capture_at
+msgid "Captured At"
+msgstr "Capturé le"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__chamber_temp_c
+msgid "Chamber Temp (C)"
+msgstr "Temp. chambre (°C)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_credential__credential_kind__cloud_monitor_token
+msgid "Cloud Monitor Read-Only Token"
+msgstr "Jeton cloud en lecture seule"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__filament_color_hex
+msgid "Color Hex"
+msgstr "Couleur (hex)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__command_type
+msgid "Command"
+msgstr "Commande"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__name
+msgid "Command Ref"
+msgstr "Réf. commande"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:502
+msgid "Command rejected by Bambu adapter."
+msgstr "Commande rejetée par l'adaptateur Bambu."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_capability__company_id
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__company_id
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__company_id
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__company_id
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__company_id
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_telemetry_sync__normalized_status__completed
+msgid "Completed"
+msgstr "Terminé"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_printer_form_bambu_iot
+msgid "Connection & Mode (R-19 / INT-02)"
+msgstr "Connexion et mode"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__attempt_id
+msgid "Correlated Attempt"
+msgstr "Tentative liée"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__job_id
+msgid "Correlated Print Job"
+msgstr "Travail d'impression lié"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__queue_slot_id
+msgid "Correlated Queue Slot"
+msgstr "Emplacement de file lié"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__name
+msgid "Credential Label"
+msgstr "Libellé de l'identifiant"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__credential_kind
+msgid "Credential Type"
+msgstr "Type d'identifiant"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_credential_ids
+msgid "Credentials"
+msgstr "Identifiants"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_printer_form_bambu_iot
+msgid "Credentials (Masked — Owner/Manager Only)"
+msgstr "Identifiants (masqués, propriétaire / responsable uniquement)"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:206
+msgid "Cross-company telemetry correlation is forbidden."
+msgstr "La corrélation de télémétrie entre sociétés est interdite."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__current_job
+msgid "Current Job Identity"
+msgstr "Travail en cours"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:441
+msgid "D-TD-04: Printer firmware changed (%s -> %s); re-verify capability %s before dispatch."
+msgstr "D-TD-04 : le micrologiciel de l'imprimante a changé (%s -> %s). Vérifiez à nouveau la capacité %s avant l'envoi."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:150
+msgid "D-TD-05: Malformed Bambu telemetry payload (missing gcode_state)."
+msgstr "D-TD-05 : données de télémétrie Bambu mal formées (gcode_state manquant)."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:73
+msgid "D-TD-05: Only Operational Owners or Managers may manage printer credentials."
+msgstr "D-TD-05 : seuls le propriétaire ou les responsables d'exploitation peuvent gérer les identifiants d'imprimante."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:404
+msgid "D-TD-06: Printer %(prt)s already has an in-flight or uncertain command (%(cmd)s). Reconcile or let it expire first."
+msgstr "D-TD-06 : l'imprimante %(prt)s a déjà une commande en cours ou incertaine (%(cmd)s). Régularisez-la ou attendez son expiration."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:755
+msgid "D-TD-07: Imported Bambu Studio metadata records are immutable."
+msgstr "D-TD-07 : les imports Bambu Studio sont non modifiables."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:758
+msgid "D-TD-07: Imported Bambu Studio metadata records cannot be deleted."
+msgstr "D-TD-07 : les imports Bambu Studio ne peuvent pas être supprimés."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:437
+msgid "D-TD-09 Gate 1: Capability %(cap)s is not VERIFIED SUPPORTED on %(prt)s (status=%(st)s)."
+msgstr "D-TD-09 porte 1 : la capacité %(cap)s n'est pas VÉRIFIÉE COMME SUPPORTÉE sur %(prt)s (statut = %(st)s)."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:458
+msgid "D-TD-09 Gate 3: Approved file asset & version are required before upload/start."
+msgstr "D-TD-09 porte 3 : un fichier approuvé et sa version sont requis avant le téléversement ou le démarrage."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:450
+msgid "D-TD-09 Gate 3: Print Job is required for %s."
+msgstr "D-TD-09 porte 3 : un travail d'impression est requis pour %s."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:430
+msgid "D-TD-09 Gate 4: Fresh printer telemetry is required before dispatching %s (current=%s)."
+msgstr "D-TD-09 porte 4 : une télémétrie récente de l'imprimante est requise avant l'envoi de %s (actuel = %s)."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:92
+msgid "Direct writes to protected secret storage are forbidden; use secret_input."
+msgstr "Écriture directe interdite dans le stockage protégé des secrets. Utilisez secret_input."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_capability__direction
+msgid "Direction"
+msgstr "Sens"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__attempt_count
+msgid "Dispatch Attempts"
+msgstr "Tentatives d'envoi"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_bambu_command_form
+msgid "Dispatch Command (4-Gate)"
+msgstr "Envoyer la commande (4 portes)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__state__dispatched
+msgid "Dispatched (Awaiting Ack)"
+msgstr "Envoyée (en attente d'accusé)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__dispatched_at
+msgid "Dispatched At"
+msgstr "Envoyée le"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__dispatched_by
+msgid "Dispatched By"
+msgstr "Envoyée par"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:378
+msgid "Dispatched or terminal Bambu commands cannot be edited."
+msgstr "Une commande Bambu envoyée ou clôturée ne peut pas être modifiée."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__direction__event
+msgid "EVENT"
+msgstr "ÉVÉNEMENT"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__eta_at
+msgid "Estimated Completion (ETA)"
+msgstr "Fin estimée"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_capability__evidence_source
+msgid "Evidence / Citation"
+msgstr "Preuve / source"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_capability__support_status
+msgid "Evidence Status"
+msgstr "Statut de la preuve"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_printer_form_bambu_iot
+msgid "Evidence-Bearing Capability Matrix (P8-01)"
+msgstr "Capacités vérifiées"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_bambu_command_form
+msgid "Expire Timed-Out"
+msgstr "Expirer les commandes en attente"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__state__expired
+msgid "Expired"
+msgstr "Expirée"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__expires_at
+msgid "Expires At"
+msgstr "Expire le"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__ttl_seconds
+msgid "Expiry TTL (s)"
+msgstr "Durée de validité (s)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__extraction_status
+msgid "Extraction Status"
+msgstr "Statut d'extraction"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__support_status__firmware_dependent
+msgid "FIRMWARE/MODEL DEPENDENT"
+msgstr "DÉPEND DU MICROLOGICIEL / MODÈLE"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_ftps_port
+msgid "FTPS Port"
+msgstr "Port FTPS"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_telemetry_sync__normalized_status__failed
+msgid "Failed"
+msgstr "Échec"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__state__failed
+msgid "Failed / Rejected"
+msgstr "Échec / rejetée"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__filament_usage_obs
+msgid "Filament Usage Observation"
+msgstr "Consommation de filament observée"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__version_id
+msgid "File Version"
+msgstr "Version du fichier"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:463
+msgid "File asset %s is not bound to Print Job %s."
+msgstr "Le fichier %s n'est pas lié au travail d'impression %s."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__file_format
+msgid "Format"
+msgstr "Format"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__hms_code
+msgid "HMS / Error Code"
+msgstr "Code HMS / erreur"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_media__media_type__hms_frame
+msgid "HMS Fault Frame"
+msgstr "Image de panne HMS"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_studio_import__pro04_risk_level__high
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_file_asset__pro04_risk_level__high
+msgid "High Failure Risk"
+msgstr "Risque d'échec élevé"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__telemetry_id
+msgid "Hub Telemetry Record"
+msgstr "Enregistrement de télémétrie du hub"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__support_status__insufficient_evidence
+msgid "INSUFFICIENT EVIDENCE"
+msgstr "PREUVE INSUFFISANTE"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_adapter.py:88
+msgid "INT-02: Configure a private LAN IP before enabling live LAN telemetry."
+msgstr "INT-02 : configurez une adresse IP LAN privée avant d'activer la télémétrie LAN en direct."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_adapter.py:90
+msgid "INT-02: Live hardware MQTT/FTPS socket polling is disabled in isolated server workers; use simulation_safe or external telemetry sync."
+msgstr "INT-02 : l'interrogation directe MQTT/FTPS du matériel est désactivée sur les workers isolés du serveur. Utilisez simulation_safe ou une synchronisation de télémétrie externe."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__idempotency_key
+msgid "Idempotency Key"
+msgstr "Clé d'idempotence"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_telemetry_sync__normalized_status__idle
+msgid "Idle"
+msgstr "Au repos"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__name
+msgid "Import Ref"
+msgstr "Réf. import"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__imported_at
+msgid "Imported At"
+msgstr "Importé le"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__imported_by
+msgid "Imported By"
+msgstr "Importé par"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__estimated_grams
+msgid "Imported Grams (g)"
+msgstr "Grammes importés (g)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__estimated_hours
+msgid "Imported Hours (h)"
+msgstr "Heures importées (h)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__estimated_purge_grams
+msgid "Imported Purge (g)"
+msgstr "Purge importée (g)"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_printer_form_bambu_iot
+msgid "Init Capability Matrix"
+msgstr "Initialiser la matrice"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:252
+msgid "Invalid or corrupted .3mf ZIP archive (%s)."
+msgstr "Archive .3mf invalide ou corrompue (%s)."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_credential__credential_kind__lan_access_code
+msgid "LAN Access Code"
+msgstr "Code d'accès LAN"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__required_mode__lan_developer
+msgid "LAN Developer Mode"
+msgstr "Mode développeur LAN"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_printer__bambu_connection_mode__lan_developer
+msgid "LAN Developer Mode (Optional Remote Control)"
+msgstr "Mode développeur LAN (contrôle à distance optionnel)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_lan_ip
+msgid "LAN IP Address (RFC1918 / Loopback)"
+msgstr "Adresse IP LAN (RFC1918 / bouclage)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__required_mode__lan_readonly
+msgid "LAN Read-Only"
+msgstr "LAN en lecture seule"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_printer__bambu_connection_mode__lan_readonly
+msgid "LAN Read-Only Telemetry (MQTT/FTPS)"
+msgstr "Télémétrie LAN en lecture seule (MQTT/FTPS)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__rotated_at
+msgid "Last Rotated At"
+msgstr "Dernier renouvellement le"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_live_io_enabled
+msgid "Live Hardware I/O Authorized (INT-02)"
+msgstr "Connexion imprimante en direct"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_studio_import__pro04_risk_level__low
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_file_asset__pro04_risk_level__low
+msgid "Low Risk"
+msgstr "Risque faible"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_studio_import__extraction_status__manual
+msgid "MANUAL_OVERRIDE"
+msgstr "MANUAL_OVERRIDE"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__direction__media
+msgid "MEDIA"
+msgstr "MÉDIA"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__secret_masked
+msgid "Masked Secret"
+msgstr "Secret masqué"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__material_hint
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_file_asset__pro04_material_hint
+msgid "Material Hint"
+msgstr "Matière suggérée"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__name
+msgid "Media Ref"
+msgstr "Réf. média"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__media_type
+msgid "Media Type"
+msgstr "Type de média"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_studio_import__pro04_risk_level__medium
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_file_asset__pro04_risk_level__medium
+msgid "Medium Risk"
+msgstr "Risque moyen"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__triangle_count
+msgid "Mesh Triangles"
+msgstr "Triangles du maillage"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__volume_cm3
+msgid "Mesh Volume (cm3)"
+msgstr "Volume du maillage (cm³)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,help:alter3d_bambu_iot.field_alter3d_bambu_media__stream_descriptor
+msgid "Metadata reference only; never embeds passwords or access codes."
+msgstr "Référence de métadonnées uniquement. Ne contient jamais de mot de passe ni de code d'accès."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,help:alter3d_bambu_iot.field_alter3d_printer__bambu_live_io_enabled
+msgid "Must remain False during automated synthetic tests; enable only after INT-02 hardware gate."
+msgstr "Doit rester désactivé pendant les tests. Activez-le seulement après validation matérielle."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__secret_input
+msgid "New Secret / Access Code"
+msgstr "Nouveau secret / code d'accès"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:383
+msgid "Non-draft Bambu commands are auditable records and cannot be deleted."
+msgstr "Les commandes Bambu qui ne sont plus en brouillon sont des enregistrements d'audit et ne peuvent pas être supprimées."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__normalized_status
+msgid "Normalized Status"
+msgstr "Statut normalisé"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__notes
+msgid "Notes"
+msgstr "Notes"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__temperatures
+msgid "Nozzle / Bed / Chamber Temps"
+msgstr "Températures buse / plateau / chambre"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__nozzle_hint
+msgid "Nozzle Hint"
+msgstr "Buse suggérée"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__nozzle_temp_c
+msgid "Nozzle Temp (C)"
+msgstr "Temp. buse (°C)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__observed_at
+msgid "Observed At"
+msgstr "Observé le"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_capability__observed_firmware
+msgid "Observed Firmware"
+msgstr "Micrologiciel observé"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:480
+msgid "Only Draft, Expired, or Failed commands can be dispatched."
+msgstr "Seules les commandes en brouillon, expirées ou en échec peuvent être envoyées."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:541
+msgid "Only UNCERTAIN commands can be reconciled."
+msgstr "Seules les commandes INCERTAINES peuvent être régularisées."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__outcome_code
+msgid "Outcome Code"
+msgstr "Code de résultat"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__outcome_detail
+msgid "Outcome Detail"
+msgstr "Détail du résultat"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:476
+msgid "P8-05: Command %s has an UNCERTAIN outcome; reconcile printer state before retrying."
+msgstr "P8-05 : la commande %s a un résultat INCERTAIN. Vérifiez l'état réel de l'imprimante avant de réessayer."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_fleet_iot.py:282
+msgid "P8-06: Camera snapshot capability is not VERIFIED SUPPORTED on printer %s."
+msgstr "P8-06 : la capture caméra n'est pas VÉRIFIÉE COMME SUPPORTÉE sur l'imprimante %s."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:213
+msgid "PRO-04 Malformed XML in %s."
+msgstr "PRO-04 : XML mal formé dans %s."
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_file_asset_form_pro04
+msgid "PRO-04 Mesh & Slicer Analysis"
+msgstr "Analyse maillage et découpage"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__pro04_risk_level
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_file_asset__pro04_risk_level
+msgid "PRO-04 Risk Alert"
+msgstr "Niveau de risque"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__pro04_risk_notes
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_file_asset__pro04_risk_notes
+msgid "PRO-04 Risk Analysis"
+msgstr "Détails du risque"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:59
+msgid "PRO-04 Security: Archive entry contains null byte."
+msgstr "PRO-04 Sécurité : l'entrée de l'archive contient un octet nul."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:66
+msgid "PRO-04 Security: Symlink entry blocked inside 3MF archive (\"%s\")."
+msgstr "PRO-04 Sécurité : lien symbolique bloqué dans l'archive 3MF (« %s »)."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:211
+msgid "PRO-04 XML Security blocked unsafe %s payload."
+msgstr "PRO-04 Sécurité XML : contenu %s dangereux bloqué."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:141
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:205
+msgid "PRO-04 XML Security blocked: DOCTYPE / ENTITY expansion is forbidden in %s."
+msgstr "PRO-04 Sécurité XML : DOCTYPE et expansion d'entités (ENTITY) sont interdits dans %s."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:247
+msgid "PRO-04 Zip-Bomb blocked: 3MF archive exceeds maximum compressed size."
+msgstr "PRO-04 Zip-Bomb bloquée : l'archive 3MF dépasse la taille compressée maximale."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:135
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:99
+msgid "PRO-04 Zip-Bomb blocked: abnormal compression ratio on \"%s\"."
+msgstr "PRO-04 Zip-Bomb bloquée : taux de compression anormal sur « %s »."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:284
+msgid "PRO-04 Zip-Bomb blocked: declared total uncompressed size (%s bytes) exceeds safe limit."
+msgstr "PRO-04 Zip-Bomb bloquée : la taille totale décompressée déclarée (%s octets) dépasse la limite de sécurité."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:80
+msgid "PRO-04 Zip-Bomb blocked: entry \"%(name)s\" declared size %(sz)s exceeds safe limit."
+msgstr "PRO-04 Zip-Bomb bloquée : la taille déclarée %(sz)s de l'entrée « %(name)s » dépasse la limite de sécurité."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:94
+msgid "PRO-04 Zip-Bomb blocked: entry \"%s\" uncompressed stream exceeds limit."
+msgstr "PRO-04 Zip-Bomb bloquée : le flux décompressé de l'entrée « %s » dépasse la limite."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:111
+msgid "PRO-04 Zip-Bomb blocked: model entry \"%(name)s\" declared size %(sz)s exceeds safe limit."
+msgstr "PRO-04 Zip-Bomb bloquée : la taille déclarée %(sz)s de l'entrée de modèle « %(name)s » dépasse la limite de sécurité."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:130
+msgid "PRO-04 Zip-Bomb blocked: model entry \"%s\" uncompressed stream exceeds limit."
+msgstr "PRO-04 Zip-Bomb bloquée : le flux décompressé de l'entrée de modèle « %s » dépasse la limite."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:280
+msgid "PRO-04 Zip-Bomb blocked: too many archive entries (%s)."
+msgstr "PRO-04 Zip-Bomb bloquée : trop d'entrées dans l'archive (%s)."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:63
+msgid "PRO-04 Zip-Slip blocked: drive-qualified path \"%s\"."
+msgstr "PRO-04 Zip-Slip bloquée : chemin avec lettre de lecteur « %s »."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:70
+msgid "PRO-04 Zip-Slip blocked: path traversal segment in \"%s\"."
+msgstr "PRO-04 Zip-Slip bloquée : segment de remontée de dossier dans « %s »."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:72
+msgid "PRO-04 Zip-Slip blocked: traversal sequence in \"%s\"."
+msgstr "PRO-04 Zip-Slip bloquée : séquence de remontée de dossier dans « %s »."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:61
+msgid "PRO-04 Zip-Slip blocked: unsafe archive path \"%s\"."
+msgstr "PRO-04 Zip-Slip bloquée : chemin d'archive dangereux « %s »."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:895
+msgid "PRO-04 parser supports .3mf, .gcode.3mf, and .stl files only."
+msgstr "L'analyseur PRO-04 accepte uniquement les fichiers .3mf, .gcode.3mf et .stl."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:582
+msgid "PRO-04: ASCII STL triangle count exceeds safety cap."
+msgstr "PRO-04 : le nombre de triangles du STL ASCII dépasse la limite de sécurité."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:533
+msgid "PRO-04: Binary STL triangle count (%s) exceeds safety cap."
+msgstr "PRO-04 : le nombre de triangles du STL binaire (%s) dépasse la limite de sécurité."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:560
+msgid "PRO-04: Invalid binary length or non-UTF8 STL file (%s)."
+msgstr "PRO-04 : longueur binaire invalide ou fichier STL non UTF-8 (%s)."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:571
+msgid "PRO-04: Non-finite coordinate in ASCII STL."
+msgstr "PRO-04 : coordonnée non finie dans le STL ASCII."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:544
+msgid "PRO-04: Non-finite coordinate in Binary STL."
+msgstr "PRO-04 : coordonnée non finie dans le STL binaire."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:517
+msgid "PRO-04: STL file exceeds maximum permitted size."
+msgstr "PRO-04 : le fichier STL dépasse la taille maximale autorisée."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:563
+msgid "PRO-04: Unrecognized STL header in \"%s\"."
+msgstr "PRO-04 : en-tête STL non reconnu dans « %s »."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_file_asset__pro04_parsed_at
+msgid "Parsed At"
+msgstr "Analysé le"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__parser_version
+msgid "Parser Version"
+msgstr "Version de l'analyseur"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__command_type__pause_job
+msgid "Pause Print"
+msgstr "Mettre l'impression en pause"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_telemetry_sync__normalized_status__paused
+msgid "Paused"
+msgstr "En pause"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__payload_hash
+msgid "Payload SHA-256"
+msgstr "SHA-256 des données reçues"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__plate_index
+msgid "Plate #"
+msgstr "Plateau n°"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_file_asset__pro04_plate_hint
+msgid "Plate Hint"
+msgstr "Plateau suggéré"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__plate_name
+msgid "Plate Name"
+msgstr "Nom du plateau"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_telemetry_sync__normalized_status__preparing
+msgid "Preparing"
+msgstr "En préparation"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__job_id
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__job_id
+msgid "Print Job"
+msgstr "Travail d'impression"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:452
+msgid "Print Job %s must be Design Approved / Queued before dispatch."
+msgstr "Le travail d'impression %s doit être approuvé (conception) ou en file d'attente avant l'envoi."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__progress
+msgid "Print Progress (%)"
+msgstr "Progression de l'impression (%)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_capability__printer_id
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__printer_id
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__printer_id
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__printer_id
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__printer_id
+msgid "Printer"
+msgstr "Imprimante"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:421
+msgid "Printer %s is in LAN Read-Only mode; remote control/upload commands are blocked."
+msgstr "L'imprimante %s est en mode LAN lecture seule : le contrôle à distance et le téléversement sont bloqués."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:412
+msgid "Printer %s is on Maintenance Hold or Fault state."
+msgstr "L'imprimante %s est en blocage maintenance ou en panne."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__printer_model_hint
+msgid "Printer Model Hint"
+msgstr "Modèle d'imprimante suggéré"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:96
+msgid "Printer credential secret must be at least 4 characters."
+msgstr "Le secret de l'imprimante doit contenir au moins 4 caractères."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_telemetry_sync__normalized_status__printing
+msgid "Printing"
+msgstr "En impression"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__progress_pct
+msgid "Progress (%)"
+msgstr "Progression (%)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__secret_encrypted_blob
+msgid "Protected Secret Blob"
+msgstr "Secret protégé (blob)"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:155
+msgid "Protected secret blob cannot be written directly."
+msgstr "Le secret protégé ne peut pas être écrit directement."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:113
+msgid "Provide a secret_input when registering a Bambu printer credential."
+msgstr "Renseignez secret_input lors de l'enregistrement d'un identifiant d'imprimante Bambu."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__queue_slot_id
+msgid "Queue Slot"
+msgstr "Emplacement de file"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,help:alter3d_bambu_iot.field_alter3d_printer__bambu_connection_mode
+msgid "R-19: Keep Bambu Studio + Handy working by default; LAN Developer Mode is strictly optional."
+msgstr "Bambu Studio + Handy reste le mode par défaut. Le mode LAN développeur est optionnel."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:417
+msgid "R-19: Printer %s is in Bambu Studio + Handy Monitor mode; remote LAN control/upload commands are blocked."
+msgstr "R-19 : l'imprimante %s est en mode Bambu Studio + suivi Handy : le contrôle LAN à distance et le téléversement sont bloqués."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:356
+msgid "RC-2: Direct assignment of command lifecycle or idempotency metadata is forbidden."
+msgstr "RC-2 : l'affectation directe du cycle de vie ou de l'idempotence d'une commande est interdite."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:374
+msgid "RC-2: Direct modification of Bambu command state, expiry, or idempotency metadata is forbidden."
+msgstr "RC-2 : la modification directe de l'état, de l'expiration ou de l'idempotence d'une commande Bambu est interdite."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:354
+msgid "RC-2: Supervised Bambu commands must be created in Draft state."
+msgstr "RC-2 : une commande Bambu supervisée doit être créée en brouillon."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:369
+msgid "RC-2: Unauthorized Bambu command state transition refused."
+msgstr "RC-2 : changement d'état de commande Bambu non autorisé, refusé."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:244
+msgid "RC-4 / D-TD-05: Filtering aggregates on protected printer secret fields is forbidden."
+msgstr "RC-4 / D-TD-05 : le filtrage d'agrégats sur les champs secrets de l'imprimante est interdit."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:240
+msgid "RC-4 / D-TD-05: Grouping or aggregating on protected printer secret fields is forbidden."
+msgstr "RC-4 / D-TD-05 : le regroupement ou l'agrégation sur les champs secrets de l'imprimante est interdit."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:197
+msgid "RC-4 / D-TD-05: Ordering by protected printer secret fields is forbidden."
+msgstr "RC-4 / D-TD-05 : le tri sur les champs secrets de l'imprimante est interdit."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:214
+msgid "RC-4 / D-TD-05: Protected printer secret material cannot be read over ORM/RPC."
+msgstr "RC-4 / D-TD-05 : les secrets protégés de l'imprimante ne peuvent pas être lus via ORM/RPC."
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:173
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:181
+#: code:addons/alter3d_bambu_iot/models/bambu_credential.py:185
+msgid "RC-4 / D-TD-05: Searching or filtering on protected printer secret fields is forbidden."
+msgstr "RC-4 / D-TD-05 : la recherche ou le filtrage sur les champs secrets de l'imprimante est interdit."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__direction__read
+msgid "READ"
+msgstr "LECTURE"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_studio_import__extraction_status__rejected
+msgid "REJECTED"
+msgstr "REJETÉ"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_bambu_command_form
+msgid "Reconcile Uncertain Outcome"
+msgstr "Régulariser le résultat incertain"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__remaining_minutes
+msgid "Remaining (min)"
+msgstr "Restant (min)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__eta
+msgid "Remaining Time / ETA"
+msgstr "Temps restant / fin estimée"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__cancel_job
+msgid "Remote Cancel Print"
+msgstr "Annulation d'impression à distance"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_remote_control_enabled
+msgid "Remote Control Opt-In (Developer Mode)"
+msgstr "Contrôle à distance activé (mode développeur)"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_telemetry_command.py:426
+msgid "Remote Control Opt-In must be explicitly enabled for LAN Developer Mode on %s."
+msgstr "Le contrôle à distance doit être activé explicitement pour le mode développeur LAN sur %s."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__pause_job
+msgid "Remote Pause Print"
+msgstr "Pause d'impression à distance"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__resume_job
+msgid "Remote Resume Print"
+msgstr "Reprise d'impression à distance"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__start_job
+msgid "Remote Start Print"
+msgstr "Démarrage d'impression à distance"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_capability__required_mode
+msgid "Required Connection Mode"
+msgstr "Mode de connexion requis"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,help:alter3d_bambu_iot.field_alter3d_printer__bambu_lan_ip
+msgid "Restricted to private LAN or loopback addresses to prevent SSRF."
+msgstr "Limité aux adresses de réseau local privé ou de bouclage, pour éviter les attaques SSRF."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__command_type__resume_job
+msgid "Resume Print"
+msgstr "Reprendre l'impression"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__rotated_by
+msgid "Rotated By"
+msgstr "Renouvelé par"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__rotation_version
+msgid "Rotation #"
+msgstr "Renouvellement n°"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__support_status__source_supported_unverified
+msgid "SOURCE-SUPPORTED — RUNTIME VERIFICATION REQUIRED"
+msgstr "SUPPORTÉ PAR LE CODE : VÉRIFICATION MATÉRIELLE REQUISE"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_studio_import__file_format__stl
+msgid "STL"
+msgstr "STL"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_studio_import__extraction_status__imported
+msgid "STUDIO_IMPORTED"
+msgstr "IMPORTÉ_DE_BAMBU_STUDIO"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_file_asset_form_pro04
+msgid "Safe Parse 3MF / STL (PRO-04)"
+msgstr "Analyser 3MF / STL"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_telemetry_sync__source_mode__simulation
+msgid "Safe Simulator"
+msgstr "Simulateur sécurisé"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_printer__bambu_connection_mode__simulation_safe
+msgid "Safe Synthetic Simulator (No Live Hardware)"
+msgstr "Simulateur de test (sans matériel réel)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__stream_descriptor
+msgid "Sanitized Stream / Hook Descriptor"
+msgstr "Descripteur de flux ou de lien (nettoyé)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_credential__secret_sha256
+msgid "Secret Digest"
+msgstr "Empreinte du secret"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__file_upload
+msgid "Sliced 3MF File Upload"
+msgstr "Téléversement d'un fichier 3MF tranché"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__file_asset_id
+msgid "Sliced File Asset"
+msgstr "Fichier tranché"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__studio_version
+msgid "Slicer Version"
+msgstr "Version du trancheur"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__source_mode
+msgid "Source Mode"
+msgstr "Mode source"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__source_sha256
+msgid "Source SHA-256"
+msgstr "SHA-256 source"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__command_type__start_job
+msgid "Start Print Job"
+msgstr "Démarrer le travail d'impression"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_command__state
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__state
+msgid "State"
+msgstr "État"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__monitoring_status
+msgid "Status Monitoring"
+msgstr "Suivi du statut"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_file_asset__bambu_import_ids
+msgid "Studio Parse History"
+msgstr "Historique des analyses Studio"
+
+#. module: alter3d_bambu_iot
+#. odoo-python
+#: code:addons/alter3d_bambu_iot/models/bambu_file_parser.py:747
+msgid "Studio import records are generated solely by the PRO-04 parser."
+msgstr "Les imports Studio sont générés uniquement par l'analyseur PRO-04."
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_command_ids
+msgid "Supervised Commands"
+msgstr "Commandes supervisées"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_printer_form_bambu_iot
+msgid "Sync Bambu Telemetry"
+msgstr "Synchroniser la télémétrie Bambu"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_printer__bambu_mqtt_port
+msgid "TLS MQTT Port"
+msgstr "Port MQTT TLS"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__capability_key__timelapse
+msgid "Timelapse Media Descriptor"
+msgstr "Descripteur de média timelapse"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_media__media_type__timelapse_video
+msgid "Timelapse Recording"
+msgstr "Enregistrement timelapse"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_file_asset__pro04_triangle_count
+msgid "Triangles"
+msgstr "Triangles"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_media__state__unavailable
+msgid "Unavailable"
+msgstr "Indisponible"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__state__uncertain
+msgid "Uncertain Outcome (Reconcile Required)"
+msgstr "Résultat incertain (à régulariser)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_telemetry_sync__normalized_status__unknown
+msgid "Unknown"
+msgstr "Inconnu"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__is_unmatched_external
+msgid "Unmatched External Print (D-TD-08)"
+msgstr "Impression externe non associée (D-TD-08)"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_command__command_type__upload_file
+msgid "Upload Sliced .3MF"
+msgstr "Téléverser un .3MF tranché"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__support_status__verified_supported
+msgid "VERIFIED SUPPORTED"
+msgstr "VÉRIFIÉ : SUPPORTÉ"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields.selection,name:alter3d_bambu_iot.selection__alter3d_bambu_capability__support_status__verified_unsupported
+msgid "VERIFIED UNSUPPORTED"
+msgstr "VÉRIFIÉ : NON SUPPORTÉ"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_studio_import__asset_id
+msgid "Vault Asset"
+msgstr "Fichier du coffre-fort"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_media__file_asset_id
+msgid "Vault File Asset"
+msgstr "Fichier du coffre-fort"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_telemetry_sync__subtask_name
+msgid "Vendor Subtask Label"
+msgstr "Libellé de sous-tâche fournisseur"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_capability__verified_at
+msgid "Verified At"
+msgstr "Vérifié le"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,field_description:alter3d_bambu_iot.field_alter3d_bambu_capability__verified_by
+msgid "Verified By"
+msgstr "Vérifié par"
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_printer_form_bambu_iot
+msgid "Verify"
+msgstr "Vérifier"
+
+#. module: alter3d_bambu_iot
+#: model:ir.model.fields,help:alter3d_bambu_iot.field_alter3d_bambu_credential__secret_input
+msgid "Write-only input immediately redacted into masked/protected storage."
+msgstr "Saisie en écriture seule, aussitôt masquée et stockée de façon protégée."
+
+#. module: alter3d_bambu_iot
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_printer_form_bambu_iot
+msgid "Sync Recent Print Jobs"
+msgstr "Synchroniser les travaux récents"
+
+#. module: alter3d_bambu_iot
+#: model:ir.ui.menu,name:alter3d_bambu_iot.menu_alter3d_bambu_studio_imports
+msgid "3MF / STL Parser"
+msgstr "Analyse 3MF / STL"
+
+#. module: alter3d_bambu_iot
+#: model:ir.actions.act_window,name:alter3d_bambu_iot.action_alter3d_bambu_studio_import
+#: model_terms:ir.ui.view,arch_db:alter3d_bambu_iot.view_alter3d_bambu_studio_import_list
+msgid "3MF / STL Imports"
+msgstr "Imports 3MF / STL"

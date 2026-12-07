@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.RubberSegment">
+        <div
+            t-ref="track"
+            role="radiogroup"
+            t-att-aria-label="props.ariaLabel || 'Segmented control'"
+            t-att-aria-disabled="props.disabled ? 'true' : undefined"
+            t-att-data-equal="props.equalSlots !== false ? '' : undefined"
+            t-att-data-draggable="(props.draggable !== false &amp;&amp; !props.disabled) ? '' : undefined"
+            t-att-class="rootClass"
+            t-att-style="rootStyle"
+            t-on-pointermove="onTrackPointerMove"
+            t-on-pointerup="onTrackPointerUp"
+            t-on-pointercancel="onTrackPointerCancel"
+            t-on-lostpointercapture="onTrackPointerCancel"
+        >
+            <t t-foreach="normalizedItems" t-as="seg" t-key="seg.value">
+                <button
+                    type="button"
+                    role="radio"
+                    t-att-data-testid="'rubber-seg-' + seg.value"
+                    t-att-aria-checked="seg_index === activeIndex ? 'true' : 'false'"
+                    t-att-tabindex="seg_index === activeIndex ? '0' : '-1'"
+                    t-att-disabled="props.disabled"
+                    class="rubber-segment__item"
+                    t-on-pointerdown="(ev) => this.onItemPointerDown(seg_index, ev)"
+                    t-on-click="(ev) => this.onItemClick(seg_index, ev)"
+                    t-on-keydown="onItemKeyDown"
+                    t-esc="seg.label"
+                />
+            </t>
+            <div t-ref="thumb" class="rubber-segment__thumb" aria-hidden="true">
+                <t t-foreach="normalizedItems" t-as="segCopy" t-key="'copy_' + segCopy.value">
+                    <span class="rubber-segment__item rubber-segment__copy" t-esc="segCopy.label"/>
+                </t>
+            </div>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Activate Algerian Dinar (DZD) for synthetic companies -->
+        <record id="base.DZD" model="res.currency">
+            <field name="active" eval="True"/>
+        </record>
+
+        <!-- Primary Company Brand Defaults (Alter 3D Print) -->
+        <record id="base.main_company" model="res.company">
+            <field name="name">Alter 3D Print</field>
+            <field name="website">https://alter3dprint.com</field>
+            <field name="email">contact@alter3dprint.com</field>
+            <field name="logo" type="base64" file="alter3d_core/static/brand/company_logo.png"/>
+            <field name="alter3d_brand_slogan">A different way to make it.</field>
+            <field name="alter3d_brand_slogan_fr">Vous l’imaginez. On le fabrique.</field>
+        </record>
+
+        <!-- Synthetic Company A (NO real customer or company fiscal data) -->
+        <record id="company_alter_3d_print_synthetic" model="res.company">
+            <field name="name">Alter 3D Print (Synthetic)</field>
+            <field name="currency_id" ref="base.DZD"/>
+            <field name="country_id" ref="base.dz"/>
+            <field name="website">https://alter3dprint.com</field>
+            <field name="email">contact@alter3dprint.com</field>
+            <field name="logo" type="base64" file="alter3d_core/static/brand/company_logo.png"/>
+            <field name="alter3d_brand_slogan">A different way to make it.</field>
+            <field name="alter3d_brand_slogan_fr">Vous l’imaginez. On le fabrique.</field>
+        </record>
+
+        <!-- Synthetic Company B (NO real customer or company fiscal data) -->
+        <record id="company_alter_candle_synthetic" model="res.company">
+            <field name="name">Alter Candle (Synthetic)</field>
+            <field name="currency_id" ref="base.DZD"/>
+            <field name="country_id" ref="base.dz"/>
+            <field name="alter3d_is_candle_company" eval="True"/>
+        </record>
+
+        <!-- Link synthetic companies to bootstrap users for isolated local verification -->
+        <record id="base.user_root" model="res.users">
+            <field name="company_ids" eval="[Command.link(ref('company_alter_3d_print_synthetic')), Command.link(ref('company_alter_candle_synthetic'))]"/>
+        </record>
+
+        <record id="base.user_admin" model="res.users">
+            <field name="company_id" ref="company_alter_3d_print_synthetic"/>
+            <field name="company_ids" eval="[Command.link(ref('company_alter_3d_print_synthetic')), Command.link(ref('company_alter_candle_synthetic'))]"/>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,9 @@
+[Unit]
+Description=Run the ALTER3D nightly database and filestore backup
+
+[Timer]
+OnCalendar=*-*-* 02:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

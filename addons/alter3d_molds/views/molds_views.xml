@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Master Positive Bucks (P9-01 & PRO-06) -->
+        <record id="view_alter3d_mold_master_list" model="ir.ui.view">
+            <field name="name">alter3d.mold.master.list</field>
+            <field name="model">alter3d.mold.master</field>
+            <field name="arch" type="xml">
+                <list string="Master Positive Bucks">
+                    <field name="image_128" string="Photo" widget="alter_hover_preview"/>
+                    <field name="code"/>
+                    <field name="name"/>
+                    <field name="mold_family" string="Mold Type"/>
+                    <field name="master_method" optional="show"/>
+                    <field name="draft_angle_deg" optional="hide"/>
+                    <field name="vent_holes_count" optional="hide"/>
+                    <field name="is_food_contact" optional="hide"/>
+                    <field name="ip_ownership" string="Mold Usage" optional="show"/>
+                    <field name="actual_pulls_count"/>
+                    <field name="state" widget="badge"/>
+                    <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_mold_master_form" model="ir.ui.view">
+            <field name="name">alter3d.mold.master.form</field>
+            <field name="model">alter3d.mold.master</field>
+            <field name="arch" type="xml">
+                <form string="Master Positive Buck">
+                    <header>
+                        <button name="action_create_master_print_job" string="Create Master Print Job" type="object" class="btn-secondary" invisible="print_job_id"/>
+                        <button name="action_mark_ready" string="Verify &amp; Mark Ready" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                        <button name="action_retire" string="Retire Master" type="object" class="btn-secondary" invisible="state == 'retired'"/>
+                        <field name="state" widget="statusbar" statusbar_visible="draft,ready,retired"/>
+                    </header>
+                    <sheet>
+                        <field name="image_1920" widget="image" class="oe_avatar"/>
+                        <div class="oe_title">
+                            <h1><field name="code" readonly="1"/></h1>
+                            <h2><field name="name"/></h2>
+                        </div>
+                        <group>
+                            <group string="Mold Engineering">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="mold_family"/>
+                                <field name="master_method"/>
+                                <field name="draft_angle_deg"/>
+                                <field name="vent_holes_count"/>
+                                <field name="vent_diameter_mm"/>
+                                <field name="cavity_count"/>
+                                <field name="cavity_spacing_mm"/>
+                                <field name="shrinkage_pct"/>
+                            </group>
+                            <group string="IP Ownership &amp; Compliance">
+                                <field name="is_food_contact"/>
+                                <field name="food_grade_cert_ref"/>
+                                <field name="ip_ownership"/>
+                                <field name="exclusive_partner_id" invisible="ip_ownership != 'client_exclusive'"/>
+                                <field name="is_reusable"/>
+                                <field name="estimated_life_pulls"/>
+                                <field name="actual_pulls_count"/>
+                                <field name="design_asset_id"/>
+                                <field name="design_version_id"/>
+                                <field name="design_sha256"/>
+                                <field name="print_job_id"/>
+                            </group>
+                        </group>
+                        <group string="Master Tooling Costing" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager">
+                            <field name="manual_tooling_cost_dzd"/>
+                            <field name="master_creation_cost_dzd"/>
+                            <field name="amortized_cost_per_pull_dzd"/>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_mold_master" model="ir.actions.act_window">
+            <field name="name">Master Positive Bucks</field>
+            <field name="res_model">alter3d.mold.master</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- Reusable Mold Tooling Units (P9-04 & Phase 11 Contract) -->
+        <record id="view_alter3d_mold_tooling_list" model="ir.ui.view">
+            <field name="name">alter3d.mold.tooling.list</field>
+            <field name="model">alter3d.mold.tooling</field>
+            <field name="arch" type="xml">
+                <list string="Reusable Mold Tooling">
+                    <field name="image_128" string="Photo" widget="alter_hover_preview"/>
+                    <field name="code"/>
+                    <field name="name"/>
+                    <field name="mold_family" string="Mold Type"/>
+                    <field name="is_food_contact" optional="hide"/>
+                    <field name="ip_ownership" string="Mold Usage" optional="show"/>
+                    <field name="cycle_count"/>
+                    <field name="max_cycles"/>
+                    <field name="state" widget="badge"/>
+                    <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_mold_tooling_form" model="ir.ui.view">
+            <field name="name">alter3d.mold.tooling.form</field>
+            <field name="model">alter3d.mold.tooling</field>
+            <field name="arch" type="xml">
+                <form string="Reusable Mold Tooling Unit">
+                    <header>
+                        <button name="action_set_maintenance" string="Maintenance" type="object" class="btn-secondary" invisible="state in ('maintenance', 'retired')"/>
+                        <button name="action_restore_ready" string="Restore Ready" type="object" class="btn-primary" invisible="state != 'maintenance'"/>
+                        <button name="action_retire" string="Retire Tooling" type="object" class="btn-secondary" invisible="state == 'retired'"/>
+                        <field name="state" widget="statusbar" statusbar_visible="ready,in_use,maintenance,retired"/>
+                    </header>
+                    <sheet>
+                        <field name="image_1920" widget="image" class="oe_avatar"/>
+                        <div class="oe_title">
+                            <h1><field name="code" readonly="1"/></h1>
+                            <h2><field name="name"/></h2>
+                        </div>
+                        <group>
+                            <group string="Tooling Specification">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="mold_family"/>
+                                <field name="master_id"/>
+                                <field name="source_mold_job_id"/>
+                                <field name="product_id"/>
+                                <field name="shore_hardness_a"/>
+                            </group>
+                            <group string="Compliance, IP &amp; Cycle Counter">
+                                <field name="is_food_contact"/>
+                                <field name="food_grade_cert_ref"/>
+                                <field name="ip_ownership"/>
+                                <field name="exclusive_partner_id" invisible="ip_ownership != 'client_exclusive'"/>
+                                <field name="cycle_count"/>
+                                <field name="max_cycles"/>
+                            </group>
+                        </group>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_mold_tooling" model="ir.actions.act_window">
+            <field name="name">Reusable Mold Tooling</field>
+            <field name="res_model">alter3d.mold.tooling</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- Mold Production Jobs (P9-01..P9-05) -->
+        <record id="view_alter3d_mold_job_list" model="ir.ui.view">
+            <field name="name">alter3d.mold.job.list</field>
+            <field name="model">alter3d.mold.job</field>
+            <field name="arch" type="xml">
+                <list string="Mold Casting &amp; Thermoforming Jobs">
+                    <field name="image_128" string="Photo" widget="alter_hover_preview"/>
+                    <field name="name" string="Mold No."/>
+                    <field name="mold_family" string="Mold Type"/>
+                    <field name="is_food_contact" optional="hide"/>
+                    <field name="ip_ownership" string="Mold Usage" optional="hide"/>
+                    <field name="molds_planned_qty"/>
+                    <field name="molds_produced_qty"/>
+                    <field name="waste_scrap_grams" optional="hide"/>
+                    <field name="deposit_gate_satisfied" optional="show"/>
+                    <field name="state" widget="badge"/>
+                    <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="view_alter3d_mold_job_form" model="ir.ui.view">
+            <field name="name">alter3d.mold.job.form</field>
+            <field name="model">alter3d.mold.job</field>
+            <field name="arch" type="xml">
+                <form string="Mold Engineering &amp; Casting Job">
+                    <header>
+                        <button name="action_lock_master_and_deposit" string="Lock Master &amp; Deposit Gate" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                        <button name="action_pour_or_form" string="Pour Silicone / Thermoform" type="object" class="btn-primary" invisible="state != 'master_ready'"/>
+                        <button name="action_mark_curing" string="Start Curing" type="object" class="btn-secondary" invisible="state != 'in_production'"/>
+                        <button name="action_demold_qc" string="Demold &amp; QC" type="object" class="btn-primary" invisible="state not in ('in_production', 'curing')"/>
+                        <button name="action_complete_mold_job" string="Complete &amp; Receive Stock" type="object" class="btn-primary" invisible="state != 'qc_pending'"/>
+                        <button name="action_cancel" string="Cancel" type="object" class="btn-secondary" invisible="state in ('completed', 'cancelled')"/>
+                        <field name="state" widget="statusbar" statusbar_visible="draft,master_ready,in_production,curing,qc_pending,completed"/>
+                    </header>
+                    <sheet>
+                        <field name="image_1920" widget="image" class="oe_avatar"/>
+                        <div class="oe_title">
+                            <h1><field name="name" readonly="1"/></h1>
+                        </div>
+                        <group>
+                            <group string="Mold Family &amp; Master">
+                                <field name="company_id" groups="base.group_multi_company"/>
+                                <field name="mold_family"/>
+                                <field name="is_commercial"/>
+                                <field name="internal_purpose" invisible="is_commercial"/>
+                                <field name="is_food_contact"/>
+                                <field name="master_id"/>
+                                <field name="print_job_id"/>
+                                <field name="ip_ownership"/>
+                                <field name="master_cost_policy"/>
+                                <field name="amortize_over_molds"/>
+                            </group>
+                            <group string="Mold Specifications">
+                                <field name="thermo_sheet_polymer" invisible="mold_family != 'thermoformed_plastic'"/>
+                                <field name="thermo_sheet_thickness_mm" invisible="mold_family != 'thermoformed_plastic'"/>
+                                <field name="thermo_temp_c" invisible="mold_family != 'thermoformed_plastic'"/>
+                                <field name="silicone_shore_hardness_a" invisible="mold_family not in ('platinum_silicone', 'tin_silicone', 'composite_mother_mold')"/>
+                                <field name="frp_shell_layers" invisible="mold_family != 'composite_mother_mold'"/>
+                                <field name="pc_tooling_alloy" invisible="mold_family != 'rigid_clamshell_pc'"/>
+                                <field name="clamshell_halves" invisible="mold_family != 'rigid_clamshell_pc'"/>
+                            </group>
+                        </group>
+                        <group string="Commercial &amp; Deposit" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_partner,alter3d_security.group_alter3d_reporting">
+                            <group>
+                                <field name="partner_id"/>
+                                <field name="sale_order_id"/>
+                                <field name="sale_line_id"/>
+                                <field name="selling_price_dzd"/>
+                            </group>
+                            <group>
+                                <field name="deposit_required_pct"/>
+                                <field name="verified_deposit_amount_dzd"/>
+                                <field name="deposit_pct_paid"/>
+                                <field name="deposit_gate_satisfied"/>
+                                <field name="deposit_override_by"/>
+                                <field name="deposit_override_at"/>
+                                <field name="deposit_override_reason"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Materials &amp; Output" name="materials">
+                                <group>
+                                    <group string="Primary Silicone / Sheet">
+                                        <field name="warehouse_id"/>
+                                        <field name="primary_material_product_id"/>
+                                        <field name="primary_material_lot_id"/>
+                                        <field name="planned_primary_grams"/>
+                                        <field name="actual_primary_grams"/>
+                                        <field name="waste_scrap_grams"/>
+                                    </group>
+                                    <group string="Secondary FRP &amp; Finished Mold">
+                                        <field name="secondary_material_product_id"/>
+                                        <field name="secondary_material_lot_id"/>
+                                        <field name="planned_secondary_grams"/>
+                                        <field name="actual_secondary_grams"/>
+                                        <field name="finished_mold_product_id"/>
+                                        <field name="molds_planned_qty"/>
+                                        <field name="molds_produced_qty"/>
+                                        <field name="molds_scrapped_qty"/>
+                                        <field name="create_reusable_tooling"/>
+                                        <field name="tooling_id"/>
+                                    </group>
+                                </group>
+                                <field name="notes"/>
+                            </page>
+                            <page string="Material &amp; Waste Log" name="consumption">
+                                <field name="consumption_ids" readonly="1">
+                                    <list string="Consumption Events">
+                                        <field name="name"/>
+                                        <field name="material_role"/>
+                                        <field name="product_id"/>
+                                        <field name="lot_id"/>
+                                        <field name="quantity_grams"/>
+                                        <field name="is_waste"/>
+                                        <field name="reason"/>
+                                        <field name="stock_picking_id"/>
+                                        <field name="recorded_at"/>
+                                    </list>
+                                </field>
+                            </page>
+                            <page string="Mold Costing &amp; Margin" name="costing" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager">
+                                <group>
+                                    <group string="Cost Breakdown (DA)">
+                                        <field name="labor_hours"/>
+                                        <field name="labor_rate_per_hr"/>
+                                        <field name="master_cost_absorbed_dzd"/>
+                                        <field name="material_cost_dzd"/>
+                                        <field name="waste_scrap_cost_dzd"/>
+                                        <field name="frp_shell_cost_dzd"/>
+                                        <field name="labor_cost_dzd"/>
+                                        <field name="postproc_cost_dzd"/>
+                                        <field name="packaging_cost_dzd"/>
+                                        <field name="other_costs_dzd"/>
+                                    </group>
+                                    <group string="Total &amp; Margin">
+                                        <field name="total_production_cost_dzd"/>
+                                        <field name="incremental_unit_cost_dzd"/>
+                                        <field name="margin_dzd"/>
+                                        <field name="margin_pct"/>
+                                        <field name="approved_by"/>
+                                        <field name="approved_at"/>
+                                        <field name="completed_at"/>
+                                    </group>
+                                </group>
+                            </page>
+                        </notebook>
+                    </sheet>
+                    <chatter/>
+                </form>
+            </field>
+        </record>
+
+        <record id="action_alter3d_mold_job" model="ir.actions.act_window">
+            <field name="name">Mold Casting &amp; Thermoforming Jobs</field>
+            <field name="res_model">alter3d.mold.job</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+        <!-- Consumption & Waste Event Log -->
+        <record id="view_alter3d_mold_consumption_list" model="ir.ui.view">
+            <field name="name">alter3d.mold.consumption.list</field>
+            <field name="model">alter3d.mold.consumption</field>
+            <field name="arch" type="xml">
+                <list string="Mold Consumption &amp; Scrap Events">
+                    <field name="name"/>
+                    <field name="mold_job_id"/>
+                    <field name="material_role"/>
+                    <field name="product_id"/>
+                    <field name="lot_id" optional="hide"/>
+                    <field name="quantity_grams"/>
+                    <field name="is_waste"/>
+                    <field name="reason" optional="show"/>
+                    <field name="stock_picking_id" optional="hide"/>
+                    <field name="recorded_at" optional="show"/>
+                    <field name="cost_snapshot_dzd" optional="hide" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                    <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                </list>
+            </field>
+        </record>
+
+        <record id="action_alter3d_mold_consumption" model="ir.actions.act_window">
+            <field name="name">Material &amp; Waste Scrap Log</field>
+            <field name="res_model">alter3d.mold.consumption</field>
+            <field name="view_mode">list</field>
+        </record>
+
+        <!-- Top-Level Menu -->
+        <menuitem id="menu_alter3d_molds_root" name="ALTER3D Molds" sequence="48" web_icon="alter3d_molds,static/description/icon.svg"/>
+        <menuitem id="menu_alter3d_mold_jobs" name="Mold Casting &amp; Forming" parent="menu_alter3d_molds_root" action="action_alter3d_mold_job" sequence="10"/>
+        <menuitem id="menu_alter3d_mold_masters" name="Master Positive Bucks" parent="menu_alter3d_molds_root" action="action_alter3d_mold_master" sequence="20"/>
+        <menuitem id="menu_alter3d_mold_tooling" name="Reusable Mold Tooling" parent="menu_alter3d_molds_root" action="action_alter3d_mold_tooling" sequence="30"/>
+        <menuitem id="menu_alter3d_mold_consumption" name="Material &amp; Waste Log" parent="menu_alter3d_molds_root" action="action_alter3d_mold_consumption" sequence="40"/>
+    </data>
+</odoo>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_alter3d_candle_batch_list" model="ir.ui.view">
+        <field name="name">alter3d.candle.batch.list</field>
+        <field name="model">alter3d.candle.batch</field>
+        <field name="arch" type="xml">
+            <list string="Candle Batches" decoration-muted="state == 'cancelled'" decoration-success="state == 'ready'" decoration-info="state == 'curing'">
+                <field name="name"/>
+                <field name="product_id"/>
+                <field name="qty"/>
+                <field name="fragrance_pct" optional="show"/>
+                <field name="wick_size" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="cure_remaining_hours" optional="show"/>
+                <field name="state" widget="badge"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_candle_batch_form" model="ir.ui.view">
+        <field name="name">alter3d.candle.batch.form</field>
+        <field name="model">alter3d.candle.batch</field>
+        <field name="arch" type="xml">
+            <form string="Candle Batch">
+                <header>
+                    <button name="action_confirm" type="object" string="Confirm Batch" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_produce" type="object" string="Pour / Produce" class="btn-primary" invisible="state != 'confirmed'"/>
+                    <button name="action_mark_ready" type="object" string="Mark Ready (after cure)" class="btn-primary" invisible="state != 'curing'"/>
+                    <button name="action_cancel" type="object" string="Cancel" invisible="state not in ('draft','confirmed')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,confirmed,curing,ready"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name" readonly="1"/></h1></div>
+                    <group>
+                        <group string="Recipe">
+                            <field name="company_id" options="{'no_create': True}"/>
+                            <field name="product_id"/>
+                            <field name="bom_id"/>
+                            <field name="qty"/>
+                            <field name="wick_size"/>
+                            <field name="cure_hours"/>
+                            <field name="cure_remaining_hours"/>
+                        </group>
+                        <group string="Loads (max 12% fragrance)">
+                            <field name="wax_product_id"/>
+                            <field name="wax_qty"/>
+                            <field name="fragrance_product_id"/>
+                            <field name="fragrance_qty"/>
+                            <field name="fragrance_pct"/>
+                            <field name="wick_product_id"/>
+                            <field name="jar_product_id"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Tooling">
+                            <field name="mold_id"/>
+                            <field name="mold_pours"/>
+                        </group>
+                        <group string="Waste &amp; Pricing">
+                            <field name="waste_wax_qty"/>
+                            <field name="waste_fragrance_qty"/>
+                            <field name="cure_scrap_qty"/>
+                            <field name="good_qty"/>
+                            <field name="unit_sale_price_dzd"/>
+                            <field name="revenue_dzd"/>
+                        </group>
+                    </group>
+                    <group string="Cost Snapshot &amp; Margin (Owner / Manager / Finance)" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_finance">
+                        <field name="component_cost_dzd"/>
+                        <field name="waste_cost_dzd"/>
+                        <field name="total_cost_dzd"/>
+                        <field name="unit_cost_dzd"/>
+                        <field name="margin_dzd"/>
+                        <field name="margin_pct"/>
+                    </group>
+                    <notebook>
+                        <page string="Traceability" name="trace">
+                            <group>
+                                <field name="mo_id"/>
+                                <field name="lot_id"/>
+                                <field name="produced_at"/>
+                                <field name="cure_ready_at"/>
+                                <field name="ready_at"/>
+                            </group>
+                            <field name="trace_ids">
+                                <list>
+                                    <field name="role"/>
+                                    <field name="product_id"/>
+                                    <field name="lot_id"/>
+                                    <field name="qty"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Note" name="note">
+                            <field name="note"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alter3d_company_candles_form" model="ir.ui.view">
+        <field name="name">alter3d.candles.company.form</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="Candle Make-to-Stock" groups="alter3d_candles.group_alter3d_candle_ui_enabled">
+                    <field name="alter3d_candles_enabled"/>
+                    <field name="alter3d_candles_enabled_by"/>
+                    <field name="alter3d_candles_enabled_at"/>
+                    <button name="action_alter3d_enable_candles" type="object" string="Activate Candle MTS Batches" class="btn-primary" invisible="alter3d_candles_enabled"/>
+                    <button name="action_alter3d_disable_candles" type="object" string="Deactivate" invisible="not alter3d_candles_enabled"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_alter3d_candle_batch" model="ir.actions.act_window">
+        <field name="name">Candle Batches</field>
+        <field name="res_model">alter3d.candle.batch</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem
+        id="menu_alter3d_candles_root"
+        name="Layl — Candle Atelier"
+        sequence="59"
+        web_icon="alter3d_candles,static/description/icon.svg"
+        action="action_alter3d_candle_batch"
+        groups="alter3d_candles.group_alter3d_candle_ui_enabled"/>
+    <menuitem
+        id="menu_alter3d_candle_batches"
+        name="Candle Batches"
+        parent="menu_alter3d_candles_root"
+        action="action_alter3d_candle_batch"
+        sequence="10"
+        groups="alter3d_candles.group_alter3d_candle_ui_enabled"/>
+    <!-- Enforce exact Command.set replacement on DB upgrade (Layl strictly ON HOLD) -->
+    <record id="menu_alter3d_candles_root" model="ir.ui.menu">
+        <field name="group_ids" eval="[Command.set([ref('alter3d_candles.group_alter3d_candle_ui_enabled')])]"/>
+    </record>
+    <record id="menu_alter3d_candle_batches" model="ir.ui.menu">
+        <field name="group_ids" eval="[Command.set([ref('alter3d_candles.group_alter3d_candle_ui_enabled')])]"/>
+    </record>
+</odoo>

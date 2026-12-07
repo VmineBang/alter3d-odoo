@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.LatticeLoader">
+        <span
+            role="status"
+            t-att-class="rootClass"
+            t-att-data-status="statusVal"
+            t-att-data-shape="props.shape || 'round'"
+            t-att-style="rootStyle"
+        >
+            <span class="lattice-loader__grid" aria-hidden="true">
+                <span class="lattice-loader__layer lattice-loader__run">
+                    <t t-foreach="cellItems" t-as="cell" t-key="cell.key">
+                        <span
+                            class="lattice-loader__cell"
+                            t-att-data-hole="cell.isHole ? '' : undefined"
+                            t-att-style="cell.delayStyle"
+                        />
+                    </t>
+                </span>
+                <span class="lattice-loader__layer lattice-loader__mark">
+                    <t t-foreach="cellItems" t-as="mcell" t-key="'m_' + mcell.key">
+                        <span
+                            class="lattice-loader__cell"
+                            t-att-data-on="mcell.isMarkOn ? '' : undefined"
+                        />
+                    </t>
+                </span>
+            </span>
+            <span class="lattice-loader__label" aria-hidden="true">
+                <span class="lattice-loader__text" t-att-data-active="statusVal === 'working' ? '' : undefined" t-esc="props.label || 'Syncing'"/>
+                <span class="lattice-loader__text" t-att-data-active="statusVal === 'done' ? '' : undefined" t-esc="props.doneLabel || 'Synced'"/>
+                <span class="lattice-loader__text" t-att-data-active="statusVal === 'error' ? '' : undefined" t-esc="props.errorLabel || 'Failed'"/>
+            </span>
+            <span t-if="props.showTimer !== false" t-ref="timer" class="lattice-loader__timer" aria-hidden="true" t-esc="state.timerText"/>
+            <span class="lattice-loader__sr" t-esc="announceText"/>
+        </span>
+    </t>
+</templates>

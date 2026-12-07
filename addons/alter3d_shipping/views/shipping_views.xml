@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Shipments List, Form & Search (P12-01..P12-07 & R-20) -->
+    <record id="view_alter3d_shipment_list" model="ir.ui.view">
+        <field name="name">alter3d.shipment.list</field>
+        <field name="model">alter3d.shipment</field>
+        <field name="arch" type="xml">
+            <list string="Courier Shipments" decoration-success="state == 'delivered'" decoration-warning="state == 'booking_unknown' or cod_reconciliation_state == 'mismatch_hold'" decoration-danger="state == 'returned'" decoration-muted="state == 'cancelled'">
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="courier_code" optional="show"/>
+                <field name="delivery_type" optional="show"/>
+                <field name="wilaya_id"/>
+                <field name="commune_id" optional="hide"/>
+                <field name="partner_id"/>
+                <field name="tracking_number"/>
+                <field name="bordereau_badge_label" widget="badge" optional="show" decoration-success="has_bordereau" decoration-warning="state == 'booking_unknown'" decoration-danger="label_state == 'official_missing'"/>
+                <field name="has_bordereau" column_invisible="True"/>
+                <field name="label_state" column_invisible="True"/>
+                <field name="shipping_fee_dzd" sum="Shipping Fees" optional="show"/>
+                <field name="cod_expected_dzd" sum="COD Expected"/>
+                <field name="cod_amount_match_state" widget="badge" optional="hide" decoration-success="cod_amount_match_state in ('paid_upfront', 'exact_match')" decoration-danger="cod_amount_match_state == 'mismatch'" decoration-info="cod_amount_match_state == 'pending'"/>
+                <field name="cod_reconciliation_state" widget="badge" optional="hide" decoration-success="cod_reconciliation_state in ('reconciled', 'retour_settled')" decoration-danger="cod_reconciliation_state == 'mismatch_hold'" decoration-info="cod_reconciliation_state == 'pending_collection'"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="state" widget="badge" decoration-info="state in ('draft', 'booked', 'in_transit', 'at_stop_desk')" decoration-warning="state == 'booking_unknown'" decoration-success="state == 'delivered'" decoration-danger="state == 'returned'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_shipment_form" model="ir.ui.view">
+        <field name="name">alter3d.shipment.form</field>
+        <field name="model">alter3d.shipment</field>
+        <field name="arch" type="xml">
+            <form string="Courier Shipment &amp; Bordereau">
+                <header>
+                    <button name="action_book_shipment" string="Book &amp; Generate Bordereau" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_retry_booking" string="Retry Booking" type="object" class="btn-warning" invisible="state != 'booking_unknown'"/>
+                    <button name="action_retry_official_bordereau" string="Récupérer le bordereau" type="object" class="btn-warning" invisible="label_state != 'official_missing'"/>
+                    <button name="action_open_manual_tracking_wizard" string="Manual Tracking" type="object" class="btn-secondary" invisible="state not in ('draft', 'booking_unknown')"/>
+                    <button name="action_sync_tracking" string="Sync Courier Tracking" type="object" class="btn-primary" invisible="state not in ('booked', 'in_transit', 'at_stop_desk')"/>
+                    <button name="action_open_cod_reconcile_wizard" string="Reconcile COD" type="object" class="btn-secondary" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance" invisible="state in ('draft', 'booking_unknown', 'cancelled') or not is_cod"/>
+                    <button name="action_adjust_cod_or_retour_fee" string="1-Click Approve Fee / Mismatch" type="object" class="btn-warning" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance" invisible="cod_reconciliation_state != 'mismatch_hold' and state != 'returned'"/>
+                    <button name="action_cancel_shipment" string="Cancel" type="object" class="btn-secondary" invisible="state not in ('draft', 'booking_unknown', 'booked')"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,booked,in_transit,at_stop_desk,delivered"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                        <div>
+                            <field name="bordereau_badge_label" widget="badge" decoration-success="has_bordereau" decoration-warning="state == 'booking_unknown'" decoration-danger="label_state == 'official_missing'"/>
+                            <field name="has_bordereau" invisible="1"/>
+                            <field name="label_state" invisible="1"/>
+                        </div>
+                    </div>
+                    <group>
+                        <group string="Courier &amp; Linked Order">
+                            <field name="company_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="courier_account_id" readonly="state != 'draft'"/>
+                            <field name="courier_code" readonly="1"/>
+                            <field name="transport_mode" readonly="1"/>
+                            <field name="sale_order_id" readonly="state != 'draft'"/>
+                            <field name="print_job_id" readonly="state != 'draft'"/>
+                            <field name="external_order_ref" readonly="state != 'draft'"/>
+                        </group>
+                        <group string="Destination (58 Wilayas — Home vs Stop-Desk)">
+                            <field name="partner_id" readonly="state != 'draft'"/>
+                            <field name="recipient_name" readonly="state != 'draft'"/>
+                            <field name="recipient_phone" readonly="state != 'draft'"/>
+                            <field name="delivery_type" widget="radio" readonly="state != 'draft'"/>
+                            <field name="wilaya_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="commune_id" readonly="state != 'draft'" options="{'no_create': True}"/>
+                            <field name="stop_desk_code" readonly="state != 'draft'" invisible="delivery_type != 'stop_desk'"/>
+                            <field name="street_address" readonly="state != 'draft'" invisible="delivery_type != 'home'"/>
+                            <field name="package_description" readonly="state != 'draft'"/>
+                            <field name="weight_kg" readonly="state != 'draft'"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="COD &amp; Shipping Amounts" name="cod_amounts">
+                            <group>
+                                <group string="Customer Billing (§32.2)">
+                                    <field name="currency_id" invisible="1"/>
+                                    <field name="is_cod" readonly="state != 'draft'"/>
+                                    <field name="order_product_amount_dzd" readonly="state != 'draft'"/>
+                                    <field name="shipping_fee_dzd" readonly="state != 'draft'"/>
+                                    <field name="cod_expected_dzd" readonly="state != 'draft'"/>
+                                    <field name="estimated_cod_fee_dzd" readonly="state != 'draft'"/>
+                                    <field name="estimated_retour_fee_dzd" readonly="state != 'draft'"/>
+                                </group>
+                                <group string="COD Settlement">
+                                    <field name="cod_reconciliation_state" widget="badge"/>
+                                    <field name="cod_amount_match_state" widget="badge" decoration-success="cod_amount_match_state in ('paid_upfront', 'exact_match')" decoration-danger="cod_amount_match_state == 'mismatch'" decoration-info="cod_amount_match_state == 'pending'"/>
+                                    <field name="cod_sale_payment_id" readonly="1"/>
+                                    <field name="cod_payout_ref"/>
+                                    <field name="cod_collected_dzd"/>
+                                    <field name="courier_fee_deducted_dzd"/>
+                                    <field name="cod_fee_deducted_dzd"/>
+                                    <field name="retour_fee_applied_dzd"/>
+                                    <field name="cod_net_received_dzd"/>
+                                    <field name="cod_variance_dzd"/>
+                                    <field name="cod_adjustment_note"/>
+                                    <field name="cod_adjusted_by"/>
+                                    <field name="cod_adjusted_at"/>
+                                    <field name="cod_settlement_move_id" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"/>
+                                </group>
+                            </group>
+                            <group string="Internal Cost Impact (Owner / Finance / Manager)" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager">
+                                <field name="internal_packaging_cost_dzd" readonly="state != 'draft'" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                                <field name="net_shipping_impact_dzd" groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"/>
+                            </group>
+                        </page>
+
+                        <page string="Bordereau, Idempotency &amp; Tracking" name="tracking_events">
+                            <group>
+                                <group string="Bordereau &amp; Tracking">
+                                    <field name="tracking_number"/>
+                                    <field name="tracking_source"/>
+                                    <field name="idempotency_key"/>
+                                    <field name="booking_generation"/>
+                                    <field name="bordereau_attachment_id"/>
+                                    <field name="bordereau_sha256"/>
+                                    <field name="booked_by"/>
+                                    <field name="booked_at"/>
+                                    <field name="last_error_redacted"/>
+                                </group>
+                                <group string="Delivery &amp; Reminder Status (§33)">
+                                    <field name="delivered_at"/>
+                                    <field name="returned_at"/>
+                                    <field name="undelivered_days_logged"/>
+                                    <field name="stop_undelivered_reminders"/>
+                                    <field name="simulation_fault_mode" readonly="state != 'draft'" invisible="transport_mode != 'simulation'"/>
+                                    <field name="simulation_next_tracking_stage" readonly="state != 'draft'" invisible="transport_mode != 'simulation'"/>
+                                    <field name="simulated_cod_collected_dzd" readonly="state in ('delivered', 'returned', 'cancelled')" invisible="transport_mode != 'simulation'"/>
+                                </group>
+                            </group>
+                            <field name="event_ids" readonly="1">
+                                <list>
+                                    <field name="occurred_at"/>
+                                    <field name="event_type" widget="badge"/>
+                                    <field name="status_label"/>
+                                    <field name="wilaya_code"/>
+                                    <field name="undelivered_day_count"/>
+                                    <field name="stop_reminders"/>
+                                    <field name="event_key"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alter3d_shipment_search" model="ir.ui.view">
+        <field name="name">alter3d.shipment.search</field>
+        <field name="model">alter3d.shipment</field>
+        <field name="arch" type="xml">
+            <search string="Search Shipments">
+                <field name="name"/>
+                <field name="tracking_number"/>
+                <field name="partner_id"/>
+                <field name="wilaya_id"/>
+                <filter name="filter_yalidine" string="Yalidine" domain="[('courier_code', '=', 'yalidine')]"/>
+                <filter name="filter_stop_desk" string="Stop-Desk" domain="[('delivery_type', '=', 'stop_desk')]"/>
+                <filter name="filter_home" string="Home Delivery" domain="[('delivery_type', '=', 'home')]"/>
+                <filter name="filter_unknown" string="Pending Retry" domain="[('state', '=', 'booking_unknown')]"/>
+                <filter name="filter_cod_mismatch" string="COD Mismatch Hold" domain="[('cod_reconciliation_state', '=', 'mismatch_hold')]"/>
+            </search>
+        </field>
+    </record>
+
+    <!-- Courier Accounts (Yalidine, ZR Express, Ecom Delivery) -->
+    <record id="view_alter3d_courier_account_list" model="ir.ui.view">
+        <field name="name">alter3d.courier.account.list</field>
+        <field name="model">alter3d.courier.account</field>
+        <field name="arch" type="xml">
+            <list string="Courier Integration Accounts">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="courier_code"/>
+                <field name="transport_mode" widget="badge" decoration-info="transport_mode == 'simulation'" decoration-warning="transport_mode == 'live'"/>
+                <field name="origin_wilaya_id"/>
+                <field name="api_id_masked"/>
+                <field name="api_token_masked"/>
+                <field name="tariff_count"/>
+                <field name="is_default"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_alter3d_courier_account_form" model="ir.ui.view">
+        <field name="name">alter3d.courier.account.form</field>
+        <field name="model">alter3d.courier.account</field>
+        <field name="arch" type="xml">
+            <form string="Courier Integration Account">
+                <header>
+                    <button name="action_seed_58_wilaya_tariffs" string="Generate 58-Wilaya Tariff Matrix" type="object" class="btn-primary"/>
+                    <button name="action_load_yalidine_secrets_env"
+                            string="Charger Secrets Yalidine (.env)"
+                            type="object"
+                            class="btn-secondary"
+                            groups="alter3d_security.group_alter3d_owner"
+                            invisible="courier_code != 'yalidine'"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group string="Courier Adapter &amp; Transport Mode">
+                            <field name="name"/>
+                            <field name="company_id" options="{'no_create': True}"/>
+                            <field name="courier_code"/>
+                            <field name="transport_mode"/>
+                            <field name="is_default"/>
+                            <field name="origin_wilaya_id" options="{'no_create': True}"/>
+                            <field name="api_base_url"/>
+                        </group>
+                        <group string="API Credential Status &amp; Default Fees">
+                            <field name="currency_id" invisible="1"/>
+                            <field name="api_id_masked" readonly="1"/>
+                            <field name="api_token_masked" readonly="1"/>
+                            <field name="has_live_credentials" readonly="1"/>
+                            <field name="default_cod_fee_pct"/>
+                            <field name="default_cod_fee_flat_dzd"/>
+                            <field name="default_retour_fee_dzd"/>
+                            <field name="undelivered_reminder_max_days"/>
+                        </group>
+                    </group>
+                    <group string="Owner-Only Merchant Credentials (Never Logged or Echoed)" groups="alter3d_security.group_alter3d_owner">
+                        <field name="live_authorized" groups="alter3d_security.group_alter3d_owner"/>
+                        <field name="api_id_secret" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                        <field name="api_token_secret" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                        <field name="webhook_secret" password="True" groups="alter3d_security.group_alter3d_owner"/>
+                    </group>
+                    <notebook>
+                        <page string="58-Wilaya Home vs Stop-Desk Tariffs" name="tariffs">
+                            <field name="tariff_ids">
+                                <list editable="bottom">
+                                    <field name="wilaya_id" options="{'no_create': True}"/>
+                                    <field name="commune_id" options="{'no_create': True}"/>
+                                    <field name="stop_desk_supported"/>
+                                    <field name="home_fee_dzd"/>
+                                    <field name="stop_desk_fee_dzd"/>
+                                    <field name="retour_fee_dzd"/>
+                                    <field name="cod_fee_pct"/>
+                                    <field name="transit_days_est"/>
+                                    <field name="currency_id" column_invisible="True"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <!-- 58 Wilayas Reference View -->
+    <record id="view_alter3d_dz_wilaya_list" model="ir.ui.view">
+        <field name="name">alter3d.dz.wilaya.list</field>
+        <field name="model">alter3d.dz.wilaya</field>
+        <field name="arch" type="xml">
+            <list string="58 Algerian Wilayas">
+                <field name="code"/>
+                <field name="name"/>
+                <field name="name_ar"/>
+                <field name="zone_tier"/>
+                <field name="has_stop_desk"/>
+                <field name="default_home_fee_dzd"/>
+                <field name="default_stop_desk_fee_dzd"/>
+                <field name="default_retour_fee_dzd"/>
+                <field name="transit_days_est"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Wizards -->
+    <record id="view_alter3d_manual_tracking_wizard_form" model="ir.ui.view">
+        <field name="name">alter3d.shipment.manual.tracking.wizard.form</field>
+        <field name="model">alter3d.shipment.manual.tracking.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Manual Tracking Entry">
+                <group>
+                    <field name="shipment_id"/>
+                    <field name="tracking_number"/>
+                    <field name="reason"/>
+                </group>
+                <footer>
+                    <button name="action_apply_manual_tracking" string="Save Tracking Code" type="object" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alter3d_cod_reconcile_wizard_form" model="ir.ui.view">
+        <field name="name">alter3d.cod.reconcile.wizard.form</field>
+        <field name="model">alter3d.cod.reconcile.wizard</field>
+        <field name="arch" type="xml">
+            <form string="COD Reconciliation &amp; Fee Adjustment">
+                <group>
+                    <field name="shipment_id"/>
+                    <field name="currency_id" invisible="1"/>
+                    <field name="payout_ref"/>
+                    <field name="collected_dzd"/>
+                    <field name="courier_fee_dzd"/>
+                    <field name="cod_fee_dzd"/>
+                    <field name="retour_fee_dzd"/>
+                    <field name="verify_devis_payment" groups="alter3d_security.group_alter3d_owner"/>
+                    <field name="approve_fee_adjustment"/>
+                    <field name="adjustment_note" invisible="not approve_fee_adjustment"/>
+                </group>
+                <footer>
+                    <button name="action_confirm_cod" string="Confirm COD Statement" type="object" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- Inherit sale.order to expose Courier selector & Shipments -->
+    <record id="view_order_form_inherit_alter3d_shipping" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.alter3d.shipping</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_create_alter3d_shipment"
+                        type="object"
+                        string="Create Courier Shipment"
+                        class="btn-secondary"
+                        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_sales"
+                        invisible="state != 'sale'"/>
+            </xpath>
+            <xpath expr="//notebook" position="inside">
+                <page string="Shipping" name="alter3d_shipping"
+                      groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_reporting">
+                    <group>
+                        <group string="Shipping &amp; Yalidine — Courier &amp; Destination (58 Wilayas)">
+                            <field name="alter3d_preferred_courier"/>
+                            <field name="alter3d_delivery_type" widget="radio"/>
+                            <field name="alter3d_wilaya_id" options="{'no_create': True}"/>
+                            <field name="alter3d_commune_id" options="{'no_create': True}"/>
+                        </group>
+                        <group string="Shipping Fee Summary (§32.2 Separate from Margin)">
+                            <field name="alter3d_shipping_fee_dzd"/>
+                            <field name="alter3d_customer_total_with_shipping"/>
+                            <field name="alter3d_shipment_count"/>
+                        </group>
+                    </group>
+                    <field name="alter3d_shipment_ids" readonly="1">
+                        <list>
+                            <field name="name"/>
+                            <field name="courier_code"/>
+                            <field name="delivery_type"/>
+                            <field name="wilaya_id"/>
+                            <field name="tracking_number"/>
+                            <field name="shipping_fee_dzd"/>
+                            <field name="cod_expected_dzd"/>
+                            <field name="cod_amount_match_state" widget="badge" decoration-success="cod_amount_match_state in ('paid_upfront', 'exact_match')" decoration-danger="cod_amount_match_state == 'mismatch'" decoration-info="cod_amount_match_state == 'pending'"/>
+                            <field name="cod_sale_payment_id"/>
+                            <field name="cod_reconciliation_state" widget="badge"/>
+                            <field name="currency_id" column_invisible="True"/>
+                            <field name="state" widget="badge"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Actions & App Drawer Menus -->
+    <record id="action_alter3d_shipments" model="ir.actions.act_window">
+        <field name="name">Shipments &amp; Bordereaux</field>
+        <field name="res_model">alter3d.shipment</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_courier_accounts" model="ir.actions.act_window">
+        <field name="name">Courier Accounts (Yalidine / ZR / Ecom)</field>
+        <field name="res_model">alter3d.courier.account</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_alter3d_dz_wilayas" model="ir.actions.act_window">
+        <field name="name">58 Algerian Wilayas &amp; Tariffs</field>
+        <field name="res_model">alter3d.dz.wilaya</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="view_alter3d_dz_commune_list" model="ir.ui.view">
+        <field name="name">alter3d.dz.commune.list</field>
+        <field name="model">alter3d.dz.commune</field>
+        <field name="arch" type="xml">
+            <list string="1 541 Communes Algériennes (Baladiyat)">
+                <field name="wilaya_code"/>
+                <field name="wilaya_id"/>
+                <field name="name"/>
+                <field name="name_ar"/>
+                <field name="daira_name" optional="show"/>
+                <field name="has_stop_desk"/>
+                <field name="stop_desk_code" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_alter3d_dz_communes" model="ir.actions.act_window">
+        <field name="name">1 541 Communes (Baladiyat)</field>
+        <field name="res_model">alter3d.dz.commune</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_alter3d_shipping_root"
+              name="Shipping &amp; Yalidine"
+              sequence="55"
+              web_icon="alter3d_shipping,static/description/icon.svg"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_sales,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_warehouse,alter3d_security.group_alter3d_reporting"/>
+
+    <menuitem id="menu_alter3d_shipments"
+              name="Shipments &amp; Bordereaux"
+              parent="menu_alter3d_shipping_root"
+              action="action_alter3d_shipments"
+              sequence="10"/>
+
+    <menuitem id="menu_alter3d_courier_accounts"
+              name="Courier Accounts"
+              parent="menu_alter3d_shipping_root"
+              action="action_alter3d_courier_accounts"
+              sequence="20"
+              groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_manager,alter3d_security.group_alter3d_shipping,alter3d_security.group_alter3d_finance"/>
+
+    <menuitem id="menu_alter3d_dz_wilayas"
+              name="58 Algerian Wilayas"
+              parent="menu_alter3d_shipping_root"
+              action="action_alter3d_dz_wilayas"
+              sequence="30"/>
+
+    <menuitem id="menu_alter3d_dz_communes"
+              name="1 541 Communes (Baladiyat)"
+              parent="menu_alter3d_shipping_root"
+              action="action_alter3d_dz_communes"
+              sequence="35"/>
+
+    <record id="view_alter3d_sale_payment_form_inherit_shipping" model="ir.ui.view">
+        <field name="name">alter3d.sale.payment.form.inherit.shipping</field>
+        <field name="model">alter3d.sale.payment</field>
+        <field name="inherit_id" ref="alter3d_sales.view_alter3d_sale_payment_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='method']" position="after">
+                <field name="shipment_id" readonly="1" invisible="not shipment_id"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

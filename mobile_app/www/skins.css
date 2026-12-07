@@ -1,0 +1,215 @@
+/* Alter 3D Print Mobile ERP — Bento Surface & Theme Modes (Dark | Light | Mix) */
+
+/* ============================================================================
+   SINGLE BENTO SYSTEM — OBSIDIAN DARK, PAPER LIGHT, AND MIX (DARK SHELL + LIGHT CARDS)
+   Synced with Alter 3D Print Web ERP tokens (alter3d_brand_theme.scss).
+   ============================================================================ */
+
+/* Dark Mode (Default): Obsidian shell + dark Bento cards */
+html[data-mode="dark"] {
+  color-scheme: dark;
+  --shell-bg: #120F17;
+  --shell-elev: #191521;
+  --shell-ink: #F4F2F7;
+  --shell-muted: #B5AFBF;
+  --shell-line: rgba(255, 255, 255, 0.12);
+  --shell-pill: rgba(255, 255, 255, 0.07);
+  --rail-bg: #0E0B13;
+
+  --bg: #120F17;
+  --bg-elev: #18141F;
+  --card-bg: linear-gradient(180deg, #211D2B 0%, #16131E 100%);
+  --card-solid: #1A1623;
+  --ink: #F4F2F7;
+  --muted: #B0AAB9;
+  --line: rgba(255, 255, 255, 0.11);
+  --line-strong: rgba(255, 255, 255, 0.2);
+  --pill-bg: rgba(255, 255, 255, 0.06);
+  --pill-active-bg: #166FFF;
+  --pill-active-ink: #FFFFFF;
+  --input-bg: #171320;
+  --input-border: rgba(255, 255, 255, 0.16);
+  --search-bg: #171320;
+  --search-ink: #F4F2F7;
+  --search-placeholder: #B8B2C5;
+  --search-border: rgba(255, 255, 255, 0.16);
+  --unit-bg: #241F31;
+  --unit-ink: #E6E2F0;
+  --unit-border: rgba(255, 255, 255, 0.16);
+  --row-bg: #1E1A28;
+  --row-hover-bg: rgba(255, 255, 255, 0.06);
+  --row-selected-bg: rgba(22, 111, 255, 0.2);
+  --row-selected-ink: #F4F6FF;
+  --row-selected-muted: #C9D6F2;
+  --row-selected-border: rgba(96, 165, 250, 0.55);
+  --pill-track-bg: rgba(255, 255, 255, 0.04);
+  --pill-track-border: rgba(255, 255, 255, 0.12);
+  --pill-chip-bg: #241F31;
+  --pill-chip-ink: #DDD8E8;
+  --pill-chip-border: rgba(255, 255, 255, 0.14);
+  --pill-chip-hover-bg: #2E283D;
+  --pill-count-bg: rgba(255, 255, 255, 0.12);
+  --pill-count-ink: #F4F2F7;
+  --dry-toggle-bg: #241F31;
+  --dry-toggle-ink: #FCD34D;
+  --dry-toggle-border: rgba(245, 158, 11, 0.42);
+  --dry-toggle-active-bg: #352617;
+  --dry-toggle-active-ink: #FCD34D;
+  --dry-toggle-active-border: #F59E0B;
+  --shadow-card: 0 20px 42px -24px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --spot-color: rgba(181, 205, 255, 0.14);
+  --mushaf-bg: linear-gradient(180deg, rgba(22, 111, 255, 0.08) 0%, rgba(18, 15, 23, 0.55) 100%);
+  --mushaf-border: rgba(181, 205, 255, 0.24);
+  --wake-filled: #F4F2F7;
+  --wake-peak: #60A5FA;
+  --wake-track: #2A2535;
+}
+
+/* Light Mode: White shell + paper canvas + white Bento cards */
+html[data-mode="light"] {
+  color-scheme: light;
+  --shell-bg: #FFFFFF;
+  --shell-elev: #F5F4F8;
+  --shell-ink: #24202D;
+  --shell-muted: #625A70;
+  --shell-line: rgba(36, 32, 45, 0.12);
+  --shell-pill: rgba(36, 32, 45, 0.05);
+  --rail-bg: #F7F6FA;
+
+  --bg: #F5F4F8;
+  --bg-elev: #FFFFFF;
+  --card-bg: linear-gradient(180deg, #FFFFFF 0%, #F7F6FB 100%);
+  --card-solid: #FFFFFF;
+  --ink: #24202D;
+  --muted: #625A70;
+  --line: rgba(36, 32, 45, 0.1);
+  --line-strong: rgba(36, 32, 45, 0.2);
+  --pill-bg: rgba(36, 32, 45, 0.05);
+  --pill-active-bg: #166FFF;
+  --pill-active-ink: #FFFFFF;
+  --input-bg: #FFFFFF;
+  --input-border: rgba(36, 32, 45, 0.22);
+  --search-bg: #FFFFFF;
+  --search-ink: #24202D;
+  --search-placeholder: #5A5268;
+  --search-border: rgba(36, 32, 45, 0.2);
+  --unit-bg: #ECEAF3;
+  --unit-ink: #24202D;
+  --unit-border: rgba(36, 32, 45, 0.18);
+  --row-bg: #F6F5FA;
+  --row-hover-bg: rgba(36, 32, 45, 0.05);
+  --row-selected-bg: rgba(22, 111, 255, 0.1);
+  --row-selected-ink: #172033;
+  --row-selected-muted: #3A4763;
+  --row-selected-border: rgba(22, 111, 255, 0.44);
+  --pill-track-bg: #F0EEF6;
+  --pill-track-border: rgba(36, 32, 45, 0.12);
+  --pill-chip-bg: #FFFFFF;
+  --pill-chip-ink: #24202D;
+  --pill-chip-border: rgba(36, 32, 45, 0.14);
+  --pill-chip-hover-bg: #E6E3F0;
+  --pill-count-bg: rgba(36, 32, 45, 0.08);
+  --pill-count-ink: #24202D;
+  --dry-toggle-bg: #FFFFFF;
+  --dry-toggle-ink: #92400E;
+  --dry-toggle-border: rgba(180, 83, 9, 0.34);
+  --dry-toggle-active-bg: #FFEDD5;
+  --dry-toggle-active-ink: #7C2D12;
+  --dry-toggle-active-border: #D97706;
+  --shadow-card: 0 16px 34px -22px rgba(24, 24, 27, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --spot-color: rgba(22, 111, 255, 0.08);
+  --mushaf-bg: linear-gradient(180deg, #F8FAFF 0%, #F1F4FB 100%);
+  --mushaf-border: rgba(35, 70, 125, 0.22);
+  --wake-filled: #166FFF;
+  --wake-peak: #18181B;
+  --wake-track: #DCDCE2;
+}
+
+/* Mix Mode: Dark Obsidian top shell/drawer/dock + Light Bento workspace cards */
+html[data-mode="mix"] {
+  color-scheme: light;
+  --shell-bg: #120F17;
+  --shell-elev: #1B1724;
+  --shell-ink: #F4F2F7;
+  --shell-muted: #B5AFBF;
+  --shell-line: rgba(255, 255, 255, 0.13);
+  --shell-pill: rgba(255, 255, 255, 0.08);
+  --rail-bg: #120F17;
+
+  --bg: #F5F4F8;
+  --bg-elev: #FFFFFF;
+  --card-bg: linear-gradient(180deg, #FFFFFF 0%, #F7F6FB 100%);
+  --card-solid: #FFFFFF;
+  --ink: #24202D;
+  --muted: #625A70;
+  --line: rgba(36, 32, 45, 0.1);
+  --line-strong: rgba(36, 32, 45, 0.2);
+  --pill-bg: rgba(36, 32, 45, 0.05);
+  --pill-active-bg: #166FFF;
+  --pill-active-ink: #FFFFFF;
+  --input-bg: #FFFFFF;
+  --input-border: rgba(36, 32, 45, 0.22);
+  --search-bg: #FFFFFF;
+  --search-ink: #24202D;
+  --search-placeholder: #5A5268;
+  --search-border: rgba(36, 32, 45, 0.2);
+  --unit-bg: #ECEAF3;
+  --unit-ink: #24202D;
+  --unit-border: rgba(36, 32, 45, 0.18);
+  --row-bg: #F6F5FA;
+  --row-hover-bg: rgba(36, 32, 45, 0.05);
+  --row-selected-bg: rgba(22, 111, 255, 0.1);
+  --row-selected-ink: #172033;
+  --row-selected-muted: #3A4763;
+  --row-selected-border: rgba(22, 111, 255, 0.44);
+  --pill-track-bg: #F0EEF6;
+  --pill-track-border: rgba(36, 32, 45, 0.12);
+  --pill-chip-bg: #FFFFFF;
+  --pill-chip-ink: #24202D;
+  --pill-chip-border: rgba(36, 32, 45, 0.14);
+  --pill-chip-hover-bg: #E6E3F0;
+  --pill-count-bg: rgba(36, 32, 45, 0.08);
+  --pill-count-ink: #24202D;
+  --dry-toggle-bg: #FFFFFF;
+  --dry-toggle-ink: #92400E;
+  --dry-toggle-border: rgba(180, 83, 9, 0.34);
+  --dry-toggle-active-bg: #FFEDD5;
+  --dry-toggle-active-ink: #7C2D12;
+  --dry-toggle-active-border: #D97706;
+  --shadow-card: 0 16px 34px -22px rgba(24, 24, 27, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --spot-color: rgba(35, 70, 125, 0.09);
+  --mushaf-bg: linear-gradient(180deg, #F8FAFF 0%, #EFF3FA 100%);
+  --mushaf-border: rgba(35, 70, 125, 0.24);
+  --wake-filled: #166FFF;
+  --wake-peak: #23467D;
+  --wake-track: #DCDCE2;
+}
+
+/* Bento Spotlight Card Glow */
+.rb-card {
+  border-radius: 24px;
+  background:
+    radial-gradient(280px circle at var(--mx, 50%) var(--my, 20%), var(--spot-color), transparent 70%),
+    var(--card-bg);
+}
+
+/* Spring-magnified bottom Dock */
+.dock-item:hover,
+.dock-item.is-active {
+  transform: translateY(-3px) scale(1.04);
+}
+
+/* ClickSpark Canvas Overlay */
+.click-spark-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 95;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dock-item:hover,
+  .dock-item.is-active {
+    transform: none;
+  }
+}

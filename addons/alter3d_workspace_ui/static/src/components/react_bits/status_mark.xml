@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.StatusMark">
+        <span
+            t-att-class="rootClass"
+            t-att-data-status="statusVal"
+            t-att-data-indeterminate="isIndeterminate ? '' : undefined"
+            t-att-data-strike="props.strike ? '' : undefined"
+            t-att-style="rootStyle"
+        >
+            <svg
+                class="status-mark__glyph"
+                viewBox="0 0 24 24"
+                t-att-width="sizeVal"
+                t-att-height="sizeVal"
+                t-att-role="hasLabel ? undefined : 'img'"
+                t-att-aria-label="hasLabel ? undefined : spokenLabel"
+                t-att-aria-hidden="hasLabel ? 'true' : undefined"
+            >
+                <circle class="status-mark__track" cx="12" cy="12" t-att-r="radiusVal" transform="rotate(-90 12 12)"/>
+                <circle t-ref="ring" class="status-mark__ring" cx="12" cy="12" t-att-r="radiusVal" transform="rotate(-90 12 12)"/>
+                <path class="status-mark__check" d="M7.5 12.25 10.5 15.25 16.75 8.75" pathLength="1"/>
+                <path class="status-mark__cross" d="M8.5 8.5 15.5 15.5M15.5 8.5 8.5 15.5" pathLength="1"/>
+            </svg>
+            <span t-if="hasLabel" class="status-mark__sr"><t t-esc="spokenLabel"/>: </span>
+            <span t-if="hasLabel" class="status-mark__label">
+                <t t-esc="props.label"/>
+                <span class="status-mark__strike" aria-hidden="true"/>
+            </span>
+        </span>
+    </t>
+</templates>

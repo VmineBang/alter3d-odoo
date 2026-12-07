@@ -1,0 +1,1687 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* alter3d_shipping
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 19:00+0000\n"
+"PO-Revision-Date: 2026-11-26 19:00+0000\n"
+"Last-Translator: Alter 3D Print <contact@alter3dprint.com>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "1-Click Approve Fee / Mismatch"
+msgstr "Approuver en 1 clic les frais / écarts"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_cod_reconcile_wizard__approve_fee_adjustment
+msgid "1-Click Approve Fee / Mismatch Adjustment (R-20)"
+msgstr "Approuver ajustement frais"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__print_job_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__print_job_id
+msgid "3D Print Job"
+msgstr "Travail d'impression 3D"
+
+#. module: alter3d_shipping
+#: model:ir.ui.menu,name:alter3d_shipping.menu_alter3d_dz_wilayas
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_dz_wilaya_list
+msgid "58 Algerian Wilayas"
+msgstr "58 wilayas d'Algérie"
+
+#. module: alter3d_shipping
+#: model:ir.actions.act_window,name:alter3d_shipping.action_alter3d_dz_wilayas
+msgid "58 Algerian Wilayas & Tariffs"
+msgstr "58 wilayas et tarifs"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_courier_account_form
+msgid "58-Wilaya Home vs Stop-Desk Tariffs"
+msgstr "Tarifs des 58 wilayas (domicile / point relais)"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:488
+msgid "A valid Algerian recipient phone number is required before courier booking."
+msgstr "Un numéro de téléphone algérien valide du destinataire est requis avant la réservation du transporteur."
+
+#. module: alter3d_shipping
+#: model:ir.model,name:alter3d_shipping.model_alter3d_cod_reconcile_wizard
+msgid "ALTER3D COD Reconciliation & Fee Adjustment Wizard"
+msgstr "Assistant de rapprochement COD et d'ajustement des frais ALTER3D"
+
+#. module: alter3d_shipping
+#: model:ir.model,name:alter3d_shipping.model_alter3d_courier_account
+msgid "ALTER3D Courier Integration Account"
+msgstr "Compte d'intégration transporteur ALTER3D"
+
+#. module: alter3d_shipping
+#: model:ir.model,name:alter3d_shipping.model_alter3d_guarded_workflow_mixin
+#: model:ir.model,name:alter3d_shipping.model_alter3d_shipment
+msgid "ALTER3D Courier Shipment & Bordereau"
+msgstr "Expédition transporteur et bordereau ALTER3D"
+
+#. module: alter3d_shipping
+#: model:ir.model,name:alter3d_shipping.model_alter3d_courier_tariff
+msgid "ALTER3D Courier Wilaya Tariff"
+msgstr "Tarif wilaya transporteur ALTER3D"
+
+#. module: alter3d_shipping
+#: model:ir.model,name:alter3d_shipping.model_alter3d_shipment_event
+msgid "ALTER3D Immutable Shipment Tracking Event"
+msgstr "Événement de suivi d'expédition ALTER3D non modifiable"
+
+#. module: alter3d_shipping
+#: model:ir.model,name:alter3d_shipping.model_alter3d_shipment_manual_tracking_wizard
+msgid "ALTER3D Manual Tracking Entry Wizard (R-20)"
+msgstr "Saisie manuelle du suivi"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__api_base_url
+msgid "API Base URL"
+msgstr "URL de base de l'API"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_courier_account_form
+msgid "API Credential Status & Default Fees"
+msgstr "État des identifiants API et frais par défaut"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__api_id_secret
+msgid "API ID / Merchant Key"
+msgstr "ID API / clé marchand"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__api_id_masked
+msgid "API ID Status"
+msgstr "État de l'ID API"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__api_token_secret
+msgid "API Secret Token"
+msgstr "Jeton secret API"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__api_token_masked
+msgid "API Token Status"
+msgstr "État du jeton API"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__name
+msgid "Account Label"
+msgstr "Libellé du compte"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__active
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_commune__active
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:460
+msgid "Active authenticated user required for shipping operations."
+msgstr "Un utilisateur connecté et actif est requis pour les opérations de livraison."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:473
+msgid "Active user required for COD reconciliation."
+msgstr "Un utilisateur actif est requis pour le rapprochement COD."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:927
+msgid "Adjusted COD or retour fees cannot be negative."
+msgstr "Les frais COD ou de retour ajustés ne peuvent pas être négatifs."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_cod_reconcile_wizard__adjustment_note
+msgid "Adjustment Note"
+msgstr "Note d'ajustement"
+
+#. module: alter3d_shipping
+#: model:ir.model,name:alter3d_shipping.model_alter3d_dz_commune
+msgid "Algerian Commune & Stop-Desk Hub"
+msgstr "Commune algérienne et point relais"
+
+#. module: alter3d_shipping
+#: model:ir.model,name:alter3d_shipping.model_alter3d_dz_wilaya
+msgid "Algerian Wilaya (01-58)"
+msgstr "Wilaya (01-58)"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/dz_geography.py:52
+msgid "Algerian wilaya number must be between 1 and 58."
+msgstr "Le numéro de wilaya doit être compris entre 1 et 58."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__approved_at
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__approved_at
+msgid "Approved At"
+msgstr "Approuvé le"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__approved_by
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__approved_by
+msgid "Approved By"
+msgstr "Approuvé par"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment_event__event_type__at_stop_desk
+msgid "Arrived at Stop-Desk"
+msgstr "Arrivé au point relais"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__simulation_next_tracking_stage__at_stop_desk
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__state__at_stop_desk
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__simulation_next_tracking_stage__at_stop_desk
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__state__at_stop_desk
+msgid "At Stop-Desk"
+msgstr "Au point relais"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Auto-Lookup & Retry (R-20)"
+msgstr "Recherche auto et réessai"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Book & Generate Bordereau"
+msgstr "Réserver et générer le bordereau"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__state__booked
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__state__booked
+msgid "Booked (Bordereau Ready)"
+msgstr "Réservé (bordereau prêt)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__booked_at
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__booked_at
+msgid "Booked At"
+msgstr "Réservé le"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__booked_by
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__booked_by
+msgid "Booked By"
+msgstr "Réservé par"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__booking_generation
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__booking_generation
+msgid "Booking Generation"
+msgstr "Génération de la réservation"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_search
+msgid "Booking Unknown (R-20)"
+msgstr "Réservation à vérifier"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__state__booking_unknown
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__state__booking_unknown
+msgid "Booking Unknown (Retry / Lookup)"
+msgstr "Réservation inconnue (réessayer / rechercher)"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Bordereau & R-20 Idempotency"
+msgstr "Bordereau et suivi"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__has_bordereau
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__has_bordereau
+msgid "Bordereau Attached"
+msgstr "Bordereau joint"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__bordereau_badge_label
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__bordereau_badge_label
+msgid "Bordereau Badge"
+msgstr "Badge bordereau"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__bordereau_attachment_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__bordereau_attachment_id
+msgid "Bordereau PDF (Private)"
+msgstr "Bordereau PDF (privé)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment_event__event_type__document_ready
+msgid "Bordereau PDF Ready"
+msgstr "Bordereau PDF prêt"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__bordereau_sha256
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__bordereau_sha256
+msgid "Bordereau SHA-256"
+msgstr "SHA-256 du bordereau"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Bordereau, Idempotency & Tracking"
+msgstr "Bordereau, idempotence et suivi"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "COD & Shipping Amounts"
+msgstr "Montants COD et livraison"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_adjustment_note
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_adjustment_note
+msgid "COD / Retour Adjustment Note"
+msgstr "Note d'ajustement COD / retour"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_adjusted_at
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_adjusted_at
+msgid "COD Adjusted At"
+msgstr "COD ajusté le"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_adjusted_by
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_adjusted_by
+msgid "COD Adjusted By"
+msgstr "COD ajusté par"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_cod_reconcile_wizard__collected_dzd
+msgid "COD Collected (DA)"
+msgstr "COD encaissé (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_collected_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_collected_dzd
+msgid "COD Collected by Courier (DA)"
+msgstr "COD encaissé par le transporteur (DA)"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_list
+msgid "COD Expected"
+msgstr "COD attendu"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__cod_fee_pct
+msgid "COD Fee (%)"
+msgstr "Frais COD (%)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_cod_reconcile_wizard__cod_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_fee_deducted_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_fee_deducted_dzd
+msgid "COD Fee Deducted (DA)"
+msgstr "Frais COD déduits (DA)"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_search
+msgid "COD Mismatch Hold"
+msgstr "Blocage pour écart COD"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__cod_reconciliation_state__mismatch_hold
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__cod_reconciliation_state__mismatch_hold
+msgid "COD Mismatch Hold (Needs Review)"
+msgstr "Blocage pour écart COD (à vérifier)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__cod_reconciliation_state__reconciled
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__cod_reconciliation_state__reconciled
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment_event__event_type__cod_reconciled
+msgid "COD Reconciled"
+msgstr "COD rapproché"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_cod_reconcile_wizard_form
+msgid "COD Reconciliation & Fee Adjustment"
+msgstr "Rapprochement COD et ajustement des frais"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "COD Settlement & R-20 Reconciliation"
+msgstr "Règlement COD et rapprochement"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_settlement_move_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_settlement_move_id
+msgid "COD Settlement Entry"
+msgstr "Écriture de règlement COD"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_reconciliation_state
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_reconciliation_state
+msgid "COD Status"
+msgstr "État du COD"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_variance_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_variance_dzd
+msgid "COD Variance vs Expected (DA)"
+msgstr "Écart COD par rapport à l'attendu (DA)"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:470
+msgid "COD reconciliation and fee adjustments require a named Operational Owner or Finance user."
+msgstr "Le rapprochement COD et l'ajustement des frais exigent un propriétaire opérationnel ou un utilisateur finance nominatif."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:857
+msgid "COD remittance and fee deductions cannot be negative."
+msgstr "Le versement COD et les frais déduits ne peuvent pas être négatifs."
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_cod_reconcile_wizard_form
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_manual_tracking_wizard_form
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__state__cancelled
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment_event__event_type__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:586
+msgid "Cancelled or Returned shipments cannot be re-booked on the same generation."
+msgstr "Une expédition annulée ou retournée ne peut pas être réservée de nouveau sur la même génération."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:851
+msgid "Cannot reconcile COD on an unbooked or cancelled shipment."
+msgstr "Impossible de rapprocher le COD d'une expédition non réservée ou annulée."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__is_cod
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__is_cod
+msgid "Cash on Delivery (COD / Contre-Remboursement)"
+msgstr "Paiement à la livraison (COD / contre-remboursement)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__commune_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__commune_id
+msgid "Commune / Stop-Desk Hub"
+msgstr "Commune / point relais"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_commune__name
+msgid "Commune Name"
+msgstr "Nom de la commune"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_commune__name_ar
+msgid "Commune Name (AR)"
+msgstr "Nom de la commune (AR)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__commune_ids
+msgid "Communes & Stop-Desks"
+msgstr "Communes et points relais"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__company_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__company_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__company_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__company_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_event__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:1195
+msgid "Configure an active Courier Account for %s first."
+msgstr "Configurez d'abord un compte transporteur actif pour %s."
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_cod_reconcile_wizard_form
+msgid "Confirm COD Statement"
+msgstr "Confirmer le relevé COD"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:1185
+msgid "Confirm the Sales Order before creating a courier shipment."
+msgstr "Confirmez la commande client avant de créer une expédition transporteur."
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_order_form_inherit_alter3d_shipping
+msgid "Courier & Destination (58 Wilayas)"
+msgstr "Transporteur et destination (58 wilayas)"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Courier & Linked Order"
+msgstr "Transporteur et commande liée"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__tracking_source__api
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__tracking_source__api
+msgid "Courier API"
+msgstr "API transporteur"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__courier_account_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__courier_account_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__courier_account_id
+msgid "Courier Account"
+msgstr "Compte transporteur"
+
+#. module: alter3d_shipping
+#: model:ir.ui.menu,name:alter3d_shipping.menu_alter3d_courier_accounts
+msgid "Courier Accounts"
+msgstr "Comptes transporteurs"
+
+#. module: alter3d_shipping
+#: model:ir.actions.act_window,name:alter3d_shipping.action_alter3d_courier_accounts
+msgid "Courier Accounts (Yalidine / ZR / Ecom)"
+msgstr "Comptes transporteurs (Yalidine / ZR / Ecom)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__courier_code
+msgid "Courier Adapter"
+msgstr "Adaptateur transporteur"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_courier_account_form
+msgid "Courier Adapter & Transport Mode"
+msgstr "Adaptateur transporteur et mode de transport"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__courier_code
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__courier_code
+msgid "Courier Code"
+msgstr "Code transporteur"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_courier_account_form
+msgid "Courier Integration Account"
+msgstr "Compte d'intégration transporteur"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_courier_account_list
+msgid "Courier Integration Accounts"
+msgstr "Comptes d'intégration transporteurs"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__courier_parcel_ref
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__courier_parcel_ref
+msgid "Courier Parcel ID"
+msgstr "ID colis du transporteur"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_payout_ref
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_payout_ref
+msgid "Courier Payout / Slip Ref"
+msgstr "Réf. versement / bordereau du transporteur"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_cod_reconcile_wizard__payout_ref
+msgid "Courier Payout Ref"
+msgstr "Réf. versement du transporteur"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_sale_payment__shipment_id
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:1211
+msgid "Courier Shipment"
+msgstr "Expédition transporteur"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Courier Shipment & Bordereau"
+msgstr "Expédition transporteur et bordereau"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:1173
+#: model:ir.model.fields,field_description:alter3d_shipping.field_sale_order__alter3d_shipment_ids
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_list
+msgid "Courier Shipments"
+msgstr "Expéditions transporteur"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_manual_tracking_wizard__tracking_number
+msgid "Courier Tracking Number"
+msgstr "Numéro de suivi transporteur"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_adapter.py:167
+msgid "Courier booking failed (%(courier)s): %(msg)s"
+msgstr "Échec de la réservation chez le transporteur (%(courier)s) : %(msg)s"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_adapter.py:128
+msgid "Courier lookup error (%(courier)s): %(msg)s"
+msgstr "Erreur de recherche chez le transporteur (%(courier)s) : %(msg)s"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_adapter.py:199
+msgid "Courier tracking sync failed (%(courier)s): %(msg)s"
+msgstr "Échec de la synchronisation du suivi (%(courier)s) : %(msg)s"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_order_form_inherit_alter3d_shipping
+msgid "Create Courier Shipment"
+msgstr "Créer l'expédition transporteur"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__has_live_credentials
+msgid "Credentials Configured"
+msgstr "Identifiants configurés"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_cod_reconcile_wizard__currency_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__currency_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__currency_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__currency_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__partner_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__partner_id
+msgid "Customer"
+msgstr "Client"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Customer Billing (§32.2)"
+msgstr "Facturation client (§32.2)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__shipping_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__shipping_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_sale_order__alter3d_shipping_fee_dzd
+msgid "Customer Shipping Fee (DA)"
+msgstr "Frais de livraison client (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__default_cod_fee_pct
+msgid "Default COD Fee (%)"
+msgstr "Frais COD par défaut (%)"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:363
+msgid "Default COD and Retour fees cannot be negative."
+msgstr "Les frais COD et de retour par défaut ne peuvent pas être négatifs."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:361
+msgid "Default COD fee percentage must be between 0% and 50%."
+msgstr "Le pourcentage de frais COD par défaut doit être compris entre 0 % et 50 %."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__is_default
+msgid "Default Company Courier"
+msgstr "Transporteur par défaut de la société"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__default_home_fee_dzd
+msgid "Default Home Fee (DA)"
+msgstr "Frais de livraison à domicile par défaut (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__default_retour_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__default_retour_fee_dzd
+msgid "Default Retour Fee (DA)"
+msgstr "Frais de retour par défaut (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__default_stop_desk_fee_dzd
+msgid "Default Stop-Desk Fee (DA)"
+msgstr "Frais point relais par défaut (DA)"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/dz_geography.py:54
+msgid "Default shipping and retour tariffs cannot be negative."
+msgstr "Les tarifs de livraison et de retour par défaut ne peuvent pas être négatifs."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,help:alter3d_shipping.field_alter3d_courier_account__transport_mode
+msgid "Defaults strictly to Dry-Run / Simulation so zero external HTTP calls run during tests."
+msgstr "Simulation par défaut : aucun appel HTTP externe n'est lancé pendant les tests."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__simulation_next_tracking_stage__delivered
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__state__delivered
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__simulation_next_tracking_stage__delivered
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__state__delivered
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment_event__event_type__delivered
+msgid "Delivered"
+msgstr "Livré"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__delivered_at
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__delivered_at
+msgid "Delivered At"
+msgstr "Livré le"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Delivery & Reminder Status (§33)"
+msgstr "Livraison et relances (§33)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__delivery_type
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__delivery_type
+#: model:ir.model.fields,field_description:alter3d_shipping.field_sale_order__alter3d_delivery_type
+msgid "Delivery Mode"
+msgstr "Mode de livraison"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Destination (58 Wilayas — Home vs Stop-Desk)"
+msgstr "Destination (58 wilayas — domicile / point relais)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_sale_order__alter3d_commune_id
+msgid "Destination Commune"
+msgstr "Commune de destination"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__wilaya_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__wilaya_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_sale_order__alter3d_wilaya_id
+msgid "Destination Wilaya (01-58)"
+msgstr "Wilaya de destination (01-58)"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:485
+msgid "Destination Wilaya (01-58) is mandatory before booking."
+msgstr "La wilaya de destination (01-58) est obligatoire avant la réservation."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:1053
+msgid "Direct creation of shipment tracking events is forbidden."
+msgstr "La création directe d'événements de suivi est interdite."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__state__draft
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__state__draft
+msgid "Draft"
+msgstr "Brouillon"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_courier_account__transport_mode__simulation
+msgid "Dry-Run / Simulation (Offline Safe)"
+msgstr "Simulation (hors ligne, sans envoi réel)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_courier_account__courier_code__ecom_delivery
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__sale_order__alter3d_preferred_courier__ecom_delivery
+msgid "Ecom Delivery"
+msgstr "Livraison Ecom"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__estimated_cod_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__estimated_cod_fee_dzd
+msgid "Est. Courier COD Fee (DA)"
+msgstr "Frais COD transporteur estimés (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__estimated_retour_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__estimated_retour_fee_dzd
+msgid "Est. Retour Fee (DA)"
+msgstr "Frais de retour estimés (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__transit_days_est
+msgid "Est. Transit Days"
+msgstr "Délai estimé (jours)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__transit_days_est
+msgid "Estimated Transit (Days)"
+msgstr "Délai de transit estimé (jours)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_event__event_type
+msgid "Event Type"
+msgstr "Type d'événement"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__external_order_ref
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__external_order_ref
+msgid "External / Manual Ref"
+msgstr "Réf. externe / manuelle"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_courier_account_form
+msgid "Generate 58-Wilaya Tariff Matrix"
+msgstr "Générer la matrice des tarifs des 58 wilayas"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_commune__has_stop_desk
+msgid "Has Courier Stop-Desk"
+msgstr "Point relais transporteur disponible"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_search
+msgid "Home Delivery"
+msgstr "Livraison à domicile"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__delivery_type__home
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__delivery_type__home
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__sale_order__alter3d_delivery_type__home
+msgid "Home Delivery (À Domicile)"
+msgstr "Livraison à domicile"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__home_fee_dzd
+msgid "Home Delivery Fee (DA)"
+msgstr "Frais de livraison à domicile (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__street_address
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__street_address
+msgid "Home Delivery Street Address"
+msgstr "Adresse de livraison à domicile"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:367
+msgid "INT-01: Switching courier transport to Live requires Operational Owner authorization and configured API ID + API Token."
+msgstr "INT-01 : passer le transporteur en mode réel exige l'autorisation d'un propriétaire opérationnel, et un ID API et un jeton API configurés."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__idempotency_key
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__idempotency_key
+msgid "Idempotency Key"
+msgstr "Clé d'idempotence"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_event__event_key
+msgid "Idempotent Event Key"
+msgstr "Clé d'événement idempotente"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__simulation_next_tracking_stage__in_transit
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__state__in_transit
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__simulation_next_tracking_stage__in_transit
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__state__in_transit
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment_event__event_type__in_transit
+msgid "In Transit"
+msgstr "En transit"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:997
+msgid "In-transit, Delivered, or Returned shipments cannot be cancelled."
+msgstr "Une expédition en transit, livrée ou retournée ne peut pas être annulée."
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Internal Cost Impact (Owner / Finance / Manager)"
+msgstr "Impact sur le coût de revient (propriétaire / finance / responsable)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__internal_packaging_cost_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__internal_packaging_cost_dzd
+msgid "Internal Packaging Cost (DA)"
+msgstr "Coût d'emballage interne (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__last_error_redacted
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__last_error_redacted
+msgid "Last Courier Warning (Redacted)"
+msgstr "Dernier avertissement du transporteur (masqué)"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:509
+msgid "Linked 3D Print Job %s must pass QC and reach Ready state before courier dispatch."
+msgstr "Le travail d'impression 3D lié %s doit réussir le contrôle qualité et être à l'état Prêt avant l'envoi au transporteur."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_courier_account__transport_mode__live
+msgid "Live Courier API"
+msgstr "API transporteur en mode réel"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_adapter.py:96
+msgid "Live courier API access is not authorized by an Operational Owner."
+msgstr "L'accès à l'API transporteur en mode réel n'est pas autorisé par un propriétaire opérationnel."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_adapter.py:225
+msgid "Live endpoint not implemented on abstract base adapter."
+msgstr "Point d'accès réel non implémenté dans l'adaptateur de base abstrait."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__manual_tracking_reason
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__manual_tracking_reason
+msgid "Manual Tracking Note"
+msgstr "Note de suivi manuel"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Manual Tracking Override (R-20)"
+msgstr "Suivi manuel"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:733
+msgid "Manual tracking code must be at least 4 characters."
+msgstr "Le code de suivi manuel doit contenir au moins 4 caractères."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:729
+msgid "Manual tracking entry is only allowed on Draft or Booking Unknown shipments."
+msgstr "La saisie manuelle du suivi n'est possible que sur les expéditions en brouillon ou en réservation inconnue."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,help:alter3d_shipping.field_sale_order__alter3d_shipping_fee_dzd
+msgid "Master §32.2: Customer-paid shipping fee kept distinct from product margin."
+msgstr "Master §32.2 : les frais de livraison payés par le client restent séparés de la marge produit."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__undelivered_reminder_max_days
+msgid "Max Undelivered Reminder Days (§33)"
+msgstr "Jours max de relance pour non-livraison (§33)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__default_cod_fee_flat_dzd
+msgid "Minimum / Flat COD Fee (DA)"
+msgstr "Frais COD minimum / forfaitaires (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_net_received_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_net_received_dzd
+msgid "Net Payout Received (DA)"
+msgstr "Versement net reçu (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__net_shipping_impact_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__net_shipping_impact_dzd
+msgid "Net Shipping / Fee Impact (DA)"
+msgstr "Impact net livraison / frais (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__simulation_next_tracking_stage
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__simulation_next_tracking_stage
+msgid "Next Simulated Tracking Stage"
+msgstr "Prochaine étape de suivi simulée"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__simulation_fault_mode__none
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__simulation_fault_mode__none
+msgid "Normal Success"
+msgstr "Succès normal"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_manual_tracking_wizard__reason
+msgid "Note"
+msgstr "Note"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_event__occurred_at
+msgid "Occurred At"
+msgstr "Survenu le"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:387
+msgid "Only Operational Owners or Managers may create or edit courier accounts."
+msgstr "Seuls les propriétaires opérationnels ou les responsables peuvent créer ou modifier les comptes transporteurs."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:774
+msgid "Only active Booked / In-Transit shipments with a tracking code can sync tracking."
+msgstr "Seules les expéditions actives réservées ou en transit qui ont un code de suivi peuvent synchroniser leur suivi."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_sale_order__alter3d_customer_total_with_shipping
+msgid "Order + Shipping Total (DA)"
+msgstr "Commande + livraison, total (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__origin_wilaya_id
+msgid "Origin Dispatch Wilaya"
+msgstr "Wilaya d'expédition (origine)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__live_authorized
+msgid "Owner Authorized Live API"
+msgstr "API réelle autorisée par le propriétaire"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_courier_account_form
+msgid "Owner-Only Merchant Credentials (Never Logged or Echoed)"
+msgstr "Identifiants marchand réservés au propriétaire (jamais journalisés ni affichés)"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:497
+msgid "P12-05: Home Delivery requires a non-empty street address."
+msgstr "P12-05 : la livraison à domicile exige une adresse de livraison renseignée."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:505
+msgid "P12-05: Stop-Desk delivery requires selecting a Stop-Desk commune or Stop-Desk center code."
+msgstr "P12-05 : la livraison en point relais exige de choisir une commune ou un code de centre point relais."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:500
+msgid "P12-05: Stop-Desk pickup is not supported for Wilaya %s on this courier account."
+msgstr "P12-05 : le retrait en point relais n'est pas disponible pour la wilaya %s sur ce compte transporteur."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:823
+msgid "P12-06 / R-20 COD Reconciliation & Fee Adjustment"
+msgstr "P12-06 / R-20 Rapprochement COD et ajustement des frais"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/dz_geography.py:68
+msgid "PD-9: Only Operational Owners or Managers may modify the 58-Wilaya reference catalog."
+msgstr "PD-9 : seuls les propriétaires opérationnels ou les responsables peuvent modifier le référentiel des 58 wilayas."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment_event__event_type__booked
+msgid "Parcel Booked"
+msgstr "Colis réservé"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__package_description
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__package_description
+msgid "Parcel Content Summary"
+msgstr "Résumé du contenu du colis"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__weight_kg
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__weight_kg
+msgid "Parcel Weight (kg)"
+msgstr "Poids du colis (kg)"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:418
+msgid "Parcel weight must be strictly greater than 0 kg."
+msgstr "Le poids du colis doit être strictement supérieur à 0 kg."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__cod_reconciliation_state__pending_collection
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__cod_reconciliation_state__pending_collection
+msgid "Pending Courier Collection"
+msgstr "En attente de collecte par le transporteur"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__recipient_phone_masked
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__recipient_phone_masked
+msgid "Phone (Masked)"
+msgstr "Téléphone (masqué)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment_event__event_type__picked_up
+msgid "Picked Up"
+msgstr "Récupéré"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_sale_order__alter3d_preferred_courier
+msgid "Preferred Courier"
+msgstr "Transporteur préféré"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__cod_reconciliation_state__not_applicable
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__cod_reconciliation_state__not_applicable
+msgid "Prepaid / No COD"
+msgstr "Prépayé / sans COD"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:849
+msgid "Prepaid shipments do not carry a COD balance to reconcile."
+msgstr "Une expédition prépayée n'a pas de solde COD à rapprocher."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__order_product_amount_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__order_product_amount_dzd
+msgid "Product Amount (DA)"
+msgstr "Montant produits (DA)"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:477
+msgid "R-20 / P12-06: Only an Operational Owner or Finance user may reconcile COD or adjust fees."
+msgstr "R-20 / P12-06 : seul un propriétaire opérationnel ou un utilisateur finance peut rapprocher le COD ou ajuster les frais."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__tracking_source__auto_lookup_recovery
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__tracking_source__auto_lookup_recovery
+msgid "R-20 Auto-Lookup Recovery"
+msgstr "Récupération auto"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__tracking_source__manual
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__tracking_source__manual
+msgid "R-20 Manual Entry Override"
+msgstr "Saisie manuelle"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:716
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_manual_tracking_wizard_form
+msgid "R-20 Manual Tracking Entry"
+msgstr "Saisie manuelle du suivi"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:206
+#: code:addons/alter3d_shipping/models/courier_account.py:217
+msgid "RC-4: Courier API credentials are restricted strictly to Operational Owners."
+msgstr "RC-4 : les identifiants API du transporteur sont réservés aux propriétaires opérationnels."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:236
+msgid "RC-4: Exporting courier API secret fields is forbidden."
+msgstr "RC-4 : l'export des champs secrets de l'API transporteur est interdit."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:303
+#: code:addons/alter3d_shipping/models/courier_account.py:308
+msgid "RC-4: Filtering aggregates on courier secret fields is forbidden."
+msgstr "RC-4 : le filtrage agrégé sur les champs secrets du transporteur est interdit."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:298
+msgid "RC-4: Grouping or aggregating courier secret fields is forbidden."
+msgstr "RC-4 : le regroupement ou l'agrégation des champs secrets du transporteur est interdit."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:278
+msgid "RC-4: Ordering by courier secret fields is forbidden."
+msgstr "RC-4 : le tri sur les champs secrets du transporteur est interdit."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:254
+#: code:addons/alter3d_shipping/models/courier_account.py:262
+#: code:addons/alter3d_shipping/models/courier_account.py:266
+msgid "RC-4: Searching or filtering on courier secret fields is forbidden."
+msgstr "RC-4 : la recherche ou le filtrage sur les champs secrets du transporteur est interdit."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__recipient_name
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__recipient_name
+msgid "Recipient Full Name"
+msgstr "Nom complet du destinataire"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__recipient_phone
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__recipient_phone
+msgid "Recipient Phone"
+msgstr "Téléphone du destinataire"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Reconcile COD / Adjust Fee (R-20)"
+msgstr "Rapprocher COD / frais"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_event__stop_reminders
+msgid "Reminders Stopped"
+msgstr "Relances arrêtées"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_cod_reconcile_wizard__retour_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__retour_fee_dzd
+msgid "Retour Fee (DA)"
+msgstr "Frais de retour (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__retour_fee_applied_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__retour_fee_applied_dzd
+msgid "Retour Fee Applied (DA)"
+msgstr "Frais de retour appliqués (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__cod_reconciliation_state__retour_settled
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__cod_reconciliation_state__retour_settled
+msgid "Retour Fee Settled"
+msgstr "Frais de retour réglés"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__simulation_next_tracking_stage__returned
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__state__returned
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__simulation_next_tracking_stage__returned
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__state__returned
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment_event__event_type__returned
+msgid "Returned (Retour)"
+msgstr "Retourné"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__returned_at
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__returned_at
+msgid "Returned At"
+msgstr "Retourné le"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_adapter.py:92
+msgid "Safety block: Live external courier HTTP calls are strictly disabled when test_enable is active."
+msgstr "Blocage de sécurité : les appels HTTP réels vers les transporteurs sont désactivés quand test_enable est actif."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__sale_order_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__sale_order_id
+msgid "Sales Order"
+msgstr "Commande Client"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_manual_tracking_wizard_form
+msgid "Save Tracking Code"
+msgstr "Enregistrer le code de suivi"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_search
+msgid "Search Shipments"
+msgstr "Rechercher des expéditions"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:1187
+msgid "Select a Destination Wilaya (01-58) on the Sales Order before creating a shipment."
+msgstr "Choisissez une wilaya de destination (01-58) sur la commande client avant de créer une expédition."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:422
+msgid "Selected Commune does not belong to the selected Destination Wilaya."
+msgstr "La commune choisie n'appartient pas à la wilaya de destination choisie."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:599
+msgid "Selected Commune must belong to the selected Wilaya."
+msgstr "La commune choisie doit appartenir à la wilaya choisie."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__sequence
+msgid "Sequence"
+msgstr "Séquence"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_cod_reconcile_wizard__shipment_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_event__shipment_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_manual_tracking_wizard__shipment_id
+msgid "Shipment"
+msgstr "Expédition"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:910
+msgid "Shipment %s does not have an open COD mismatch or retour fee to adjust."
+msgstr "L'expédition %s n'a aucun écart COD ouvert ni frais de retour à ajuster."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__name
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__name
+msgid "Shipment Ref"
+msgstr "Réf. expédition"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__state
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__state
+msgid "Shipment State"
+msgstr "État de l'expédition"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:420
+msgid "Shipment product, shipping, and COD amounts cannot be negative."
+msgstr "Les montants produits, livraison et COD d'une expédition ne peuvent pas être négatifs."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:578
+msgid "Shipment record no longer exists."
+msgstr "Cette expédition n'existe plus."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:1064
+msgid "Shipment tracking events are strictly append-only and cannot be deleted."
+msgstr "Les événements de suivi d'expédition sont en ajout seul et ne peuvent pas être supprimés."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:1061
+msgid "Shipment tracking events are strictly append-only and cannot be modified."
+msgstr "Les événements de suivi d'expédition sont en ajout seul et ne peuvent pas être modifiés."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:1058
+msgid "Shipment tracking events can only be recorded by courier booking/sync actions."
+msgstr "Les événements de suivi d'expédition ne peuvent être créés que par la réservation ou la synchronisation du transporteur."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_sale_order__alter3d_shipment_count
+msgid "Shipments"
+msgstr "Expéditions"
+
+#. module: alter3d_shipping
+#: model:ir.actions.act_window,name:alter3d_shipping.action_alter3d_shipments
+#: model:ir.ui.menu,name:alter3d_shipping.menu_alter3d_shipments
+msgid "Shipments & Bordereaux"
+msgstr "Expéditions et bordereaux"
+
+#. module: alter3d_shipping
+#: model:ir.ui.menu,name:alter3d_shipping.menu_alter3d_shipping_root
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_order_form_inherit_alter3d_shipping
+msgid "Shipping & Yalidine"
+msgstr "Livraison et Yalidine"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_cod_reconcile_wizard__courier_fee_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__courier_fee_deducted_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__courier_fee_deducted_dzd
+msgid "Shipping Fee Deducted (DA)"
+msgstr "Frais de livraison déduits (DA)"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_order_form_inherit_alter3d_shipping
+msgid "Shipping Fee Summary (§32.2 Separate from Margin)"
+msgstr "Frais de livraison (§32.2, séparés de la marge)"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_list
+msgid "Shipping Fees"
+msgstr "Frais de livraison"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__simulation_fault_mode__timeout_after_remote_create
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__simulation_fault_mode__timeout_after_remote_create
+msgid "Simulate 3s Hiccup After Remote Create (R-20)"
+msgstr "Simuler incident 3 s après création"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__simulation_fault_mode__auth_error_leak_probe
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__simulation_fault_mode__auth_error_leak_probe
+msgid "Simulate 401 Auth Error (RC-4 Leak Probe)"
+msgstr "Simuler une erreur d'authentification 401 (test de fuite RC-4)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__simulation_fault_mode__transient_503_before_create
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__simulation_fault_mode__transient_503_before_create
+msgid "Simulate HTTP 503 Before Remote Create"
+msgstr "Simuler une erreur HTTP 503 avant la création distante"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__simulated_remote_booked_key
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__simulated_remote_booked_key
+msgid "Simulated Remote Booked Key"
+msgstr "Clé de réservation distante simulée"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__simulated_remote_tracking
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__simulated_remote_tracking
+msgid "Simulated Remote Tracking"
+msgstr "Suivi distant simulé"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:765
+msgid "Simulated tracking stages are available only in Dry-Run / Simulation mode."
+msgstr "Les étapes de suivi simulées ne sont disponibles qu'en mode simulation."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__simulation_fault_mode
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__simulation_fault_mode
+msgid "Simulation Fault Injection"
+msgstr "Simulation de pannes"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__commune_id
+msgid "Specific Commune (Optional)"
+msgstr "Commune précise (facultatif)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_event__status_label
+msgid "Status Summary"
+msgstr "Résumé de l'état"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__stop_undelivered_reminders
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__stop_undelivered_reminders
+msgid "Stop Reminders"
+msgstr "Arrêter les relances"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_search
+msgid "Stop-Desk"
+msgstr "Point relais"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__stop_desk_supported
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__has_stop_desk
+msgid "Stop-Desk Available"
+msgstr "Point relais disponible"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__stop_desk_code
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__stop_desk_code
+msgid "Stop-Desk Center Code"
+msgstr "Code du centre point relais"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_commune__stop_desk_address
+msgid "Stop-Desk Desk Address"
+msgstr "Adresse du point relais"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__stop_desk_fee_dzd
+msgid "Stop-Desk Fee (DA)"
+msgstr "Frais point relais (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__delivery_type__stop_desk
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__delivery_type__stop_desk
+msgid "Stop-Desk Pickup (Bureau Courier)"
+msgstr "Retrait en point relais (bureau du transporteur)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__sale_order__alter3d_delivery_type__stop_desk
+msgid "Stop-Desk Pickup (Bureau)"
+msgstr "Retrait en point relais (bureau)"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Sync Courier Tracking"
+msgstr "Synchroniser le suivi"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__zone_tier
+msgid "Tariff Zone Tier"
+msgstr "Palier de zone tarifaire"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:597
+msgid "Tariff fees and percentages cannot be negative."
+msgstr "Les frais et pourcentages du tarif ne peuvent pas être négatifs."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_expected_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_expected_dzd
+msgid "Total COD Expected from Customer (DA)"
+msgstr "Total COD attendu du client (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__event_ids
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__event_ids
+msgid "Tracking & Document Events"
+msgstr "Suivi et événements documents"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__tracking_number
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__tracking_number
+msgid "Tracking Number"
+msgstr "Numéro de suivi"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__tracking_source
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__tracking_source
+msgid "Tracking Source"
+msgstr "Source du suivi"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__transport_mode
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__transport_mode
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__transport_mode
+msgid "Transport Mode"
+msgstr "Mode de Transport"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:345
+msgid "Unauthorized courier credential access refused."
+msgstr "Accès refusé aux identifiants du transporteur."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__simulation_next_tracking_stage__undelivered_attempt
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__simulation_next_tracking_stage__undelivered_attempt
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment_event__event_type__undelivered_attempt
+msgid "Undelivered Attempt"
+msgstr "Tentative de non-livraison"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__undelivered_days_logged
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__undelivered_days_logged
+msgid "Undelivered Attempts"
+msgstr "Tentatives de non-livraison"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_event__undelivered_day_count
+msgid "Undelivered Day #"
+msgstr "Jour de non-livraison n°"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:382
+msgid "User is not granted access to the courier account owning company."
+msgstr "L'utilisateur n'a pas accès à la société propriétaire du compte transporteur."
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:462
+#: code:addons/alter3d_shipping/models/shipment.py:475
+msgid "User is not granted access to the shipment owning company."
+msgstr "L'utilisateur n'a pas accès à la société propriétaire de l'expédition."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__webhook_secret
+msgid "Webhook Signing Secret"
+msgstr "Secret de signature du webhook"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_commune__wilaya_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment_event__wilaya_code
+msgid "Wilaya"
+msgstr "Wilaya"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__wilaya_id
+msgid "Wilaya (01-58)"
+msgstr "Wilaya (01-58)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_tariff__wilaya_code
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_commune__wilaya_code
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__code
+msgid "Wilaya Code"
+msgstr "Code wilaya"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__name_ar
+msgid "Wilaya Name (AR)"
+msgstr "Nom de la wilaya (AR)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__name
+msgid "Wilaya Name (FR)"
+msgstr "Nom de la wilaya (FR)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_wilaya__code_num
+msgid "Wilaya Number"
+msgstr "Numéro de wilaya"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__tariff_ids
+msgid "Wilaya Tariff Matrix"
+msgstr "Matrice des tarifs par wilaya"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_courier_account__tariff_count
+msgid "Wilaya Tariffs"
+msgstr "Tarifs par wilaya"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_search
+msgid "Yalidine"
+msgstr "Yalidine"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_dz_commune__stop_desk_code
+msgid "Yalidine / Stop-Desk Center Code"
+msgstr "Yalidine / code du centre point relais"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_adapter.py:280
+msgid "Yalidine API did not return a tracking code for order_id %s."
+msgstr "L'API Yalidine n'a pas renvoyé de code de suivi pour order_id %s."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_courier_account__courier_code__yalidine
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__sale_order__alter3d_preferred_courier__yalidine
+msgid "Yalidine Express"
+msgstr "Yalidine Express"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/shipment.py:464
+msgid "Your role is not authorized to book or manage courier shipments."
+msgstr "Votre rôle ne permet pas de réserver ou de gérer les expéditions transporteur."
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_courier_account__courier_code__zr_express
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__sale_order__alter3d_preferred_courier__zr_express
+msgid "ZR Express"
+msgstr "ZR Express"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_dz_wilaya__zone_tier__algiers_blida
+msgid "Zone 1 — Alger & Blida"
+msgstr "Zone 1 — Alger & Blida"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_dz_wilaya__zone_tier__north_center
+msgid "Zone 2 — North Center"
+msgstr "Zone 2 — Nord centre"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_dz_wilaya__zone_tier__east_west
+msgid "Zone 3 — Coastal & Major East/West"
+msgstr "Zone 3 — Littoral et grandes villes Est / Ouest"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_dz_wilaya__zone_tier__high_plateaus
+msgid "Zone 4 — High Plateaus (Hauts Plateaux)"
+msgstr "Zone 4 — Hauts Plateaux"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_dz_wilaya__zone_tier__south
+msgid "Zone 5 — North Sahara / Oasis"
+msgstr "Zone 5 — Nord du Sahara / oasis"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_dz_wilaya__zone_tier__deep_south
+msgid "Zone 6 — Grand Sud"
+msgstr "Zone 6 — Grand Sud"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:1
+msgid "Shipping & Yalidine — Courier & Destination (58 Wilayas)"
+msgstr "Livraison et Yalidine — Transporteur et destination (58 wilayas)"
+
+#. module: alter3d_shipping
+#. odoo-python
+#: code:addons/alter3d_shipping/models/courier_account.py:1
+msgid "Shipping"
+msgstr "Livraison"
+
+#. module: alter3d_shipping
+#: model_terms:ir.ui.view,arch_db:alter3d_shipping.view_alter3d_shipment_form
+msgid "Reconcile COD"
+msgstr "Rapprocher COD"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_amount_match_state
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_amount_match_state
+msgid "Quote COD Match"
+msgstr "Correspondance COD devis"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__cod_amount_match_state__pending
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__cod_amount_match_state__pending
+msgid "Pending"
+msgstr "En attente"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__cod_amount_match_state__paid_upfront
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__cod_amount_match_state__paid_upfront
+msgid "Paid 100% Upfront"
+msgstr "Payé 100 % d'avance"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__cod_amount_match_state__exact_match
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__cod_amount_match_state__exact_match
+msgid "Exact COD Match"
+msgstr "COD exact"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_guarded_workflow_mixin__cod_amount_match_state__mismatch
+#: model:ir.model.fields.selection,name:alter3d_shipping.selection__alter3d_shipment__cod_amount_match_state__mismatch
+msgid "COD Amount Mismatch"
+msgstr "Écart de montant COD"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__cod_sale_payment_id
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__cod_sale_payment_id
+msgid "Linked Quote Payment"
+msgstr "Paiement devis lié"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_guarded_workflow_mixin__simulated_cod_collected_dzd
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_shipment__simulated_cod_collected_dzd
+msgid "Simulated COD Collected (DA)"
+msgstr "COD simulé encaissé (DA)"
+
+#. module: alter3d_shipping
+#: model:ir.model.fields,field_description:alter3d_shipping.field_alter3d_cod_reconcile_wizard__verify_devis_payment
+msgid "Verify Matching Devis Payment Now (Owner)"
+msgstr "Vérifier le paiement devis correspondant (propriétaire)"

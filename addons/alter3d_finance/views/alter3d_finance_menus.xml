@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem
+        id="menu_alter3d_finance_root"
+        name="ALTER3D Finance"
+        sequence="46"
+        web_icon="alter3d_finance,static/description/icon.svg"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"
+    />
+    <record id="menu_alter3d_finance_root" model="ir.ui.menu">
+        <field name="action" eval="False"/>
+    </record>
+    <menuitem
+        id="menu_alter3d_achats_bc_receptions"
+        name="Achats (BC &amp; Réceptions)"
+        parent="menu_alter3d_finance_root"
+        action="purchase.purchase_rfq"
+        sequence="5"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"
+    />
+    <menuitem
+        id="menu_alter3d_workshop_expenses"
+        name="Dépenses (Charges &amp; Reçus)"
+        parent="menu_alter3d_finance_root"
+        action="action_alter3d_workshop_expenses"
+        sequence="10"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"
+    />
+    <menuitem
+        id="menu_alter3d_petty_cash"
+        name="Petite Caisse (Petty Cash)"
+        parent="menu_alter3d_finance_root"
+        action="action_alter3d_petty_cash"
+        sequence="12"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance,alter3d_security.group_alter3d_manager"
+    />
+    <menuitem
+        id="menu_alter3d_expense_categories"
+        name="Catégories de Dépenses (12)"
+        parent="menu_alter3d_finance_root"
+        action="action_alter3d_expense_categories"
+        sequence="15"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"
+    />
+    <menuitem
+        id="menu_alter3d_intercompany"
+        name="Inter-Company"
+        parent="menu_alter3d_finance_root"
+        action="action_alter3d_intercompany"
+        sequence="20"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"
+    />
+    <menuitem
+        id="menu_alter3d_halal_contracts"
+        name="Halal Contracts"
+        parent="menu_alter3d_finance_root"
+        action="action_alter3d_halal_contract"
+        sequence="30"
+        groups="alter3d_security.group_alter3d_owner,alter3d_security.group_alter3d_finance"
+    />
+</odoo>

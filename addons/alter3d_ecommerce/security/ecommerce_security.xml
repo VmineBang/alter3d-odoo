@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Strict Global Multi-Company Isolation Rules for Phase 20 E-Commerce Models -->
+        <record id="alter3d_storefront_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Storefront: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_storefront"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_store_collection_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Store Collection: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_store_collection"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_product_bundle_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Product Bundle: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_product_bundle"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_product_bundle_line_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Product Bundle Line: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_product_bundle_line"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_promo_coupon_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Promo Coupon: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_promo_coupon"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_abandoned_cart_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Abandoned Cart: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_abandoned_cart"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_abandoned_cart_line_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Abandoned Cart Line: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_abandoned_cart_line"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_product_review_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Product Review: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_product_review"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_launch_campaign_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Launch Campaign: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_launch_campaign"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_launch_stock_slot_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Launch Stock Slot: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_launch_stock_slot"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_launch_pending_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Launch Pending Verification: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_launch_pending"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+
+        <record id="alter3d_launch_entry_company_rule" model="ir.rule">
+            <field name="name">ALTER3D Launch Entry: Strict Owning Company</field>
+            <field name="model_id" ref="model_alter3d_launch_entry"/>
+            <field name="global" eval="True"/>
+            <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="alter3d_workspace_ui.FuzzyText">
+        <span
+            t-ref="root"
+            t-att-class="rootClass"
+            t-on-pointerenter="onPointerEnter"
+            t-on-pointerleave="onPointerLeave"
+        >
+            <span class="visually-hidden" t-esc="displayText"/>
+            <canvas t-ref="canvas" class="alter-fuzzy-text__canvas" aria-hidden="true"/>
+        </span>
+    </t>
+</templates>
